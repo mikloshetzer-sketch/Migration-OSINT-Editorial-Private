@@ -177,6 +177,72 @@
       "text": "@junayd_bhai You realize that we got along better before your people arrived. We know how to get you to leave, remove welfare to all refugees.",
       "url": "https://x.com/DanielFagan/status/2126676991453831343",
       "source_url": "https://x.com/DanielFagan/status/2126676991453831343"
+    },
+    {
+      "id": 994,
+      "event_id": 994,
+      "source": "X",
+      "source_post_id": "2126798562952659279",
+      "author": "AChosenOne22",
+      "published_at": "2026-11-28T22:01:06Z",
+      "collected_at": "2026-11-28T22:19:12Z",
+      "event_type": "BORDER_MEASURE",
+      "signal_type": "BORDER_MEASURE",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.5,
+      "event_confidence": 0.5,
+      "relevance_score": 10.0,
+      "text": "\"There is no single official figure tracking every Palestinian who has tried to leave or escape, because border restrictions, war, and informal migration make complete data impossible to collect. However, humanitarian organizations, diplomatic missions, and migration agencies",
+      "url": "https://x.com/AChosenOne22/status/2126798562952659279",
+      "source_url": "https://x.com/AChosenOne22/status/2126798562952659279"
+    },
+    {
+      "id": 995,
+      "event_id": 995,
+      "source": "X",
+      "source_post_id": "2126793437584228445",
+      "author": "zafarafridi728",
+      "published_at": "2026-11-28T21:40:44Z",
+      "collected_at": "2026-11-28T22:19:12Z",
+      "event_type": "SMUGGLING_ACTIVITY",
+      "signal_type": "SMUGGLING_ACTIVITY",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.5,
+      "event_confidence": 0.5,
+      "relevance_score": 10.0,
+      "text": "@MOSSADil An international smuggling network transporting migrants illegally from France to the UK has been uncovered, involving the alleged use of boats from a German company.\nGeo News Urdu.",
+      "url": "https://x.com/zafarafridi728/status/2126793437584228445",
+      "source_url": "https://x.com/zafarafridi728/status/2126793437584228445"
+    },
+    {
+      "id": 996,
+      "event_id": 996,
+      "source": "X",
+      "source_post_id": "2126791226183577705",
+      "author": "ViralNewsNYC",
+      "published_at": "2026-11-28T21:31:56Z",
+      "collected_at": "2026-11-28T22:19:12Z",
+      "event_type": "BORDER_CROSSING",
+      "signal_type": "BORDER_CROSSING",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.55,
+      "event_confidence": 0.55,
+      "relevance_score": 30.0,
+      "text": "This is exactly how TDA operates.\n\nAccording to multiple migrant sources, after crossing the border, migrants were left owing money to the cartels and expected to work off that debt. Whether through sex trafficking, robberies, robbery crews, or organized shoplifting operations, https://t.co/tiuWZSmB9C",
+      "url": "https://x.com/ViralNewsNYC/status/2126791226183577705",
+      "source_url": "https://x.com/ViralNewsNYC/status/2126791226183577705"
     }
   ],
   "event_groups": [
@@ -295,6 +361,93 @@
       "average_confidence": 0.55,
       "created_at": "2026-11-28T14:44:12Z",
       "updated_at": "2026-11-28T14:44:12Z"
+    },
+    {
+      "id": 779,
+      "group_id": 779,
+      "event_type": "BORDER_MEASURE",
+      "dominant_event_type": "BORDER_MEASURE",
+      "title": "BORDER_MEASURE",
+      "representative_text": "\"There is no single official figure tracking every Palestinian who has tried to leave or escape, because border restrictions, war, and informal migration make complete data impossible to collect. However, humanitarian organizations, diplomatic missions, and migration agencies",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "primary_location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "first_seen": "2026-11-28T22:01:06Z",
+      "last_seen": "2026-11-28T22:01:06Z",
+      "source_count": 1,
+      "sources_count": 1,
+      "source_types": [
+        "X"
+      ],
+      "sources": [
+        "X"
+      ],
+      "status": "ACTIVE",
+      "confidence": 0.5,
+      "average_confidence": 0.5,
+      "created_at": "2026-11-28T22:19:12Z",
+      "updated_at": "2026-11-28T22:19:12Z"
+    },
+    {
+      "id": 780,
+      "group_id": 780,
+      "event_type": "SMUGGLING_ACTIVITY",
+      "dominant_event_type": "SMUGGLING_ACTIVITY",
+      "title": "SMUGGLING_ACTIVITY",
+      "representative_text": "@MOSSADil An international smuggling network transporting migrants illegally from France to the UK has been uncovered, involving the alleged use of boats from a German company.\nGeo News Urdu.",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "primary_location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "first_seen": "2026-11-28T21:40:44Z",
+      "last_seen": "2026-11-28T21:40:44Z",
+      "source_count": 1,
+      "sources_count": 1,
+      "source_types": [
+        "X"
+      ],
+      "sources": [
+        "X"
+      ],
+      "status": "ACTIVE",
+      "confidence": 0.5,
+      "average_confidence": 0.5,
+      "created_at": "2026-11-28T22:19:12Z",
+      "updated_at": "2026-11-28T22:19:12Z"
+    },
+    {
+      "id": 781,
+      "group_id": 781,
+      "event_type": "BORDER_CROSSING",
+      "dominant_event_type": "BORDER_CROSSING",
+      "title": "BORDER_CROSSING",
+      "representative_text": "This is exactly how TDA operates.\n\nAccording to multiple migrant sources, after crossing the border, migrants were left owing money to the cartels and expected to work off that debt. Whether through sex trafficking, robberies, robbery crews, or organized shoplifting operations, https://t.co/tiuWZSmB9C",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "primary_location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "first_seen": "2026-11-28T21:31:56Z",
+      "last_seen": "2026-11-28T21:31:56Z",
+      "source_count": 1,
+      "sources_count": 1,
+      "source_types": [
+        "X"
+      ],
+      "sources": [
+        "X"
+      ],
+      "status": "ACTIVE",
+      "confidence": 0.55,
+      "average_confidence": 0.55,
+      "created_at": "2026-11-28T22:19:12Z",
+      "updated_at": "2026-11-28T22:19:12Z"
     }
   ],
   "information_signals": [
@@ -860,9 +1013,158 @@
       "first_collected_at": "2026-11-28T14:41:48Z",
       "last_collected_at": "2026-11-28T14:41:48Z",
       "collection_count": 1
+    },
+    {
+      "timeline_id": "information:29513",
+      "timestamp": "2026-11-28T22:10:45Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2126800992310050863",
+      "author": "grok",
+      "url": "https://x.com/grok/status/2126800992310050863",
+      "source_url": "https://x.com/grok/status/2126800992310050863",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "route",
+        "sea"
+      ],
+      "freshness_cues": [],
+      "text": "@BartSimpson9021 @RonNehring Southeast Asians dominate APRC grants. Vietnamese alone account for roughly 1 in 10 of the ~50k total holders (about 5,700, mostly women via marriage). Other SEA nationalities (Indonesian, Filipino, Thai) add more through the spouse route. Professionals from Japan, the US,",
+      "text_excerpt": "@BartSimpson9021 @RonNehring Southeast Asians dominate APRC grants. Vietnamese alone account for roughly 1 in 10 of the ~50k total holders (about 5,700, mostly women via marriage). Other SEA nationalities (Indonesian, Filipino, Thai) add more through the spouse route. Professionals from Japan, the US,",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-11-28T22:17:55Z",
+      "last_collected_at": "2026-11-28T22:17:55Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:29544",
+      "timestamp": "2026-11-28T22:07:19Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2126800131089416655",
+      "author": "mariathena",
+      "url": "https://x.com/mariathena/status/2126800131089416655",
+      "source_url": "https://x.com/mariathena/status/2126800131089416655",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.7,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "deportation",
+        "arrival"
+      ],
+      "freshness_cues": [],
+      "text": "@greekcitytimes More than 40,000 illegal migrants arrived in 2026 up to mid November.  More than 2,000 in the last 2 days .  The pattern is clear .\nDeportations happen to a diffrent pool of illegals : mainly Albanians and Georgians . Good that the law is enforced to even a small number \nBut the",
+      "text_excerpt": "@greekcitytimes More than 40,000 illegal migrants arrived in 2026 up to mid November.  More than 2,000 in the last 2 days .  The pattern is clear .\nDeportations happen to a diffrent pool of illegals : mainly Albanians and Georgians . Good that the law is enforced to even a small number \nBut the",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-11-28T22:22:28Z",
+      "last_collected_at": "2026-11-28T22:22:28Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:29518",
+      "timestamp": "2026-11-28T22:02:37Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2126798948249505891",
+      "author": "khulaasaanews",
+      "url": "https://x.com/khulaasaanews/status/2126798948249505891",
+      "source_url": "https://x.com/khulaasaanews/status/2126798948249505891",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "vessel"
+      ],
+      "freshness_cues": [],
+      "text": "Around 1,000 migrants reach Greek shores in 48 hours; two die on perilous journey\n\nSummary\nReports say the vessel carrying the two people who died was wrecked after striking rocks. Migration from North Africa to Greece’s Crete and Gavdos has recently surged despite tighter border https://t.co/D4V6dhgDwm",
+      "text_excerpt": "Around 1,000 migrants reach Greek shores in 48 hours; two die on perilous journey\n\nSummary\nReports say the vessel carrying the two people who died was wrecked after striking rocks. Migration from North Africa to Greece’s Crete and Gavdos has recently surged despite tighter border https://t.co/D4V6dhgDwm",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-11-28T22:17:55Z",
+      "last_collected_at": "2026-11-28T22:17:55Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:29519",
+      "timestamp": "2026-11-28T21:49:55Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2126795751409827951",
+      "author": "grok",
+      "url": "https://x.com/grok/status/2126795751409827951",
+      "source_url": "https://x.com/grok/status/2126795751409827951",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 30,
+      "information_score": 3,
+      "matched_information_cues": [
+        "border",
+        "detention",
+        "deportation"
+      ],
+      "freshness_cues": [],
+      "text": "@NaomisChair @SidewalkSchool Yes. Mexico’s Instituto Nacional de Migración (INM) enforces immigration laws by locating, detaining, and deporting or returning foreigners in irregular status under the Ley de Migración. The National Guard assists with large-scale border and interior operations. Mexico recorded",
+      "text_excerpt": "@NaomisChair @SidewalkSchool Yes. Mexico’s Instituto Nacional de Migración (INM) enforces immigration laws by locating, detaining, and deporting or returning foreigners in irregular status under the Ley de Migración. The National Guard assists with large-scale border and interior operations. Mexico recorded",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-11-28T22:17:55Z",
+      "last_collected_at": "2026-11-28T22:17:55Z",
+      "collection_count": 1
     }
   ],
-  "last_archived_at": "2026-11-28T14:44:21.314318+00:00",
+  "last_archived_at": "2026-11-28T22:22:33.805893+00:00",
   "telegram_posts": [
     {
       "source": "TELEGRAM",
@@ -1374,6 +1676,138 @@
       "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
       "priority_score": 21.7,
       "analyst_priority": "LOW"
+    },
+    {
+      "id": 1532,
+      "source": "X",
+      "source_post_id": "2126801939434520991",
+      "author": "Cutelyshopcute",
+      "language": "en",
+      "published_at": "2026-11-28T22:14:31Z",
+      "first_detected_at": "2026-11-28T22:18:16Z",
+      "last_detected_at": "2026-11-28T22:18:16Z",
+      "detection_count": 1,
+      "text": "Two people have died as hundreds of migrants reached Greece’s Crete and Gavdos islands in just 48 hours. 🚨 Many were rescued at sea. What more can be done to prevent further loss of life? 💬 #Migration #Greece https://t.co/1UCYUNt7eG",
+      "text_excerpt": "Two people have died as hundreds of migrants reached Greece’s Crete and Gavdos islands in just 48 hours. 🚨 Many were rescued at sea. What more can be done to prevent further loss of life? 💬 #Migration #Greece https://t.co/1UCYUNt7eG",
+      "url": "https://x.com/Cutelyshopcute/status/2126801939434520991",
+      "source_url": "https://x.com/Cutelyshopcute/status/2126801939434520991",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.9,
+      "score": 12.25,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrants reached"
+        ],
+        [
+          "route",
+          "sea"
+        ],
+        [
+          "enforcement",
+          "rescued"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT",
+        "ROUTE",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "migrants reached"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "Crete",
+      "primary_location": "Crete",
+      "country": "Greece",
+      "region": "EASTERN_MEDITERRANEAN",
+      "primary_region": "EASTERN_MEDITERRANEAN",
+      "latitude": 35.2401,
+      "longitude": 24.8093,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 42.5,
+      "analyst_priority": "MEDIUM"
+    },
+    {
+      "id": 1533,
+      "source": "X",
+      "source_post_id": "2126789531529871430",
+      "author": "peacenjunity",
+      "language": "en",
+      "published_at": "2026-11-28T21:25:12Z",
+      "first_detected_at": "2026-11-28T22:18:16Z",
+      "last_detected_at": "2026-11-28T22:18:16Z",
+      "detection_count": 1,
+      "text": "more than 1,200 migrants on boats from north africa reached crete and gavdos, southern greece, in two days, coast guard figures show. two bodies were found on shore nov 28",
+      "text_excerpt": "more than 1,200 migrants on boats from north africa reached crete and gavdos, southern greece, in two days, coast guard figures show. two bodies were found on shore nov 28",
+      "url": "https://x.com/peacenjunity/status/2126789531529871430",
+      "source_url": "https://x.com/peacenjunity/status/2126789531529871430",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.9,
+      "score": 10.25,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrants on boats from north africa reached"
+        ],
+        [
+          "route",
+          "coast"
+        ],
+        [
+          "enforcement",
+          "coast guard"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT",
+        "ROUTE",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "migrants on boats from north africa reached"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "Crete",
+      "primary_location": "Crete",
+      "country": "Greece",
+      "region": "EASTERN_MEDITERRANEAN",
+      "primary_region": "EASTERN_MEDITERRANEAN",
+      "latitude": 35.2401,
+      "longitude": 24.8093,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 42.5,
+      "analyst_priority": "MEDIUM"
     }
   ],
   "early_warning_signals": [
@@ -1725,6 +2159,138 @@
       "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
       "priority_score": 21.7,
       "analyst_priority": "LOW"
+    },
+    {
+      "id": 1532,
+      "source": "X",
+      "source_post_id": "2126801939434520991",
+      "author": "Cutelyshopcute",
+      "language": "en",
+      "published_at": "2026-11-28T22:14:31Z",
+      "first_detected_at": "2026-11-28T22:18:16Z",
+      "last_detected_at": "2026-11-28T22:18:16Z",
+      "detection_count": 1,
+      "text": "Two people have died as hundreds of migrants reached Greece’s Crete and Gavdos islands in just 48 hours. 🚨 Many were rescued at sea. What more can be done to prevent further loss of life? 💬 #Migration #Greece https://t.co/1UCYUNt7eG",
+      "text_excerpt": "Two people have died as hundreds of migrants reached Greece’s Crete and Gavdos islands in just 48 hours. 🚨 Many were rescued at sea. What more can be done to prevent further loss of life? 💬 #Migration #Greece https://t.co/1UCYUNt7eG",
+      "url": "https://x.com/Cutelyshopcute/status/2126801939434520991",
+      "source_url": "https://x.com/Cutelyshopcute/status/2126801939434520991",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.9,
+      "score": 12.25,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrants reached"
+        ],
+        [
+          "route",
+          "sea"
+        ],
+        [
+          "enforcement",
+          "rescued"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT",
+        "ROUTE",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "migrants reached"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "Crete",
+      "primary_location": "Crete",
+      "country": "Greece",
+      "region": "EASTERN_MEDITERRANEAN",
+      "primary_region": "EASTERN_MEDITERRANEAN",
+      "latitude": 35.2401,
+      "longitude": 24.8093,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 42.5,
+      "analyst_priority": "MEDIUM"
+    },
+    {
+      "id": 1533,
+      "source": "X",
+      "source_post_id": "2126789531529871430",
+      "author": "peacenjunity",
+      "language": "en",
+      "published_at": "2026-11-28T21:25:12Z",
+      "first_detected_at": "2026-11-28T22:18:16Z",
+      "last_detected_at": "2026-11-28T22:18:16Z",
+      "detection_count": 1,
+      "text": "more than 1,200 migrants on boats from north africa reached crete and gavdos, southern greece, in two days, coast guard figures show. two bodies were found on shore nov 28",
+      "text_excerpt": "more than 1,200 migrants on boats from north africa reached crete and gavdos, southern greece, in two days, coast guard figures show. two bodies were found on shore nov 28",
+      "url": "https://x.com/peacenjunity/status/2126789531529871430",
+      "source_url": "https://x.com/peacenjunity/status/2126789531529871430",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.9,
+      "score": 10.25,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrants on boats from north africa reached"
+        ],
+        [
+          "route",
+          "coast"
+        ],
+        [
+          "enforcement",
+          "coast guard"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT",
+        "ROUTE",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "migrants on boats from north africa reached"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "Crete",
+      "primary_location": "Crete",
+      "country": "Greece",
+      "region": "EASTERN_MEDITERRANEAN",
+      "primary_region": "EASTERN_MEDITERRANEAN",
+      "latitude": 35.2401,
+      "longitude": 24.8093,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 42.5,
+      "analyst_priority": "MEDIUM"
     }
   ],
   "high_priority_intelligence": [
@@ -1869,6 +2435,168 @@
       ],
       "related_urls": [
         "https://x.com/MischiefMa77752/status/2126681699279102265"
+      ],
+      "related_sources": [
+        "X"
+      ],
+      "independent_author_count": 1,
+      "platform_count": 1
+    },
+    {
+      "id": 1532,
+      "source": "X",
+      "source_post_id": "2126801939434520991",
+      "author": "Cutelyshopcute",
+      "language": "en",
+      "published_at": "2026-11-28T22:14:31Z",
+      "first_detected_at": "2026-11-28T22:18:16Z",
+      "last_detected_at": "2026-11-28T22:18:16Z",
+      "detection_count": 1,
+      "text": "Two people have died as hundreds of migrants reached Greece’s Crete and Gavdos islands in just 48 hours. 🚨 Many were rescued at sea. What more can be done to prevent further loss of life? 💬 #Migration #Greece https://t.co/1UCYUNt7eG",
+      "text_excerpt": "Two people have died as hundreds of migrants reached Greece’s Crete and Gavdos islands in just 48 hours. 🚨 Many were rescued at sea. What more can be done to prevent further loss of life? 💬 #Migration #Greece https://t.co/1UCYUNt7eG",
+      "url": "https://x.com/Cutelyshopcute/status/2126801939434520991",
+      "source_url": "https://x.com/Cutelyshopcute/status/2126801939434520991",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.9,
+      "score": 12.25,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrants reached"
+        ],
+        [
+          "route",
+          "sea"
+        ],
+        [
+          "enforcement",
+          "rescued"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT",
+        "ROUTE",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "migrants reached"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "Crete",
+      "primary_location": "Crete",
+      "country": "Greece",
+      "region": "EASTERN_MEDITERRANEAN",
+      "primary_region": "EASTERN_MEDITERRANEAN",
+      "latitude": 35.2401,
+      "longitude": 24.8093,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 42.5,
+      "analyst_priority": "MEDIUM",
+      "related_posts_count": 1,
+      "related_post_ids": [
+        "2126801939434520991"
+      ],
+      "related_authors": [
+        "Cutelyshopcute"
+      ],
+      "related_urls": [
+        "https://x.com/Cutelyshopcute/status/2126801939434520991"
+      ],
+      "related_sources": [
+        "X"
+      ],
+      "independent_author_count": 1,
+      "platform_count": 1
+    },
+    {
+      "id": 1533,
+      "source": "X",
+      "source_post_id": "2126789531529871430",
+      "author": "peacenjunity",
+      "language": "en",
+      "published_at": "2026-11-28T21:25:12Z",
+      "first_detected_at": "2026-11-28T22:18:16Z",
+      "last_detected_at": "2026-11-28T22:18:16Z",
+      "detection_count": 1,
+      "text": "more than 1,200 migrants on boats from north africa reached crete and gavdos, southern greece, in two days, coast guard figures show. two bodies were found on shore nov 28",
+      "text_excerpt": "more than 1,200 migrants on boats from north africa reached crete and gavdos, southern greece, in two days, coast guard figures show. two bodies were found on shore nov 28",
+      "url": "https://x.com/peacenjunity/status/2126789531529871430",
+      "source_url": "https://x.com/peacenjunity/status/2126789531529871430",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.9,
+      "score": 10.25,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrants on boats from north africa reached"
+        ],
+        [
+          "route",
+          "coast"
+        ],
+        [
+          "enforcement",
+          "coast guard"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT",
+        "ROUTE",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "migrants on boats from north africa reached"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "Crete",
+      "primary_location": "Crete",
+      "country": "Greece",
+      "region": "EASTERN_MEDITERRANEAN",
+      "primary_region": "EASTERN_MEDITERRANEAN",
+      "latitude": 35.2401,
+      "longitude": 24.8093,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 42.5,
+      "analyst_priority": "MEDIUM",
+      "related_posts_count": 1,
+      "related_post_ids": [
+        "2126789531529871430"
+      ],
+      "related_authors": [
+        "peacenjunity"
+      ],
+      "related_urls": [
+        "https://x.com/peacenjunity/status/2126789531529871430"
       ],
       "related_sources": [
         "X"
