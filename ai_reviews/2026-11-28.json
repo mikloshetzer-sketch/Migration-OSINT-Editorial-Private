@@ -540,6 +540,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-11-28T22:22:57.091664+00:00"
+    },
+    "information:29544": {
+      "hu_text": "Több mint 40 000 illegális migráns érkezett 2026-ban november közepéig. Az elmúlt két napban több mint 2000-en. A minta egyértelmű. A kitoloncolások más illegális csoportokra vonatkoznak, főként albánokra és grúzokra. Jó, hogy a törvényt még kis mértékben is érvényesítik.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítások konkrét számokat tartalmaznak, de nincs megerősített forrás vagy hivatalos adat, ezért ellenőrizetlennek minősül. Fontos a migrációs események megértéséhez, ezért közepes prioritású.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-28T22:23:12.087099+00:00"
+    },
+    "record:2126789531529871430": {
+      "hu_text": "Több mint 1200 migráns érkezett hajókon Észak-Afrikából Krétára és Gavdoszra, Dél-Görögországba két nap alatt, a parti őrség adatai szerint. November 28-án két holttestet találtak a parton.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A parti őrség adataira hivatkozik, de nincs közvetlen bizonyíték vagy hivatalos jelentés, ezért ellenőrizetlen. Fontos a migrációs helyzet és a halálesetek miatt, így magas prioritású.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-28T22:23:12.087119+00:00"
+    },
+    "record:2126791226183577705": {
+      "hu_text": "Pontosan így működik a TDA. Több migráns forrás szerint a határátlépés után az illegális migránsok adósságot halmoznak fel a kartelleknek, amit munkával kell ledolgozniuk, akár szexuális kizsákmányolás, rablások vagy szervezett lopások révén.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Súlyos állításokat tartalmaz emberkereskedelemről és kényszermunkáról, de nincs megerősített bizonyíték, ezért ellenőrizetlen. Fontos a migrációs bűnözés megértéséhez, így magas prioritású.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-28T22:23:12.087123+00:00"
+    },
+    "record:2126793437584228445": {
+      "hu_text": "Nemzetközi csempész hálózatot lepleztek le, amely illegálisan szállít migránsokat Franciaországból az Egyesült Királyságba, állítólag német cég hajóit használva.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Állítás egy bűnözői hálózatról, de nincs hivatalos vagy megerősített forrás, ezért ellenőrizetlen. Fontos a migrációs csempészet megértéséhez, közepes prioritású.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-28T22:23:12.087125+00:00"
+    },
+    "record:2126798562952659279": {
+      "hu_text": "Nincs egyetlen hivatalos adat sem, amely nyomon követné az összes palesztin személyt, aki megpróbált elhagyni vagy elmenekülni, mert a határkorlátozások, háború és informális migráció miatt teljes adatgyűjtés lehetetlen. Ugyanakkor humanitárius szervezetek, diplomáciai missziók és migrációs ügynökségek foglalkoznak a kérdéssel.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Általános megállapítás a palesztin migrációs helyzetről, nincs konkrét adat vagy forrás, ezért ellenőrizetlen. Fontos a határbiztonság és migrációs adatgyűjtés szempontjából, közepes prioritású.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-28T22:23:12.087127+00:00"
+    },
+    "record:2126801939434520991": {
+      "hu_text": "Két ember meghalt, miközben több száz migráns érkezett Görögország Kréta és Gavdosz szigeteire 48 órán belül. Sokakat a tengeren mentettek meg. Mit lehet még tenni az életveszteségek megelőzéséért?",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Halálesetekről és mentésekről szóló információ, amely fontos a humanitárius helyzet megértéséhez. Nincs hivatalos megerősítés, ezért ellenőrizetlen, de magas prioritású.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-28T22:23:12.087130+00:00"
     }
   },
   "legacy_reviews": {}
