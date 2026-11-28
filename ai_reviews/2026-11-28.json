@@ -474,6 +474,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-11-28T14:45:13.267216+00:00"
+    },
+    "group:779": {
+      "hu_text": "Nincs egyetlen hivatalos adat sem, amely nyomon követné minden palesztin személyt, aki megpróbált elhagyni vagy elmenekülni, mivel a határkorlátozások, a háború és az informális migráció miatt lehetetlen teljes adatokat gyűjteni. Ugyanakkor humanitárius szervezetek, diplomáciai missziók és migrációs ügynökségek foglalkoznak a témával.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás általános, nem tartalmaz konkrét adatokat vagy bizonyítékokat, ezért nem ellenőrizhető. A téma releváns a határbiztonság szempontjából.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-28T22:22:57.091627+00:00"
+    },
+    "group:780": {
+      "hu_text": "@MOSSADil Nemzetközi csempész hálózatot lepleztek le, amely illegálisan szállít migránsokat Franciaországból az Egyesült Királyságba, állítólag német cég hajóit használva. Forrás: Geo News Urdu.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az állítás súlyos bűncselekményről szól, de nincs megerősített bizonyíték, ezért ellenőrzésre szorul. Fontos a migrációs bűnözés feltárása miatt.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-28T22:22:57.091652+00:00"
+    },
+    "group:781": {
+      "hu_text": "Pontosan így működik a TDA. Több migráns forrás szerint a határátlépés után az érkezők adósságot halmoznak fel a kartellek felé, amit munkával kell ledolgozniuk, akár szexuális kizsákmányolás, rablások vagy szervezett lopások révén.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az állítás súlyos emberkereskedelmi és bűnözési tevékenységeket említ, de nincs megerősített bizonyíték, ezért ellenőrzésre szorul.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-28T22:22:57.091656+00:00"
+    },
+    "information:29513": {
+      "hu_text": "Délkelet-ázsiaiak dominálják az APRC támogatásokat. Csak a vietnamiak körülbelül 10%-át teszik ki az összesen mintegy 50 ezer jogosultnak (kb. 5700 fő, főként nők házasság révén). Más délkelet-ázsiai nemzetiségek (indonéz, filippínó, thai) is hozzájárulnak a házastársi útvonalon. Japánból és az USA-ból érkező szakemberek is jelen vannak.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Általános információs jellegű adat, nem tartalmaz vitatható vagy ellenőrizendő állítást.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-28T22:22:57.091659+00:00"
+    },
+    "information:29518": {
+      "hu_text": "Körülbelül 1000 migráns érkezett a görög partokra 48 órán belül; ketten meghaltak a veszélyes úton. A jelentések szerint a két halálos áldozatot szállító hajó zátonyra futott. Az észak-afrikai migráció a görögországi Kréta és Gavdos szigetekre az utóbbi időben nőtt, a szigorúbb határintézkedések ellenére.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos migrációs eseményről szóló információ, de nincs megerősített forrás, ezért ellenőrzésre szorul.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-28T22:22:57.091662+00:00"
+    },
+    "information:29519": {
+      "hu_text": "Mexikó Nemzeti Migrációs Intézete (INM) végrehajtja a bevándorlási törvényeket, ideértve az illegális státuszú külföldiek felkutatását, őrizetbe vételét és kitoloncolását vagy visszatérését a Migrációs Törvény alapján. A Nemzeti Gárda segíti a nagyobb határ- és belső műveleteket. Mexikó regisztrált...",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Állami intézmény működéséről szóló információ, de nincs részletes bizonyíték, ezért ellenőrzésre szorul.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-28T22:22:57.091664+00:00"
     }
   },
   "legacy_reviews": {}
