@@ -353,6 +353,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-11-29T14:44:28.183463+00:00"
+    },
+    "group:783": {
+      "hu_text": "Az elnök azt mondta, hogy a palesztinok elleni támadás mindannyiunk elleni támadás! Az elnök tanítja a karácsony mögötti igazságot! Vásárokat szervezünk, ez a mi felelősségünk! Eljutottunk Mexikóba, tárgyaltunk a mexikói kormánnyal, és menekültként érkeztünk. Megvédtük azt a határt!",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés politikai és társadalmi véleményt tartalmaz, de nincs konkrét bizonyíték a benne foglalt állítások igazolására.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T22:22:42.671595+00:00"
+    },
+    "information:29690": {
+      "hu_text": "Santiago Abascal, a spanyol szélsőjobboldali Vox párt vezetője a tömeges bevándorlás megállításáért, a határellenőrzés szigorításáért és az illegális bevándorlók, bűnözők, valamint a spanyol gazdasághoz nem hozzájáruló migránsok deportálásáért kampányol.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Politikai állítás, amely ismert politikai szereplő kampányát írja le, de nincs további bizonyíték a pontos állítások igazolására.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T22:22:42.671613+00:00"
+    },
+    "information:29693": {
+      "hu_text": "Santiago Abascal, a spanyol szélsőjobboldali Vox párt vezetője a tömeges bevándorlás megállításáért, a határellenőrzés szigorításáért és az illegális bevándorlók, bűnözők, valamint a spanyol gazdasághoz nem hozzájáruló migránsok deportálásáért kampányol.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Ismétlődő politikai állítás, amely egy ismert politikai szereplő kampányát írja le, de nincs további bizonyíték a pontos állítások igazolására.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T22:22:42.671618+00:00"
+    },
+    "information:29695": {
+      "hu_text": "A palesztin nép olyan, mint a mexikói munkások, akik naponta átlépik a határt, hogy dolgozzanak, csak a Tijuana határátkelőnél naponta körülbelül 150 000 ember lép át. Körülbelül 94-95%-a az Izraelben dolgozóknak izraeli állampolgár.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Állítás migrációs eseményekről és munkaerőpiaci helyzetről, de nincs megerősített forrás vagy adat a pontos számok igazolására.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T22:22:42.671622+00:00"
+    },
+    "information:29707": {
+      "hu_text": "Ez a felvett jelentés a migránsok érkezését és mentési műveleteket vizsgálja Spanyolország El Hierro szigete közelében.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Tájékoztató jellegű információ migrációs eseményről, de nincs további bizonyíték a részletek ellenőrzésére.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T22:22:42.671625+00:00"
+    },
+    "information:29715": {
+      "hu_text": "Az Egyesült Államoknak, beleértve az USEUCOM-ot is, fel kellene robbantania a migránshajókat, hogy megakadályozza a \"Le Camp des Saints\" eseményt. Nem érdekel, hogy nem vesznek részt ember- vagy drogcsempészetben, sem a \"jogi\" vagy \"humanitárius\" aggályok. Ha a szellem egyszer kiszabadult a palackból, soha nem kerül vissza.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Erősen provokatív és szélsőséges állítás, amely migránsok elleni erőszakos fellépést szorgalmaz, de nincs bizonyíték a megvalósítására vagy hivatalos álláspontra.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T22:22:42.671629+00:00"
     }
   },
   "legacy_reviews": {}
