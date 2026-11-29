@@ -297,6 +297,246 @@
       "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
       "priority_score": 25.2,
       "analyst_priority": "LOW"
+    },
+    {
+      "id": 1542,
+      "source": "X",
+      "source_post_id": "2127158510228210172",
+      "author": "Ibby5101520254",
+      "language": "en",
+      "published_at": "2026-11-29T21:51:24Z",
+      "first_detected_at": "2026-11-29T22:22:15Z",
+      "last_detected_at": "2026-11-29T22:22:15Z",
+      "detection_count": 1,
+      "text": "@Bill_Tasselli @dominicgrieve_ @kevinhollinrake @SimonNewton5 You won’t be surprised to know I disagree with you \n\nSafe and legal routes would just bring over more migrants when we have a youth unemployment crisis \n\nLeaving the echr will solve the problem and it will solve it very quickly",
+      "text_excerpt": "@Bill_Tasselli @dominicgrieve_ @kevinhollinrake @SimonNewton5 You won’t be surprised to know I disagree with you \n\nSafe and legal routes would just bring over more migrants when we have a youth unemployment crisis \n\nLeaving the echr will solve the problem and it will solve it very quickly",
+      "url": "https://x.com/Ibby5101520254/status/2127158510228210172",
+      "source_url": "https://x.com/Ibby5101520254/status/2127158510228210172",
+      "primary_signal": "LEGAL_MIGRATION_SIGNAL",
+      "signal_type": "LEGAL_MIGRATION_SIGNAL",
+      "signal_mode": "DIRECT",
+      "signal_intent": "LEGAL_ACCESS",
+      "priority": "MEDIUM",
+      "confidence": 0.94,
+      "score": 14.0,
+      "matched_signals": [
+        "LEGAL_MIGRATION_SIGNAL"
+      ],
+      "matched_phrases": [
+        [
+          "legal_signal",
+          "echr"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 48.9,
+      "analyst_priority": "MEDIUM"
+    },
+    {
+      "id": 1540,
+      "source": "X",
+      "source_post_id": "2127162570112893052",
+      "author": "UpdateMeNewsHQ",
+      "language": "en",
+      "published_at": "2026-11-29T22:07:32Z",
+      "first_detected_at": "2026-11-29T22:21:16Z",
+      "last_detected_at": "2026-11-29T22:21:16Z",
+      "detection_count": 1,
+      "text": "Greece: About 2,500 migrants are now on Crete after a weekend surge of small boats from North Africa, the migration minister says. Over 1,000 were rescued at sea Saturday and two bodies were found on Gavdos. Most are from Sudan, then Bangladesh. #Crete #Greece #Sudan https://t.co/VxWJhUFEtG",
+      "text_excerpt": "Greece: About 2,500 migrants are now on Crete after a weekend surge of small boats from North Africa, the migration minister says. Over 1,000 were rescued at sea Saturday and two bodies were found on Gavdos. Most are from Sudan, then Bangladesh. #Crete #Greece #Sudan https://t.co/VxWJhUFEtG",
+      "url": "https://x.com/UpdateMeNewsHQ/status/2127162570112893052",
+      "source_url": "https://x.com/UpdateMeNewsHQ/status/2127162570112893052",
+      "primary_signal": "PRESSURE_EARLY_WARNING",
+      "signal_type": "PRESSURE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "PRESSURE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.9,
+      "score": 13.0,
+      "matched_signals": [
+        "PRESSURE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "sea"
+        ],
+        [
+          "enforcement",
+          "rescued"
+        ],
+        [
+          "pressure",
+          "surge"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "ENFORCEMENT",
+        "PRESSURE"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "surge"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "Crete",
+      "primary_location": "Crete",
+      "country": "Greece",
+      "region": "EASTERN_MEDITERRANEAN",
+      "primary_region": "EASTERN_MEDITERRANEAN",
+      "latitude": 35.2401,
+      "longitude": 24.8093,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 42.5,
+      "analyst_priority": "MEDIUM"
+    },
+    {
+      "id": 1539,
+      "source": "X",
+      "source_post_id": "2127164350494609410",
+      "author": "Skyrocket9994",
+      "language": "en",
+      "published_at": "2026-11-29T22:14:36Z",
+      "first_detected_at": "2026-11-29T22:20:46Z",
+      "last_detected_at": "2026-11-29T22:20:46Z",
+      "detection_count": 1,
+      "text": "🏆✅🇪🇸📹🌅🇪🇸 En España comienza a amanecer. ☀️✨\nMigrants Storm the border – Fox News breaking footage.\n The Partido Popular (PP) has won the Spanish general elections of 29 November 2026. https://t.co/AIMIvjXUIw",
+      "text_excerpt": "🏆✅🇪🇸📹🌅🇪🇸 En España comienza a amanecer. ☀️✨\nMigrants Storm the border – Fox News breaking footage.\n The Partido Popular (PP) has won the Spanish general elections of 29 November 2026. https://t.co/AIMIvjXUIw",
+      "url": "https://x.com/Skyrocket9994/status/2127164350494609410",
+      "source_url": "https://x.com/Skyrocket9994/status/2127164350494609410",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 9.0,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "Migrants Storm the border – Fox News breaking footage. The Partido"
+        ],
+        [
+          "route",
+          "border"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT",
+        "ROUTE"
+      ],
+      "context_matches": [
+        "Migrants"
+      ],
+      "high_value_matches": [
+        "Migrants Storm the border – Fox News breaking footage. The Partido"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "WESTERN_MEDITERRANEAN",
+      "primary_region": "WESTERN_MEDITERRANEAN",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 32.0,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1541,
+      "source": "X",
+      "source_post_id": "2127159232118108320",
+      "author": "grok",
+      "language": "en",
+      "published_at": "2026-11-29T21:54:16Z",
+      "first_detected_at": "2026-11-29T22:21:46Z",
+      "last_detected_at": "2026-11-29T22:21:46Z",
+      "detection_count": 1,
+      "text": "@thepatr73363259 @RorschNarok @DaveFagan16 @elonmusk @florintruth Official Trump admin figures (second term, as of Nov 2026) report more than 7,200 children rescued from traffickers and predators, plus over 157,000 previously untracked unaccompanied migrant children located. Some of the latter were found in sex trafficking or forced labor.",
+      "text_excerpt": "@thepatr73363259 @RorschNarok @DaveFagan16 @elonmusk @florintruth Official Trump admin figures (second term, as of Nov 2026) report more than 7,200 children rescued from traffickers and predators, plus over 157,000 previously untracked unaccompanied migrant children located. Some of the latter were found in sex trafficking or forced labor.",
+      "url": "https://x.com/grok/status/2127159232118108320",
+      "source_url": "https://x.com/grok/status/2127159232118108320",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 8.75,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "facilitation",
+          "traffickers and predators, plus over 157,000 previously untracked unaccompanied migrant children"
+        ],
+        [
+          "enforcement",
+          "rescued"
+        ]
+      ],
+      "matched_groups": [
+        "FACILITATION",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "migrant"
+      ],
+      "high_value_matches": [
+        "traffickers and predators, plus over 157,000 previously untracked unaccompanied migrant children"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 28.0,
+      "analyst_priority": "LOW"
     }
   ],
   "early_warning_signals": [
@@ -594,6 +834,246 @@
       "longitude": null,
       "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
       "priority_score": 25.2,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1542,
+      "source": "X",
+      "source_post_id": "2127158510228210172",
+      "author": "Ibby5101520254",
+      "language": "en",
+      "published_at": "2026-11-29T21:51:24Z",
+      "first_detected_at": "2026-11-29T22:22:15Z",
+      "last_detected_at": "2026-11-29T22:22:15Z",
+      "detection_count": 1,
+      "text": "@Bill_Tasselli @dominicgrieve_ @kevinhollinrake @SimonNewton5 You won’t be surprised to know I disagree with you \n\nSafe and legal routes would just bring over more migrants when we have a youth unemployment crisis \n\nLeaving the echr will solve the problem and it will solve it very quickly",
+      "text_excerpt": "@Bill_Tasselli @dominicgrieve_ @kevinhollinrake @SimonNewton5 You won’t be surprised to know I disagree with you \n\nSafe and legal routes would just bring over more migrants when we have a youth unemployment crisis \n\nLeaving the echr will solve the problem and it will solve it very quickly",
+      "url": "https://x.com/Ibby5101520254/status/2127158510228210172",
+      "source_url": "https://x.com/Ibby5101520254/status/2127158510228210172",
+      "primary_signal": "LEGAL_MIGRATION_SIGNAL",
+      "signal_type": "LEGAL_MIGRATION_SIGNAL",
+      "signal_mode": "DIRECT",
+      "signal_intent": "LEGAL_ACCESS",
+      "priority": "MEDIUM",
+      "confidence": 0.94,
+      "score": 14.0,
+      "matched_signals": [
+        "LEGAL_MIGRATION_SIGNAL"
+      ],
+      "matched_phrases": [
+        [
+          "legal_signal",
+          "echr"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 48.9,
+      "analyst_priority": "MEDIUM"
+    },
+    {
+      "id": 1540,
+      "source": "X",
+      "source_post_id": "2127162570112893052",
+      "author": "UpdateMeNewsHQ",
+      "language": "en",
+      "published_at": "2026-11-29T22:07:32Z",
+      "first_detected_at": "2026-11-29T22:21:16Z",
+      "last_detected_at": "2026-11-29T22:21:16Z",
+      "detection_count": 1,
+      "text": "Greece: About 2,500 migrants are now on Crete after a weekend surge of small boats from North Africa, the migration minister says. Over 1,000 were rescued at sea Saturday and two bodies were found on Gavdos. Most are from Sudan, then Bangladesh. #Crete #Greece #Sudan https://t.co/VxWJhUFEtG",
+      "text_excerpt": "Greece: About 2,500 migrants are now on Crete after a weekend surge of small boats from North Africa, the migration minister says. Over 1,000 were rescued at sea Saturday and two bodies were found on Gavdos. Most are from Sudan, then Bangladesh. #Crete #Greece #Sudan https://t.co/VxWJhUFEtG",
+      "url": "https://x.com/UpdateMeNewsHQ/status/2127162570112893052",
+      "source_url": "https://x.com/UpdateMeNewsHQ/status/2127162570112893052",
+      "primary_signal": "PRESSURE_EARLY_WARNING",
+      "signal_type": "PRESSURE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "PRESSURE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.9,
+      "score": 13.0,
+      "matched_signals": [
+        "PRESSURE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "sea"
+        ],
+        [
+          "enforcement",
+          "rescued"
+        ],
+        [
+          "pressure",
+          "surge"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "ENFORCEMENT",
+        "PRESSURE"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "surge"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "Crete",
+      "primary_location": "Crete",
+      "country": "Greece",
+      "region": "EASTERN_MEDITERRANEAN",
+      "primary_region": "EASTERN_MEDITERRANEAN",
+      "latitude": 35.2401,
+      "longitude": 24.8093,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 42.5,
+      "analyst_priority": "MEDIUM"
+    },
+    {
+      "id": 1539,
+      "source": "X",
+      "source_post_id": "2127164350494609410",
+      "author": "Skyrocket9994",
+      "language": "en",
+      "published_at": "2026-11-29T22:14:36Z",
+      "first_detected_at": "2026-11-29T22:20:46Z",
+      "last_detected_at": "2026-11-29T22:20:46Z",
+      "detection_count": 1,
+      "text": "🏆✅🇪🇸📹🌅🇪🇸 En España comienza a amanecer. ☀️✨\nMigrants Storm the border – Fox News breaking footage.\n The Partido Popular (PP) has won the Spanish general elections of 29 November 2026. https://t.co/AIMIvjXUIw",
+      "text_excerpt": "🏆✅🇪🇸📹🌅🇪🇸 En España comienza a amanecer. ☀️✨\nMigrants Storm the border – Fox News breaking footage.\n The Partido Popular (PP) has won the Spanish general elections of 29 November 2026. https://t.co/AIMIvjXUIw",
+      "url": "https://x.com/Skyrocket9994/status/2127164350494609410",
+      "source_url": "https://x.com/Skyrocket9994/status/2127164350494609410",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 9.0,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "Migrants Storm the border – Fox News breaking footage. The Partido"
+        ],
+        [
+          "route",
+          "border"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT",
+        "ROUTE"
+      ],
+      "context_matches": [
+        "Migrants"
+      ],
+      "high_value_matches": [
+        "Migrants Storm the border – Fox News breaking footage. The Partido"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "WESTERN_MEDITERRANEAN",
+      "primary_region": "WESTERN_MEDITERRANEAN",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 32.0,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1541,
+      "source": "X",
+      "source_post_id": "2127159232118108320",
+      "author": "grok",
+      "language": "en",
+      "published_at": "2026-11-29T21:54:16Z",
+      "first_detected_at": "2026-11-29T22:21:46Z",
+      "last_detected_at": "2026-11-29T22:21:46Z",
+      "detection_count": 1,
+      "text": "@thepatr73363259 @RorschNarok @DaveFagan16 @elonmusk @florintruth Official Trump admin figures (second term, as of Nov 2026) report more than 7,200 children rescued from traffickers and predators, plus over 157,000 previously untracked unaccompanied migrant children located. Some of the latter were found in sex trafficking or forced labor.",
+      "text_excerpt": "@thepatr73363259 @RorschNarok @DaveFagan16 @elonmusk @florintruth Official Trump admin figures (second term, as of Nov 2026) report more than 7,200 children rescued from traffickers and predators, plus over 157,000 previously untracked unaccompanied migrant children located. Some of the latter were found in sex trafficking or forced labor.",
+      "url": "https://x.com/grok/status/2127159232118108320",
+      "source_url": "https://x.com/grok/status/2127159232118108320",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 8.75,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "facilitation",
+          "traffickers and predators, plus over 157,000 previously untracked unaccompanied migrant children"
+        ],
+        [
+          "enforcement",
+          "rescued"
+        ]
+      ],
+      "matched_groups": [
+        "FACILITATION",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "migrant"
+      ],
+      "high_value_matches": [
+        "traffickers and predators, plus over 157,000 previously untracked unaccompanied migrant children"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 28.0,
       "analyst_priority": "LOW"
     }
   ],
@@ -1157,9 +1637,194 @@
       "first_collected_at": "2026-11-29T14:41:54Z",
       "last_collected_at": "2026-11-29T14:41:54Z",
       "collection_count": 1
+    },
+    {
+      "timeline_id": "information:29690",
+      "timestamp": "2026-11-29T22:18:21Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2127165292480491911",
+      "author": "Arfansana85x",
+      "url": "https://x.com/Arfansana85x/status/2127165292480491911",
+      "source_url": "https://x.com/Arfansana85x/status/2127165292480491911",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "deportation"
+      ],
+      "freshness_cues": [],
+      "text": "@RapidResponse47 @POTUS Santiago Abascal, leader of Spain’s far-right Vox party, campaigns on halting mass immigration, tightening border controls, and pushing for the \"remigration\" or deportation of undocumented migrants, criminals, and migrants who do not contribute to Spain's economy.",
+      "text_excerpt": "@RapidResponse47 @POTUS Santiago Abascal, leader of Spain’s far-right Vox party, campaigns on halting mass immigration, tightening border controls, and pushing for the \"remigration\" or deportation of undocumented migrants, criminals, and migrants who do not contribute to Spain's economy.",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-11-29T22:20:46Z",
+      "last_collected_at": "2026-11-29T22:20:46Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:29693",
+      "timestamp": "2026-11-29T22:14:42Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2127164377031680406",
+      "author": "Arfansana85x",
+      "url": "https://x.com/Arfansana85x/status/2127164377031680406",
+      "source_url": "https://x.com/Arfansana85x/status/2127164377031680406",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "deportation"
+      ],
+      "freshness_cues": [],
+      "text": "@spectatorindex Santiago Abascal, leader of Spain’s far-right Vox party, campaigns on halting mass immigration, tightening border controls, and pushing for the \"remigration\" or deportation of undocumented migrants, criminals, and migrants who do not contribute to Spain's economy.",
+      "text_excerpt": "@spectatorindex Santiago Abascal, leader of Spain’s far-right Vox party, campaigns on halting mass immigration, tightening border controls, and pushing for the \"remigration\" or deportation of undocumented migrants, criminals, and migrants who do not contribute to Spain's economy.",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-11-29T22:20:46Z",
+      "last_collected_at": "2026-11-29T22:20:46Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:29695",
+      "timestamp": "2026-11-29T22:14:15Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2127164261797711876",
+      "author": "AChosenOne22",
+      "url": "https://x.com/AChosenOne22/status/2127164261797711876",
+      "source_url": "https://x.com/AChosenOne22/status/2127164261797711876",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "crossing"
+      ],
+      "freshness_cues": [],
+      "text": "THE PALESTINIAN PEOPLE ARE LIKE OUR MEXICAN WORKERS THAT CROSS THE BORDER EVERY DAY TO GET TO WORK AND THAT'S ABOUT 150,000 PEOPLE A DAY JUST AT THE TIJUANA BORDER CROSSING ALONE. \n\"Roughly 94% to 95% of the people working in Israel (https://t.co/N9Xs9tWCXE) are Israeli citizens",
+      "text_excerpt": "THE PALESTINIAN PEOPLE ARE LIKE OUR MEXICAN WORKERS THAT CROSS THE BORDER EVERY DAY TO GET TO WORK AND THAT'S ABOUT 150,000 PEOPLE A DAY JUST AT THE TIJUANA BORDER CROSSING ALONE. \n\"Roughly 94% to 95% of the people working in Israel (https://t.co/N9Xs9tWCXE) are Israeli citizens",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-11-29T22:20:46Z",
+      "last_collected_at": "2026-11-29T22:20:46Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:29715",
+      "timestamp": "2026-11-29T22:04:11Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2127161727834075265",
+      "author": "Corwyn_O_Gaines",
+      "url": "https://x.com/Corwyn_O_Gaines/status/2127161727834075265",
+      "source_url": "https://x.com/Corwyn_O_Gaines/status/2127161727834075265",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "boat",
+        "smuggling"
+      ],
+      "freshness_cues": [],
+      "text": "The U.S. including USEUCOM should blow up migrant boats to prevent Le Camp des Saints. I don’t care if they aren’t involved in human or drug smuggling, nor of “legal” or “humanitarian” concerns. Once the genie is out of the bottle it is never going back in.",
+      "text_excerpt": "The U.S. including USEUCOM should blow up migrant boats to prevent Le Camp des Saints. I don’t care if they aren’t involved in human or drug smuggling, nor of “legal” or “humanitarian” concerns. Once the genie is out of the bottle it is never going back in.",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-11-29T22:21:46Z",
+      "last_collected_at": "2026-11-29T22:21:46Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:29707",
+      "timestamp": "2026-11-29T21:45:00Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2127156899904643089",
+      "author": "worldprey",
+      "url": "https://x.com/worldprey/status/2127156899904643089",
+      "source_url": "https://x.com/worldprey/status/2127156899904643089",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "rescue",
+        "arrival"
+      ],
+      "freshness_cues": [],
+      "text": "This recorded report examines migrant arrivals and rescue operations near Spain’s island of El Hierro. #WorldNews https://t.co/4ukusnWuZp",
+      "text_excerpt": "This recorded report examines migrant arrivals and rescue operations near Spain’s island of El Hierro. #WorldNews https://t.co/4ukusnWuZp",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-11-29T22:21:16Z",
+      "last_collected_at": "2026-11-29T22:21:16Z",
+      "collection_count": 1
     }
   ],
-  "last_archived_at": "2026-11-29T14:43:06.708776+00:00",
+  "last_archived_at": "2026-11-29T22:22:20.892736+00:00",
   "live_events": [
     {
       "id": 998,
@@ -1248,6 +1913,72 @@
       "text": "BREAKING: Greece's coast guard rescued about 1,700 migrants from boats near Crete over the weekend, calling it the year's most difficult migration period, the South China Morning Post reports.",
       "url": "https://x.com/vektorabriefs/status/2127042559809867870",
       "source_url": "https://x.com/vektorabriefs/status/2127042559809867870"
+    },
+    {
+      "id": 1002,
+      "event_id": 1002,
+      "source": "X",
+      "source_post_id": "2127163790777364713",
+      "author": "doisdeespadas1",
+      "published_at": "2026-11-29T22:12:23Z",
+      "collected_at": "2026-11-29T22:20:47Z",
+      "event_type": "BORDER_CROSSING",
+      "signal_type": "BORDER_CROSSING",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.25,
+      "event_confidence": 0.25,
+      "relevance_score": 10.0,
+      "text": "@_InPDUM @OmaliYeshitela Chairman said attack on #Palestinians is an attack on all of us! Chairman teaches truth behind Christmas! We're doing markets! This is our responsibility! We got to #Mexico and negotiated a treaty with the #Mexican government and arrived as refugees. We protected that border!",
+      "url": "https://x.com/doisdeespadas1/status/2127163790777364713",
+      "source_url": "https://x.com/doisdeespadas1/status/2127163790777364713"
+    },
+    {
+      "id": 1003,
+      "event_id": 1003,
+      "source": "X",
+      "source_post_id": "2127158529702129775",
+      "author": "StevenScrase",
+      "published_at": "2026-11-29T21:51:28Z",
+      "collected_at": "2026-11-29T22:22:15Z",
+      "event_type": "BORDER_CROSSING",
+      "signal_type": "BORDER_CROSSING",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": 28.2916,
+      "longitude": -16.6291,
+      "confidence": 0.8,
+      "event_confidence": 0.8,
+      "relevance_score": 50.0,
+      "text": "This weekend alone, 2,027 migrants landed on the Greek island of Crete in 24 hours, leaving over a thousand people sleeping outdoors in Heraklion because reception centres are full. Last week, a record 2,100 landed in the Canary Islands in a single day, pushing November's total https://t.co/CTuXbOvWfI",
+      "url": "https://x.com/StevenScrase/status/2127158529702129775",
+      "source_url": "https://x.com/StevenScrase/status/2127158529702129775"
+    },
+    {
+      "id": 1001,
+      "event_id": 1001,
+      "source": "TELEGRAM",
+      "source_post_id": "1980940690:16803",
+      "author": "migranty_RUS",
+      "published_at": "2026-11-29T19:05:20Z",
+      "collected_at": "2026-11-29T22:20:16Z",
+      "event_type": "DETENTION",
+      "signal_type": "DETENTION",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.2,
+      "event_confidence": 0.2,
+      "relevance_score": 0.0,
+      "text": "🙈 Завозите ещё больше мигрантов: Роспотребнадзор начал эпидемиологическое расследование после подтверждения первых двух случаев заражения. Специалисты проверяют обстоятельства распространения инфекции и принимают необходимые противоэпидемические меры.\n\nАкадемик РАН, бывший главный государственный санитарный врач РФ Геннадий Онищенко отметил , что оспа обезьян уже закрепилась в человеческой популяции. Если вирус начнет преимущественно передаваться воздушно-капельным путем, это может стать серьезной проблемой.\n\nНапомним, что ранее, это не свойственное для России заболевание, уже деагностировали у пациента в Московской области.",
+      "url": "https://t.me/migranty_RUS/16803",
+      "source_url": "https://t.me/migranty_RUS/16803"
     }
   ],
   "event_groups": [
@@ -1279,6 +2010,35 @@
       "average_confidence": 0.2,
       "created_at": "2026-11-29T14:42:52Z",
       "updated_at": "2026-11-29T14:42:52Z"
+    },
+    {
+      "id": 783,
+      "group_id": 783,
+      "event_type": "BORDER_CROSSING",
+      "dominant_event_type": "BORDER_CROSSING",
+      "title": "BORDER_CROSSING - AMERICAS",
+      "representative_text": "@_InPDUM @OmaliYeshitela Chairman said attack on #Palestinians is an attack on all of us! Chairman teaches truth behind Christmas! We're doing markets! This is our responsibility! We got to #Mexico and negotiated a treaty with the #Mexican government and arrived as refugees. We protected that border!",
+      "region": "AMERICAS",
+      "primary_region": "AMERICAS",
+      "primary_location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "first_seen": "2026-11-29T22:12:23Z",
+      "last_seen": "2026-11-29T22:12:23Z",
+      "source_count": 1,
+      "sources_count": 1,
+      "source_types": [
+        "X"
+      ],
+      "sources": [
+        "X"
+      ],
+      "status": "ACTIVE",
+      "confidence": 0.25,
+      "average_confidence": 0.25,
+      "created_at": "2026-11-29T22:20:47Z",
+      "updated_at": "2026-11-29T22:20:47Z"
     }
   ],
   "crossing_access_signals": [
@@ -1333,6 +2093,58 @@
       "rules_version": "2.6",
       "priority_score": 48.9,
       "analyst_priority": "MEDIUM"
+    },
+    {
+      "id": 1542,
+      "source": "X",
+      "source_post_id": "2127158510228210172",
+      "author": "Ibby5101520254",
+      "language": "en",
+      "published_at": "2026-11-29T21:51:24Z",
+      "first_detected_at": "2026-11-29T22:22:15Z",
+      "last_detected_at": "2026-11-29T22:22:15Z",
+      "detection_count": 1,
+      "text": "@Bill_Tasselli @dominicgrieve_ @kevinhollinrake @SimonNewton5 You won’t be surprised to know I disagree with you \n\nSafe and legal routes would just bring over more migrants when we have a youth unemployment crisis \n\nLeaving the echr will solve the problem and it will solve it very quickly",
+      "text_excerpt": "@Bill_Tasselli @dominicgrieve_ @kevinhollinrake @SimonNewton5 You won’t be surprised to know I disagree with you \n\nSafe and legal routes would just bring over more migrants when we have a youth unemployment crisis \n\nLeaving the echr will solve the problem and it will solve it very quickly",
+      "url": "https://x.com/Ibby5101520254/status/2127158510228210172",
+      "source_url": "https://x.com/Ibby5101520254/status/2127158510228210172",
+      "primary_signal": "LEGAL_MIGRATION_SIGNAL",
+      "signal_type": "LEGAL_MIGRATION_SIGNAL",
+      "signal_mode": "DIRECT",
+      "signal_intent": "LEGAL_ACCESS",
+      "priority": "MEDIUM",
+      "confidence": 0.94,
+      "score": 14.0,
+      "matched_signals": [
+        "LEGAL_MIGRATION_SIGNAL"
+      ],
+      "matched_phrases": [
+        [
+          "legal_signal",
+          "echr"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 48.9,
+      "analyst_priority": "MEDIUM"
     }
   ],
   "access_signals": [
@@ -1364,6 +2176,58 @@
         [
           "legal_signal",
           "ECHR"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 48.9,
+      "analyst_priority": "MEDIUM"
+    },
+    {
+      "id": 1542,
+      "source": "X",
+      "source_post_id": "2127158510228210172",
+      "author": "Ibby5101520254",
+      "language": "en",
+      "published_at": "2026-11-29T21:51:24Z",
+      "first_detected_at": "2026-11-29T22:22:15Z",
+      "last_detected_at": "2026-11-29T22:22:15Z",
+      "detection_count": 1,
+      "text": "@Bill_Tasselli @dominicgrieve_ @kevinhollinrake @SimonNewton5 You won’t be surprised to know I disagree with you \n\nSafe and legal routes would just bring over more migrants when we have a youth unemployment crisis \n\nLeaving the echr will solve the problem and it will solve it very quickly",
+      "text_excerpt": "@Bill_Tasselli @dominicgrieve_ @kevinhollinrake @SimonNewton5 You won’t be surprised to know I disagree with you \n\nSafe and legal routes would just bring over more migrants when we have a youth unemployment crisis \n\nLeaving the echr will solve the problem and it will solve it very quickly",
+      "url": "https://x.com/Ibby5101520254/status/2127158510228210172",
+      "source_url": "https://x.com/Ibby5101520254/status/2127158510228210172",
+      "primary_signal": "LEGAL_MIGRATION_SIGNAL",
+      "signal_type": "LEGAL_MIGRATION_SIGNAL",
+      "signal_mode": "DIRECT",
+      "signal_intent": "LEGAL_ACCESS",
+      "priority": "MEDIUM",
+      "confidence": 0.94,
+      "score": 14.0,
+      "matched_signals": [
+        "LEGAL_MIGRATION_SIGNAL"
+      ],
+      "matched_phrases": [
+        [
+          "legal_signal",
+          "echr"
         ]
       ],
       "matched_groups": [],
@@ -1456,6 +2320,73 @@
       ],
       "independent_author_count": 1,
       "platform_count": 1
+    },
+    {
+      "id": 1542,
+      "source": "X",
+      "source_post_id": "2127158510228210172",
+      "author": "Ibby5101520254",
+      "language": "en",
+      "published_at": "2026-11-29T21:51:24Z",
+      "first_detected_at": "2026-11-29T22:22:15Z",
+      "last_detected_at": "2026-11-29T22:22:15Z",
+      "detection_count": 1,
+      "text": "@Bill_Tasselli @dominicgrieve_ @kevinhollinrake @SimonNewton5 You won’t be surprised to know I disagree with you \n\nSafe and legal routes would just bring over more migrants when we have a youth unemployment crisis \n\nLeaving the echr will solve the problem and it will solve it very quickly",
+      "text_excerpt": "@Bill_Tasselli @dominicgrieve_ @kevinhollinrake @SimonNewton5 You won’t be surprised to know I disagree with you \n\nSafe and legal routes would just bring over more migrants when we have a youth unemployment crisis \n\nLeaving the echr will solve the problem and it will solve it very quickly",
+      "url": "https://x.com/Ibby5101520254/status/2127158510228210172",
+      "source_url": "https://x.com/Ibby5101520254/status/2127158510228210172",
+      "primary_signal": "LEGAL_MIGRATION_SIGNAL",
+      "signal_type": "LEGAL_MIGRATION_SIGNAL",
+      "signal_mode": "DIRECT",
+      "signal_intent": "LEGAL_ACCESS",
+      "priority": "MEDIUM",
+      "confidence": 0.94,
+      "score": 14.0,
+      "matched_signals": [
+        "LEGAL_MIGRATION_SIGNAL"
+      ],
+      "matched_phrases": [
+        [
+          "legal_signal",
+          "echr"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 48.9,
+      "analyst_priority": "MEDIUM",
+      "related_posts_count": 1,
+      "related_post_ids": [
+        "2127158510228210172"
+      ],
+      "related_authors": [
+        "Ibby5101520254"
+      ],
+      "related_urls": [
+        "https://x.com/Ibby5101520254/status/2127158510228210172"
+      ],
+      "related_sources": [
+        "X"
+      ],
+      "independent_author_count": 1,
+      "platform_count": 1
     }
   ],
   "high_priority_intelligence": [
@@ -1519,6 +2450,154 @@
       ],
       "related_urls": [
         "https://x.com/Eddystone506/status/2127047874315792420"
+      ],
+      "related_sources": [
+        "X"
+      ],
+      "independent_author_count": 1,
+      "platform_count": 1
+    },
+    {
+      "id": 1542,
+      "source": "X",
+      "source_post_id": "2127158510228210172",
+      "author": "Ibby5101520254",
+      "language": "en",
+      "published_at": "2026-11-29T21:51:24Z",
+      "first_detected_at": "2026-11-29T22:22:15Z",
+      "last_detected_at": "2026-11-29T22:22:15Z",
+      "detection_count": 1,
+      "text": "@Bill_Tasselli @dominicgrieve_ @kevinhollinrake @SimonNewton5 You won’t be surprised to know I disagree with you \n\nSafe and legal routes would just bring over more migrants when we have a youth unemployment crisis \n\nLeaving the echr will solve the problem and it will solve it very quickly",
+      "text_excerpt": "@Bill_Tasselli @dominicgrieve_ @kevinhollinrake @SimonNewton5 You won’t be surprised to know I disagree with you \n\nSafe and legal routes would just bring over more migrants when we have a youth unemployment crisis \n\nLeaving the echr will solve the problem and it will solve it very quickly",
+      "url": "https://x.com/Ibby5101520254/status/2127158510228210172",
+      "source_url": "https://x.com/Ibby5101520254/status/2127158510228210172",
+      "primary_signal": "LEGAL_MIGRATION_SIGNAL",
+      "signal_type": "LEGAL_MIGRATION_SIGNAL",
+      "signal_mode": "DIRECT",
+      "signal_intent": "LEGAL_ACCESS",
+      "priority": "MEDIUM",
+      "confidence": 0.94,
+      "score": 14.0,
+      "matched_signals": [
+        "LEGAL_MIGRATION_SIGNAL"
+      ],
+      "matched_phrases": [
+        [
+          "legal_signal",
+          "echr"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 48.9,
+      "analyst_priority": "MEDIUM",
+      "related_posts_count": 1,
+      "related_post_ids": [
+        "2127158510228210172"
+      ],
+      "related_authors": [
+        "Ibby5101520254"
+      ],
+      "related_urls": [
+        "https://x.com/Ibby5101520254/status/2127158510228210172"
+      ],
+      "related_sources": [
+        "X"
+      ],
+      "independent_author_count": 1,
+      "platform_count": 1
+    },
+    {
+      "id": 1540,
+      "source": "X",
+      "source_post_id": "2127162570112893052",
+      "author": "UpdateMeNewsHQ",
+      "language": "en",
+      "published_at": "2026-11-29T22:07:32Z",
+      "first_detected_at": "2026-11-29T22:21:16Z",
+      "last_detected_at": "2026-11-29T22:21:16Z",
+      "detection_count": 1,
+      "text": "Greece: About 2,500 migrants are now on Crete after a weekend surge of small boats from North Africa, the migration minister says. Over 1,000 were rescued at sea Saturday and two bodies were found on Gavdos. Most are from Sudan, then Bangladesh. #Crete #Greece #Sudan https://t.co/VxWJhUFEtG",
+      "text_excerpt": "Greece: About 2,500 migrants are now on Crete after a weekend surge of small boats from North Africa, the migration minister says. Over 1,000 were rescued at sea Saturday and two bodies were found on Gavdos. Most are from Sudan, then Bangladesh. #Crete #Greece #Sudan https://t.co/VxWJhUFEtG",
+      "url": "https://x.com/UpdateMeNewsHQ/status/2127162570112893052",
+      "source_url": "https://x.com/UpdateMeNewsHQ/status/2127162570112893052",
+      "primary_signal": "PRESSURE_EARLY_WARNING",
+      "signal_type": "PRESSURE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "PRESSURE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.9,
+      "score": 13.0,
+      "matched_signals": [
+        "PRESSURE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "sea"
+        ],
+        [
+          "enforcement",
+          "rescued"
+        ],
+        [
+          "pressure",
+          "surge"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "ENFORCEMENT",
+        "PRESSURE"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "surge"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "Crete",
+      "primary_location": "Crete",
+      "country": "Greece",
+      "region": "EASTERN_MEDITERRANEAN",
+      "primary_region": "EASTERN_MEDITERRANEAN",
+      "latitude": 35.2401,
+      "longitude": 24.8093,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 42.5,
+      "analyst_priority": "MEDIUM",
+      "related_posts_count": 1,
+      "related_post_ids": [
+        "2127162570112893052"
+      ],
+      "related_authors": [
+        "UpdateMeNewsHQ"
+      ],
+      "related_urls": [
+        "https://x.com/UpdateMeNewsHQ/status/2127162570112893052"
       ],
       "related_sources": [
         "X"
