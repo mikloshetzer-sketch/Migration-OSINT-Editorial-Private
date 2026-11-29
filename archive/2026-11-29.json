@@ -62,6 +62,241 @@
       "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
       "priority_score": 21.7,
       "analyst_priority": "LOW"
+    },
+    {
+      "id": 1536,
+      "source": "X",
+      "source_post_id": "2127047874315792420",
+      "author": "Eddystone506",
+      "language": "en",
+      "published_at": "2026-11-29T14:31:46Z",
+      "first_detected_at": "2026-11-29T14:41:53Z",
+      "last_detected_at": "2026-11-29T14:41:53Z",
+      "detection_count": 1,
+      "text": "Leaving the ECHR is just the Tories' latest obsession. But:\n\n1) won't stop a single boat launching from France, which is the root cause of illegal immigration\n\n2) doesn't magically create a new country to deport illegal migrants to\n\nIt's a dog whistle because they've lost Brexit.",
+      "text_excerpt": "Leaving the ECHR is just the Tories' latest obsession. But:\n\n1) won't stop a single boat launching from France, which is the root cause of illegal immigration\n\n2) doesn't magically create a new country to deport illegal migrants to\n\nIt's a dog whistle because they've lost Brexit.",
+      "url": "https://x.com/Eddystone506/status/2127047874315792420",
+      "source_url": "https://x.com/Eddystone506/status/2127047874315792420",
+      "primary_signal": "LEGAL_MIGRATION_SIGNAL",
+      "signal_type": "LEGAL_MIGRATION_SIGNAL",
+      "signal_mode": "DIRECT",
+      "signal_intent": "LEGAL_ACCESS",
+      "priority": "MEDIUM",
+      "confidence": 0.94,
+      "score": 15.0,
+      "matched_signals": [
+        "LEGAL_MIGRATION_SIGNAL"
+      ],
+      "matched_phrases": [
+        [
+          "legal_signal",
+          "ECHR"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 48.9,
+      "analyst_priority": "MEDIUM"
+    },
+    {
+      "id": 1535,
+      "source": "X",
+      "source_post_id": "2127049945496826035",
+      "author": "RT_India_news",
+      "language": "en",
+      "published_at": "2026-11-29T14:40:00Z",
+      "first_detected_at": "2026-11-29T14:40:53Z",
+      "last_detected_at": "2026-11-29T14:40:53Z",
+      "detection_count": 1,
+      "text": "📹 Spain Has A Boat Graveyard, And It's Getting Bigger With Every New Arrival!\n\nOn Spain's El Hierro island, more than 80 wooden boats used by migrants to cross the Atlantic from West Africa are now piled up in an open field, some still with their engines attached.\n\nThe island https://t.co/NUBuIYFdNO",
+      "text_excerpt": "📹 Spain Has A Boat Graveyard, And It's Getting Bigger With Every New Arrival!\n\nOn Spain's El Hierro island, more than 80 wooden boats used by migrants to cross the Atlantic from West Africa are now piled up in an open field, some still with their engines attached.\n\nThe island https://t.co/NUBuIYFdNO",
+      "url": "https://x.com/RT_India_news/status/2127049945496826035",
+      "source_url": "https://x.com/RT_India_news/status/2127049945496826035",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 9.0,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrants to cross"
+        ],
+        [
+          "route",
+          "Boat"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT",
+        "ROUTE"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "migrants to cross"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "El Hierro",
+      "primary_location": "El Hierro",
+      "country": "Spain",
+      "region": "WESTERN_MEDITERRANEAN",
+      "primary_region": "WESTERN_MEDITERRANEAN",
+      "latitude": 27.7255,
+      "longitude": -18.0243,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 39.0,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1537,
+      "source": "X",
+      "source_post_id": "2127042276794732776",
+      "author": "Pauerguido_",
+      "language": "en",
+      "published_at": "2026-11-29T14:09:31Z",
+      "first_detected_at": "2026-11-29T14:41:54Z",
+      "last_detected_at": "2026-11-29T14:41:54Z",
+      "detection_count": 1,
+      "text": "@25Grifu @World_Data_A Really ? 😂😂 \nAs we are speaking now there ir a boat full of migrants arriving in italy, never heard of that In portugal \nYes we have migrants but not stupid like yours\nWe have millionare migrants we are in top 10 in the world of country who receive more millionares",
+      "text_excerpt": "@25Grifu @World_Data_A Really ? 😂😂 \nAs we are speaking now there ir a boat full of migrants arriving in italy, never heard of that In portugal \nYes we have migrants but not stupid like yours\nWe have millionare migrants we are in top 10 in the world of country who receive more millionares",
+      "url": "https://x.com/Pauerguido_/status/2127042276794732776",
+      "source_url": "https://x.com/Pauerguido_/status/2127042276794732776",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 9.0,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrants arriving"
+        ],
+        [
+          "movement",
+          "arriving in italy, never heard of that In portugal Yes we have migrants"
+        ],
+        [
+          "route",
+          "boat"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT",
+        "ROUTE"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "migrants arriving",
+        "arriving in italy, never heard of that In portugal Yes we have migrants"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "CENTRAL_MEDITERRANEAN",
+      "primary_region": "CENTRAL_MEDITERRANEAN",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 32.0,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1538,
+      "source": "X",
+      "source_post_id": "2127045730384921012",
+      "author": "TriggerinLibs",
+      "language": "en",
+      "published_at": "2026-11-29T14:23:15Z",
+      "first_detected_at": "2026-11-29T14:42:24Z",
+      "last_detected_at": "2026-11-29T14:42:24Z",
+      "detection_count": 1,
+      "text": "@esjesjesj It was the heart of the globalist left-wing.\n\nEmbezzlement of taxpayer funds is how the left was rigging elections, trafficking illegal migrants, paying for UN programs like Agenda 2030, and bloodletting all western nations.\n\nThere isnt enough jail cells for you evil fucks",
+      "text_excerpt": "@esjesjesj It was the heart of the globalist left-wing.\n\nEmbezzlement of taxpayer funds is how the left was rigging elections, trafficking illegal migrants, paying for UN programs like Agenda 2030, and bloodletting all western nations.\n\nThere isnt enough jail cells for you evil fucks",
+      "url": "https://x.com/TriggerinLibs/status/2127045730384921012",
+      "source_url": "https://x.com/TriggerinLibs/status/2127045730384921012",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.72,
+      "score": 7.75,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "facilitation",
+          "trafficking illegal migrants"
+        ]
+      ],
+      "matched_groups": [
+        "FACILITATION"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "trafficking illegal migrants"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 25.2,
+      "analyst_priority": "LOW"
     }
   ],
   "early_warning_signals": [
@@ -124,6 +359,241 @@
       "longitude": null,
       "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
       "priority_score": 21.7,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1536,
+      "source": "X",
+      "source_post_id": "2127047874315792420",
+      "author": "Eddystone506",
+      "language": "en",
+      "published_at": "2026-11-29T14:31:46Z",
+      "first_detected_at": "2026-11-29T14:41:53Z",
+      "last_detected_at": "2026-11-29T14:41:53Z",
+      "detection_count": 1,
+      "text": "Leaving the ECHR is just the Tories' latest obsession. But:\n\n1) won't stop a single boat launching from France, which is the root cause of illegal immigration\n\n2) doesn't magically create a new country to deport illegal migrants to\n\nIt's a dog whistle because they've lost Brexit.",
+      "text_excerpt": "Leaving the ECHR is just the Tories' latest obsession. But:\n\n1) won't stop a single boat launching from France, which is the root cause of illegal immigration\n\n2) doesn't magically create a new country to deport illegal migrants to\n\nIt's a dog whistle because they've lost Brexit.",
+      "url": "https://x.com/Eddystone506/status/2127047874315792420",
+      "source_url": "https://x.com/Eddystone506/status/2127047874315792420",
+      "primary_signal": "LEGAL_MIGRATION_SIGNAL",
+      "signal_type": "LEGAL_MIGRATION_SIGNAL",
+      "signal_mode": "DIRECT",
+      "signal_intent": "LEGAL_ACCESS",
+      "priority": "MEDIUM",
+      "confidence": 0.94,
+      "score": 15.0,
+      "matched_signals": [
+        "LEGAL_MIGRATION_SIGNAL"
+      ],
+      "matched_phrases": [
+        [
+          "legal_signal",
+          "ECHR"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 48.9,
+      "analyst_priority": "MEDIUM"
+    },
+    {
+      "id": 1535,
+      "source": "X",
+      "source_post_id": "2127049945496826035",
+      "author": "RT_India_news",
+      "language": "en",
+      "published_at": "2026-11-29T14:40:00Z",
+      "first_detected_at": "2026-11-29T14:40:53Z",
+      "last_detected_at": "2026-11-29T14:40:53Z",
+      "detection_count": 1,
+      "text": "📹 Spain Has A Boat Graveyard, And It's Getting Bigger With Every New Arrival!\n\nOn Spain's El Hierro island, more than 80 wooden boats used by migrants to cross the Atlantic from West Africa are now piled up in an open field, some still with their engines attached.\n\nThe island https://t.co/NUBuIYFdNO",
+      "text_excerpt": "📹 Spain Has A Boat Graveyard, And It's Getting Bigger With Every New Arrival!\n\nOn Spain's El Hierro island, more than 80 wooden boats used by migrants to cross the Atlantic from West Africa are now piled up in an open field, some still with their engines attached.\n\nThe island https://t.co/NUBuIYFdNO",
+      "url": "https://x.com/RT_India_news/status/2127049945496826035",
+      "source_url": "https://x.com/RT_India_news/status/2127049945496826035",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 9.0,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrants to cross"
+        ],
+        [
+          "route",
+          "Boat"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT",
+        "ROUTE"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "migrants to cross"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "El Hierro",
+      "primary_location": "El Hierro",
+      "country": "Spain",
+      "region": "WESTERN_MEDITERRANEAN",
+      "primary_region": "WESTERN_MEDITERRANEAN",
+      "latitude": 27.7255,
+      "longitude": -18.0243,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 39.0,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1537,
+      "source": "X",
+      "source_post_id": "2127042276794732776",
+      "author": "Pauerguido_",
+      "language": "en",
+      "published_at": "2026-11-29T14:09:31Z",
+      "first_detected_at": "2026-11-29T14:41:54Z",
+      "last_detected_at": "2026-11-29T14:41:54Z",
+      "detection_count": 1,
+      "text": "@25Grifu @World_Data_A Really ? 😂😂 \nAs we are speaking now there ir a boat full of migrants arriving in italy, never heard of that In portugal \nYes we have migrants but not stupid like yours\nWe have millionare migrants we are in top 10 in the world of country who receive more millionares",
+      "text_excerpt": "@25Grifu @World_Data_A Really ? 😂😂 \nAs we are speaking now there ir a boat full of migrants arriving in italy, never heard of that In portugal \nYes we have migrants but not stupid like yours\nWe have millionare migrants we are in top 10 in the world of country who receive more millionares",
+      "url": "https://x.com/Pauerguido_/status/2127042276794732776",
+      "source_url": "https://x.com/Pauerguido_/status/2127042276794732776",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 9.0,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrants arriving"
+        ],
+        [
+          "movement",
+          "arriving in italy, never heard of that In portugal Yes we have migrants"
+        ],
+        [
+          "route",
+          "boat"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT",
+        "ROUTE"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "migrants arriving",
+        "arriving in italy, never heard of that In portugal Yes we have migrants"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "CENTRAL_MEDITERRANEAN",
+      "primary_region": "CENTRAL_MEDITERRANEAN",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 32.0,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1538,
+      "source": "X",
+      "source_post_id": "2127045730384921012",
+      "author": "TriggerinLibs",
+      "language": "en",
+      "published_at": "2026-11-29T14:23:15Z",
+      "first_detected_at": "2026-11-29T14:42:24Z",
+      "last_detected_at": "2026-11-29T14:42:24Z",
+      "detection_count": 1,
+      "text": "@esjesjesj It was the heart of the globalist left-wing.\n\nEmbezzlement of taxpayer funds is how the left was rigging elections, trafficking illegal migrants, paying for UN programs like Agenda 2030, and bloodletting all western nations.\n\nThere isnt enough jail cells for you evil fucks",
+      "text_excerpt": "@esjesjesj It was the heart of the globalist left-wing.\n\nEmbezzlement of taxpayer funds is how the left was rigging elections, trafficking illegal migrants, paying for UN programs like Agenda 2030, and bloodletting all western nations.\n\nThere isnt enough jail cells for you evil fucks",
+      "url": "https://x.com/TriggerinLibs/status/2127045730384921012",
+      "source_url": "https://x.com/TriggerinLibs/status/2127045730384921012",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.72,
+      "score": 7.75,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "facilitation",
+          "trafficking illegal migrants"
+        ]
+      ],
+      "matched_groups": [
+        "FACILITATION"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "trafficking illegal migrants"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 25.2,
       "analyst_priority": "LOW"
     }
   ],
@@ -312,7 +782,749 @@
       "first_collected_at": "2026-11-29T04:18:40Z",
       "last_collected_at": "2026-11-29T04:18:40Z",
       "collection_count": 1
+    },
+    {
+      "timeline_id": "information:29626",
+      "timestamp": "2026-11-29T14:38:44Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2127049627644108843",
+      "author": "Fan26_America",
+      "url": "https://x.com/Fan26_America/status/2127049627644108843",
+      "source_url": "https://x.com/Fan26_America/status/2127049627644108843",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "crossing",
+        "channel"
+      ],
+      "freshness_cues": [],
+      "text": "I mean I suspect the average person can tell that “the government requires licenses to own knives” and “migrants are crossing the channel” are two separate issues instead of blaming the former on the latter https://t.co/TudHcT47o4",
+      "text_excerpt": "I mean I suspect the average person can tell that “the government requires licenses to own knives” and “migrants are crossing the channel” are two separate issues instead of blaming the former on the latter https://t.co/TudHcT47o4",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-11-29T14:41:24Z",
+      "last_collected_at": "2026-11-29T14:41:24Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:29628",
+      "timestamp": "2026-11-29T14:35:30Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2127048814825513199",
+      "author": "PoliceZimbabwe",
+      "url": "https://x.com/PoliceZimbabwe/status/2127048814825513199",
+      "source_url": "https://x.com/PoliceZimbabwe/status/2127048814825513199",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 40,
+      "information_score": 4,
+      "matched_information_cues": [
+        "border",
+        "crossing",
+        "boat",
+        "rescue"
+      ],
+      "freshness_cues": [],
+      "text": "The Zimbabwe Republic Police has deployed its Support Unit Sub Aqua Unit at Beitbridge along the Limpopo River on Operation \"No to Cross Border Crimes.\" The Unit is primarily responsible for under water rescue operations and boat patrols across the country’s rivers. The Limpopo https://t.co/Xp1c3QAdFj",
+      "text_excerpt": "The Zimbabwe Republic Police has deployed its Support Unit Sub Aqua Unit at Beitbridge along the Limpopo River on Operation \"No to Cross Border Crimes.\" The Unit is primarily responsible for under water rescue operations and boat patrols across the country’s rivers. The Limpopo https://t.co/Xp1c3QAdFj",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-11-29T14:41:24Z",
+      "last_collected_at": "2026-11-29T14:41:24Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:29650",
+      "timestamp": "2026-11-29T14:27:26Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2127046783222042942",
+      "author": "tamhussein",
+      "url": "https://x.com/tamhussein/status/2127046783222042942",
+      "source_url": "https://x.com/tamhussein/status/2127046783222042942",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.6,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "detention",
+        "smuggling"
+      ],
+      "freshness_cues": [],
+      "text": "EXCLUSIVE:  A Syria Direct investigation reveals how a UK-based Syrian man allegedly lured migrants into a smuggling network operating across Libya with promises of safe passage to Europe.\n\nWhat followed was a nightmare of detention, torture, ransom demands and death.",
+      "text_excerpt": "EXCLUSIVE:  A Syria Direct investigation reveals how a UK-based Syrian man allegedly lured migrants into a smuggling network operating across Libya with promises of safe passage to Europe.\n\nWhat followed was a nightmare of detention, torture, ransom demands and death.",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-11-29T14:42:23Z",
+      "last_collected_at": "2026-11-29T14:42:23Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:29651",
+      "timestamp": "2026-11-29T14:26:26Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2127046531698077973",
+      "author": "SyriaDirect",
+      "url": "https://x.com/SyriaDirect/status/2127046531698077973",
+      "source_url": "https://x.com/SyriaDirect/status/2127046531698077973",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.6,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "detention",
+        "smuggling"
+      ],
+      "freshness_cues": [],
+      "text": "EXCLUSIVE:  A Syria Direct investigation reveals how a UK-based Syrian man allegedly lured migrants into a smuggling network operating across Libya with promises of safe passage to Europe.\n\nWhat followed was a nightmare of detention, torture, ransom demands and death.",
+      "text_excerpt": "EXCLUSIVE:  A Syria Direct investigation reveals how a UK-based Syrian man allegedly lured migrants into a smuggling network operating across Libya with promises of safe passage to Europe.\n\nWhat followed was a nightmare of detention, torture, ransom demands and death.",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-11-29T14:42:23Z",
+      "last_collected_at": "2026-11-29T14:42:23Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:29639",
+      "timestamp": "2026-11-29T14:25:29Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2127046293059235875",
+      "author": "TheJadeWarwick",
+      "url": "https://x.com/TheJadeWarwick/status/2127046293059235875",
+      "source_url": "https://x.com/TheJadeWarwick/status/2127046293059235875",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "boat",
+        "dinghy"
+      ],
+      "freshness_cues": [],
+      "text": "How can we respect a justice system that allows a pedophile to walk free, wave laws for small boat migrants, then jail @RealDannyTommo for 15 months because he slashed a rubber dinghy that migrants use to illegally enter Britain ? https://t.co/NvVPyB9iPn",
+      "text_excerpt": "How can we respect a justice system that allows a pedophile to walk free, wave laws for small boat migrants, then jail @RealDannyTommo for 15 months because he slashed a rubber dinghy that migrants use to illegally enter Britain ? https://t.co/NvVPyB9iPn",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-11-29T14:41:53Z",
+      "last_collected_at": "2026-11-29T14:41:53Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:29632",
+      "timestamp": "2026-11-29T14:18:54Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2127044637814825344",
+      "author": "DurgaNagiri",
+      "url": "https://x.com/DurgaNagiri/status/2127044637814825344",
+      "source_url": "https://x.com/DurgaNagiri/status/2127044637814825344",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "route"
+      ],
+      "freshness_cues": [],
+      "text": "@ICEgov Congress should fund faster asylum processing, legal entry routes, and targeted border screening so enforcement can focus on people convicted of serious violent crimes instead of subjecting all migrants to sweeping crackdowns.",
+      "text_excerpt": "@ICEgov Congress should fund faster asylum processing, legal entry routes, and targeted border screening so enforcement can focus on people convicted of serious violent crimes instead of subjecting all migrants to sweeping crackdowns.",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-11-29T14:41:24Z",
+      "last_collected_at": "2026-11-29T14:41:24Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:29633",
+      "timestamp": "2026-11-29T14:17:54Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2127044384981946491",
+      "author": "IK9VeroBeach",
+      "url": "https://x.com/IK9VeroBeach/status/2127044384981946491",
+      "source_url": "https://x.com/IK9VeroBeach/status/2127044384981946491",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "crossing"
+      ],
+      "freshness_cues": [],
+      "text": "@SpaceCPatriot1 @TheSCIF @grok @grok Did the red cross provide migrants with pamphlets to aid entering the southern border of the United States.",
+      "text_excerpt": "@SpaceCPatriot1 @TheSCIF @grok @grok Did the red cross provide migrants with pamphlets to aid entering the southern border of the United States.",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-11-29T14:41:24Z",
+      "last_collected_at": "2026-11-29T14:41:24Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:29660",
+      "timestamp": "2026-11-29T14:15:06Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2127043679038955985",
+      "author": "yapping57",
+      "url": "https://x.com/yapping57/status/2127043679038955985",
+      "source_url": "https://x.com/yapping57/status/2127043679038955985",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "route",
+        "arrival"
+      ],
+      "freshness_cues": [],
+      "text": "A MAJOR MIGRATION SURGE IN GREECE.\n\nMore than 1,200 migrants reportedly arrived on the islands of Crete and Gavdos within two days.\n\nGreek authorities also recovered two bodies.\n\nThe dangerous migration routes across the Mediterranean remain a major humanitarian challenge.",
+      "text_excerpt": "A MAJOR MIGRATION SURGE IN GREECE.\n\nMore than 1,200 migrants reportedly arrived on the islands of Crete and Gavdos within two days.\n\nGreek authorities also recovered two bodies.\n\nThe dangerous migration routes across the Mediterranean remain a major humanitarian challenge.",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-11-29T14:42:52Z",
+      "last_collected_at": "2026-11-29T14:42:52Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:29641",
+      "timestamp": "2026-11-29T14:12:10Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2127042941600338426",
+      "author": "BFirstParty",
+      "url": "https://x.com/BFirstParty/status/2127042941600338426",
+      "source_url": "https://x.com/BFirstParty/status/2127042941600338426",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 30,
+      "information_score": 3,
+      "matched_information_cues": [
+        "crossing",
+        "channel",
+        "boat"
+      ],
+      "freshness_cues": [],
+      "text": "FAMILY ATTEMPTS CHANNEL CROSSING WITH CHILD\n\nChannel 4 News filmed a family with their six-year-old daughter among around 30 migrants waiting to board a small boat on a beach at Sainte-Cécile, around 60km south of Calais. Channel 4 News reported that attempted crossings continue https://t.co/Q4F5c1L4za",
+      "text_excerpt": "FAMILY ATTEMPTS CHANNEL CROSSING WITH CHILD\n\nChannel 4 News filmed a family with their six-year-old daughter among around 30 migrants waiting to board a small boat on a beach at Sainte-Cécile, around 60km south of Calais. Channel 4 News reported that attempted crossings continue https://t.co/Q4F5c1L4za",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-11-29T14:41:53Z",
+      "last_collected_at": "2026-11-29T14:41:53Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:29644",
+      "timestamp": "2026-11-29T14:06:28Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2127041507236442293",
+      "author": "Channel4News",
+      "url": "https://x.com/Channel4News/status/2127041507236442293",
+      "source_url": "https://x.com/Channel4News/status/2127041507236442293",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 30,
+      "information_score": 3,
+      "matched_information_cues": [
+        "channel",
+        "boat"
+      ],
+      "freshness_cues": [
+        "now"
+      ],
+      "text": "Yahya says he, his wife, and their six-year-old daughter lost their home and business in the 2023 earthquake in southern Turkey. Now, the family is attempting to reach England by small boat across the Channel, bringing their young daughter on the dangerous journey.\n\nWe joined https://t.co/P9Mz4x9zrr",
+      "text_excerpt": "Yahya says he, his wife, and their six-year-old daughter lost their home and business in the 2023 earthquake in southern Turkey. Now, the family is attempting to reach England by small boat across the Channel, bringing their young daughter on the dangerous journey.\n\nWe joined https://t.co/P9Mz4x9zrr",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-11-29T14:41:54Z",
+      "last_collected_at": "2026-11-29T14:41:54Z",
+      "collection_count": 1
     }
   ],
-  "last_archived_at": "2026-11-29T04:18:47.626398+00:00"
+  "last_archived_at": "2026-11-29T14:43:01.010829+00:00",
+  "live_events": [
+    {
+      "id": 998,
+      "event_id": 998,
+      "source": "X",
+      "source_post_id": "2127043631743709568",
+      "author": "zoloparty",
+      "published_at": "2026-11-29T14:14:55Z",
+      "collected_at": "2026-11-29T14:42:52Z",
+      "event_type": "DEPORTATION",
+      "signal_type": "DEPORTATION",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.2,
+      "event_confidence": 0.2,
+      "relevance_score": 0.0,
+      "text": "@Sonderisfon Jesus was a Palestinian refugee, he would be deported if he arrived in America today",
+      "url": "https://x.com/zoloparty/status/2127043631743709568",
+      "source_url": "https://x.com/zoloparty/status/2127043631743709568"
+    },
+    {
+      "id": 999,
+      "event_id": 999,
+      "source": "X",
+      "source_post_id": "2127043197322858828",
+      "author": "PauloCruzJCO",
+      "published_at": "2026-11-29T14:13:11Z",
+      "collected_at": "2026-11-29T14:42:52Z",
+      "event_type": "BORDER_CROSSING",
+      "signal_type": "BORDER_CROSSING",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": 35.2401,
+      "longitude": 24.8093,
+      "confidence": 0.75,
+      "event_confidence": 0.75,
+      "relevance_score": 40.0,
+      "text": "11/29 Alert AROUND 1,200 REFUGEES ARRIVED AT GREEK ISLANDS OF CRETE AND GAVDOS IN LAST 2 DAYS\nSudanese &amp; Bangladeshis arrived in &gt;30 boats\nAt least 2 DEAD, 4 injured\n\nAccording to UN refugee agency UNHCR ~25,000 had been registered in both Islands by Nov 22 2026\n(German media)\nPJ https://t.co/QYeEf0FydQ",
+      "url": "https://x.com/PauloCruzJCO/status/2127043197322858828",
+      "source_url": "https://x.com/PauloCruzJCO/status/2127043197322858828"
+    },
+    {
+      "id": 1000,
+      "event_id": 1000,
+      "source": "X",
+      "source_post_id": "2127042901884473369",
+      "author": "dannmuts",
+      "published_at": "2026-11-29T14:12:01Z",
+      "collected_at": "2026-11-29T14:42:52Z",
+      "event_type": "BORDER_CROSSING",
+      "signal_type": "BORDER_CROSSING",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": 35.2401,
+      "longitude": 24.8093,
+      "confidence": 0.75,
+      "event_confidence": 0.75,
+      "relevance_score": 40.0,
+      "text": "At least 2,027 irregular migrants arrived on the southern Greek island of Crete in 24 hours,marking the highest rate of arrivals so far in 2026,local media reported on Sunday.Arrivals from eastern Libya began increasing  on Thursday, reaching a peak overnight and early Sunday. https://t.co/YRHVuqYcmg",
+      "url": "https://x.com/dannmuts/status/2127042901884473369",
+      "source_url": "https://x.com/dannmuts/status/2127042901884473369"
+    },
+    {
+      "id": 997,
+      "event_id": 997,
+      "source": "X",
+      "source_post_id": "2127042559809867870",
+      "author": "vektorabriefs",
+      "published_at": "2026-11-29T14:10:39Z",
+      "collected_at": "2026-11-29T14:41:54Z",
+      "event_type": "RESCUE_OPERATION",
+      "signal_type": "RESCUE_OPERATION",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": 35.2401,
+      "longitude": 24.8093,
+      "confidence": 0.7,
+      "event_confidence": 0.7,
+      "relevance_score": 20.0,
+      "text": "BREAKING: Greece's coast guard rescued about 1,700 migrants from boats near Crete over the weekend, calling it the year's most difficult migration period, the South China Morning Post reports.",
+      "url": "https://x.com/vektorabriefs/status/2127042559809867870",
+      "source_url": "https://x.com/vektorabriefs/status/2127042559809867870"
+    }
+  ],
+  "event_groups": [
+    {
+      "id": 782,
+      "group_id": 782,
+      "event_type": "DEPORTATION",
+      "dominant_event_type": "DEPORTATION",
+      "title": "DEPORTATION",
+      "representative_text": "@Sonderisfon Jesus was a Palestinian refugee, he would be deported if he arrived in America today",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "primary_location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "first_seen": "2026-11-29T14:14:55Z",
+      "last_seen": "2026-11-29T14:14:55Z",
+      "source_count": 1,
+      "sources_count": 1,
+      "source_types": [
+        "X"
+      ],
+      "sources": [
+        "X"
+      ],
+      "status": "ACTIVE",
+      "confidence": 0.2,
+      "average_confidence": 0.2,
+      "created_at": "2026-11-29T14:42:52Z",
+      "updated_at": "2026-11-29T14:42:52Z"
+    }
+  ],
+  "crossing_access_signals": [
+    {
+      "id": 1536,
+      "source": "X",
+      "source_post_id": "2127047874315792420",
+      "author": "Eddystone506",
+      "language": "en",
+      "published_at": "2026-11-29T14:31:46Z",
+      "first_detected_at": "2026-11-29T14:41:53Z",
+      "last_detected_at": "2026-11-29T14:41:53Z",
+      "detection_count": 1,
+      "text": "Leaving the ECHR is just the Tories' latest obsession. But:\n\n1) won't stop a single boat launching from France, which is the root cause of illegal immigration\n\n2) doesn't magically create a new country to deport illegal migrants to\n\nIt's a dog whistle because they've lost Brexit.",
+      "text_excerpt": "Leaving the ECHR is just the Tories' latest obsession. But:\n\n1) won't stop a single boat launching from France, which is the root cause of illegal immigration\n\n2) doesn't magically create a new country to deport illegal migrants to\n\nIt's a dog whistle because they've lost Brexit.",
+      "url": "https://x.com/Eddystone506/status/2127047874315792420",
+      "source_url": "https://x.com/Eddystone506/status/2127047874315792420",
+      "primary_signal": "LEGAL_MIGRATION_SIGNAL",
+      "signal_type": "LEGAL_MIGRATION_SIGNAL",
+      "signal_mode": "DIRECT",
+      "signal_intent": "LEGAL_ACCESS",
+      "priority": "MEDIUM",
+      "confidence": 0.94,
+      "score": 15.0,
+      "matched_signals": [
+        "LEGAL_MIGRATION_SIGNAL"
+      ],
+      "matched_phrases": [
+        [
+          "legal_signal",
+          "ECHR"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 48.9,
+      "analyst_priority": "MEDIUM"
+    }
+  ],
+  "access_signals": [
+    {
+      "id": 1536,
+      "source": "X",
+      "source_post_id": "2127047874315792420",
+      "author": "Eddystone506",
+      "language": "en",
+      "published_at": "2026-11-29T14:31:46Z",
+      "first_detected_at": "2026-11-29T14:41:53Z",
+      "last_detected_at": "2026-11-29T14:41:53Z",
+      "detection_count": 1,
+      "text": "Leaving the ECHR is just the Tories' latest obsession. But:\n\n1) won't stop a single boat launching from France, which is the root cause of illegal immigration\n\n2) doesn't magically create a new country to deport illegal migrants to\n\nIt's a dog whistle because they've lost Brexit.",
+      "text_excerpt": "Leaving the ECHR is just the Tories' latest obsession. But:\n\n1) won't stop a single boat launching from France, which is the root cause of illegal immigration\n\n2) doesn't magically create a new country to deport illegal migrants to\n\nIt's a dog whistle because they've lost Brexit.",
+      "url": "https://x.com/Eddystone506/status/2127047874315792420",
+      "source_url": "https://x.com/Eddystone506/status/2127047874315792420",
+      "primary_signal": "LEGAL_MIGRATION_SIGNAL",
+      "signal_type": "LEGAL_MIGRATION_SIGNAL",
+      "signal_mode": "DIRECT",
+      "signal_intent": "LEGAL_ACCESS",
+      "priority": "MEDIUM",
+      "confidence": 0.94,
+      "score": 15.0,
+      "matched_signals": [
+        "LEGAL_MIGRATION_SIGNAL"
+      ],
+      "matched_phrases": [
+        [
+          "legal_signal",
+          "ECHR"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 48.9,
+      "analyst_priority": "MEDIUM"
+    }
+  ],
+  "top_crossing_access_posts": [
+    {
+      "id": 1536,
+      "source": "X",
+      "source_post_id": "2127047874315792420",
+      "author": "Eddystone506",
+      "language": "en",
+      "published_at": "2026-11-29T14:31:46Z",
+      "first_detected_at": "2026-11-29T14:41:53Z",
+      "last_detected_at": "2026-11-29T14:41:53Z",
+      "detection_count": 1,
+      "text": "Leaving the ECHR is just the Tories' latest obsession. But:\n\n1) won't stop a single boat launching from France, which is the root cause of illegal immigration\n\n2) doesn't magically create a new country to deport illegal migrants to\n\nIt's a dog whistle because they've lost Brexit.",
+      "text_excerpt": "Leaving the ECHR is just the Tories' latest obsession. But:\n\n1) won't stop a single boat launching from France, which is the root cause of illegal immigration\n\n2) doesn't magically create a new country to deport illegal migrants to\n\nIt's a dog whistle because they've lost Brexit.",
+      "url": "https://x.com/Eddystone506/status/2127047874315792420",
+      "source_url": "https://x.com/Eddystone506/status/2127047874315792420",
+      "primary_signal": "LEGAL_MIGRATION_SIGNAL",
+      "signal_type": "LEGAL_MIGRATION_SIGNAL",
+      "signal_mode": "DIRECT",
+      "signal_intent": "LEGAL_ACCESS",
+      "priority": "MEDIUM",
+      "confidence": 0.94,
+      "score": 15.0,
+      "matched_signals": [
+        "LEGAL_MIGRATION_SIGNAL"
+      ],
+      "matched_phrases": [
+        [
+          "legal_signal",
+          "ECHR"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 48.9,
+      "analyst_priority": "MEDIUM",
+      "related_posts_count": 1,
+      "related_post_ids": [
+        "2127047874315792420"
+      ],
+      "related_authors": [
+        "Eddystone506"
+      ],
+      "related_urls": [
+        "https://x.com/Eddystone506/status/2127047874315792420"
+      ],
+      "related_sources": [
+        "X"
+      ],
+      "independent_author_count": 1,
+      "platform_count": 1
+    }
+  ],
+  "high_priority_intelligence": [
+    {
+      "id": 1536,
+      "source": "X",
+      "source_post_id": "2127047874315792420",
+      "author": "Eddystone506",
+      "language": "en",
+      "published_at": "2026-11-29T14:31:46Z",
+      "first_detected_at": "2026-11-29T14:41:53Z",
+      "last_detected_at": "2026-11-29T14:41:53Z",
+      "detection_count": 1,
+      "text": "Leaving the ECHR is just the Tories' latest obsession. But:\n\n1) won't stop a single boat launching from France, which is the root cause of illegal immigration\n\n2) doesn't magically create a new country to deport illegal migrants to\n\nIt's a dog whistle because they've lost Brexit.",
+      "text_excerpt": "Leaving the ECHR is just the Tories' latest obsession. But:\n\n1) won't stop a single boat launching from France, which is the root cause of illegal immigration\n\n2) doesn't magically create a new country to deport illegal migrants to\n\nIt's a dog whistle because they've lost Brexit.",
+      "url": "https://x.com/Eddystone506/status/2127047874315792420",
+      "source_url": "https://x.com/Eddystone506/status/2127047874315792420",
+      "primary_signal": "LEGAL_MIGRATION_SIGNAL",
+      "signal_type": "LEGAL_MIGRATION_SIGNAL",
+      "signal_mode": "DIRECT",
+      "signal_intent": "LEGAL_ACCESS",
+      "priority": "MEDIUM",
+      "confidence": 0.94,
+      "score": 15.0,
+      "matched_signals": [
+        "LEGAL_MIGRATION_SIGNAL"
+      ],
+      "matched_phrases": [
+        [
+          "legal_signal",
+          "ECHR"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 48.9,
+      "analyst_priority": "MEDIUM",
+      "related_posts_count": 1,
+      "related_post_ids": [
+        "2127047874315792420"
+      ],
+      "related_authors": [
+        "Eddystone506"
+      ],
+      "related_urls": [
+        "https://x.com/Eddystone506/status/2127047874315792420"
+      ],
+      "related_sources": [
+        "X"
+      ],
+      "independent_author_count": 1,
+      "platform_count": 1
+    }
+  ]
 }
