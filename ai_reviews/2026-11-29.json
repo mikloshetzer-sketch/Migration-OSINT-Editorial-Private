@@ -67,6 +67,73 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-11-29T04:19:12.058257+00:00"
+    },
+    "group:782": {
+      "hu_text": "@Sonderisfon Jézus palesztin menekült volt, ma, ha Amerikába érkezne, kitoloncolnák.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás egy történelmi és vallási személyre vonatkozik, politikai véleményként értelmezhető, nincs bizonyíték a jelenkori deportációra vonatkozóan.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T14:43:30.733812+00:00"
+    },
+    "information:29626": {
+      "hu_text": "Úgy gondolom, az átlagember meg tudja különböztetni, hogy a „kormány engedélyt követel a kések birtoklásához” és az, hogy „migránsok átkelnek a csatornán”, két különálló kérdés, és nem szabad az előbbit az utóbbira fogni.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy véleménykifejtés, amely nem tartalmaz konkrét tényállítást, így nincs szükség ellenőrzésre.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T14:43:30.733836+00:00"
+    },
+    "information:29628": {
+      "hu_text": "A Zimbabwei Rendőrség a Beitbridge-nél, a Limpopo folyónál bevetette a Támogató Egység Alvízi Egységét a „Nem a határon átlépő bűnözésre” művelet keretében. Az egység fő feladata a víz alatti mentési műveletek és hajóőrség a folyókon.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Hivatalos rendőrségi művelet ismertetése, de nincs független megerősítés, ezért előzetesen ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T14:43:30.733842+00:00"
+    },
+    "information:29632": {
+      "hu_text": "A Kongresszusnak gyorsabb menedékjogi eljárásokat, jogszerű belépési útvonalakat és célzott határszűrést kellene finanszíroznia, hogy a végrehajtás a súlyos erőszakos bűncselekmények elkövetőire koncentrálhasson, ahelyett, hogy minden migránst általános razziáknak vetnének alá.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Ez egy politikai javaslat, amely nem tartalmaz konkrét tényállítást, így nincs szükség ellenőrzésre.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T14:43:30.733849+00:00"
+    },
+    "information:29633": {
+      "hu_text": "@SpaceCPatriot1 @TheSCIF @grok @grok A Vöröskereszt adott-e tájékoztatókat a migránsoknak az Egyesült Államok déli határának átlépéséhez?",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Kérdés, amely információt kér, nem állít tényt, ezért nincs ellenőrzési igény.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T14:43:30.733854+00:00"
+    },
+    "information:29639": {
+      "hu_text": "Hogyan tisztelhetünk egy igazságszolgáltatási rendszert, amely szabadon enged egy pedofilt, engedélyezi a kis hajós migránsokat, majd 15 hónap börtönre ítéli @RealDannyTommo-t, mert elvágott egy gumicsónakot, amit a migránsok illegális belépéshez használnak Nagy-Britanniába?",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Ez egy vélemény és kritika az igazságszolgáltatásról, konkrét tények nélkül, ezért ellenőrizetlennek minősül.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T14:43:30.733858+00:00"
     }
-  }
+  },
+  "legacy_reviews": {}
 }
