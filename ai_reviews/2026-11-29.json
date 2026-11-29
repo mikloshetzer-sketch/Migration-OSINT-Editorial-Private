@@ -485,6 +485,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-11-29T22:22:59.569188+00:00"
+    },
+    "record:2127164350494609410": {
+      "hu_text": "Spanyolországban kezd világosodni. Migránsok rohamozzák a határt – Fox News friss felvétele. A Partido Popular (PP) megnyerte a 2026. november 29-i spanyolországi általános választásokat.",
+      "content_category": "MOVEMENT_INTENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítások migrációs mozgásra és politikai eredményre vonatkoznak, de nincs megerősített forrás vagy bizonyíték a mozgásról vagy a választási eredményről.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T22:23:14.334642+00:00"
+    },
+    "telegram:1604168769:12792": {
+      "hu_text": "Isztambulban lelepleztek egy csoportot, amely üzbég nőket kényszermunkára fogott. Törökországban egy hamis tanácsadó cég útján 14 nő útlevelét elkobozták, és kényszerítették őket munkára. A bűnözőket akár 168 év börtönbüntetésre is ítélhetik. A csoport a közösségi médián keresztül ígért munkát, a nők jövedelmének akár 50%-át levonta, és deportálással fenyegette őket.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Súlyos emberkereskedelmi és kényszermunka vádakat tartalmaz, amelyek fontosak a migrációs helyzet szempontjából, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T22:23:14.334666+00:00"
+    },
+    "telegram:1604168769:12795": {
+      "hu_text": "Szentpéterváron 30%-kal csökkent a munkavállalási engedélyek száma: a külföldiek száma 159 ezerről 113 ezerre esett vissza, miközben a havi díj 6000-ről 8000 rubelre nőtt. Szakértők szerint ez nem feltétlenül a migránsok számának csökkenését jelenti, hanem azt, hogy egy részük orosz állampolgárságot szerzett.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Statisztikai adatokat és szakértői véleményt tartalmaz a migránsok helyzetéről, de nincs független forrás vagy hivatalos adat.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T22:23:14.334670+00:00"
+    },
+    "telegram:1688600455:1211": {
+      "hu_text": "Online időpontfoglalás a VluchtelingenWerk tanácsadására: kérdése van pénzzel, lakhatással, egészséggel vagy munkával kapcsolatban? Vagy jogi kérdése, tartózkodási helye vagy az ideiglenes védelem irányelve (RTB) miatt? Foglaljon időpontot egy holland menekültügyi tanácsadóval online videókonzultációra.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "VERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy hivatalos szolgáltatás ajánlata, amely segíti a menekülteket és migránsokat, így releváns és ellenőrzött információ.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T22:23:14.334674+00:00"
+    },
+    "telegram:1980940690:16803": {
+      "hu_text": "Továbbra is nő a migránsok száma: az orosz járványügyi hatóság epidemiológiai vizsgálatot indított két majomhimlő-fertőzés megerősítése után. Az akadémikus és volt főállami tisztifőorvos, Gennagyij Oniscsenko szerint a majomhimlő már emberi populációban is megtelepedett, és ha főként cseppfertőzéssel terjed, komoly problémát jelenthet. Korábban már diagnosztizáltak egy esetet Moszkva környékén.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Egészségügyi és migrációs összefüggésű állításokat tartalmaz, de nincs hivatalos megerősítés vagy részletes bizonyíték.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T22:23:14.334678+00:00"
+    },
+    "telegram:1983050450:25898": {
+      "hu_text": "Tádzsik sajtó náci jelzővel illette azt a migránst, aki állítólag megfojtotta egy moszkvai járókelőt. A cikk szerint az áldozatot automatikusan náci címkével látták el, mert így kényelmesebb volt. A helyi olvasók kommentjeiben egyetértettek ezzel a verzióval.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Politikai és társadalmi véleményeket, narratívákat tartalmaz, de nincs bizonyíték az állítások igazolására vagy cáfolására.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T22:23:14.334681+00:00"
     }
   },
   "legacy_reviews": {}
