@@ -419,6 +419,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-11-29T22:22:42.671629+00:00"
+    },
+    "record:1980940690:16803": {
+      "hu_text": "„🙈 Hozzatok még több migránst: A Rospotrebnadzor epidemiológiai vizsgálatot indított az első két fertőzött esetének megerősítése után. A szakértők vizsgálják a fertőzés terjedésének körülményeit és megteszik a szükséges járványügyi intézkedéseket. A RAN akadémikusa, az Oroszország volt főállami tisztifőorvosa, Gennagyij Oniscsenko megjegyezte, hogy a majomhimlő már megtelepedett az emberi populációban. Ha a vírus főként cseppfertőzéssel terjed, az komoly problémát jelenthet. Korábban már diagnosztizáltak egy, Oroszországban nem jellemző betegséget egy moszkvai régióbeli páciensnél.”",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítások epidemiológiai vizsgálatról és majomhimlő fertőzésről szólnak, de nincs független megerősítés, ezért ellenőrizetlennek minősül. Fontos a közegészségügyi vonatkozás miatt, de nem migrációs esemény maga.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T22:22:59.569150+00:00"
+    },
+    "record:2127158510228210172": {
+      "hu_text": "„@Bill_Tasselli @dominicgrieve_ @kevinhollinrake @SimonNewton5 Nem fogtok meglepődni, hogy nem értek egyet veletek. A biztonságos és legális útvonalak csak több migránst hoznának, miközben fiatalkori munkanélküliségi válság van. Az ECHR-ből való kilépés megoldaná a problémát, és nagyon gyorsan.”",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy politikai vélemény a migrációs politikáról, nincs konkrét tényállítás vagy bizonyíték, ezért ellenőrizetlen. Nem tartalmaz migrációs eseményt vagy tényadatot.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T22:22:59.569170+00:00"
+    },
+    "record:2127158529702129775": {
+      "hu_text": "„Csak ezen a hétvégén 2027 migráns érkezett a görögországi Kréta szigetére 24 óra alatt, több mint ezer ember kénytelen a szabad ég alatt aludni Heraklionban, mert a befogadóközpontok megteltek. Múlt héten rekord, 2100-an érkeztek a Kanári-szigetekre egyetlen nap alatt, ami megemelte novemberi összesített számot.”",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Konkrét migrációs eseményről szól, számszerű adatokat közöl, de nincs független forrás vagy hivatalos megerősítés, ezért ellenőrizetlen. Fontos a migrációs nyomás szempontjából.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T22:22:59.569175+00:00"
+    },
+    "record:2127159232118108320": {
+      "hu_text": "„Az amerikai Trump-kormány hivatalos adatai (második ciklus, 2026 novemberi állapot) szerint több mint 7200 gyermeket mentettek ki embercsempészektől és ragadozóktól, valamint több mint 157 000 korábban nem nyilvántartott, kísérő nélküli migránsgyereket találtak meg. Egyeseket szexuális kizsákmányolásban vagy kényszermunkában találtak.”",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Konkrét számokat közöl hivatalosnak nevezett adatokra hivatkozva, de nincs független ellenőrzés vagy forrás, ezért ellenőrizetlen. Fontos a gyermekvédelem és embercsempészet elleni küzdelem szempontjából.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T22:22:59.569180+00:00"
+    },
+    "record:2127162570112893052": {
+      "hu_text": "„Görögország: Körülbelül 2500 migráns van most Krétán egy hétvégi észak-afrikai kis hajók érkezési hullám után, mondja a migrációs miniszter. Szombaton több mint 1000 embert mentettek ki a tengeren, és két holttestet találtak Gavdosnál. A legtöbben Szudánból, majd Bangladesből érkeztek.”",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Konkrét migrációs eseményről szól hivatalos miniszteri nyilatkozatra hivatkozva, de nincs független megerősítés, ezért ellenőrizetlen. Fontos a migrációs nyomás és humanitárius helyzet miatt.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T22:22:59.569184+00:00"
+    },
+    "record:2127163790777364713": {
+      "hu_text": "„@_InPDUM @OmaliYeshitela Az elnök azt mondta, hogy a palesztinok elleni támadás mindannyiunk elleni támadás! Az elnök tanítja a karácsony mögötti igazságot! Vásárokat szervezünk! Ez a mi felelősségünk! Eljutottunk Mexikóba, tárgyaltunk a mexikói kormánnyal, és menekültként érkeztünk. Megvédtük azt a határt!”",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Politikai és társadalmi vélemény, illetve narratíva a migrációval és menekültstátusszal kapcsolatban, nincs konkrét tény vagy esemény, ezért ellenőrizetlen.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T22:22:59.569188+00:00"
     }
   },
   "legacy_reviews": {}
