@@ -1,0 +1,72 @@
+{
+  "schema_version": 2,
+  "date": "2026-11-29",
+  "reviews": {
+    "information:29567": {
+      "hu_text": "Világos, hogy a tél közeledtével az alapvető opció az, hogy Egyiptommal együtt lerombolják a határkapukat, hogy a palesztinok a Színai-sivatagba menekülhessenek, ahol az ENSZ menekülttáborokat állíthat fel, bármi is történik ezután.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás egy jövőbeli eseményre vagy tervre utal, nincs megerősített bizonyíték a határkapuk lerombolására vagy az ENSZ menekülttáborainak felállítására.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T04:19:12.058220+00:00"
+    },
+    "information:29569": {
+      "hu_text": "Az USAID és az Államok Külügyminisztériuma pénzügyi támogatást nyújtott ENSZ ügynökségeknek és civil szervezeteknek, amelyek készpénzkártyákat, menedéket, élelmet és némi szállítási segítséget biztosítanak a migránsoknak a latin-amerikai útvonalakon az USA határa felé. Kritikusok ezt a karavánok támogatásaként értékelik az USAspending adatai és az ENSZ tervek alapján, míg a tisztviselők ezt standard gyakorlatnak nevezik.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az állítás pénzügyi támogatásról és annak vitatott hatásairól szól, de nincs közvetlen bizonyíték a karavánok támogatására, ezért további ellenőrzés szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T04:19:12.058241+00:00"
+    },
+    "information:29581": {
+      "hu_text": "Nyolcvannégy túlélő szállt partra egy másik hajóról a sziget La Restinga kikötőjében, ahol migránsok fogadására szolgáló központ és ideiglenes kórház működik, és ahol a szigetre érkező legtöbb migránshajót feldolgozták.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az információ egy konkrét eseményről szól, de nincs megerősített forrás vagy további részlet, ezért ellenőrzés szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T04:19:12.058246+00:00"
+    },
+    "information:29600": {
+      "hu_text": "A videó migránsokat mutat, akik 2023 október elején tehervonattal érkeztek Ciudad Juárezbe (mexikói oldal). Az amerikai határ átlépése felé tartottak a Rio Grande felé, nem csupán céltalanul időztek. A jelentések szerint sokan hasonló csoportokból átkeltek és várakoztak a határnál.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az állítás egy konkrét migrációs eseményről szól videóval alátámasztva, de további források szükségesek a teljes megerősítéshez.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T04:19:12.058250+00:00"
+    },
+    "information:29603": {
+      "hu_text": "A Univision 26/KINT által készített videó nagy csoport migránsokat mutat éjszaka a vasúti sínek közelében a Ciudad Juárez/El Paso határvidéken. A felvétel 2023 október elején készült egy nagy migrációs hullám idején, amikor több ezer ember érkezett tehervonattal.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A videó egy konkrét eseményt dokumentál, de további források szükségesek a teljes hitelesítéshez.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T04:19:12.058254+00:00"
+    },
+    "record:2126877207415161209": {
+      "hu_text": "Miguel Roldan egy spanyol tűzoltó volt, akit embercsempészet vádjával illettek, mert engedély nélküli mentési műveleteket szervezett a Földközi-tengeren süllyedő menekülthajók számára. Becslések szerint 5000 embert mentett meg, és legénysége további 14 000 ember megmentésében vett részt.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás egy konkrét személyről és tevékenységéről szól, de nincs független megerősítés vagy hivatalos ítélet, ezért további ellenőrzés szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T04:19:12.058257+00:00"
+    }
+  }
+}
