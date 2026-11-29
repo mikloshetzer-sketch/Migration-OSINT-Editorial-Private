@@ -133,6 +133,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-11-29T14:43:30.733858+00:00"
+    },
+    "information:29641": {
+      "hu_text": "Család próbál átkelni a Csatornán gyermekükkel. A Channel 4 News egy hatéves kislánnyal érkező családot filmezett, akik mintegy 30 migránssal együtt vártak egy kis csónakra Sainte-Cécile partján, Calais-tól kb. 60 km-re délre. A híradás szerint az átkelési kísérletek továbbra is folynak.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés egy konkrét migrációs eseményt ír le, de nincs független megerősítés vagy további bizonyíték a család személyazonosságáról vagy az esemény részleteiről.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T14:43:47.700296+00:00"
+    },
+    "information:29644": {
+      "hu_text": "Yahya elmondása szerint ő, felesége és hatéves kislányuk elvesztették otthonukat és vállalkozásukat a 2023-as dél-törökországi földrengésben. Most a család kis csónakkal próbál eljutni Angliába, veszélyes úton a Csatornán keresztül, magukkal hozva a kislányt.",
+      "content_category": "MOVEMENT_INTENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés személyes történetet és migrációs szándékot közöl, de nincs független forrás vagy bizonyíték az állítások hitelességére.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T14:43:47.700313+00:00"
+    },
+    "information:29650": {
+      "hu_text": "Exkluzív: Egy Syria Direct vizsgálat feltárja, hogyan csábított egy Egyesült Királyságban élő szíriai férfi migránsokat egy Líbián át működő embercsempész hálózatba, ígérve biztonságos átjutást Európába. Az ezt követő események között fogva tartás, kínzás, váltságdíj követelések és halál szerepeltek.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az állítás súlyos embercsempészettel kapcsolatos vádakat tartalmaz, de egyetlen forrásra hivatkozik, további megerősítés szükséges a hitelességhez.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T14:43:47.700317+00:00"
+    },
+    "information:29651": {
+      "hu_text": "Exkluzív: Egy Syria Direct vizsgálat feltárja, hogyan csábított egy Egyesült Királyságban élő szíriai férfi migránsokat egy Líbián át működő embercsempész hálózatba, ígérve biztonságos átjutást Európába. Az ezt követő események között fogva tartás, kínzás, váltságdíj követelések és halál szerepeltek.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az állítás súlyos embercsempészettel kapcsolatos vádakat tartalmaz, de egyetlen forrásra hivatkozik, további megerősítés szükséges a hitelességhez.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T14:43:47.700321+00:00"
+    },
+    "information:29660": {
+      "hu_text": "Jelentős migrációs hullám Görögországban. Több mint 1200 migráns érkezett a Kréta és Gavdos szigetekre két nap alatt. A görög hatóságok két holttestet is találtak. A Földközi-tengeri veszélyes migrációs útvonalak továbbra is súlyos humanitárius kihívást jelentenek.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés migrációs eseményt és haláleseteket említ, ami fontos humanitárius kérdés, de nincs független megerősítés vagy részletes bizonyíték.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T14:43:47.700323+00:00"
+    },
+    "record:2127042276794732776": {
+      "hu_text": "@25Grifu @World_Data_A Tényleg? 😂😂 Most éppen egy csónaknyi migráns érkezik Olaszországba, ilyet Portugáliában nem hallottam. Igen, vannak migránsaink, de nem olyan ostobák, mint a tiétek. Van milliósmigránsaink, a világ top 10 országában vagyunk, akik a legtöbb milliórmigránst fogadják.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A bejegyzés egy vitát vagy véleményt tartalmaz migránsok számáról és típusáról, de nem tartalmaz konkrét tényeket vagy bizonyítható adatokat.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T14:43:47.700327+00:00"
     }
   },
   "legacy_reviews": {}
