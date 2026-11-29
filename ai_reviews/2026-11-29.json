@@ -265,6 +265,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-11-29T14:44:03.082615+00:00"
+    },
+    "record:2127049945496826035": {
+      "hu_text": "Spanyolországban, El Hierro szigetén több mint 80 fa hajó, amelyeket migránsok használtak az Atlanti-óceán átszelésére Nyugat-Afrikából, egy nyílt mezőn hever, némelyiken még a motor is rajta van.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés migrációs eseményről szól, de nincs megerősített forrás vagy további bizonyíték a hajók állapotáról vagy számáról.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T14:44:18.349128+00:00"
+    },
+    "telegram:1261826972:55192": {
+      "hu_text": "Három hír a ceutai határról: 1. Tardón bíró további jelentéseket kap a június 30. előtti nyomásról és Marokkó szerepéről; 2. Egy autóst letartóztattak a határon, aki több ezer tablettát vitt Marokkóba Ceutából; 3. Ceutai szállodák 73%-kal kevesebb külföldi vendéget fogadtak az invázió után.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A hírek a határbiztonsággal és migrációs nyomással kapcsolatosak, de a forrás nem ellenőrzött, így további megerősítés szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T14:44:18.349146+00:00"
+    },
+    "telegram:1261826972:55202": {
+      "hu_text": "Börtönbe kerültek azok a pilóták, akik megpróbáltak migránsokat átszállítani a spanyol szárazföldre; a bíróság elrendelte a fogva tartást, és várják a rendőrségi jelentéseket.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés migrációs segítésről szól jogi következményekkel, de nincs megerősített hivatalos forrás.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T14:44:18.349151+00:00"
+    },
+    "telegram:1261826972:55207": {
+      "hu_text": "Tardón bíró kedden kihallgatja Ceuta volt kormánymegbízottját, aki az invázióval kapcsolatos ügy egyetlen gyanúsítottja; a kihallgatás az Állami Bíróságon lesz, ahol államellenes bűncselekmény gyanúját vizsgálják.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés jogi és politikai eseményről szól migrációs kontextusban, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T14:44:18.349156+00:00"
+    },
+    "telegram:1604168769:12791": {
+      "hu_text": "Egy üzbég állampolgár súlyos sérülést szenvedett a háborúban: Oroszországban börtönbüntetésre ítélt migráns katonai szerződést kötött, hogy elmehessen harcolni Ukrajnába, ahol súlyosan megsebesült, elvesztette a jobb szemét, majd hazatérve három év felfüggesztett szabadságvesztést kapott zsoldosként való részvétel miatt.",
+      "content_category": "MOVEMENT_INTENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés migrációs és háborús mozgásról szól, de nincs független forrás vagy hivatalos megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T14:44:18.349160+00:00"
+    },
+    "telegram:1983050450:25897": {
+      "hu_text": "Egy migráns azért fizetett, hogy mindkét fülét eltörjék, hogy sportolónak tűnjön; egy üzbég fiatal férfi így „befektetett magába”, hogy agresszív megjelenést szerezzen.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A bejegyzés egyéni viselkedésről és társadalmi jelenségről szól, nem migrációs esemény vagy politika, és nincs bizonyíték a hitelességére.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-29T14:44:18.349163+00:00"
     }
   },
   "legacy_reviews": {}
