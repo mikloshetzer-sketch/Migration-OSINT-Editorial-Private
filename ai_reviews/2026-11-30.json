@@ -199,6 +199,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-11-30T17:51:45.978140+00:00"
+    },
+    "record:2127455838675640662": {
+      "hu_text": "Az év eleji regisztráció és nyilvántartás: ma és tegnap több mint 1700 migránst mentettek ki a tengeren vagy érkeztek a Kréta sziget partjaira. Thanos Plevris migrációs miniszter szerint az elmúlt 48 óra volt az idei év legnehezebb időszaka.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés konkrét számadatokat és hivatalos nyilatkozatot tartalmaz, de nincs független megerősítés, ezért ellenőrizetlennek minősül. Fontos a migrációs helyzet miatt, így magas prioritású.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-30T17:52:02.854599+00:00"
+    },
+    "record:2127457537381245326": {
+      "hu_text": "🇬🇷 Kréta fizeti meg az EU gyenge határőrizetét\n\nPéntek óta körülbelül 2000 migráns érkezett hajóval Krétára, túlterhelve a befogadó központokat. Görögország migrációs minisztere kevesebb járőrt hibáztat Líbiánál. Két ember meghalt egy hajóbalesetben Gavdos közelében.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés konkrét számokat és eseményeket említ, de nincs független forrásból származó megerősítés. Fontos a határbiztonsági helyzet miatt, ezért magas prioritású.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-30T17:52:02.854620+00:00"
+    },
+    "record:mastodon_117705388146809199": {
+      "hu_text": "RT: @AppelsActu 🇩🇿🇳🇪 2024 januárja óta közel 32 000 migránst toloncoltak ki Algériából Nigerbe az Alarme Phone Sahara nevű civil szervezet szerint.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A számadatokat egy civil szervezet közölte, nincs hivatalos állami megerősítés, ezért ellenőrizetlen. A kitoloncolások témája jogi-politikai relevanciájú.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-30T17:52:02.854625+00:00"
+    },
+    "telegram:1261826972:55236": {
+      "hu_text": "🗞️ Három hír az elfarodeceuta.es oldalról hétfőre:\n\n1️⃣ Fontos dátumok a választások után: megállapodás a Vox-szal, a parlament felállítása, Feijóo megválasztása. A parlamenti naptár és a PP-Vox tárgyalások határozzák meg Feijóó januári kormányfői beiktatásának időpontját.\n\n2️⃣ Ceuta válsága: inváziónak nevezhető? Egy a Spanyol Királyi Akadémiától származó szakértő szerint nyelvileg az esemény invázióként nevezhető, ami egyben Spanyolország válságkezelési képességének hiányát is mutatja.\n\n3️⃣ Egy volt CNI igazgató a ceutai válságról: \"Intézkedéseket kell hozni, hogy ne ismétlődjön meg.\" Dezcállar a Marokkóval való világos szabályokon és Ceuta, Melilla szuverenitásának tiszteletén alapuló kapcsolatra szólít fel.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés politikai és társadalmi véleményeket, elemzéseket tartalmaz, amelyek nem tényállítások, ezért ellenőrizetlennek minősül. Fontos a társadalmi diskurzus szempontjából.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-30T17:52:02.854629+00:00"
+    },
+    "telegram:1261826972:55242": {
+      "hu_text": "◼ Mentők 14 migránst, köztük két kiskorút mentettek ki egy Algeciras felé tartó csónakból. Egy kereskedelmi hajó jelezte a csónak helyzetét Punta Carnero közelében. Az utasokat Ceuta kikötőjébe szállították.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés konkrét mentési eseményt ír le, de nincs független megerősítés. Fontos a humanitárius helyzet miatt, ezért magas prioritású.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-30T17:52:02.854632+00:00"
+    },
+    "telegram:1604168769:12811": {
+      "hu_text": "📹 Olaszországban uzbég traktorosok kezdtek dolgozni\n\nAz olaszországi Ferrara tartományban uzbég szakemberek a \"Coltiviamo Talenti nel mondo\" program keretében mezőgazdasági munkát végeznek. Hazánk polgárai 250 órás speciális képzésen vettek részt Üzbegisztánban, megtanulták az olasz nyelvet és a technika kezelését, majd helyi vállalatoknál helyezkedtek el.",
+      "content_category": "MOVEMENT_INTENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A bejegyzés egy migránsok munkavállalási programját ismerteti, de nincs hivatalos vagy független megerősítés. Alacsony prioritású, mert nem sürgős vagy kritikus információ.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-30T17:52:02.854636+00:00"
     }
   },
   "legacy_reviews": {}
