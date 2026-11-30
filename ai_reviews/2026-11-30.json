@@ -67,6 +67,73 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-11-30T04:53:41.226708+00:00"
+    },
+    "group:784": {
+      "hu_text": "Néhány hely szép volt, mielőtt az afrikai migránsok megérkeztek. Bulgáriában és Romániában a cigányok és a kommunizmus a probléma.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy vélemény és általánosítás, nincs bizonyíték a valóságtartalmára, és tartalmaz előítéletes megfogalmazást.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-30T17:51:29.701535+00:00"
+    },
+    "information:29815": {
+      "hu_text": "Spanyolország választási győztese, Alberto Núñez Feijóo, a konzervatív Néppárt vezetője, jelentős bevándorlásellenes intézkedéseket tervez. Javaslatai között szerepel az illegális migránsok gyorsabb kitoloncolása, súlyos bűncselekmények miatt elítélt külföldiek kiutasítása, valamint a határbiztonság szigorítása.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Politikai bejelentés, amely hivatalos forrásból származhat, de további megerősítés szükséges a részletek és a végrehajtás tekintetében.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-30T17:51:29.701558+00:00"
+    },
+    "information:29823": {
+      "hu_text": "FRISS HÍR: Görögországban az elmúlt több mint 10 év legmagasabb egynapos és háromnapos hajós migráns érkezési számait regisztrálták. Az elmúlt három napban összesen 2705 illegális migráns érkezett hajóval: pénteken 883, szombaton 1359, vasárnap 463.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Statisztikai adatokat közöl, amelyek hivatalos forrásból származhatnak, de további ellenőrzés szükséges a hitelesség megerősítéséhez.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-30T17:51:29.701564+00:00"
+    },
+    "information:29828": {
+      "hu_text": "Az állítás szerint a nettó migráció csökkent egy Sunak által bevezetett programnak köszönhetően, de valójában az illegális migránsok továbbra is érkeznek, és a kis hajókat nagyobb csónakok váltották fel. A határokat nem sikerül megállítani, és az adatokat manipulálják.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Ez egy politikai vita része, amely állításokat tartalmaz a migrációs helyzetről, de nincs megerősített bizonyíték az állítások helyességére.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-30T17:51:29.701568+00:00"
+    },
+    "information:29836": {
+      "hu_text": "Az INTERPOL közleménye szerint egy művelet során, amely a migránscsempészet elleni fellépést célozta a Földközi-tengeren, 262 embert tartóztattak le, és 109 potenciális emberkereskedelem áldozatát azonosították. Fontos lenne, hogy az érintettek bizalmasan beszélhessenek a történtekről.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Hivatalos szervezet közleménye, amely fontos humanitárius információkat tartalmaz, de további részletek és megerősítés szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-30T17:51:29.701571+00:00"
+    },
+    "information:29840": {
+      "hu_text": "A poszt valószínűleg a Kanári-szigetekre (különösen El Hierro szigetre) utal, amely jelenleg a nyugat-afrikai migránsok rekord számú hajós érkezési helyszíne. Nincs hiteles jelentés arról, hogy muszlimok tömegesen hagynák el a spanyol szigeteket, inkább az érkezések növekednek.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A poszt helyszíni helyzetet értelmez, de nincs hivatalos adat a tömeges távozásról, ezért további ellenőrzés szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-11-30T17:51:29.701574+00:00"
     }
-  }
+  },
+  "legacy_reviews": {}
 }
