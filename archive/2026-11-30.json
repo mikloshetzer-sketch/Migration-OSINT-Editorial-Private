@@ -378,9 +378,49 @@
       "first_collected_at": "2026-11-30T17:47:12Z",
       "last_collected_at": "2026-11-30T17:47:12Z",
       "collection_count": 1
+    },
+    {
+      "timeline_id": "information:29890",
+      "timestamp": "2026-11-30T17:51:26Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_df73a4bca6ca657a1e7d",
+      "author": null,
+      "url": "https://pixelfed.com/p/photosbyjamesottawa/1033075053600059148",
+      "source_url": "https://pixelfed.com/p/photosbyjamesottawa/1033075053600059148",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 40,
+      "information_score": 4,
+      "matched_information_cues": [
+        "boat",
+        "vessel",
+        "coast_guard"
+      ],
+      "freshness_cues": [
+        "now"
+      ],
+      "text": "Canadian Coast Guard vessel as seen from Signal Hill St. John's, #Newfoundland , #Canada (not the 51st state - not now, not ever!) August 2025 https://jamescoughlan.ca https://linktr.ee/James_Coughlan https://photosbyjamesottawa.picfair.com/ https://ko-fi.com/photosbyjames #ship #vessel #boat #coastguard #canadiancostguard #water #ocean #atlanticocean #travel #travelphotography #vacation #vacationphotography #vacationphotos #newfoundland #newfoundlandandlabrador #newfoundlandcanada",
+      "text_excerpt": "Canadian Coast Guard vessel as seen from Signal Hill St. John's, #Newfoundland , #Canada (not the 51st state - not now, not ever!) August 2025 https://jamescoughlan.ca https://linktr.ee/James_Coughlan https://photosbyjamesottawa.picfair.com/ https://ko-fi.com/photosbyjames #ship #vessel #boat #coastguard #canadiancostguard #water #ocean #atlanticocean #travel #travelphotography #vacation #vacationphotography #vacatio…",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-01T08:01:26Z",
+      "last_collected_at": "2026-12-01T08:01:26Z",
+      "collection_count": 1
     }
   ],
-  "last_archived_at": "2026-11-30T17:51:04.246803+00:00",
+  "last_archived_at": "2026-12-01T08:02:59.532206+00:00",
   "telegram_posts": [
     {
       "source": "TELEGRAM",
