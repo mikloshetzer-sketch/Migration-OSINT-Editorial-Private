@@ -1,0 +1,426 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-01",
+  "live_events": [
+    {
+      "id": 1008,
+      "event_id": 1008,
+      "source": "X",
+      "source_post_id": "2127667846041784454",
+      "author": "saharasentinel",
+      "published_at": "2026-12-01T07:35:19Z",
+      "collected_at": "2026-12-01T08:01:51Z",
+      "event_type": "BORDER_CROSSING",
+      "signal_type": "BORDER_CROSSING",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": 35.2401,
+      "longitude": 24.8093,
+      "confidence": 0.75,
+      "event_confidence": 0.75,
+      "relevance_score": 40.0,
+      "text": "Over 500 migrants crossed roughly 300 kilometers of open Mediterranean water from Libya to Crete and Gavdos in a single weekend.\n\nFive days earlier, Ukrainian drones hit a Russian landing ship inside Tobruk harbor on that exact eastern Libyan coast.\n\nSeeing large smuggling",
+      "url": "https://x.com/saharasentinel/status/2127667846041784454",
+      "source_url": "https://x.com/saharasentinel/status/2127667846041784454"
+    },
+    {
+      "id": 1009,
+      "event_id": 1009,
+      "source": "X",
+      "source_post_id": "2127667773274787974",
+      "author": "edoonlinetv",
+      "published_at": "2026-12-01T07:35:01Z",
+      "collected_at": "2026-12-01T08:02:52Z",
+      "event_type": "BORDER_CROSSING",
+      "signal_type": "BORDER_CROSSING",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": 35.2401,
+      "longitude": 24.8093,
+      "confidence": 0.75,
+      "event_confidence": 0.75,
+      "relevance_score": 40.0,
+      "text": "BNS🌍 NEARLY 2,000 MIGRANTS ARRIVE ON GREECE’S ISLAND OF CRETE. 🇬🇷\n\nAbout 2,000 migrants arrived on Greece’s largest island, Crete, over the weekend in small boats travelling from North Africa, according to Greek officials.\n\nThe coastguard said more than 1,000 people were rescued https://t.co/kU2pooNli0",
+      "url": "https://x.com/edoonlinetv/status/2127667773274787974",
+      "source_url": "https://x.com/edoonlinetv/status/2127667773274787974"
+    }
+  ],
+  "influence_signals": [
+    {
+      "id": 1548,
+      "source": "X",
+      "source_post_id": "2127667849128763705",
+      "author": "saharasentinel",
+      "language": "en",
+      "published_at": "2026-12-01T07:35:20Z",
+      "first_detected_at": "2026-12-01T08:01:26Z",
+      "last_detected_at": "2026-12-01T08:01:26Z",
+      "detection_count": 1,
+      "text": "According to UPI, Greek Coast Guard and Frontex crews intercepted multiple overcrowded boats arriving off Gavdos and southern Crete on November 28 and 29.\n\nCrete lacks permanent migrant holding camps, so local authorities move overflow arrivals into temporary spaces before",
+      "text_excerpt": "According to UPI, Greek Coast Guard and Frontex crews intercepted multiple overcrowded boats arriving off Gavdos and southern Crete on November 28 and 29.\n\nCrete lacks permanent migrant holding camps, so local authorities move overflow arrivals into temporary spaces before",
+      "url": "https://x.com/saharasentinel/status/2127667849128763705",
+      "source_url": "https://x.com/saharasentinel/status/2127667849128763705",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.9,
+      "score": 12.25,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrant holding camps, so local authorities move"
+        ],
+        [
+          "movement",
+          "arriving off Gavdos and southern Crete on November 28 and 29. Crete lacks permanent migrant"
+        ],
+        [
+          "movement",
+          "migrant holding camps, so local authorities move overflow arrivals"
+        ],
+        [
+          "route",
+          "Coast"
+        ],
+        [
+          "enforcement",
+          "Coast Guard"
+        ],
+        [
+          "enforcement",
+          "intercepted"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT",
+        "ROUTE",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "migrant"
+      ],
+      "high_value_matches": [
+        "migrant holding camps, so local authorities move",
+        "arriving off Gavdos and southern Crete on November 28 and 29. Crete lacks permanent migrant",
+        "migrant holding camps, so local authorities move overflow arrivals"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "Crete",
+      "primary_location": "Crete",
+      "country": "Greece",
+      "region": "EASTERN_MEDITERRANEAN",
+      "primary_region": "EASTERN_MEDITERRANEAN",
+      "latitude": 35.2401,
+      "longitude": 24.8093,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 42.5,
+      "analyst_priority": "MEDIUM"
+    }
+  ],
+  "early_warning_signals": [
+    {
+      "id": 1548,
+      "source": "X",
+      "source_post_id": "2127667849128763705",
+      "author": "saharasentinel",
+      "language": "en",
+      "published_at": "2026-12-01T07:35:20Z",
+      "first_detected_at": "2026-12-01T08:01:26Z",
+      "last_detected_at": "2026-12-01T08:01:26Z",
+      "detection_count": 1,
+      "text": "According to UPI, Greek Coast Guard and Frontex crews intercepted multiple overcrowded boats arriving off Gavdos and southern Crete on November 28 and 29.\n\nCrete lacks permanent migrant holding camps, so local authorities move overflow arrivals into temporary spaces before",
+      "text_excerpt": "According to UPI, Greek Coast Guard and Frontex crews intercepted multiple overcrowded boats arriving off Gavdos and southern Crete on November 28 and 29.\n\nCrete lacks permanent migrant holding camps, so local authorities move overflow arrivals into temporary spaces before",
+      "url": "https://x.com/saharasentinel/status/2127667849128763705",
+      "source_url": "https://x.com/saharasentinel/status/2127667849128763705",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.9,
+      "score": 12.25,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrant holding camps, so local authorities move"
+        ],
+        [
+          "movement",
+          "arriving off Gavdos and southern Crete on November 28 and 29. Crete lacks permanent migrant"
+        ],
+        [
+          "movement",
+          "migrant holding camps, so local authorities move overflow arrivals"
+        ],
+        [
+          "route",
+          "Coast"
+        ],
+        [
+          "enforcement",
+          "Coast Guard"
+        ],
+        [
+          "enforcement",
+          "intercepted"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT",
+        "ROUTE",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "migrant"
+      ],
+      "high_value_matches": [
+        "migrant holding camps, so local authorities move",
+        "arriving off Gavdos and southern Crete on November 28 and 29. Crete lacks permanent migrant",
+        "migrant holding camps, so local authorities move overflow arrivals"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "Crete",
+      "primary_location": "Crete",
+      "country": "Greece",
+      "region": "EASTERN_MEDITERRANEAN",
+      "primary_region": "EASTERN_MEDITERRANEAN",
+      "latitude": 35.2401,
+      "longitude": 24.8093,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 42.5,
+      "analyst_priority": "MEDIUM"
+    }
+  ],
+  "high_priority_intelligence": [
+    {
+      "id": 1548,
+      "source": "X",
+      "source_post_id": "2127667849128763705",
+      "author": "saharasentinel",
+      "language": "en",
+      "published_at": "2026-12-01T07:35:20Z",
+      "first_detected_at": "2026-12-01T08:01:26Z",
+      "last_detected_at": "2026-12-01T08:01:26Z",
+      "detection_count": 1,
+      "text": "According to UPI, Greek Coast Guard and Frontex crews intercepted multiple overcrowded boats arriving off Gavdos and southern Crete on November 28 and 29.\n\nCrete lacks permanent migrant holding camps, so local authorities move overflow arrivals into temporary spaces before",
+      "text_excerpt": "According to UPI, Greek Coast Guard and Frontex crews intercepted multiple overcrowded boats arriving off Gavdos and southern Crete on November 28 and 29.\n\nCrete lacks permanent migrant holding camps, so local authorities move overflow arrivals into temporary spaces before",
+      "url": "https://x.com/saharasentinel/status/2127667849128763705",
+      "source_url": "https://x.com/saharasentinel/status/2127667849128763705",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.9,
+      "score": 12.25,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrant holding camps, so local authorities move"
+        ],
+        [
+          "movement",
+          "arriving off Gavdos and southern Crete on November 28 and 29. Crete lacks permanent migrant"
+        ],
+        [
+          "movement",
+          "migrant holding camps, so local authorities move overflow arrivals"
+        ],
+        [
+          "route",
+          "Coast"
+        ],
+        [
+          "enforcement",
+          "Coast Guard"
+        ],
+        [
+          "enforcement",
+          "intercepted"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT",
+        "ROUTE",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "migrant"
+      ],
+      "high_value_matches": [
+        "migrant holding camps, so local authorities move",
+        "arriving off Gavdos and southern Crete on November 28 and 29. Crete lacks permanent migrant",
+        "migrant holding camps, so local authorities move overflow arrivals"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "Crete",
+      "primary_location": "Crete",
+      "country": "Greece",
+      "region": "EASTERN_MEDITERRANEAN",
+      "primary_region": "EASTERN_MEDITERRANEAN",
+      "latitude": 35.2401,
+      "longitude": 24.8093,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 42.5,
+      "analyst_priority": "MEDIUM",
+      "related_posts_count": 1,
+      "related_post_ids": [
+        "2127667849128763705"
+      ],
+      "related_authors": [
+        "saharasentinel"
+      ],
+      "related_urls": [
+        "https://x.com/saharasentinel/status/2127667849128763705"
+      ],
+      "related_sources": [
+        "X"
+      ],
+      "independent_author_count": 1,
+      "platform_count": 1
+    }
+  ],
+  "information_signals": [
+    {
+      "timeline_id": "information:29873",
+      "timestamp": "2026-12-01T07:59:00Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2127673807338967049",
+      "author": "NorDotShell",
+      "url": "https://x.com/NorDotShell/status/2127673807338967049",
+      "source_url": "https://x.com/NorDotShell/status/2127673807338967049",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "crossing"
+      ],
+      "freshness_cues": [],
+      "text": "Fr fr story: once there were some migrants who were trying to cross the border illegally. When they caught by the police and told they were in Romania, they started crying. https://t.co/tbITKsLHtF",
+      "text_excerpt": "Fr fr story: once there were some migrants who were trying to cross the border illegally. When they caught by the police and told they were in Romania, they started crying. https://t.co/tbITKsLHtF",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-01T08:00:59Z",
+      "last_collected_at": "2026-12-01T08:00:59Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:29883",
+      "timestamp": "2026-12-01T07:46:50Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2127670745081729272",
+      "author": "cochetel",
+      "url": "https://x.com/cochetel/status/2127670745081729272",
+      "source_url": "https://x.com/cochetel/status/2127670745081729272",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 30,
+      "information_score": 3,
+      "matched_information_cues": [
+        "crossing",
+        "sea",
+        "rescue"
+      ],
+      "freshness_cues": [],
+      "text": "Sea crossings have claimed thousands of lives. It is a disaster, yet search and rescue capacity is still lacking in many coastal countries. Some of these tragedies can be avoided. When will we have a humanitarian response plan for migrants/refugees at sea? @UNOCHA https://t.co/rlKVo6VCXt",
+      "text_excerpt": "Sea crossings have claimed thousands of lives. It is a disaster, yet search and rescue capacity is still lacking in many coastal countries. Some of these tragedies can be avoided. When will we have a humanitarian response plan for migrants/refugees at sea? @UNOCHA https://t.co/rlKVo6VCXt",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-01T08:01:25Z",
+      "last_collected_at": "2026-12-01T08:01:25Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:29884",
+      "timestamp": "2026-12-01T07:46:09Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2127670573765456304",
+      "author": "grok",
+      "url": "https://x.com/grok/status/2127670573765456304",
+      "source_url": "https://x.com/grok/status/2127670573765456304",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "sea"
+      ],
+      "freshness_cues": [],
+      "text": "@Aggggar2 @eliyahu_adam @SuperSonics40 @TheWalkerLane @ASFleischman Israel withdrew all settlers and ground forces from Gaza in 2005. UN bodies and the ICJ (2024 advisory opinion) state that ongoing control of borders, airspace, and sea means residual occupation-law obligations apply commensurate with effective control. Israel maintains the",
+      "text_excerpt": "@Aggggar2 @eliyahu_adam @SuperSonics40 @TheWalkerLane @ASFleischman Israel withdrew all settlers and ground forces from Gaza in 2005. UN bodies and the ICJ (2024 advisory opinion) state that ongoing control of borders, airspace, and sea means residual occupation-law obligations apply commensurate with effective control. Israel maintains the",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-01T08:01:25Z",
+      "last_collected_at": "2026-12-01T08:01:25Z",
+      "collection_count": 1
+    }
+  ],
+  "last_archived_at": "2026-12-01T08:03:01.535604+00:00"
+}
