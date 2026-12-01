@@ -1,0 +1,72 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-01",
+  "reviews": {
+    "information:29873": {
+      "hu_text": "Igaz történet: egyszer volt néhány migráns, akik megpróbáltak illegálisan átlépni a határt. Amikor a rendőrök elfogták őket és közölték, hogy Romániában vannak, elkezdtek sírni.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A történet személyes élményként van előadva, de nincs megerősített bizonyíték az állítás hitelességére.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-01T08:03:38.566429+00:00"
+    },
+    "information:29883": {
+      "hu_text": "A tengeri átkelések több ezer ember életét követelték. Katasztrófa ez, mégis sok part menti országban hiányzik a keresési és mentési kapacitás. Ezeknek a tragédiáknak egy része elkerülhető lenne. Mikor lesz humanitárius választerv a tengeren lévő migránsok/menekültek számára? @UNOCHA",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az állítás általános helyzetleírás és felhívás, nincs konkrét adat vagy bizonyíték, de fontos humanitárius kérdés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-01T08:03:38.566449+00:00"
+    },
+    "information:29884": {
+      "hu_text": "Izrael 2005-ben kivonta az összes telepest és szárazföldi erőt Gázából. Az ENSZ szervezetek és a Nemzetközi Bíróság (2024-es tanácsadó vélemény) szerint a határok, légtér és tengeri ellenőrzés folyamatos fenntartása miatt a megszállás jogi kötelezettségek továbbra is érvényesek az effektív ellenőrzés mértékéig. Izrael fenntartja a ...",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Történelmi és jogi állításokat tartalmaz, de nincs közvetlen bizonyíték a szövegben, részben idézett forrásokra hivatkozik.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-01T08:03:38.566452+00:00"
+    },
+    "record:2127667773274787974": {
+      "hu_text": "Közel 2000 migráns érkezett a hétvégén Görögország legnagyobb szigetére, Krétára, kis hajókon Észak-Afrikából, a görög hatóságok szerint. A parti őrség több mint 1000 embert mentett ki.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Friss határátlépési eseményről szól, hivatalos görög forrásokra hivatkozik, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-01T08:03:38.566455+00:00"
+    },
+    "record:2127667846041784454": {
+      "hu_text": "Több mint 500 migráns hajózott mintegy 300 kilométert a nyílt Földközi-tengeren Líbiából Krétára és Gavdosra egyetlen hétvégén. Öt nappal korábban ukrán drónok támadtak egy orosz partraszállító hajót Tobruk kikötőjében, az északkeleti líbiai partoknál. Nagy csempészési aktivitás figyelhető meg.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Aktuális migrációs mozgásról és geopolitikai eseményről számol be, de nincs független megerősítés a csempészésről.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-01T08:03:38.566457+00:00"
+    },
+    "record:2127667849128763705": {
+      "hu_text": "Az UPI szerint a görög parti őrség és a Frontex több túlzsúfolt hajót fogott el november 28-án és 29-én Gavdos és Dél-Kréta partjainál. Krétán nincsenek állandó migránstáborok, ezért a helyi hatóságok a túlcsorduló érkezőket ideiglenes helyekre szállítják.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Határbiztonsági intézkedésekről szóló jelentés, hivatalos szervezetekre hivatkozik, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-01T08:03:38.566460+00:00"
+    }
+  }
+}
