@@ -420,9 +420,46 @@
       "first_collected_at": "2026-12-01T08:01:25Z",
       "last_collected_at": "2026-12-01T08:01:25Z",
       "collection_count": 1
+    },
+    {
+      "timeline_id": "information:29925",
+      "timestamp": "2026-12-01T16:18:08Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_117711954819088238",
+      "author": null,
+      "url": "https://mastodon.world/@obtener/117711954819088238",
+      "source_url": "https://mastodon.world/@obtener/117711954819088238",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "arrival",
+        "departure"
+      ],
+      "freshness_cues": [],
+      "text": "\"The country is expected to lose 615,000 # immigrants in 2026, based on a new analysis of arrivals minus departures by the American Enterprise Institute and Brookings Institution. Even with births estimated to outpace deaths, that would leave the overall US headcount smaller by year-end, the first decline since officials started measuring the population in 1790.\" Bloomberg https://www. yahoo.com/finance/economy/arti cles/us-population-poised-historic-decline-110000703.html # ICE",
+      "text_excerpt": "\"The country is expected to lose 615,000 # immigrants in 2026, based on a new analysis of arrivals minus departures by the American Enterprise Institute and Brookings Institution. Even with births estimated to outpace deaths, that would leave the overall US headcount smaller by year-end, the first decline since officials started measuring the population in 1790.\" Bloomberg https://www. yahoo.com/finance/economy/arti…",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-02T05:28:15Z",
+      "last_collected_at": "2026-12-02T05:28:15Z",
+      "collection_count": 1
     }
   ],
-  "last_archived_at": "2026-12-01T08:03:06.798224+00:00",
+  "last_archived_at": "2026-12-02T05:32:49.382523+00:00",
   "telegram_posts": [
     {
       "source": "TELEGRAM",
