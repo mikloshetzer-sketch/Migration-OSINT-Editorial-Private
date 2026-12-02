@@ -199,6 +199,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-02T05:33:45.973656+00:00"
+    },
+    "telegram:1261826972:55300": {
+      "hu_text": "Triano leleplezi: a belügyminisztérium azt akarta, hogy dicsérje Marokkót, de sosem fogadták el az ő figyelmeztetéseit. A Ceutai kormányképviselő elmondta a bíró, María Tardón számára, hogy megtiltották neki, hogy bevándorlói adatokat közöljön a városban, miközben Madridban más számokat adtak meg. Azt is szerették volna, hogy nyilvánosan dicsérje Marokkót ugyanazon a napon, és sosem vették figyelembe a korábbi nyomásgyakorlási figyelmeztetéseket. Tagadja, hogy kapott volna értesítéseket a CNI-től.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés politikai és közigazgatási állításokat tartalmaz, amelyek fontosak a migrációs politika és jogi kérdések szempontjából, de nincs megerősített bizonyíték a tartalom hitelességére.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-02T05:34:04.515764+00:00"
+    },
+    "telegram:1261826972:55306": {
+      "hu_text": "Biztonsági őrök megakadályoztak egy ittas bevándorló belépését a Nuestra Señora de África otthonba. Az őrizetbe vett személy közrendet zavart és megütött egy biztonsági őrt. Emellett több verekedés is történt, amelyek rendőri beavatkozást igényeltek.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés helyi közrendi eseményeket ír le, amelyek társadalmi diskurzusba illeszkednek, de nincs megerősített forrás vagy további bizonyíték a részletek hitelességére.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-02T05:34:04.515781+00:00"
+    },
+    "telegram:1261826972:55309": {
+      "hu_text": "Ceuta és Melilla az első helyen állnak Feijóo 11 prioritása között a jövőbeni kormányában. A PP vezetője bemutatta az új politikai szakasz elkötelezettségeit, amelyek között szerepel a területi integritás védelme, a migráció szabályozása, a nyugdíjak és a lakhatás.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Politikai nyilatkozat, amely fontos a migrációs és területi politika szempontjából, de nincs független megerősítés a bejelentett prioritásokról.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-02T05:34:04.515786+00:00"
+    },
+    "telegram:1261826972:55312": {
+      "hu_text": "Több mint 250 marokkóit kiürítettek a Los Rosales táborból Marokkóba. Ez a Ceutai kormányképviselő, David de la Encina által nyilvánosságra hozott összesítés azokról, akiket kitoloncoltak, önként távoztak vagy akiknek elutasították a menedékkérelmét.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos migrációs eseményről szóló jelentés, amely a kitoloncolások és menekültügyi intézkedések számadatait tartalmazza, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-02T05:34:04.515791+00:00"
+    },
+    "telegram:1261826972:55317": {
+      "hu_text": "Juan Manuel Parrado Sobrino közreműködő cikke: Pedro Sánchez elismerte vereségét és gratulált Alberto Núñez Feijóónak, de utána a jobboldal karikatúráját ábrázolta, amelyben áldozatként és fenyegetésként mutatta be őket, megvádolva őket szolgáltatások csökkentésével, szabadságjogok megtámadásával, valamint szélsőjobboldali nemzetközi háborúk támogatásával. A cikk a politikai diskurzus és véleménykifejezés kategóriájába tartozik.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Politikai véleménycikk, amely nem tartalmaz konkrét tényállítást migrációs eseményekről, ezért alacsony prioritású ellenőrzést igényel.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-02T05:34:04.515794+00:00"
+    },
+    "telegram:1604168769:12826": {
+      "hu_text": "Oroszországban csökkent az állampolgárság megszerzésének aránya. Az orosz belügyminisztérium adatai szerint az idei év első kilenc hónapjában 30,8%-kal esett vissza az állampolgárságot szerzők száma. Ennek oka az egyszerűsített eljárások megszüntetése és további követelmények, például a katonai szolgálat bevezetése az állampolgárság megszerzéséhez.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Fontos migrációs és állampolgársági jogi változásokról szóló adat, de nincs független forrásból megerősítve.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-02T05:34:04.515797+00:00"
     }
   },
   "legacy_reviews": {}
