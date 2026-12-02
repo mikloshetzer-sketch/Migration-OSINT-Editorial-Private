@@ -1,0 +1,72 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-02",
+  "reviews": {
+    "group:785": {
+      "hu_text": "@Rooster07166850 @AngusTaylorMP Lol – tudod, hány migráns érkezett a Munkáspárt alatt? Ők nem hoznak házakat. Ausztráliában a művelhető föld 4%, ami prémium, nagy a kereslet rá.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Politikai vélemény és állítás migránsok számáról, nincs bizonyíték a pontos adatokra, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-02T05:33:17.880156+00:00"
+    },
+    "information:29939": {
+      "hu_text": "Több mint 100 halott, miután egy migránsokat szállító hajó felborult Mauritánia partjainál. Szenegáli hajó süllyedt el Mauritánia közelében, miközben Spanyolország felé tartott.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Súlyos migrációs eseményről szóló információ, de nincs megerősített forrás vagy hivatalos jelentés a szövegben, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-02T05:33:17.880174+00:00"
+    },
+    "information:29948": {
+      "hu_text": "Ez egy részlet Wesley Winter brit YouTuber legutóbbi videójából a Kanári-szigetek migráns útvonaláról. Egy ideiglenes befogadó tábor látható (gyakran El Hierro vagy Tenerife szigetén), ahol a nyugat-afrikai migránsokat, akik hajóval érkeznek, fogadják, vöröskeresztes takarókat adnak nekik és feldolgozzák az ügyüket.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Információ egy migránsok befogadásával kapcsolatos humanitárius helyzetről, de a forrás nem ellenőrzött, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-02T05:33:17.880178+00:00"
+    },
+    "information:29950": {
+      "hu_text": "Nem találtam hiteles, szerkesztetlen eredetit. A felvétel egy régebbi, általános migráns hajó bajba jutás videónak tűnik (emberek a vízben túlterhelt hajó mellett, egy másik hajóról filmezve), nem egyezik a BBC/Reuters által jelentett mauritániai hajószerencsétlenség legutóbbi felvételeivel.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A videó eredetiségét és kapcsolatát a friss eseményhez részben cáfolják, ezért részben ellenőrzött státusz.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-02T05:33:17.880182+00:00"
+    },
+    "information:29958": {
+      "hu_text": "Több mint 100 migráns halálát feltételezik, miután egy hajó felborult Mauritánia partjainál. A hajó állítólag Szenegálból érkező migránsokat szállított, akik Spanyolországba próbáltak eljutni. Mentési műveletek folynak.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Súlyos migrációs tragédia jelentése, de nincs hivatalos megerősítés a szövegben, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-02T05:33:17.880185+00:00"
+    },
+    "information:29961": {
+      "hu_text": "Az RRS Sir David Attenborough hajó webkamerája elérhető a British Antarctic Survey oldalán, jelenlegi helyzetét a vesselfinder.com oldalon lehet követni.",
+      "content_category": "IRRELEVANT",
+      "verification_status": "VERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Információ egy hajó webkamerájáról, nem kapcsolódik migrációhoz, ezért irreleváns, de a forrás megbízható.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-02T05:33:17.880189+00:00"
+    }
+  }
+}
