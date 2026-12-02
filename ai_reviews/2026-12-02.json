@@ -133,6 +133,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-02T05:33:31.577673+00:00"
+    },
+    "record:2127989102158938386": {
+      "hu_text": "@FreespeechShell Az adókat a migránsokért fizetjük, a kormány egyre több hazugságot gyárt, hogy még többet lopjon. Burnham áprilistól minden sofőrnek 340 fontot akar kivetni!!! Ezek az illegálisok semmit sem fizetnek, csak 20 000 fontot, hogy csempésszék őket Britanniába. Az árulók végül segítséget fognak kérni tőlünk.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés politikai véleményt és állításokat tartalmaz, de nincs bizonyíték az állítások igazolására vagy cáfolására.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-02T05:33:45.973619+00:00"
+    },
+    "record:2127991638320418889": {
+      "hu_text": "@NutlawPete @bofrench A TRAC adatok szerint 2026 pénzügyi évben körülbelül 134 000 önkéntes távozás történt, ami jelentős növekedés az előző évekhez képest. A DHS jelentése szerint a határ menti migránsok halálozása majdnem 80%-kal csökkent. Az ICE fogva tartásban 2026-ban körülbelül 30 haláleset történt.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az adatok hivatalos forrásokra hivatkoznak, de a bejegyzés önmagában nem ellenőrzött, további források szükségesek a hitelesítéshez.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-02T05:33:45.973638+00:00"
+    },
+    "record:2127993856985596115": {
+      "hu_text": "Mauritánia bejelentette, hogy az elmúlt napokban több mint 3 000 szabálytalan migránst fogtak el és mentettek meg, akik a spanyol Kanári-szigetek felé hajóztak. A Mauritániai Partiőrség közölte, hogy legalább 3 300 szabálytalan migránst akadályoztak meg és mentettek meg.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejelentés konkrét eseményről szól, de nincs független megerősítés, ezért előzetesen ellenőrizendő.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-02T05:33:45.973644+00:00"
+    },
+    "record:2127996598282047826": {
+      "hu_text": "@RealThe36124 @HassanAusSyrien Néhány szabálytalan marokkói migráns Ceutában megnövelte az önkéntes visszatérések számát a november 29-i választás után (egy nap alatt több mint 155 visszatérés a korábbi napi 10-30 helyett). Összesen körülbelül 17 000 visszatérés történt az enklávéból a nyári válság óta, főként önkéntes alapon. Nincs bizonyíték tömeges muszlim családokra vagy szírekre.",
+      "content_category": "MOVEMENT_INTENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés statisztikai adatokat és megfigyeléseket tartalmaz, de nincs független forrás az adatok megerősítésére.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-02T05:33:45.973648+00:00"
+    },
+    "record:2127998066213167125": {
+      "hu_text": "1a.\n9 profilt hoztak létre az arc migration nevű szervezetnél. Megerősítve, hogy 1 az én munkám böngészési adataim alapján, a másik 8 személyes profil, amelyek megosztják adataikat és érdeklődési körök szerint szerveződnek. Miért korlátozott az oldalsáv alsó navigációja egyszerre 5 elemre, és miért nem lehet ikonokat vagy legalább szín szerinti rendezést használni?",
+      "content_category": "IRRELEVANT",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A bejegyzés technikai jellegű, nem kapcsolódik közvetlenül a migrációhoz vagy annak elemzéséhez.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-02T05:33:45.973652+00:00"
+    },
+    "telegram:1244688935:2858": {
+      "hu_text": "INFORMÁCIÓ:\nA venezuelai nagykövetség konzulátusi osztálya Uruguayban 🇻🇪🇺🇾\n\nCsatorna: t.me/migrantes_ve 🇨🇱",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A bejegyzés tájékoztató jellegű, nem tartalmaz ellenőrizhető állításokat vagy eseményeket.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-02T05:33:45.973656+00:00"
     }
   },
   "legacy_reviews": {}
