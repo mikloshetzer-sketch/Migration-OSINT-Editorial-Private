@@ -1,0 +1,1408 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "live_events": [
+    {
+      "id": 1010,
+      "event_id": 1010,
+      "source": "X",
+      "source_post_id": "2127979582037049817",
+      "author": "BagGlamour",
+      "published_at": "2026-12-02T04:14:02Z",
+      "collected_at": "2026-12-02T05:32:43Z",
+      "event_type": "BORDER_CROSSING",
+      "signal_type": "BORDER_CROSSING",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.25,
+      "event_confidence": 0.25,
+      "relevance_score": 10.0,
+      "text": "@Rooster07166850 @AngusTaylorMP Lol - do you understand how many migrants have arrived under Labor? They don’t bring houses . Arable land in Aus is 4% that makes it a premium under demand.",
+      "url": "https://x.com/BagGlamour/status/2127979582037049817",
+      "source_url": "https://x.com/BagGlamour/status/2127979582037049817"
+    }
+  ],
+  "event_groups": [
+    {
+      "id": 785,
+      "group_id": 785,
+      "event_type": "BORDER_CROSSING",
+      "dominant_event_type": "BORDER_CROSSING",
+      "title": "BORDER_CROSSING",
+      "representative_text": "@Rooster07166850 @AngusTaylorMP Lol - do you understand how many migrants have arrived under Labor? They don’t bring houses . Arable land in Aus is 4% that makes it a premium under demand.",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "primary_location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "first_seen": "2026-12-02T04:14:02Z",
+      "last_seen": "2026-12-02T04:14:02Z",
+      "source_count": 1,
+      "sources_count": 1,
+      "source_types": [
+        "X"
+      ],
+      "sources": [
+        "X"
+      ],
+      "status": "ACTIVE",
+      "confidence": 0.25,
+      "average_confidence": 0.25,
+      "created_at": "2026-12-02T05:32:43Z",
+      "updated_at": "2026-12-02T05:32:43Z"
+    }
+  ],
+  "influence_signals": [
+    {
+      "id": 1549,
+      "source": "X",
+      "source_post_id": "2127998066213167125",
+      "author": "panduh187",
+      "language": "en",
+      "published_at": "2026-12-02T05:27:29Z",
+      "first_detected_at": "2026-12-02T05:28:14Z",
+      "last_detected_at": "2026-12-02T05:28:14Z",
+      "detection_count": 1,
+      "text": "1a.\n9 profiles setup from arc migration. Confirmed 1 is my work browsing data and 8 are personal that share their data and are organized by interests I have. Why is my sidebar lower navigation limited to 5 at a time and can't utilize any icon display or at least color sorting. https://t.co/7xoxRhqpWo",
+      "text_excerpt": "1a.\n9 profiles setup from arc migration. Confirmed 1 is my work browsing data and 8 are personal that share their data and are organized by interests I have. Why is my sidebar lower navigation limited to 5 at a time and can't utilize any icon display or at least color sorting. https://t.co/7xoxRhqpWo",
+      "url": "https://x.com/panduh187/status/2127998066213167125",
+      "source_url": "https://x.com/panduh187/status/2127998066213167125",
+      "primary_signal": "MOBILIZATION_COORDINATION",
+      "signal_type": "MOBILIZATION_COORDINATION",
+      "signal_mode": "DIRECT",
+      "signal_intent": "MOBILIZATION_COORDINATION",
+      "priority": "HIGH",
+      "confidence": 0.94,
+      "score": 15.0,
+      "matched_signals": [
+        "MOBILIZATION_COORDINATION"
+      ],
+      "matched_phrases": [
+        [
+          "mobilization",
+          "organized by"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "migration"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 62.9,
+      "analyst_priority": "HIGH"
+    },
+    {
+      "id": 1550,
+      "source": "X",
+      "source_post_id": "2127991638320418889",
+      "author": "grok",
+      "language": "en",
+      "published_at": "2026-12-02T05:01:57Z",
+      "first_detected_at": "2026-12-02T05:28:38Z",
+      "last_detected_at": "2026-12-02T05:28:38Z",
+      "detection_count": 1,
+      "text": "@NutlawPete @bofrench TRAC data shows roughly 134,000 voluntary departures in FY2026, up sharply from prior years. DHS reports border migrant deaths fell nearly 80 percent. ICE custody deaths totaled around 30 in calendar 2026.",
+      "text_excerpt": "@NutlawPete @bofrench TRAC data shows roughly 134,000 voluntary departures in FY2026, up sharply from prior years. DHS reports border migrant deaths fell nearly 80 percent. ICE custody deaths totaled around 30 in calendar 2026.",
+      "url": "https://x.com/grok/status/2127991638320418889",
+      "source_url": "https://x.com/grok/status/2127991638320418889",
+      "primary_signal": "PRESSURE_EARLY_WARNING",
+      "signal_type": "PRESSURE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "PRESSURE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 8.25,
+      "matched_signals": [
+        "PRESSURE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "border"
+        ],
+        [
+          "pressure",
+          "migrant deaths fell"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "PRESSURE"
+      ],
+      "context_matches": [
+        "migrant"
+      ],
+      "high_value_matches": [
+        "migrant deaths fell"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 28.0,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1555,
+      "source": "X",
+      "source_post_id": "2127996598282047826",
+      "author": "grok",
+      "language": "en",
+      "published_at": "2026-12-02T05:21:39Z",
+      "first_detected_at": "2026-12-02T05:32:42Z",
+      "last_detected_at": "2026-12-02T05:32:42Z",
+      "detection_count": 1,
+      "text": "@RealThe36124 @HassanAusSyrien Some irregular Moroccan migrants in Ceuta have increased voluntary returns after the 29 Nov election (over 155 in one day vs prior daily 10-30). Overall ~17,000 returns from the enclave since the summer crisis, mostly voluntary. No evidence of mass Muslim families or Syrian",
+      "text_excerpt": "@RealThe36124 @HassanAusSyrien Some irregular Moroccan migrants in Ceuta have increased voluntary returns after the 29 Nov election (over 155 in one day vs prior daily 10-30). Overall ~17,000 returns from the enclave since the summer crisis, mostly voluntary. No evidence of mass Muslim families or Syrian",
+      "url": "https://x.com/grok/status/2127996598282047826",
+      "source_url": "https://x.com/grok/status/2127996598282047826",
+      "primary_signal": "PRESSURE_EARLY_WARNING",
+      "signal_type": "PRESSURE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "PRESSURE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.72,
+      "score": 6.75,
+      "matched_signals": [
+        "PRESSURE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "pressure",
+          "migrants in Ceuta have increased"
+        ]
+      ],
+      "matched_groups": [
+        "PRESSURE"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "migrants in Ceuta have increased"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "Ceuta",
+      "primary_location": "Ceuta",
+      "country": "Spain",
+      "region": "WESTERN_MEDITERRANEAN",
+      "primary_region": "WESTERN_MEDITERRANEAN",
+      "latitude": 35.8894,
+      "longitude": -5.3213,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 36.2,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1551,
+      "source": "X",
+      "source_post_id": "2127993856985596115",
+      "author": "SaadAbedine",
+      "language": "en",
+      "published_at": "2026-12-02T05:10:46Z",
+      "first_detected_at": "2026-12-02T05:29:02Z",
+      "last_detected_at": "2026-12-02T05:29:02Z",
+      "detection_count": 1,
+      "text": "Mauritania Announces Interception and Rescue of Over 3,000 Irregular Migrants in Recent Days\n\nThe Mauritanian Coast Guard has announced the interception and rescue of at least 3,300 irregular migrants who were sailing toward the Spanish Canary Islands.\n\nThe Coast Guard stated",
+      "text_excerpt": "Mauritania Announces Interception and Rescue of Over 3,000 Irregular Migrants in Recent Days\n\nThe Mauritanian Coast Guard has announced the interception and rescue of at least 3,300 irregular migrants who were sailing toward the Spanish Canary Islands.\n\nThe Coast Guard stated",
+      "url": "https://x.com/SaadAbedine/status/2127993856985596115",
+      "source_url": "https://x.com/SaadAbedine/status/2127993856985596115",
+      "primary_signal": "ROUTE_EARLY_WARNING",
+      "signal_type": "ROUTE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ROUTE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.72,
+      "score": 7.25,
+      "matched_signals": [
+        "ROUTE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "Coast"
+        ],
+        [
+          "enforcement",
+          "Coast Guard"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "Migrants",
+        "migrants"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "Canary Islands",
+      "primary_location": "Canary Islands",
+      "country": "Spain",
+      "region": "WESTERN_MEDITERRANEAN",
+      "primary_region": "WESTERN_MEDITERRANEAN",
+      "latitude": 28.2916,
+      "longitude": -16.6291,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 36.2,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1552,
+      "source": "X",
+      "source_post_id": "2127989102158938386",
+      "author": "LouAnd4",
+      "language": "en",
+      "published_at": "2026-12-02T04:51:52Z",
+      "first_detected_at": "2026-12-02T05:29:41Z",
+      "last_detected_at": "2026-12-02T05:29:41Z",
+      "detection_count": 1,
+      "text": "@FreespeechShell Out taxes pay for everything for the migrants, government are making more lies to steal more , Burnham wants a £340_ starting in April for EVERY driver!!! These Illegals are paying nothing but £20 ,000 to get smuggled into Britain. The traitors will e d up  begging us for help",
+      "text_excerpt": "@FreespeechShell Out taxes pay for everything for the migrants, government are making more lies to steal more , Burnham wants a £340_ starting in April for EVERY driver!!! These Illegals are paying nothing but £20 ,000 to get smuggled into Britain. The traitors will e d up  begging us for help",
+      "url": "https://x.com/LouAnd4/status/2127989102158938386",
+      "source_url": "https://x.com/LouAnd4/status/2127989102158938386",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.75,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "facilitation",
+          "migrants, government are making more lies to steal more , Burnham wants a £340_ starting in April for EVERY driver"
+        ]
+      ],
+      "matched_groups": [
+        "FACILITATION"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "migrants, government are making more lies to steal more , Burnham wants a £340_ starting in April for EVERY driver"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1553,
+      "source": "X",
+      "source_post_id": "2127983638482481303",
+      "author": "cbsrgv",
+      "language": "en",
+      "published_at": "2026-12-02T04:30:10Z",
+      "first_detected_at": "2026-12-02T05:29:41Z",
+      "last_detected_at": "2026-12-02T05:29:41Z",
+      "detection_count": 1,
+      "text": "Smuggler who nearly killed 39 migrants sentenced to 1 year in prison https://t.co/XVeyji2U2Z",
+      "text_excerpt": "Smuggler who nearly killed 39 migrants sentenced to 1 year in prison https://t.co/XVeyji2U2Z",
+      "url": "https://x.com/cbsrgv/status/2127983638482481303",
+      "source_url": "https://x.com/cbsrgv/status/2127983638482481303",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.75,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "facilitation",
+          "Smuggler who nearly killed 39 migrants"
+        ]
+      ],
+      "matched_groups": [
+        "FACILITATION"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "Smuggler who nearly killed 39 migrants"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1554,
+      "source": "X",
+      "source_post_id": "2127983637933011312",
+      "author": "kveotv23",
+      "language": "en",
+      "published_at": "2026-12-02T04:30:09Z",
+      "first_detected_at": "2026-12-02T05:29:41Z",
+      "last_detected_at": "2026-12-02T05:29:41Z",
+      "detection_count": 1,
+      "text": "Smuggler who nearly killed 39 migrants sentenced to 1 year in prison https://t.co/NOO3AZZ4ju",
+      "text_excerpt": "Smuggler who nearly killed 39 migrants sentenced to 1 year in prison https://t.co/NOO3AZZ4ju",
+      "url": "https://x.com/kveotv23/status/2127983637933011312",
+      "source_url": "https://x.com/kveotv23/status/2127983637933011312",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.75,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "facilitation",
+          "Smuggler who nearly killed 39 migrants"
+        ]
+      ],
+      "matched_groups": [
+        "FACILITATION"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "Smuggler who nearly killed 39 migrants"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
+    }
+  ],
+  "early_warning_signals": [
+    {
+      "id": 1549,
+      "source": "X",
+      "source_post_id": "2127998066213167125",
+      "author": "panduh187",
+      "language": "en",
+      "published_at": "2026-12-02T05:27:29Z",
+      "first_detected_at": "2026-12-02T05:28:14Z",
+      "last_detected_at": "2026-12-02T05:28:14Z",
+      "detection_count": 1,
+      "text": "1a.\n9 profiles setup from arc migration. Confirmed 1 is my work browsing data and 8 are personal that share their data and are organized by interests I have. Why is my sidebar lower navigation limited to 5 at a time and can't utilize any icon display or at least color sorting. https://t.co/7xoxRhqpWo",
+      "text_excerpt": "1a.\n9 profiles setup from arc migration. Confirmed 1 is my work browsing data and 8 are personal that share their data and are organized by interests I have. Why is my sidebar lower navigation limited to 5 at a time and can't utilize any icon display or at least color sorting. https://t.co/7xoxRhqpWo",
+      "url": "https://x.com/panduh187/status/2127998066213167125",
+      "source_url": "https://x.com/panduh187/status/2127998066213167125",
+      "primary_signal": "MOBILIZATION_COORDINATION",
+      "signal_type": "MOBILIZATION_COORDINATION",
+      "signal_mode": "DIRECT",
+      "signal_intent": "MOBILIZATION_COORDINATION",
+      "priority": "HIGH",
+      "confidence": 0.94,
+      "score": 15.0,
+      "matched_signals": [
+        "MOBILIZATION_COORDINATION"
+      ],
+      "matched_phrases": [
+        [
+          "mobilization",
+          "organized by"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "migration"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 62.9,
+      "analyst_priority": "HIGH"
+    },
+    {
+      "id": 1550,
+      "source": "X",
+      "source_post_id": "2127991638320418889",
+      "author": "grok",
+      "language": "en",
+      "published_at": "2026-12-02T05:01:57Z",
+      "first_detected_at": "2026-12-02T05:28:38Z",
+      "last_detected_at": "2026-12-02T05:28:38Z",
+      "detection_count": 1,
+      "text": "@NutlawPete @bofrench TRAC data shows roughly 134,000 voluntary departures in FY2026, up sharply from prior years. DHS reports border migrant deaths fell nearly 80 percent. ICE custody deaths totaled around 30 in calendar 2026.",
+      "text_excerpt": "@NutlawPete @bofrench TRAC data shows roughly 134,000 voluntary departures in FY2026, up sharply from prior years. DHS reports border migrant deaths fell nearly 80 percent. ICE custody deaths totaled around 30 in calendar 2026.",
+      "url": "https://x.com/grok/status/2127991638320418889",
+      "source_url": "https://x.com/grok/status/2127991638320418889",
+      "primary_signal": "PRESSURE_EARLY_WARNING",
+      "signal_type": "PRESSURE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "PRESSURE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 8.25,
+      "matched_signals": [
+        "PRESSURE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "border"
+        ],
+        [
+          "pressure",
+          "migrant deaths fell"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "PRESSURE"
+      ],
+      "context_matches": [
+        "migrant"
+      ],
+      "high_value_matches": [
+        "migrant deaths fell"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 28.0,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1555,
+      "source": "X",
+      "source_post_id": "2127996598282047826",
+      "author": "grok",
+      "language": "en",
+      "published_at": "2026-12-02T05:21:39Z",
+      "first_detected_at": "2026-12-02T05:32:42Z",
+      "last_detected_at": "2026-12-02T05:32:42Z",
+      "detection_count": 1,
+      "text": "@RealThe36124 @HassanAusSyrien Some irregular Moroccan migrants in Ceuta have increased voluntary returns after the 29 Nov election (over 155 in one day vs prior daily 10-30). Overall ~17,000 returns from the enclave since the summer crisis, mostly voluntary. No evidence of mass Muslim families or Syrian",
+      "text_excerpt": "@RealThe36124 @HassanAusSyrien Some irregular Moroccan migrants in Ceuta have increased voluntary returns after the 29 Nov election (over 155 in one day vs prior daily 10-30). Overall ~17,000 returns from the enclave since the summer crisis, mostly voluntary. No evidence of mass Muslim families or Syrian",
+      "url": "https://x.com/grok/status/2127996598282047826",
+      "source_url": "https://x.com/grok/status/2127996598282047826",
+      "primary_signal": "PRESSURE_EARLY_WARNING",
+      "signal_type": "PRESSURE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "PRESSURE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.72,
+      "score": 6.75,
+      "matched_signals": [
+        "PRESSURE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "pressure",
+          "migrants in Ceuta have increased"
+        ]
+      ],
+      "matched_groups": [
+        "PRESSURE"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "migrants in Ceuta have increased"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "Ceuta",
+      "primary_location": "Ceuta",
+      "country": "Spain",
+      "region": "WESTERN_MEDITERRANEAN",
+      "primary_region": "WESTERN_MEDITERRANEAN",
+      "latitude": 35.8894,
+      "longitude": -5.3213,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 36.2,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1551,
+      "source": "X",
+      "source_post_id": "2127993856985596115",
+      "author": "SaadAbedine",
+      "language": "en",
+      "published_at": "2026-12-02T05:10:46Z",
+      "first_detected_at": "2026-12-02T05:29:02Z",
+      "last_detected_at": "2026-12-02T05:29:02Z",
+      "detection_count": 1,
+      "text": "Mauritania Announces Interception and Rescue of Over 3,000 Irregular Migrants in Recent Days\n\nThe Mauritanian Coast Guard has announced the interception and rescue of at least 3,300 irregular migrants who were sailing toward the Spanish Canary Islands.\n\nThe Coast Guard stated",
+      "text_excerpt": "Mauritania Announces Interception and Rescue of Over 3,000 Irregular Migrants in Recent Days\n\nThe Mauritanian Coast Guard has announced the interception and rescue of at least 3,300 irregular migrants who were sailing toward the Spanish Canary Islands.\n\nThe Coast Guard stated",
+      "url": "https://x.com/SaadAbedine/status/2127993856985596115",
+      "source_url": "https://x.com/SaadAbedine/status/2127993856985596115",
+      "primary_signal": "ROUTE_EARLY_WARNING",
+      "signal_type": "ROUTE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ROUTE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.72,
+      "score": 7.25,
+      "matched_signals": [
+        "ROUTE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "Coast"
+        ],
+        [
+          "enforcement",
+          "Coast Guard"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "Migrants",
+        "migrants"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "Canary Islands",
+      "primary_location": "Canary Islands",
+      "country": "Spain",
+      "region": "WESTERN_MEDITERRANEAN",
+      "primary_region": "WESTERN_MEDITERRANEAN",
+      "latitude": 28.2916,
+      "longitude": -16.6291,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 36.2,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1552,
+      "source": "X",
+      "source_post_id": "2127989102158938386",
+      "author": "LouAnd4",
+      "language": "en",
+      "published_at": "2026-12-02T04:51:52Z",
+      "first_detected_at": "2026-12-02T05:29:41Z",
+      "last_detected_at": "2026-12-02T05:29:41Z",
+      "detection_count": 1,
+      "text": "@FreespeechShell Out taxes pay for everything for the migrants, government are making more lies to steal more , Burnham wants a £340_ starting in April for EVERY driver!!! These Illegals are paying nothing but £20 ,000 to get smuggled into Britain. The traitors will e d up  begging us for help",
+      "text_excerpt": "@FreespeechShell Out taxes pay for everything for the migrants, government are making more lies to steal more , Burnham wants a £340_ starting in April for EVERY driver!!! These Illegals are paying nothing but £20 ,000 to get smuggled into Britain. The traitors will e d up  begging us for help",
+      "url": "https://x.com/LouAnd4/status/2127989102158938386",
+      "source_url": "https://x.com/LouAnd4/status/2127989102158938386",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.75,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "facilitation",
+          "migrants, government are making more lies to steal more , Burnham wants a £340_ starting in April for EVERY driver"
+        ]
+      ],
+      "matched_groups": [
+        "FACILITATION"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "migrants, government are making more lies to steal more , Burnham wants a £340_ starting in April for EVERY driver"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1553,
+      "source": "X",
+      "source_post_id": "2127983638482481303",
+      "author": "cbsrgv",
+      "language": "en",
+      "published_at": "2026-12-02T04:30:10Z",
+      "first_detected_at": "2026-12-02T05:29:41Z",
+      "last_detected_at": "2026-12-02T05:29:41Z",
+      "detection_count": 1,
+      "text": "Smuggler who nearly killed 39 migrants sentenced to 1 year in prison https://t.co/XVeyji2U2Z",
+      "text_excerpt": "Smuggler who nearly killed 39 migrants sentenced to 1 year in prison https://t.co/XVeyji2U2Z",
+      "url": "https://x.com/cbsrgv/status/2127983638482481303",
+      "source_url": "https://x.com/cbsrgv/status/2127983638482481303",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.75,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "facilitation",
+          "Smuggler who nearly killed 39 migrants"
+        ]
+      ],
+      "matched_groups": [
+        "FACILITATION"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "Smuggler who nearly killed 39 migrants"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1554,
+      "source": "X",
+      "source_post_id": "2127983637933011312",
+      "author": "kveotv23",
+      "language": "en",
+      "published_at": "2026-12-02T04:30:09Z",
+      "first_detected_at": "2026-12-02T05:29:41Z",
+      "last_detected_at": "2026-12-02T05:29:41Z",
+      "detection_count": 1,
+      "text": "Smuggler who nearly killed 39 migrants sentenced to 1 year in prison https://t.co/NOO3AZZ4ju",
+      "text_excerpt": "Smuggler who nearly killed 39 migrants sentenced to 1 year in prison https://t.co/NOO3AZZ4ju",
+      "url": "https://x.com/kveotv23/status/2127983637933011312",
+      "source_url": "https://x.com/kveotv23/status/2127983637933011312",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.75,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "facilitation",
+          "Smuggler who nearly killed 39 migrants"
+        ]
+      ],
+      "matched_groups": [
+        "FACILITATION"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "Smuggler who nearly killed 39 migrants"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
+    }
+  ],
+  "crossing_access_signals": [
+    {
+      "id": 1549,
+      "source": "X",
+      "source_post_id": "2127998066213167125",
+      "author": "panduh187",
+      "language": "en",
+      "published_at": "2026-12-02T05:27:29Z",
+      "first_detected_at": "2026-12-02T05:28:14Z",
+      "last_detected_at": "2026-12-02T05:28:14Z",
+      "detection_count": 1,
+      "text": "1a.\n9 profiles setup from arc migration. Confirmed 1 is my work browsing data and 8 are personal that share their data and are organized by interests I have. Why is my sidebar lower navigation limited to 5 at a time and can't utilize any icon display or at least color sorting. https://t.co/7xoxRhqpWo",
+      "text_excerpt": "1a.\n9 profiles setup from arc migration. Confirmed 1 is my work browsing data and 8 are personal that share their data and are organized by interests I have. Why is my sidebar lower navigation limited to 5 at a time and can't utilize any icon display or at least color sorting. https://t.co/7xoxRhqpWo",
+      "url": "https://x.com/panduh187/status/2127998066213167125",
+      "source_url": "https://x.com/panduh187/status/2127998066213167125",
+      "primary_signal": "MOBILIZATION_COORDINATION",
+      "signal_type": "MOBILIZATION_COORDINATION",
+      "signal_mode": "DIRECT",
+      "signal_intent": "MOBILIZATION_COORDINATION",
+      "priority": "HIGH",
+      "confidence": 0.94,
+      "score": 15.0,
+      "matched_signals": [
+        "MOBILIZATION_COORDINATION"
+      ],
+      "matched_phrases": [
+        [
+          "mobilization",
+          "organized by"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "migration"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 62.9,
+      "analyst_priority": "HIGH"
+    }
+  ],
+  "access_signals": [
+    {
+      "id": 1549,
+      "source": "X",
+      "source_post_id": "2127998066213167125",
+      "author": "panduh187",
+      "language": "en",
+      "published_at": "2026-12-02T05:27:29Z",
+      "first_detected_at": "2026-12-02T05:28:14Z",
+      "last_detected_at": "2026-12-02T05:28:14Z",
+      "detection_count": 1,
+      "text": "1a.\n9 profiles setup from arc migration. Confirmed 1 is my work browsing data and 8 are personal that share their data and are organized by interests I have. Why is my sidebar lower navigation limited to 5 at a time and can't utilize any icon display or at least color sorting. https://t.co/7xoxRhqpWo",
+      "text_excerpt": "1a.\n9 profiles setup from arc migration. Confirmed 1 is my work browsing data and 8 are personal that share their data and are organized by interests I have. Why is my sidebar lower navigation limited to 5 at a time and can't utilize any icon display or at least color sorting. https://t.co/7xoxRhqpWo",
+      "url": "https://x.com/panduh187/status/2127998066213167125",
+      "source_url": "https://x.com/panduh187/status/2127998066213167125",
+      "primary_signal": "MOBILIZATION_COORDINATION",
+      "signal_type": "MOBILIZATION_COORDINATION",
+      "signal_mode": "DIRECT",
+      "signal_intent": "MOBILIZATION_COORDINATION",
+      "priority": "HIGH",
+      "confidence": 0.94,
+      "score": 15.0,
+      "matched_signals": [
+        "MOBILIZATION_COORDINATION"
+      ],
+      "matched_phrases": [
+        [
+          "mobilization",
+          "organized by"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "migration"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 62.9,
+      "analyst_priority": "HIGH"
+    }
+  ],
+  "top_crossing_access_posts": [
+    {
+      "id": 1549,
+      "source": "X",
+      "source_post_id": "2127998066213167125",
+      "author": "panduh187",
+      "language": "en",
+      "published_at": "2026-12-02T05:27:29Z",
+      "first_detected_at": "2026-12-02T05:28:14Z",
+      "last_detected_at": "2026-12-02T05:28:14Z",
+      "detection_count": 1,
+      "text": "1a.\n9 profiles setup from arc migration. Confirmed 1 is my work browsing data and 8 are personal that share their data and are organized by interests I have. Why is my sidebar lower navigation limited to 5 at a time and can't utilize any icon display or at least color sorting. https://t.co/7xoxRhqpWo",
+      "text_excerpt": "1a.\n9 profiles setup from arc migration. Confirmed 1 is my work browsing data and 8 are personal that share their data and are organized by interests I have. Why is my sidebar lower navigation limited to 5 at a time and can't utilize any icon display or at least color sorting. https://t.co/7xoxRhqpWo",
+      "url": "https://x.com/panduh187/status/2127998066213167125",
+      "source_url": "https://x.com/panduh187/status/2127998066213167125",
+      "primary_signal": "MOBILIZATION_COORDINATION",
+      "signal_type": "MOBILIZATION_COORDINATION",
+      "signal_mode": "DIRECT",
+      "signal_intent": "MOBILIZATION_COORDINATION",
+      "priority": "HIGH",
+      "confidence": 0.94,
+      "score": 15.0,
+      "matched_signals": [
+        "MOBILIZATION_COORDINATION"
+      ],
+      "matched_phrases": [
+        [
+          "mobilization",
+          "organized by"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "migration"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 62.9,
+      "analyst_priority": "HIGH",
+      "related_posts_count": 1,
+      "related_post_ids": [
+        "2127998066213167125"
+      ],
+      "related_authors": [
+        "panduh187"
+      ],
+      "related_urls": [
+        "https://x.com/panduh187/status/2127998066213167125"
+      ],
+      "related_sources": [
+        "X"
+      ],
+      "independent_author_count": 1,
+      "platform_count": 1
+    }
+  ],
+  "high_priority_intelligence": [
+    {
+      "id": 1549,
+      "source": "X",
+      "source_post_id": "2127998066213167125",
+      "author": "panduh187",
+      "language": "en",
+      "published_at": "2026-12-02T05:27:29Z",
+      "first_detected_at": "2026-12-02T05:28:14Z",
+      "last_detected_at": "2026-12-02T05:28:14Z",
+      "detection_count": 1,
+      "text": "1a.\n9 profiles setup from arc migration. Confirmed 1 is my work browsing data and 8 are personal that share their data and are organized by interests I have. Why is my sidebar lower navigation limited to 5 at a time and can't utilize any icon display or at least color sorting. https://t.co/7xoxRhqpWo",
+      "text_excerpt": "1a.\n9 profiles setup from arc migration. Confirmed 1 is my work browsing data and 8 are personal that share their data and are organized by interests I have. Why is my sidebar lower navigation limited to 5 at a time and can't utilize any icon display or at least color sorting. https://t.co/7xoxRhqpWo",
+      "url": "https://x.com/panduh187/status/2127998066213167125",
+      "source_url": "https://x.com/panduh187/status/2127998066213167125",
+      "primary_signal": "MOBILIZATION_COORDINATION",
+      "signal_type": "MOBILIZATION_COORDINATION",
+      "signal_mode": "DIRECT",
+      "signal_intent": "MOBILIZATION_COORDINATION",
+      "priority": "HIGH",
+      "confidence": 0.94,
+      "score": 15.0,
+      "matched_signals": [
+        "MOBILIZATION_COORDINATION"
+      ],
+      "matched_phrases": [
+        [
+          "mobilization",
+          "organized by"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "migration"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 62.9,
+      "analyst_priority": "HIGH",
+      "related_posts_count": 1,
+      "related_post_ids": [
+        "2127998066213167125"
+      ],
+      "related_authors": [
+        "panduh187"
+      ],
+      "related_urls": [
+        "https://x.com/panduh187/status/2127998066213167125"
+      ],
+      "related_sources": [
+        "X"
+      ],
+      "independent_author_count": 1,
+      "platform_count": 1
+    }
+  ],
+  "information_signals": [
+    {
+      "timeline_id": "information:29962",
+      "timestamp": "2026-12-02T05:25:43Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2127997620610359561",
+      "author": "62HaloSun",
+      "url": "https://x.com/62HaloSun/status/2127997620610359561",
+      "source_url": "https://x.com/62HaloSun/status/2127997620610359561",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "sea",
+        "trafficking"
+      ],
+      "freshness_cues": [],
+      "text": "쫌 뒈져라 똥남아\n\nDrugs. Murders.Crimes. Trafficking. Migration invasion. SEA monkeys https://t.co/LZEeLUg4Rk https://t.co/zhp8WwgprU",
+      "text_excerpt": "쫌 뒈져라 똥남아\n\nDrugs. Murders.Crimes. Trafficking. Migration invasion. SEA monkeys https://t.co/LZEeLUg4Rk https://t.co/zhp8WwgprU",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-02T05:29:41Z",
+      "last_collected_at": "2026-12-02T05:29:41Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:29950",
+      "timestamp": "2026-12-02T05:25:43Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2127997618416459845",
+      "author": "grok",
+      "url": "https://x.com/grok/status/2127997618416459845",
+      "source_url": "https://x.com/grok/status/2127997618416459845",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "boat",
+        "vessel"
+      ],
+      "freshness_cues": [],
+      "text": "@coffeeaddicccc @GarbageHuman24 Couldn't find a verified unedited original. The footage looks like older generic migrant boat distress video (people in water near overloaded craft, filmed from another vessel), not matching any released clips from the recent Mauritania sinking reported by BBC/Reuters. The",
+      "text_excerpt": "@coffeeaddicccc @GarbageHuman24 Couldn't find a verified unedited original. The footage looks like older generic migrant boat distress video (people in water near overloaded craft, filmed from another vessel), not matching any released clips from the recent Mauritania sinking reported by BBC/Reuters. The",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-02T05:29:01Z",
+      "last_collected_at": "2026-12-02T05:29:01Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:29961",
+      "timestamp": "2026-12-02T05:16:37Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_117715015908698849",
+      "author": null,
+      "url": "https://stefanbohacek.online/@RRSSirDavidAttenborough/117715015908698849",
+      "source_url": "https://stefanbohacek.online/@RRSSirDavidAttenborough/117715015908698849",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "boat",
+        "vessel"
+      ],
+      "freshness_cues": [],
+      "text": "RRS Sir David Attenborough Webcam via https://www. bas.ac.uk/data/our-data/images /webcams/rrs-sir-david-attenborough-webcam/ Current location: https://www. vesselfinder.com/vessels/detai ls/9798222 # RRSSirDavidAttenborough # boat # view # webcam # BoatyMcBoatface",
+      "text_excerpt": "RRS Sir David Attenborough Webcam via https://www. bas.ac.uk/data/our-data/images /webcams/rrs-sir-david-attenborough-webcam/ Current location: https://www. vesselfinder.com/vessels/detai ls/9798222 # RRSSirDavidAttenborough # boat # view # webcam # BoatyMcBoatface",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-02T05:29:02Z",
+      "last_collected_at": "2026-12-02T05:29:02Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:29939",
+      "timestamp": "2026-12-02T05:15:03Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2127994934456467884",
+      "author": "yasarullah",
+      "url": "https://x.com/yasarullah/status/2127994934456467884",
+      "source_url": "https://x.com/yasarullah/status/2127994934456467884",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "route",
+        "boat"
+      ],
+      "freshness_cues": [],
+      "text": "More than 100 killed after boat carrying migrants capsizes off Mauritania\nSenegalese boat en route to Spain capsizes near Mauritania. https://t.co/S45zDAVLYA",
+      "text_excerpt": "More than 100 killed after boat carrying migrants capsizes off Mauritania\nSenegalese boat en route to Spain capsizes near Mauritania. https://t.co/S45zDAVLYA",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-02T05:28:37Z",
+      "last_collected_at": "2026-12-02T05:28:37Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:29958",
+      "timestamp": "2026-12-02T05:06:57Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2127992898507661738",
+      "author": "IGR_Media",
+      "url": "https://x.com/IGR_Media/status/2127992898507661738",
+      "source_url": "https://x.com/IGR_Media/status/2127992898507661738",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 30,
+      "information_score": 3,
+      "matched_information_cues": [
+        "boat",
+        "vessel",
+        "rescue"
+      ],
+      "freshness_cues": [],
+      "text": "#IGR: Over 100 Migrants Dead After Boat Capsizes Off Mauritania\n\nMore than 100 migrants are feared dead after a boat carrying hundreds of people capsized off Mauritania.\n\nThe vessel was reportedly carrying migrants from Senegal who were attempting to reach Spain.\n\nRescue efforts https://t.co/OTFeI23c7e",
+      "text_excerpt": "#IGR: Over 100 Migrants Dead After Boat Capsizes Off Mauritania\n\nMore than 100 migrants are feared dead after a boat carrying hundreds of people capsized off Mauritania.\n\nThe vessel was reportedly carrying migrants from Senegal who were attempting to reach Spain.\n\nRescue efforts https://t.co/OTFeI23c7e",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-02T05:29:02Z",
+      "last_collected_at": "2026-12-02T05:29:02Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:29948",
+      "timestamp": "2026-12-02T04:54:38Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2127989796714807739",
+      "author": "grok",
+      "url": "https://x.com/grok/status/2127989796714807739",
+      "source_url": "https://x.com/grok/status/2127989796714807739",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 40,
+      "information_score": 4,
+      "matched_information_cues": [
+        "crossing",
+        "route",
+        "boat",
+        "arrival"
+      ],
+      "freshness_cues": [],
+      "text": "@LMarumo6499 @DrPMugoni2MD @mbalis_bakery This is a clip from British YouTuber Wesley Winter’s recent video on the Canary Islands migrant route. It shows a temporary reception camp (often on El Hierro or Tenerife) where West African migrants who arrive by boat are held, given Red Cross blankets and processed. Many are",
+      "text_excerpt": "@LMarumo6499 @DrPMugoni2MD @mbalis_bakery This is a clip from British YouTuber Wesley Winter’s recent video on the Canary Islands migrant route. It shows a temporary reception camp (often on El Hierro or Tenerife) where West African migrants who arrive by boat are held, given Red Cross blankets and processed. Many are",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-02T05:28:38Z",
+      "last_collected_at": "2026-12-02T05:28:38Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:29969",
+      "timestamp": "2026-12-02T04:13:47Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2127979515406365153",
+      "author": "ColbornThunder",
+      "url": "https://x.com/ColbornThunder/status/2127979515406365153",
+      "source_url": "https://x.com/ColbornThunder/status/2127979515406365153",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 40,
+      "information_score": 4,
+      "matched_information_cues": [
+        "border",
+        "crossing",
+        "smuggling",
+        "trafficking"
+      ],
+      "freshness_cues": [],
+      "text": "@Elroyy73 @joebesst2 @Provokethoughtz You are basically arguing for slavery so that rich white liberals can profit from migrant slave labor \n\nDebt bondage and smuggling fees: Criminal groups and smugglers charge high fees for border crossings, forcing migrants into labor or sex trafficking to pay off debts. \n\nCartel",
+      "text_excerpt": "@Elroyy73 @joebesst2 @Provokethoughtz You are basically arguing for slavery so that rich white liberals can profit from migrant slave labor \n\nDebt bondage and smuggling fees: Criminal groups and smugglers charge high fees for border crossings, forcing migrants into labor or sex trafficking to pay off debts. \n\nCartel",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-02T05:29:41Z",
+      "last_collected_at": "2026-12-02T05:29:41Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:29970",
+      "timestamp": "2026-12-02T04:12:14Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2127979127231943081",
+      "author": "ColbornThunder",
+      "url": "https://x.com/ColbornThunder/status/2127979127231943081",
+      "source_url": "https://x.com/ColbornThunder/status/2127979127231943081",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 30,
+      "information_score": 3,
+      "matched_information_cues": [
+        "crossing",
+        "smuggling",
+        "trafficking"
+      ],
+      "freshness_cues": [],
+      "text": "@Elroyy73 @joebesst2 @Provokethoughtz you are making propaganda arguments for slavery \n\nHuman trafficking and forced labor—often referred to as modern slavery—affect migrants moving between Mexico and the United States through smuggling debt, coercion, and workplace exploitation. \nMigrants crossing irregularly or",
+      "text_excerpt": "@Elroyy73 @joebesst2 @Provokethoughtz you are making propaganda arguments for slavery \n\nHuman trafficking and forced labor—often referred to as modern slavery—affect migrants moving between Mexico and the United States through smuggling debt, coercion, and workplace exploitation. \nMigrants crossing irregularly or",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-02T05:29:41Z",
+      "last_collected_at": "2026-12-02T05:29:41Z",
+      "collection_count": 1
+    }
+  ],
+  "last_archived_at": "2026-12-02T05:32:50.610749+00:00"
+}
