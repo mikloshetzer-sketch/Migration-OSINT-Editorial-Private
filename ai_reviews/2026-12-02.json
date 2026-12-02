@@ -67,6 +67,73 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-02T05:33:17.880189+00:00"
+    },
+    "information:29962": {
+      "hu_text": "Kábítószerek. Gyilkosságok. Bűncselekmények. Csempészet. Migrációs invázió. Tengeri majmok.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés erősen negatív és általánosító állításokat tartalmaz migrációval kapcsolatban, de nincs konkrét bizonyíték vagy forrás, ezért nem ellenőrzött.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-02T05:33:31.577641+00:00"
+    },
+    "information:29969": {
+      "hu_text": "Alapvetően a rabszolgaság mellett érvelsz, hogy a gazdag fehér liberálisok profitálhassanak a migráns rabszolgamunkából. Az adósságalapú kötelezettség és csempészési díjak miatt a bűnszervezetek és csempészek magas díjakat számítanak fel a határátlépésért, kényszerítve a migránsokat munkára vagy szexuális kizsákmányolásra az adósságok törlesztéséhez. Kartell.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés politikai véleményt és állításokat tartalmaz a migránsok kizsákmányolásáról, de nincs megerősített bizonyíték, ezért nem ellenőrzött.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-02T05:33:31.577657+00:00"
+    },
+    "information:29970": {
+      "hu_text": "Propagandisztikus érveket hozol fel a rabszolgaság mellett. Az emberkereskedelem és kényszermunka – amit gyakran modern rabszolgaságnak neveznek – érinti a Mexikó és az Egyesült Államok közötti migránsokat, akik csempészési adósság, kényszerítés és munkahelyi kizsákmányolás révén szenvednek. A migránsok, akik szabálytalanul lépnek át a határon...",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés részben tényeket és részben véleményt tartalmaz az emberkereskedelemről, de nincs konkrét bizonyíték vagy forrás, ezért nem ellenőrzött.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-02T05:33:31.577662+00:00"
+    },
+    "record:2127979582037049817": {
+      "hu_text": "Lol – érted, hány migráns érkezett a Munkáspárt alatt? Ők nem hoznak házakat. Ausztrália művelhető földje 4%, ami kereslet miatt prémium.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Politikai vélemény és általános megjegyzés a migrációról és földhasználatról, nincs konkrét tény vagy bizonyíték, ezért nem ellenőrzött.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-02T05:33:31.577665+00:00"
+    },
+    "record:2127983637933011312": {
+      "hu_text": "Egy csempészt, aki majdnem megölt 39 migránst, 1 év börtönre ítéltek.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos információ a migrációs csempészésről és annak következményeiről, de nincs megerősített forrás vagy hivatalos bizonyíték, ezért előzetesen nem ellenőrzött.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-02T05:33:31.577669+00:00"
+    },
+    "record:2127983638482481303": {
+      "hu_text": "Egy csempészt, aki majdnem megölt 39 migránst, 1 év börtönre ítéltek.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Ugyanaz az információ ismétlődően jelenik meg, fontos a migrációs csempészés témájában, de nincs megerősített bizonyíték, ezért nem ellenőrzött.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-02T05:33:31.577673+00:00"
     }
-  }
+  },
+  "legacy_reviews": {}
 }
