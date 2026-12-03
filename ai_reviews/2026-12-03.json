@@ -1,0 +1,72 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-03",
+  "reviews": {
+    "information:30002": {
+      "hu_text": "Wisconsin államban a bevándorlókat ritkán engedik ki óvadék ellenében a kitoloncolási eljárások alatt. Körülbelül 50 személyből csak négyen kaptak óvadékot a chicagói bevándorlási bíróságon 2026 augusztusa és októbere között. A bíróság összetétele változott elbocsátások, lemondások és kivásárlások miatt, miközben a Trump-kormányzat gyorsítani akarja a kitoloncolásokat.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A cikk egy ismert forrásból származik, de a pontos adatokat és a bírósági helyzetet további ellenőrzés nélkül nem lehet megerősíteni.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-03T05:52:57.652647+00:00"
+    },
+    "information:30016": {
+      "hu_text": "Az Egyesült Államokban a legális bevándorlók kötelező külföldi szűrésen esnek át tuberkulózis, szifilisz, gonorrhea és kötelező oltások miatt, míg az illegális bevándorlók csak korlátozott vizuális és tüneti ellenőrzést kapnak a határon. Az USA tuberkulózis-eseteinek mintegy 77%-a külföldön születettekhez köthető, és a határ menti területeken importált malária is előfordult.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítások egészségügyi és határbiztonsági adatokat tartalmaznak, de forrás és pontos statisztikák nélkül nem ellenőrizhetők teljes mértékben.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-03T05:52:57.652668+00:00"
+    },
+    "information:30054": {
+      "hu_text": "Az állítás szerint a palesztinok nem alkotnak népet, és soha nem is alkottak. A filiszteusok Európából érkeztek hajón, és DNS-ük 2800 évvel ezelőtt eltűnt. Négy különböző állítást foglal össze, az első szerint \"a filiszteusoktól származunk\", amit tudományosan cáfolnak.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A bejegyzés történelmi és identitásbeli állításokat tartalmaz, amelyek vitatottak és politikailag érzékenyek, de nincs bizonyíték a hamisságra vagy manipulációra.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-03T05:52:57.652671+00:00"
+    },
+    "record:1980940690:16828": {
+      "hu_text": "Egy ittas, jogosítvány nélküli üzbég migráns üldözést okozott Kazanyban, miközben két autót összetört. A férfi egy üveg vodkát ivott, jogosítvány nélkül vezetett, és megpróbált elmenekülni a rendőrök elől. Útközben hatszor áthajtott a piroson, és nekiütközött két parkoló autónak. 11 szabálysértési jegyzőkönyvet állítottak ki ellene, majd a rendőrségre vitték.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A bejegyzés részletes eseményt ír le, de csak egy közösségi média forrásból származik, nincs megerősített hivatalos forrás vagy bizonyíték.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-03T05:53:12.743519+00:00"
+    },
+    "record:1983050450:25971": {
+      "hu_text": "Egy ittas, jogosítvány nélküli üzbég migráns üldözést okozott Kazanyban, miközben két autót összetört. A férfi egy üveg vodkát ivott, jogosítvány nélkül vezetett, és megpróbált elmenekülni a rendőrök elől. Útközben hatszor áthajtott a piroson, és nekiütközött két parkoló autónak. 11 szabálysértési jegyzőkönyvet állítottak ki ellene, majd a rendőrségre vitték.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A bejegyzés részletes eseményt ír le, de csak egy közösségi média forrásból származik, nincs megerősített hivatalos forrás vagy bizonyíték. Ez a rekord az előzővel megegyező tartalmú ismétlés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-03T05:53:12.743539+00:00"
+    },
+    "group:786": {
+      "hu_text": "Ceuta rendőrsége migránsok kitoloncolási műveletét indította el.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés egy migránsok kitoloncolásáról szóló műveletet említ, de nem tartalmaz megbízható forrásból származó bizonyítékot, csak egy YouTube linket, amely nem ellenőrzött. Ezért az állítás ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-03T05:53:21.433024+00:00"
+    }
+  }
+}
