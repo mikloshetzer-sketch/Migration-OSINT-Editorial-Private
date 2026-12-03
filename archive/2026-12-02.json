@@ -1402,9 +1402,46 @@
       "first_collected_at": "2026-12-02T05:29:41Z",
       "last_collected_at": "2026-12-02T05:29:41Z",
       "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30000",
+      "timestamp": "2026-12-02T16:22:20Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_e50fb6ff26aeb283b004",
+      "author": null,
+      "url": "https://social.espeweb.net/objects/e731d19a-d539-4770-a679-ce79310dcbb4",
+      "source_url": "https://social.espeweb.net/objects/e731d19a-d539-4770-a679-ce79310dcbb4",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "deportation"
+      ],
+      "freshness_cues": [],
+      "text": "First migrant deportations to Rwanda could take place in April, Greece says https://www.politico.eu/article/first-migrant-transfer-rwanda-april-eu-greece-minister/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication #Humanrights #Parliament #Migration #Politics #Borders #Asylum #Courts #Rights",
+      "text_excerpt": "First migrant deportations to Rwanda could take place in April, Greece says https://www.politico.eu/article/first-migrant-transfer-rwanda-april-eu-greece-minister/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication #Humanrights #Parliament #Migration #Politics #Borders #Asylum #Courts #Rights",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-03T05:47:55Z",
+      "last_collected_at": "2026-12-03T05:47:55Z",
+      "collection_count": 1
     }
   ],
-  "last_archived_at": "2026-12-02T05:32:54.345663+00:00",
+  "last_archived_at": "2026-12-03T05:52:22.961759+00:00",
   "telegram_posts": [
     {
       "source": "TELEGRAM",
