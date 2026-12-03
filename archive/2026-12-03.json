@@ -1,0 +1,477 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-03",
+  "live_events": [
+    {
+      "id": 1011,
+      "event_id": 1011,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_117718241062629214",
+      "author": null,
+      "published_at": "2026-12-02T18:56:49Z",
+      "collected_at": "2026-12-03T05:47:54Z",
+      "event_type": "DEPORTATION",
+      "signal_type": "DEPORTATION",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": 35.8894,
+      "longitude": -5.3213,
+      "confidence": 0.45,
+      "event_confidence": 0.45,
+      "relevance_score": 20.0,
+      "text": "# Ceuta police launch # migrant # deportation operation https://www. youtube.com/shorts/hb9Zrd-yLPE ?utm_source=dlvr.it&utm_medium=mastodon",
+      "url": "https://mas.corq.co/@rogue_corq/117718241062629214",
+      "source_url": "https://mas.corq.co/@rogue_corq/117718241062629214"
+    }
+  ],
+  "event_groups": [
+    {
+      "id": 786,
+      "group_id": 786,
+      "event_type": "DEPORTATION",
+      "dominant_event_type": "DEPORTATION",
+      "title": "DEPORTATION - Ceuta",
+      "representative_text": "# Ceuta police launch # migrant # deportation operation https://www. youtube.com/shorts/hb9Zrd-yLPE ?utm_source=dlvr.it&utm_medium=mastodon",
+      "region": "WESTERN_MEDITERRANEAN",
+      "primary_region": "WESTERN_MEDITERRANEAN",
+      "primary_location": "Ceuta",
+      "country": "Spain",
+      "latitude": 35.8894,
+      "longitude": -5.3213,
+      "first_seen": "2026-12-02T18:56:49Z",
+      "last_seen": "2026-12-02T18:56:49Z",
+      "source_count": 1,
+      "sources_count": 1,
+      "source_types": [
+        "MASTODON"
+      ],
+      "sources": [
+        "MASTODON"
+      ],
+      "status": "ACTIVE",
+      "confidence": 0.45,
+      "average_confidence": 0.45,
+      "created_at": "2026-12-03T05:47:54Z",
+      "updated_at": "2026-12-03T05:47:55Z"
+    }
+  ],
+  "influence_signals": [
+    {
+      "id": 1556,
+      "source": "TELEGRAM",
+      "source_post_id": "1980940690:16828",
+      "author": "migranty_RUS",
+      "language": null,
+      "published_at": "2026-12-02T18:17:10Z",
+      "first_detected_at": "2026-12-03T05:47:55Z",
+      "last_detected_at": "2026-12-03T05:47:55Z",
+      "detection_count": 1,
+      "text": "Пьяный мигрант из Узбекистана без прав устроил погоню в Казани и разбил две машины\n\nГайнутдиновец выпил бутылку водки, сел за руль без водительского удостоверения и решил уйти от ДПС. По пути он шесть раз проехал на красный и врезался в припаркованные Skoda и Mazda.\n\nНа него составили 11 административных протоколов и доставили в отдел полиции.",
+      "text_excerpt": "Пьяный мигрант из Узбекистана без прав устроил погоню в Казани и разбил две машины\n\nГайнутдиновец выпил бутылку водки, сел за руль без водительского удостоверения и решил уйти от ДПС. По пути он шесть раз проехал на красный и врезался в припаркованные Skoda и Mazda.\n\nНа него составили 11 административных протоколов и доставили в отдел полиции.",
+      "url": "https://t.me/migranty_RUS/16828",
+      "source_url": "https://t.me/migranty_RUS/16828",
+      "primary_signal": "ENFORCEMENT_EARLY_WARNING",
+      "signal_type": "ENFORCEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ENFORCEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.25,
+      "matched_signals": [
+        "ENFORCEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "enforcement",
+          "Пьяный мигрант из Узбекистана без прав устроил погоню в Казани и разбил две машины Гайнутдиновец выпил бутылку водки, сел за руль без водительского удостоверения и решил уйти от ДПС. По пути он шесть раз проехал на красный и врезался в припаркованные Skoda и Mazda. На него составили 11 административных протоколов и доставили в отдел полиции."
+        ]
+      ],
+      "matched_groups": [
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "мигрант"
+      ],
+      "high_value_matches": [
+        "11 административных протоколов и доставили в отдел полиции"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1557,
+      "source": "TELEGRAM",
+      "source_post_id": "1983050450:25971",
+      "author": "migranty_draki",
+      "language": null,
+      "published_at": "2026-12-02T18:00:29Z",
+      "first_detected_at": "2026-12-03T05:47:55Z",
+      "last_detected_at": "2026-12-03T05:47:55Z",
+      "detection_count": 1,
+      "text": "Пьяный мигрант из Узбекистана без прав устроил погоню в Казани и разбил две машины\n\nГайнутдиновец выпил бутылку водки, сел за руль без водительского удостоверения и решил уйти от ДПС. По пути он шесть раз проехал на красный и врезался в припаркованные Skoda и Mazda.\n\nНа него составили 11 административных протоколов и доставили в отдел полиции.",
+      "text_excerpt": "Пьяный мигрант из Узбекистана без прав устроил погоню в Казани и разбил две машины\n\nГайнутдиновец выпил бутылку водки, сел за руль без водительского удостоверения и решил уйти от ДПС. По пути он шесть раз проехал на красный и врезался в припаркованные Skoda и Mazda.\n\nНа него составили 11 административных протоколов и доставили в отдел полиции.",
+      "url": "https://t.me/migranty_draki/25971",
+      "source_url": "https://t.me/migranty_draki/25971",
+      "primary_signal": "ENFORCEMENT_EARLY_WARNING",
+      "signal_type": "ENFORCEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ENFORCEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.25,
+      "matched_signals": [
+        "ENFORCEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "enforcement",
+          "Пьяный мигрант из Узбекистана без прав устроил погоню в Казани и разбил две машины Гайнутдиновец выпил бутылку водки, сел за руль без водительского удостоверения и решил уйти от ДПС. По пути он шесть раз проехал на красный и врезался в припаркованные Skoda и Mazda. На него составили 11 административных протоколов и доставили в отдел полиции."
+        ]
+      ],
+      "matched_groups": [
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "мигрант"
+      ],
+      "high_value_matches": [
+        "11 административных протоколов и доставили в отдел полиции"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
+    }
+  ],
+  "early_warning_signals": [
+    {
+      "id": 1556,
+      "source": "TELEGRAM",
+      "source_post_id": "1980940690:16828",
+      "author": "migranty_RUS",
+      "language": null,
+      "published_at": "2026-12-02T18:17:10Z",
+      "first_detected_at": "2026-12-03T05:47:55Z",
+      "last_detected_at": "2026-12-03T05:47:55Z",
+      "detection_count": 1,
+      "text": "Пьяный мигрант из Узбекистана без прав устроил погоню в Казани и разбил две машины\n\nГайнутдиновец выпил бутылку водки, сел за руль без водительского удостоверения и решил уйти от ДПС. По пути он шесть раз проехал на красный и врезался в припаркованные Skoda и Mazda.\n\nНа него составили 11 административных протоколов и доставили в отдел полиции.",
+      "text_excerpt": "Пьяный мигрант из Узбекистана без прав устроил погоню в Казани и разбил две машины\n\nГайнутдиновец выпил бутылку водки, сел за руль без водительского удостоверения и решил уйти от ДПС. По пути он шесть раз проехал на красный и врезался в припаркованные Skoda и Mazda.\n\nНа него составили 11 административных протоколов и доставили в отдел полиции.",
+      "url": "https://t.me/migranty_RUS/16828",
+      "source_url": "https://t.me/migranty_RUS/16828",
+      "primary_signal": "ENFORCEMENT_EARLY_WARNING",
+      "signal_type": "ENFORCEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ENFORCEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.25,
+      "matched_signals": [
+        "ENFORCEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "enforcement",
+          "Пьяный мигрант из Узбекистана без прав устроил погоню в Казани и разбил две машины Гайнутдиновец выпил бутылку водки, сел за руль без водительского удостоверения и решил уйти от ДПС. По пути он шесть раз проехал на красный и врезался в припаркованные Skoda и Mazda. На него составили 11 административных протоколов и доставили в отдел полиции."
+        ]
+      ],
+      "matched_groups": [
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "мигрант"
+      ],
+      "high_value_matches": [
+        "11 административных протоколов и доставили в отдел полиции"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1557,
+      "source": "TELEGRAM",
+      "source_post_id": "1983050450:25971",
+      "author": "migranty_draki",
+      "language": null,
+      "published_at": "2026-12-02T18:00:29Z",
+      "first_detected_at": "2026-12-03T05:47:55Z",
+      "last_detected_at": "2026-12-03T05:47:55Z",
+      "detection_count": 1,
+      "text": "Пьяный мигрант из Узбекистана без прав устроил погоню в Казани и разбил две машины\n\nГайнутдиновец выпил бутылку водки, сел за руль без водительского удостоверения и решил уйти от ДПС. По пути он шесть раз проехал на красный и врезался в припаркованные Skoda и Mazda.\n\nНа него составили 11 административных протоколов и доставили в отдел полиции.",
+      "text_excerpt": "Пьяный мигрант из Узбекистана без прав устроил погоню в Казани и разбил две машины\n\nГайнутдиновец выпил бутылку водки, сел за руль без водительского удостоверения и решил уйти от ДПС. По пути он шесть раз проехал на красный и врезался в припаркованные Skoda и Mazda.\n\nНа него составили 11 административных протоколов и доставили в отдел полиции.",
+      "url": "https://t.me/migranty_draki/25971",
+      "source_url": "https://t.me/migranty_draki/25971",
+      "primary_signal": "ENFORCEMENT_EARLY_WARNING",
+      "signal_type": "ENFORCEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ENFORCEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.25,
+      "matched_signals": [
+        "ENFORCEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "enforcement",
+          "Пьяный мигрант из Узбекистана без прав устроил погоню в Казани и разбил две машины Гайнутдиновец выпил бутылку водки, сел за руль без водительского удостоверения и решил уйти от ДПС. По пути он шесть раз проехал на красный и врезался в припаркованные Skoda и Mazda. На него составили 11 административных протоколов и доставили в отдел полиции."
+        ]
+      ],
+      "matched_groups": [
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "мигрант"
+      ],
+      "high_value_matches": [
+        "11 административных протоколов и доставили в отдел полиции"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
+    }
+  ],
+  "high_priority_intelligence": [
+    {
+      "id": 1556,
+      "source": "TELEGRAM",
+      "source_post_id": "1980940690:16828",
+      "author": "migranty_RUS",
+      "language": null,
+      "published_at": "2026-12-02T18:17:10Z",
+      "first_detected_at": "2026-12-03T05:47:55Z",
+      "last_detected_at": "2026-12-03T05:47:55Z",
+      "detection_count": 1,
+      "text": "Пьяный мигрант из Узбекистана без прав устроил погоню в Казани и разбил две машины\n\nГайнутдиновец выпил бутылку водки, сел за руль без водительского удостоверения и решил уйти от ДПС. По пути он шесть раз проехал на красный и врезался в припаркованные Skoda и Mazda.\n\nНа него составили 11 административных протоколов и доставили в отдел полиции.",
+      "text_excerpt": "Пьяный мигрант из Узбекистана без прав устроил погоню в Казани и разбил две машины\n\nГайнутдиновец выпил бутылку водки, сел за руль без водительского удостоверения и решил уйти от ДПС. По пути он шесть раз проехал на красный и врезался в припаркованные Skoda и Mazda.\n\nНа него составили 11 административных протоколов и доставили в отдел полиции.",
+      "url": "https://t.me/migranty_RUS/16828",
+      "source_url": "https://t.me/migranty_RUS/16828",
+      "primary_signal": "ENFORCEMENT_EARLY_WARNING",
+      "signal_type": "ENFORCEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ENFORCEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.25,
+      "matched_signals": [
+        "ENFORCEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "enforcement",
+          "Пьяный мигрант из Узбекистана без прав устроил погоню в Казани и разбил две машины Гайнутдиновец выпил бутылку водки, сел за руль без водительского удостоверения и решил уйти от ДПС. По пути он шесть раз проехал на красный и врезался в припаркованные Skoda и Mazda. На него составили 11 административных протоколов и доставили в отдел полиции."
+        ]
+      ],
+      "matched_groups": [
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "мигрант"
+      ],
+      "high_value_matches": [
+        "11 административных протоколов и доставили в отдел полиции"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 28.7,
+      "analyst_priority": "LOW",
+      "related_posts_count": 2,
+      "related_post_ids": [
+        "1980940690:16828",
+        "1983050450:25971"
+      ],
+      "related_authors": [
+        "migranty_RUS",
+        "migranty_draki"
+      ],
+      "related_urls": [
+        "https://t.me/migranty_RUS/16828",
+        "https://t.me/migranty_draki/25971"
+      ],
+      "related_sources": [
+        "TELEGRAM"
+      ],
+      "independent_author_count": 2,
+      "platform_count": 1
+    }
+  ],
+  "information_signals": [
+    {
+      "timeline_id": "information:30016",
+      "timestamp": "2026-12-03T05:29:30Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2128360958976201072",
+      "author": "grok",
+      "url": "https://x.com/grok/status/2128360958976201072",
+      "source_url": "https://x.com/grok/status/2128360958976201072",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "detention"
+      ],
+      "freshness_cues": [],
+      "text": "@box_a_chocluts @brady_penfield @republicanfarm1 Zero. Legal immigrants face mandatory overseas screening for TB, syphilis, gonorrhea and required vaccines. Irregular migrants get limited visual/symptom checks at the border. Foreign-born account for ~77% of US TB cases, and border areas have seen imported malaria. Detention",
+      "text_excerpt": "@box_a_chocluts @brady_penfield @republicanfarm1 Zero. Legal immigrants face mandatory overseas screening for TB, syphilis, gonorrhea and required vaccines. Irregular migrants get limited visual/symptom checks at the border. Foreign-born account for ~77% of US TB cases, and border areas have seen imported malaria. Detention",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-03T05:48:19Z",
+      "last_collected_at": "2026-12-03T05:48:19Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30054",
+      "timestamp": "2026-12-03T04:45:51Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2128349976791072913",
+      "author": "maccabiarms",
+      "url": "https://x.com/maccabiarms/status/2128349976791072913",
+      "source_url": "https://x.com/maccabiarms/status/2128349976791072913",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "boat",
+        "arrival"
+      ],
+      "freshness_cues": [],
+      "text": "\"palestinians\" are not a people and never were\n\nThe Philistines arrived from Europe by boat, and their DNA was gone 2,800 years ago.\n\nFour separate claims get bundled together here. Let's take them one at a time.\n\n1. \"We descend from the Philistines.\"\n\nThis one is scientifically",
+      "text_excerpt": "\"palestinians\" are not a people and never were\n\nThe Philistines arrived from Europe by boat, and their DNA was gone 2,800 years ago.\n\nFour separate claims get bundled together here. Let's take them one at a time.\n\n1. \"We descend from the Philistines.\"\n\nThis one is scientifically",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-03T05:52:18Z",
+      "last_collected_at": "2026-12-03T05:52:18Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30002",
+      "timestamp": "2026-12-03T03:53:19Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_ed6d740b4e03c7c6a3cd",
+      "author": null,
+      "url": "https://social.dromografos.report/notes/aual3bq2sziv06hl",
+      "source_url": "https://social.dromografos.report/notes/aual3bq2sziv06hl",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "detention",
+        "deportation"
+      ],
+      "freshness_cues": [],
+      "text": "🇺🇸 #Wisconsin #immigrants detained in removal proceedings rarely win bond https://wisconsinwatch.org/2026/12/wisconsin-immigrants-detained-removal-proceedings-rarely-win-bond-immigration-court/ Only four of roughly 50 Wisconsin residents who sought bond in #Chicago immigration court from August through October secured release. Firings, resignations and buyouts have reshaped the court’s bench as the Trump administration pushes to accelerate deportations.",
+      "text_excerpt": "🇺🇸 #Wisconsin #immigrants detained in removal proceedings rarely win bond https://wisconsinwatch.org/2026/12/wisconsin-immigrants-detained-removal-proceedings-rarely-win-bond-immigration-court/ Only four of roughly 50 Wisconsin residents who sought bond in #Chicago immigration court from August through October secured release. Firings, resignations and buyouts have reshaped the court’s bench as the Trump administrati…",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-03T05:47:55Z",
+      "last_collected_at": "2026-12-03T05:47:55Z",
+      "collection_count": 1
+    }
+  ],
+  "last_archived_at": "2026-12-03T05:52:24.585842+00:00"
+}
