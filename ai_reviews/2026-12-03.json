@@ -67,6 +67,73 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-03T05:53:21.433024+00:00"
+    },
+    "record:mastodon_117718241062629214": {
+      "hu_text": "Ceuta rendőrsége migránsok kitoloncolási műveletét indította el.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés egy rövid videóra mutató linket tartalmaz, de nincs további bizonyíték vagy részletes információ a műveletről, ezért az állítás ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-03T05:53:39.843478+00:00"
+    },
+    "telegram:1261826972:55319": {
+      "hu_text": "A Nemzeti Rendőrség beavatkozott a Loma Colmenar migránsok által elfoglalt területén, egy nappal az előző művelet után a Los Rosales-ben.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés egy hírt és videót tartalmaz a rendőrségi beavatkozásról, de nincs független megerősítés vagy részletes bizonyíték, így ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-03T05:53:39.843498+00:00"
+    },
+    "telegram:1261826972:55324": {
+      "hu_text": "Migránsok menekülnek a rendőrség elől a Loma Colmenar telepen, miközben mások fociznak a helyszínen.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés videót és képeket tartalmaz a migránsok meneküléséről, de nincs független forrás vagy további bizonyíték, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-03T05:53:39.843501+00:00"
+    },
+    "telegram:1261826972:55330": {
+      "hu_text": "Melilla határa gyanú alatt áll: felmerült, hogy Nadorból megkönnyítették a határátlépést a november 29-i választások idején. A melillai elnök szerint Marokkó segítette a határátlépést, míg Sabrina Moh tagadja az anomáliákat és a rendőrségi adatokra hivatkozva normálisnak tartja a forgalmat.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az állítás politikai jellegű és ellentmondásos véleményeket tartalmaz, de nincs egyértelmű bizonyíték a határátlépés megkönnyítésére, ezért ellenőrizetlen marad.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-03T05:53:39.843504+00:00"
+    },
+    "telegram:1261826972:55335": {
+      "hu_text": "Több mint 93 000 migráns lépett be Ceutába a júliusi invázió során. Ez az első alkalom, hogy a kormány adatai alapján becslés készült a Marokkóból érkezők teljes számáról ezen a nyáron.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés kormányzati adatokat említ, de nincs közvetlen bizonyíték vagy hivatalos jelentés a számok megerősítésére, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-03T05:53:39.843507+00:00"
+    },
+    "telegram:1261826972:55336": {
+      "hu_text": "Ceutából Marokkóba tartó migránsok beszélnek a Loma Colmenar telepen történt rendőrségi beavatkozásról: sokan megpróbáltak elmenekülni, de végül visszafordultak. Az egységes parancsnok szerint 700 visszatérés történt. Vivas szerint Ceuta nem lehet nagy befogadóközpont, Gaitán pedig hangsúlyozza, hogy Ceuta még nem tért vissza a normális állapothoz.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés több szereplő véleményét és egy becslést tartalmaz, de nincs független bizonyíték a visszatérések számára vagy a helyzet részletes igazolására, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-03T05:53:39.843509+00:00"
     }
-  }
+  },
+  "legacy_reviews": {}
 }
