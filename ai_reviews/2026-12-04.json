@@ -210,6 +210,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-04T06:32:46.297534+00:00"
+    },
+    "group:791": {
+      "hu_text": "Szenegál haditengerészete kilenc nap alatt kilenc hajóról 1350 migránst mentett meg, miközben egyre többen próbálják meg az életveszélyes atlanti átkelést Spanyolország Kanári-szigetei felé.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A mentési műveletek fontos humanitárius események, de a forrás nem ellenőrzött, ezért az állítás ellenőrzése szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-04T16:35:51.905950+00:00"
+    },
+    "group:792": {
+      "hu_text": "Az általam fogyasztott olasz bor olcsó, mert a gyümölcsét szó szerint rabszolgasorban élő pandzsábi munkások szedik (ha szerencséjük van, túlélnek egy veszélyes migránshajózást, és nem deportálják őket láncokkal).",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Ez egy vélemény és állítás keveréke, amely migránsok kizsákmányolására utal, de nincs bizonyíték a konkrét állításra, ezért ellenőrzésre szorul.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-04T16:35:51.905971+00:00"
+    },
+    "group:793": {
+      "hu_text": "Ezek a programok (IOM utazási kölcsönök és ORR mikro-vállalkozás fejlesztési kölcsönök akár 15 ezer dollárig) csak az öt évnél nem régebben az USA-ba érkezett, ORR jogosult személyeknek szólnak: menekültek, oltalmazottak, SIV-k és hasonlók, akiknek nincs kereskedelmi hitelük vagy vagyona.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A programok ismertetése releváns a migrációs támogatások témájában, de nincs forrás vagy hivatalos megerősítés, ezért ellenőrzés szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-04T16:35:51.905977+00:00"
+    },
+    "information:30145": {
+      "hu_text": "Megpróbálod elfeledtetni az afgánokkal, hogyan bántál velük évszázadokon át, különösen az Iránban élő menekültekkel és azokkal, akik megpróbálnak átlépni az iráni határon?",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy személyes vélemény vagy kérdés, amely nem tartalmaz konkrét tényállítást, így nem ellenőrizhető.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-04T16:35:51.905982+00:00"
+    },
+    "information:30146": {
+      "hu_text": "Megpróbálod elfeledtetni az afgánokkal, hogyan bántál velük évszázadokon át, különösen az Iránban élő menekültekkel és azokkal, akik megpróbálnak átlépni az iráni határon?",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy ismétlődő személyes vélemény vagy kérdés, nem tartalmaz ellenőrizhető tényt.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-04T16:35:51.905986+00:00"
+    },
+    "information:30149": {
+      "hu_text": "Részben egyetértek, de ezzel erősíted azt a narratívát, hogy a migráns rossz dolog. Ez csak leírja, mit csinált a csatornán, hasonlóan ahhoz, hogy valakit utasként nevezünk, aki meghal egy kompátkelés során.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy vélemény a migránsokról szóló diskurzusban, nem tényállítás, így nem ellenőrizhető.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-04T16:35:51.905989+00:00"
     }
   },
   "legacy_reviews": {}
