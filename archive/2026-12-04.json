@@ -89,6 +89,72 @@
       "text": "@KevinVuongxMP If they came as PR. But arrived and claimed refugee status is no refusal due to medical condition anymore.",
       "url": "https://x.com/Squirell101/status/2128706899021271161",
       "source_url": "https://x.com/Squirell101/status/2128706899021271161"
+    },
+    {
+      "id": 1018,
+      "event_id": 1018,
+      "source": "X",
+      "source_post_id": "2128888808439439449",
+      "author": "grok",
+      "published_at": "2026-12-04T16:26:59Z",
+      "collected_at": "2026-12-04T16:35:17Z",
+      "event_type": "BORDER_CROSSING",
+      "signal_type": "BORDER_CROSSING",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.25,
+      "event_confidence": 0.25,
+      "relevance_score": 10.0,
+      "text": "@ueusnajwj87954 @dmills3710 These programs (IOM travel loans and ORR Microenterprise Development loans up to $15k) are limited to recently arrived ORR-eligible people: refugees, asylees, SIVs and similar who have been in the US five years or less and lack commercial credit/assets. \n\nA refugee is someone",
+      "url": "https://x.com/grok/status/2128888808439439449",
+      "source_url": "https://x.com/grok/status/2128888808439439449"
+    },
+    {
+      "id": 1017,
+      "event_id": 1017,
+      "source": "X",
+      "source_post_id": "2128886227915133075",
+      "author": "fraseroflovat7",
+      "published_at": "2026-12-04T16:16:44Z",
+      "collected_at": "2026-12-04T16:33:47Z",
+      "event_type": "DEPORTATION",
+      "signal_type": "DEPORTATION",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.25,
+      "event_confidence": 0.25,
+      "relevance_score": 10.0,
+      "text": "The Italian wine I drink is cheap because it's fruits are picked by literally enslaved Punjabis (if they are lucky enough to survive the bottom of brown migrant boat and then not get deported in chains) https://t.co/Wfhz9iHkn2",
+      "url": "https://x.com/fraseroflovat7/status/2128886227915133075",
+      "source_url": "https://x.com/fraseroflovat7/status/2128886227915133075"
+    },
+    {
+      "id": 1016,
+      "event_id": 1016,
+      "source": "X",
+      "source_post_id": "2128885296502583320",
+      "author": "RunningAfrica__",
+      "published_at": "2026-12-04T16:13:02Z",
+      "collected_at": "2026-12-04T16:33:11Z",
+      "event_type": "RESCUE_OPERATION",
+      "signal_type": "RESCUE_OPERATION",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.25,
+      "event_confidence": 0.25,
+      "relevance_score": 10.0,
+      "text": "Senegal’s navy has rescued 1,350 migrants from nine boats in nine days as more people attempt the dangerous Atlantic crossing to Spain’s #CanaryIslands.\n\nFollow #RunningAfrica for more from across the continent. https://t.co/Rb6XIs6tWB",
+      "url": "https://x.com/RunningAfrica__/status/2128885296502583320",
+      "source_url": "https://x.com/RunningAfrica__/status/2128885296502583320"
     }
   ],
   "event_groups": [
@@ -207,6 +273,93 @@
       "average_confidence": 0.2,
       "created_at": "2026-12-04T06:31:29Z",
       "updated_at": "2026-12-04T06:31:29Z"
+    },
+    {
+      "id": 793,
+      "group_id": 793,
+      "event_type": "BORDER_CROSSING",
+      "dominant_event_type": "BORDER_CROSSING",
+      "title": "BORDER_CROSSING",
+      "representative_text": "@ueusnajwj87954 @dmills3710 These programs (IOM travel loans and ORR Microenterprise Development loans up to $15k) are limited to recently arrived ORR-eligible people: refugees, asylees, SIVs and similar who have been in the US five years or less and lack commercial credit/assets. \n\nA refugee is someone",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "primary_location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "first_seen": "2026-12-04T16:26:59Z",
+      "last_seen": "2026-12-04T16:26:59Z",
+      "source_count": 1,
+      "sources_count": 1,
+      "source_types": [
+        "X"
+      ],
+      "sources": [
+        "X"
+      ],
+      "status": "ACTIVE",
+      "confidence": 0.25,
+      "average_confidence": 0.25,
+      "created_at": "2026-12-04T16:35:17Z",
+      "updated_at": "2026-12-04T16:35:17Z"
+    },
+    {
+      "id": 792,
+      "group_id": 792,
+      "event_type": "DEPORTATION",
+      "dominant_event_type": "DEPORTATION",
+      "title": "DEPORTATION",
+      "representative_text": "The Italian wine I drink is cheap because it's fruits are picked by literally enslaved Punjabis (if they are lucky enough to survive the bottom of brown migrant boat and then not get deported in chains) https://t.co/Wfhz9iHkn2",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "primary_location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "first_seen": "2026-12-04T16:16:44Z",
+      "last_seen": "2026-12-04T16:16:44Z",
+      "source_count": 1,
+      "sources_count": 1,
+      "source_types": [
+        "X"
+      ],
+      "sources": [
+        "X"
+      ],
+      "status": "ACTIVE",
+      "confidence": 0.25,
+      "average_confidence": 0.25,
+      "created_at": "2026-12-04T16:33:47Z",
+      "updated_at": "2026-12-04T16:33:47Z"
+    },
+    {
+      "id": 791,
+      "group_id": 791,
+      "event_type": "RESCUE_OPERATION",
+      "dominant_event_type": "RESCUE_OPERATION",
+      "title": "RESCUE_OPERATION - WESTERN_MEDITERRANEAN",
+      "representative_text": "Senegal’s navy has rescued 1,350 migrants from nine boats in nine days as more people attempt the dangerous Atlantic crossing to Spain’s #CanaryIslands.\n\nFollow #RunningAfrica for more from across the continent. https://t.co/Rb6XIs6tWB",
+      "region": "WESTERN_MEDITERRANEAN",
+      "primary_region": "WESTERN_MEDITERRANEAN",
+      "primary_location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "first_seen": "2026-12-04T16:13:02Z",
+      "last_seen": "2026-12-04T16:13:02Z",
+      "source_count": 1,
+      "sources_count": 1,
+      "source_types": [
+        "X"
+      ],
+      "sources": [
+        "X"
+      ],
+      "status": "ACTIVE",
+      "confidence": 0.25,
+      "average_confidence": 0.25,
+      "created_at": "2026-12-04T16:33:11Z",
+      "updated_at": "2026-12-04T16:33:11Z"
     }
   ],
   "influence_signals": [
@@ -345,6 +498,288 @@
       "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
       "priority_score": 28.0,
       "analyst_priority": "LOW"
+    },
+    {
+      "id": 1564,
+      "source": "X",
+      "source_post_id": "2128882018968875257",
+      "author": "A_Sovereignty",
+      "language": "en",
+      "published_at": "2026-12-04T16:00:00Z",
+      "first_detected_at": "2026-12-04T16:34:37Z",
+      "last_detected_at": "2026-12-04T16:34:37Z",
+      "detection_count": 1,
+      "text": "A Balkan migrant smuggling taskforce has recorded 136 arrests, Europol reports. The business runs across borders, with organisers, drivers and financial networks. Political speeches focus on arrivals; the criminal supply chain earns its money long before anyone reaches the https://t.co/5Uh8erUgLe",
+      "text_excerpt": "A Balkan migrant smuggling taskforce has recorded 136 arrests, Europol reports. The business runs across borders, with organisers, drivers and financial networks. Political speeches focus on arrivals; the criminal supply chain earns its money long before anyone reaches the https://t.co/5Uh8erUgLe",
+      "url": "https://x.com/A_Sovereignty/status/2128882018968875257",
+      "source_url": "https://x.com/A_Sovereignty/status/2128882018968875257",
+      "primary_signal": "MOBILIZATION_COORDINATION",
+      "signal_type": "MOBILIZATION_COORDINATION",
+      "signal_mode": "DIRECT",
+      "signal_intent": "MOBILIZATION_COORDINATION",
+      "priority": "HIGH",
+      "confidence": 0.99,
+      "score": 18.0,
+      "matched_signals": [
+        "MOBILIZATION_COORDINATION"
+      ],
+      "matched_phrases": [
+        [
+          "mobilization",
+          "organisers"
+        ],
+        [
+          "smuggling_ecosystem",
+          "migrant smuggling"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "migrant",
+        "migrant smuggling"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 64.65,
+      "analyst_priority": "HIGH"
+    },
+    {
+      "id": 1560,
+      "source": "X",
+      "source_post_id": "2128889517218394356",
+      "author": "YPG_KURD2023",
+      "language": "en",
+      "published_at": "2026-12-04T16:29:48Z",
+      "first_detected_at": "2026-12-04T16:32:21Z",
+      "last_detected_at": "2026-12-04T16:32:21Z",
+      "detection_count": 1,
+      "text": "@grok @Lifeofassyrian So 138 k in 2014. And what about 2003. How many assyrian refugees entered Kurdistan.\n\nIs Nineveh under kurdish or arabic control?",
+      "text_excerpt": "@grok @Lifeofassyrian So 138 k in 2014. And what about 2003. How many assyrian refugees entered Kurdistan.\n\nIs Nineveh under kurdish or arabic control?",
+      "url": "https://x.com/YPG_KURD2023/status/2128889517218394356",
+      "source_url": "https://x.com/YPG_KURD2023/status/2128889517218394356",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.72,
+      "score": 7.0,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "refugees entered"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT"
+      ],
+      "context_matches": [
+        "refugees"
+      ],
+      "high_value_matches": [
+        "refugees entered"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 25.2,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1561,
+      "source": "X",
+      "source_post_id": "2128889261164241369",
+      "author": "SkyNews",
+      "language": "en",
+      "published_at": "2026-12-04T16:28:47Z",
+      "first_detected_at": "2026-12-04T16:33:47Z",
+      "last_detected_at": "2026-12-04T16:33:47Z",
+      "detection_count": 1,
+      "text": "BREAKING: A child migrant has died following an incident involving a small vessel in the English Channel, Kent Police has said.\n\nSky's @BarnabyPap has the latest ⬇️ https://t.co/cEtr943Ji7",
+      "text_excerpt": "BREAKING: A child migrant has died following an incident involving a small vessel in the English Channel, Kent Police has said.\n\nSky's @BarnabyPap has the latest ⬇️ https://t.co/cEtr943Ji7",
+      "url": "https://x.com/SkyNews/status/2128889261164241369",
+      "source_url": "https://x.com/SkyNews/status/2128889261164241369",
+      "primary_signal": "ROUTE_EARLY_WARNING",
+      "signal_type": "ROUTE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ROUTE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.72,
+      "score": 7.25,
+      "matched_signals": [
+        "ROUTE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "vessel"
+        ],
+        [
+          "enforcement",
+          "Police"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "migrant"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 25.2,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1562,
+      "source": "X",
+      "source_post_id": "2128888622954709390",
+      "author": "Annettewhatmou1",
+      "language": "en",
+      "published_at": "2026-12-04T16:26:15Z",
+      "first_detected_at": "2026-12-04T16:33:47Z",
+      "last_detected_at": "2026-12-04T16:33:47Z",
+      "detection_count": 1,
+      "text": "@TheGNPE What a joker!!! The BBC lies with the omission of facts! Eg : Immigration went down because loads of people ( well qualified) left and were replaced by boat /legal migrants ( limited education)",
+      "text_excerpt": "@TheGNPE What a joker!!! The BBC lies with the omission of facts! Eg : Immigration went down because loads of people ( well qualified) left and were replaced by boat /legal migrants ( limited education)",
+      "url": "https://x.com/Annettewhatmou1/status/2128888622954709390",
+      "source_url": "https://x.com/Annettewhatmou1/status/2128888622954709390",
+      "primary_signal": "ROUTE_EARLY_WARNING",
+      "signal_type": "ROUTE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ROUTE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.5,
+      "matched_signals": [
+        "ROUTE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "boat"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1563,
+      "source": "X",
+      "source_post_id": "2128886042509918252",
+      "author": "b_stevie57977",
+      "language": "en",
+      "published_at": "2026-12-04T16:15:59Z",
+      "first_detected_at": "2026-12-04T16:34:36Z",
+      "last_detected_at": "2026-12-04T16:34:36Z",
+      "detection_count": 1,
+      "text": "@benonwine All eyes on this. The benchmark has been set with 15 months for slashing a dinghy used to transport illegal migrants. Max per guidelines seems appropriate?",
+      "text_excerpt": "@benonwine All eyes on this. The benchmark has been set with 15 months for slashing a dinghy used to transport illegal migrants. Max per guidelines seems appropriate?",
+      "url": "https://x.com/b_stevie57977/status/2128886042509918252",
+      "source_url": "https://x.com/b_stevie57977/status/2128886042509918252",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.75,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "facilitation",
+          "transport illegal migrants"
+        ]
+      ],
+      "matched_groups": [
+        "FACILITATION"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "transport illegal migrants"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
     }
   ],
   "early_warning_signals": [
@@ -482,6 +917,288 @@
       "longitude": null,
       "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
       "priority_score": 28.0,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1564,
+      "source": "X",
+      "source_post_id": "2128882018968875257",
+      "author": "A_Sovereignty",
+      "language": "en",
+      "published_at": "2026-12-04T16:00:00Z",
+      "first_detected_at": "2026-12-04T16:34:37Z",
+      "last_detected_at": "2026-12-04T16:34:37Z",
+      "detection_count": 1,
+      "text": "A Balkan migrant smuggling taskforce has recorded 136 arrests, Europol reports. The business runs across borders, with organisers, drivers and financial networks. Political speeches focus on arrivals; the criminal supply chain earns its money long before anyone reaches the https://t.co/5Uh8erUgLe",
+      "text_excerpt": "A Balkan migrant smuggling taskforce has recorded 136 arrests, Europol reports. The business runs across borders, with organisers, drivers and financial networks. Political speeches focus on arrivals; the criminal supply chain earns its money long before anyone reaches the https://t.co/5Uh8erUgLe",
+      "url": "https://x.com/A_Sovereignty/status/2128882018968875257",
+      "source_url": "https://x.com/A_Sovereignty/status/2128882018968875257",
+      "primary_signal": "MOBILIZATION_COORDINATION",
+      "signal_type": "MOBILIZATION_COORDINATION",
+      "signal_mode": "DIRECT",
+      "signal_intent": "MOBILIZATION_COORDINATION",
+      "priority": "HIGH",
+      "confidence": 0.99,
+      "score": 18.0,
+      "matched_signals": [
+        "MOBILIZATION_COORDINATION"
+      ],
+      "matched_phrases": [
+        [
+          "mobilization",
+          "organisers"
+        ],
+        [
+          "smuggling_ecosystem",
+          "migrant smuggling"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "migrant",
+        "migrant smuggling"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 64.65,
+      "analyst_priority": "HIGH"
+    },
+    {
+      "id": 1560,
+      "source": "X",
+      "source_post_id": "2128889517218394356",
+      "author": "YPG_KURD2023",
+      "language": "en",
+      "published_at": "2026-12-04T16:29:48Z",
+      "first_detected_at": "2026-12-04T16:32:21Z",
+      "last_detected_at": "2026-12-04T16:32:21Z",
+      "detection_count": 1,
+      "text": "@grok @Lifeofassyrian So 138 k in 2014. And what about 2003. How many assyrian refugees entered Kurdistan.\n\nIs Nineveh under kurdish or arabic control?",
+      "text_excerpt": "@grok @Lifeofassyrian So 138 k in 2014. And what about 2003. How many assyrian refugees entered Kurdistan.\n\nIs Nineveh under kurdish or arabic control?",
+      "url": "https://x.com/YPG_KURD2023/status/2128889517218394356",
+      "source_url": "https://x.com/YPG_KURD2023/status/2128889517218394356",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.72,
+      "score": 7.0,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "refugees entered"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT"
+      ],
+      "context_matches": [
+        "refugees"
+      ],
+      "high_value_matches": [
+        "refugees entered"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 25.2,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1561,
+      "source": "X",
+      "source_post_id": "2128889261164241369",
+      "author": "SkyNews",
+      "language": "en",
+      "published_at": "2026-12-04T16:28:47Z",
+      "first_detected_at": "2026-12-04T16:33:47Z",
+      "last_detected_at": "2026-12-04T16:33:47Z",
+      "detection_count": 1,
+      "text": "BREAKING: A child migrant has died following an incident involving a small vessel in the English Channel, Kent Police has said.\n\nSky's @BarnabyPap has the latest ⬇️ https://t.co/cEtr943Ji7",
+      "text_excerpt": "BREAKING: A child migrant has died following an incident involving a small vessel in the English Channel, Kent Police has said.\n\nSky's @BarnabyPap has the latest ⬇️ https://t.co/cEtr943Ji7",
+      "url": "https://x.com/SkyNews/status/2128889261164241369",
+      "source_url": "https://x.com/SkyNews/status/2128889261164241369",
+      "primary_signal": "ROUTE_EARLY_WARNING",
+      "signal_type": "ROUTE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ROUTE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.72,
+      "score": 7.25,
+      "matched_signals": [
+        "ROUTE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "vessel"
+        ],
+        [
+          "enforcement",
+          "Police"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "migrant"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 25.2,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1562,
+      "source": "X",
+      "source_post_id": "2128888622954709390",
+      "author": "Annettewhatmou1",
+      "language": "en",
+      "published_at": "2026-12-04T16:26:15Z",
+      "first_detected_at": "2026-12-04T16:33:47Z",
+      "last_detected_at": "2026-12-04T16:33:47Z",
+      "detection_count": 1,
+      "text": "@TheGNPE What a joker!!! The BBC lies with the omission of facts! Eg : Immigration went down because loads of people ( well qualified) left and were replaced by boat /legal migrants ( limited education)",
+      "text_excerpt": "@TheGNPE What a joker!!! The BBC lies with the omission of facts! Eg : Immigration went down because loads of people ( well qualified) left and were replaced by boat /legal migrants ( limited education)",
+      "url": "https://x.com/Annettewhatmou1/status/2128888622954709390",
+      "source_url": "https://x.com/Annettewhatmou1/status/2128888622954709390",
+      "primary_signal": "ROUTE_EARLY_WARNING",
+      "signal_type": "ROUTE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ROUTE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.5,
+      "matched_signals": [
+        "ROUTE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "boat"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1563,
+      "source": "X",
+      "source_post_id": "2128886042509918252",
+      "author": "b_stevie57977",
+      "language": "en",
+      "published_at": "2026-12-04T16:15:59Z",
+      "first_detected_at": "2026-12-04T16:34:36Z",
+      "last_detected_at": "2026-12-04T16:34:36Z",
+      "detection_count": 1,
+      "text": "@benonwine All eyes on this. The benchmark has been set with 15 months for slashing a dinghy used to transport illegal migrants. Max per guidelines seems appropriate?",
+      "text_excerpt": "@benonwine All eyes on this. The benchmark has been set with 15 months for slashing a dinghy used to transport illegal migrants. Max per guidelines seems appropriate?",
+      "url": "https://x.com/b_stevie57977/status/2128886042509918252",
+      "source_url": "https://x.com/b_stevie57977/status/2128886042509918252",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.75,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "facilitation",
+          "transport illegal migrants"
+        ]
+      ],
+      "matched_groups": [
+        "FACILITATION"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "transport illegal migrants"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
       "analyst_priority": "LOW"
     }
   ],
@@ -651,6 +1368,78 @@
       ],
       "independent_author_count": 1,
       "platform_count": 1
+    },
+    {
+      "id": 1564,
+      "source": "X",
+      "source_post_id": "2128882018968875257",
+      "author": "A_Sovereignty",
+      "language": "en",
+      "published_at": "2026-12-04T16:00:00Z",
+      "first_detected_at": "2026-12-04T16:34:37Z",
+      "last_detected_at": "2026-12-04T16:34:37Z",
+      "detection_count": 1,
+      "text": "A Balkan migrant smuggling taskforce has recorded 136 arrests, Europol reports. The business runs across borders, with organisers, drivers and financial networks. Political speeches focus on arrivals; the criminal supply chain earns its money long before anyone reaches the https://t.co/5Uh8erUgLe",
+      "text_excerpt": "A Balkan migrant smuggling taskforce has recorded 136 arrests, Europol reports. The business runs across borders, with organisers, drivers and financial networks. Political speeches focus on arrivals; the criminal supply chain earns its money long before anyone reaches the https://t.co/5Uh8erUgLe",
+      "url": "https://x.com/A_Sovereignty/status/2128882018968875257",
+      "source_url": "https://x.com/A_Sovereignty/status/2128882018968875257",
+      "primary_signal": "MOBILIZATION_COORDINATION",
+      "signal_type": "MOBILIZATION_COORDINATION",
+      "signal_mode": "DIRECT",
+      "signal_intent": "MOBILIZATION_COORDINATION",
+      "priority": "HIGH",
+      "confidence": 0.99,
+      "score": 18.0,
+      "matched_signals": [
+        "MOBILIZATION_COORDINATION"
+      ],
+      "matched_phrases": [
+        [
+          "mobilization",
+          "organisers"
+        ],
+        [
+          "smuggling_ecosystem",
+          "migrant smuggling"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "migrant",
+        "migrant smuggling"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 64.65,
+      "analyst_priority": "HIGH",
+      "related_posts_count": 1,
+      "related_post_ids": [
+        "2128882018968875257"
+      ],
+      "related_authors": [
+        "A_Sovereignty"
+      ],
+      "related_urls": [
+        "https://x.com/A_Sovereignty/status/2128882018968875257"
+      ],
+      "related_sources": [
+        "X"
+      ],
+      "independent_author_count": 1,
+      "platform_count": 1
     }
   ],
   "information_signals": [
@@ -690,9 +1479,306 @@
       "first_collected_at": "2026-12-04T06:30:08Z",
       "last_collected_at": "2026-12-04T06:30:08Z",
       "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30145",
+      "timestamp": "2026-12-04T16:30:48Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2128889767488061912",
+      "author": "positiv69path",
+      "url": "https://x.com/positiv69path/status/2128889767488061912",
+      "source_url": "https://x.com/positiv69path/status/2128889767488061912",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "crossing"
+      ],
+      "freshness_cues": [],
+      "text": "@Persianserene1 Are you trying to let afghans forget how you behaved to them for centuries Specially to the refugees living in Iran and ppl who try to cross the border into Iran?",
+      "text_excerpt": "@Persianserene1 Are you trying to let afghans forget how you behaved to them for centuries Specially to the refugees living in Iran and ppl who try to cross the border into Iran?",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-04T16:33:10Z",
+      "last_collected_at": "2026-12-04T16:33:10Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30146",
+      "timestamp": "2026-12-04T16:30:37Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2128889723103883484",
+      "author": "positiv69path",
+      "url": "https://x.com/positiv69path/status/2128889723103883484",
+      "source_url": "https://x.com/positiv69path/status/2128889723103883484",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "crossing"
+      ],
+      "freshness_cues": [],
+      "text": "@burhan_uddin_0 @Persianserene1 Are you trying to let afghans forget how you behaved to them for centuries Specially to the refugees living in Iran and ppl who try to cross the border into Iran?",
+      "text_excerpt": "@burhan_uddin_0 @Persianserene1 Are you trying to let afghans forget how you behaved to them for centuries Specially to the refugees living in Iran and ppl who try to cross the border into Iran?",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-04T16:33:10Z",
+      "last_collected_at": "2026-12-04T16:33:10Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30163",
+      "timestamp": "2026-12-04T16:20:51Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2128887263216185758",
+      "author": "GeorgeUnltd",
+      "url": "https://x.com/GeorgeUnltd/status/2128887263216185758",
+      "source_url": "https://x.com/GeorgeUnltd/status/2128887263216185758",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "channel",
+        "boat"
+      ],
+      "freshness_cues": [],
+      "text": "“A child migrant has died after a small boat incident in the English Channel” https://t.co/wyM7wwlwzh https://t.co/UgzwJQgdny",
+      "text_excerpt": "“A child migrant has died after a small boat incident in the English Channel” https://t.co/wyM7wwlwzh https://t.co/UgzwJQgdny",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-04T16:33:47Z",
+      "last_collected_at": "2026-12-04T16:33:47Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30149",
+      "timestamp": "2026-12-04T16:19:06Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2128886825989124584",
+      "author": "Andrewroysmith",
+      "url": "https://x.com/Andrewroysmith/status/2128886825989124584",
+      "source_url": "https://x.com/Andrewroysmith/status/2128886825989124584",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 30,
+      "information_score": 3,
+      "matched_information_cues": [
+        "crossing",
+        "channel",
+        "boat"
+      ],
+      "freshness_cues": [],
+      "text": "@KennyJPeppers @PolitlcsUK Kind of agree but also you're playing up to their narrative that a migrant is a bad thing. It's literally just describing what he was doing on the channel much in the same as calling someone a passenger who dies on a ferry boat crossing.",
+      "text_excerpt": "@KennyJPeppers @PolitlcsUK Kind of agree but also you're playing up to their narrative that a migrant is a bad thing. It's literally just describing what he was doing on the channel much in the same as calling someone a passenger who dies on a ferry boat crossing.",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-04T16:33:11Z",
+      "last_collected_at": "2026-12-04T16:33:11Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30165",
+      "timestamp": "2026-12-04T16:17:28Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2128886415736062044",
+      "author": "dedemitZen",
+      "url": "https://x.com/dedemitZen/status/2128886415736062044",
+      "source_url": "https://x.com/dedemitZen/status/2128886415736062044",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "boat",
+        "deportation"
+      ],
+      "freshness_cues": [],
+      "text": "@MarioNawfal if you already got the solid proof of the crime then why not just execute that two afghan small-boat migrants to death?\ndeported them after what they have done?\n\nsuch a low EQ decision.",
+      "text_excerpt": "@MarioNawfal if you already got the solid proof of the crime then why not just execute that two afghan small-boat migrants to death?\ndeported them after what they have done?\n\nsuch a low EQ decision.",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-04T16:33:47Z",
+      "last_collected_at": "2026-12-04T16:33:47Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30152",
+      "timestamp": "2026-12-04T16:11:59Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2128885032807022776",
+      "author": "sspersorenson",
+      "url": "https://x.com/sspersorenson/status/2128885032807022776",
+      "source_url": "https://x.com/sspersorenson/status/2128885032807022776",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "channel"
+      ],
+      "freshness_cues": [],
+      "text": "@PolitlcsUK Our government is 100% responsible for any migrant deaths in the Channel. They could put a stop to this at any time, but they continue to shirk responsibility and leave our border wide open. \n\nThese deaths are on you, too.",
+      "text_excerpt": "@PolitlcsUK Our government is 100% responsible for any migrant deaths in the Channel. They could put a stop to this at any time, but they continue to shirk responsibility and leave our border wide open. \n\nThese deaths are on you, too.",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-04T16:33:11Z",
+      "last_collected_at": "2026-12-04T16:33:11Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30186",
+      "timestamp": "2026-12-04T16:10:00Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2128884533856714961",
+      "author": "MarioNawfal",
+      "url": "https://x.com/MarioNawfal/status/2128884533856714961",
+      "source_url": "https://x.com/MarioNawfal/status/2128884533856714961",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "boat",
+        "arrival"
+      ],
+      "freshness_cues": [],
+      "text": "🇬🇧🇦🇫 Two Afghan small-boat migrants who arrived in 2023 just got convicted of raping and sexually assaulting a 14-year-old autistic girl on a London-bound train. \n\nRahimi raped her in the toilet after assaulting her in the carriage, then handed her to his friend Sadat because",
+      "text_excerpt": "🇬🇧🇦🇫 Two Afghan small-boat migrants who arrived in 2023 just got convicted of raping and sexually assaulting a 14-year-old autistic girl on a London-bound train. \n\nRahimi raped her in the toilet after assaulting her in the carriage, then handed her to his friend Sadat because",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-04T16:35:18Z",
+      "last_collected_at": "2026-12-04T16:35:18Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30153",
+      "timestamp": "2026-12-04T16:08:34Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2128884173918097511",
+      "author": "unownz2pd",
+      "url": "https://x.com/unownz2pd/status/2128884173918097511",
+      "source_url": "https://x.com/unownz2pd/status/2128884173918097511",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "crossing",
+        "channel"
+      ],
+      "freshness_cues": [],
+      "text": "French riot police have sparked outrage after forcibly removing British journalists from a beach in northern France while groups of illegal migrants were reportedly allowed to enter the Channel and attempt the crossing to Britain.\n\nThe extraordinary scenes raise serious questions https://t.co/d3Luuuijkx",
+      "text_excerpt": "French riot police have sparked outrage after forcibly removing British journalists from a beach in northern France while groups of illegal migrants were reportedly allowed to enter the Channel and attempt the crossing to Britain.\n\nThe extraordinary scenes raise serious questions https://t.co/d3Luuuijkx",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-04T16:33:11Z",
+      "last_collected_at": "2026-12-04T16:33:11Z",
+      "collection_count": 1
     }
   ],
-  "last_archived_at": "2026-12-04T06:31:39.737798+00:00",
+  "last_archived_at": "2026-12-04T16:35:25.547975+00:00",
   "telegram_posts": [
     {
       "source": "TELEGRAM",
@@ -821,6 +1907,198 @@
       "editorial_review_only": true,
       "is_operational": false,
       "is_noise": false
+    }
+  ],
+  "crossing_access_signals": [
+    {
+      "id": 1564,
+      "source": "X",
+      "source_post_id": "2128882018968875257",
+      "author": "A_Sovereignty",
+      "language": "en",
+      "published_at": "2026-12-04T16:00:00Z",
+      "first_detected_at": "2026-12-04T16:34:37Z",
+      "last_detected_at": "2026-12-04T16:34:37Z",
+      "detection_count": 1,
+      "text": "A Balkan migrant smuggling taskforce has recorded 136 arrests, Europol reports. The business runs across borders, with organisers, drivers and financial networks. Political speeches focus on arrivals; the criminal supply chain earns its money long before anyone reaches the https://t.co/5Uh8erUgLe",
+      "text_excerpt": "A Balkan migrant smuggling taskforce has recorded 136 arrests, Europol reports. The business runs across borders, with organisers, drivers and financial networks. Political speeches focus on arrivals; the criminal supply chain earns its money long before anyone reaches the https://t.co/5Uh8erUgLe",
+      "url": "https://x.com/A_Sovereignty/status/2128882018968875257",
+      "source_url": "https://x.com/A_Sovereignty/status/2128882018968875257",
+      "primary_signal": "MOBILIZATION_COORDINATION",
+      "signal_type": "MOBILIZATION_COORDINATION",
+      "signal_mode": "DIRECT",
+      "signal_intent": "MOBILIZATION_COORDINATION",
+      "priority": "HIGH",
+      "confidence": 0.99,
+      "score": 18.0,
+      "matched_signals": [
+        "MOBILIZATION_COORDINATION"
+      ],
+      "matched_phrases": [
+        [
+          "mobilization",
+          "organisers"
+        ],
+        [
+          "smuggling_ecosystem",
+          "migrant smuggling"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "migrant",
+        "migrant smuggling"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 64.65,
+      "analyst_priority": "HIGH"
+    }
+  ],
+  "access_signals": [
+    {
+      "id": 1564,
+      "source": "X",
+      "source_post_id": "2128882018968875257",
+      "author": "A_Sovereignty",
+      "language": "en",
+      "published_at": "2026-12-04T16:00:00Z",
+      "first_detected_at": "2026-12-04T16:34:37Z",
+      "last_detected_at": "2026-12-04T16:34:37Z",
+      "detection_count": 1,
+      "text": "A Balkan migrant smuggling taskforce has recorded 136 arrests, Europol reports. The business runs across borders, with organisers, drivers and financial networks. Political speeches focus on arrivals; the criminal supply chain earns its money long before anyone reaches the https://t.co/5Uh8erUgLe",
+      "text_excerpt": "A Balkan migrant smuggling taskforce has recorded 136 arrests, Europol reports. The business runs across borders, with organisers, drivers and financial networks. Political speeches focus on arrivals; the criminal supply chain earns its money long before anyone reaches the https://t.co/5Uh8erUgLe",
+      "url": "https://x.com/A_Sovereignty/status/2128882018968875257",
+      "source_url": "https://x.com/A_Sovereignty/status/2128882018968875257",
+      "primary_signal": "MOBILIZATION_COORDINATION",
+      "signal_type": "MOBILIZATION_COORDINATION",
+      "signal_mode": "DIRECT",
+      "signal_intent": "MOBILIZATION_COORDINATION",
+      "priority": "HIGH",
+      "confidence": 0.99,
+      "score": 18.0,
+      "matched_signals": [
+        "MOBILIZATION_COORDINATION"
+      ],
+      "matched_phrases": [
+        [
+          "mobilization",
+          "organisers"
+        ],
+        [
+          "smuggling_ecosystem",
+          "migrant smuggling"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "migrant",
+        "migrant smuggling"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 64.65,
+      "analyst_priority": "HIGH"
+    }
+  ],
+  "top_crossing_access_posts": [
+    {
+      "id": 1564,
+      "source": "X",
+      "source_post_id": "2128882018968875257",
+      "author": "A_Sovereignty",
+      "language": "en",
+      "published_at": "2026-12-04T16:00:00Z",
+      "first_detected_at": "2026-12-04T16:34:37Z",
+      "last_detected_at": "2026-12-04T16:34:37Z",
+      "detection_count": 1,
+      "text": "A Balkan migrant smuggling taskforce has recorded 136 arrests, Europol reports. The business runs across borders, with organisers, drivers and financial networks. Political speeches focus on arrivals; the criminal supply chain earns its money long before anyone reaches the https://t.co/5Uh8erUgLe",
+      "text_excerpt": "A Balkan migrant smuggling taskforce has recorded 136 arrests, Europol reports. The business runs across borders, with organisers, drivers and financial networks. Political speeches focus on arrivals; the criminal supply chain earns its money long before anyone reaches the https://t.co/5Uh8erUgLe",
+      "url": "https://x.com/A_Sovereignty/status/2128882018968875257",
+      "source_url": "https://x.com/A_Sovereignty/status/2128882018968875257",
+      "primary_signal": "MOBILIZATION_COORDINATION",
+      "signal_type": "MOBILIZATION_COORDINATION",
+      "signal_mode": "DIRECT",
+      "signal_intent": "MOBILIZATION_COORDINATION",
+      "priority": "HIGH",
+      "confidence": 0.99,
+      "score": 18.0,
+      "matched_signals": [
+        "MOBILIZATION_COORDINATION"
+      ],
+      "matched_phrases": [
+        [
+          "mobilization",
+          "organisers"
+        ],
+        [
+          "smuggling_ecosystem",
+          "migrant smuggling"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "migrant",
+        "migrant smuggling"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 64.65,
+      "analyst_priority": "HIGH",
+      "related_posts_count": 1,
+      "related_post_ids": [
+        "2128882018968875257"
+      ],
+      "related_authors": [
+        "A_Sovereignty"
+      ],
+      "related_urls": [
+        "https://x.com/A_Sovereignty/status/2128882018968875257"
+      ],
+      "related_sources": [
+        "X"
+      ],
+      "independent_author_count": 1,
+      "platform_count": 1
     }
   ]
 }
