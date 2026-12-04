@@ -276,6 +276,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-04T16:35:51.905989+00:00"
+    },
+    "information:30152": {
+      "hu_text": "@PolitlcsUK Kormányunk 100%-ban felelős a Csatornában történt migráns halálesetekért. Bármikor megállíthatnák ezt, de továbbra is hárítják a felelősséget, és nyitva hagyják a határainkat. Ezek a halálesetek rajtuk is múlnak.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az állítás súlyos felelősségre vonást tartalmaz a kormány felé, de nincs megerősített bizonyíték a halálesetek közvetlen okáról vagy a kormány mulasztásáról.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-04T16:36:10.987396+00:00"
+    },
+    "information:30153": {
+      "hu_text": "Francia rendőrségi erőszak váltott ki felháborodást, miután erőszakkal eltávolították a brit újságírókat egy észak-franciaországi tengerpartról, miközben illegális migráns csoportok állítólag bejutottak a Csatornába és megpróbáltak átkelni Nagy-Britanniába. Ezek a rendkívüli események komoly kérdéseket vetnek fel.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az eseményekről nincs független megerősítés, az állítások részben közösségi médiás beszámolókra alapozódnak.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-04T16:36:10.987414+00:00"
+    },
+    "information:30163": {
+      "hu_text": "Egy gyermek migráns meghalt egy kis hajós baleset után az Angol Csatornában.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Halálesetről szóló állítás, amely fontos humanitárius és migrációs esemény, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-04T16:36:10.987419+00:00"
+    },
+    "information:30165": {
+      "hu_text": "@MarioNawfal Ha már megvan a szilárd bizonyíték a bűncselekményről, akkor miért nem végeznek ki két afgán kis hajós migránst? Kitoloncolják őket a tettük után? Ez egy nagyon alacsony érzelmi intelligenciájú döntés.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy vélemény és érzelmi reakció, nem tényállítás, ezért nem igényel különösebb ellenőrzést.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-04T16:36:10.987423+00:00"
+    },
+    "information:30186": {
+      "hu_text": "🇬🇧🇦🇫 Két afgán kis hajós migránst 2023-ban elítéltek egy 14 éves autista lány megerőszakolásáért és szexuális zaklatásáért egy Londonba tartó vonaton. Rahimi a vécében erőszakolta meg a lányt, miután a kocsiban bántalmazta, majd átadta barátjának, Sadatnak.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Súlyos bűncselekményről szóló állítás, de nincs független, hivatalos forrásból származó megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-04T16:36:10.987427+00:00"
+    },
+    "record:2128882018968875257": {
+      "hu_text": "Egy balkáni migráns csempészettel foglalkozó munkacsoport 136 letartóztatást regisztrált, jelentette az Europol. Az üzlet határokon átível, szervezőkkel, sofőrökkel és pénzügyi hálózatokkal. A politikai beszédek az érkezésekre fókuszálnak; a bűnözői ellátási lánc már jóval azelőtt keres pénzt, hogy bárki elérné a célországot.",
+      "content_category": "FACILITATION",
+      "verification_status": "VERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az Europol hivatalos jelentésére alapozott információ, amely migráns csempészettel kapcsolatos bűnügyi adatokat tartalmaz.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-04T16:36:10.987430+00:00"
     }
   },
   "legacy_reviews": {}
