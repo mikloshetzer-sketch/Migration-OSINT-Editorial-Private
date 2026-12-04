@@ -471,9 +471,49 @@
       "first_collected_at": "2026-12-03T05:47:55Z",
       "last_collected_at": "2026-12-03T05:47:55Z",
       "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30114",
+      "timestamp": "2026-12-03T22:37:49Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_117724772430991501",
+      "author": null,
+      "url": "https://mastodon.social/@astigdotph/117724772430991501",
+      "source_url": "https://mastodon.social/@astigdotph/117724772430991501",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 40,
+      "information_score": 4,
+      "matched_information_cues": [
+        "vessel",
+        "interception",
+        "smuggling"
+      ],
+      "freshness_cues": [
+        "now"
+      ],
+      "text": "8 trucks, P400 million in smuggled cigarettes, 14 arrested in Batangas Police intercepted eight trucks loaded with about 8,000 master cases of smuggled cigarettes in San Juan, Batangas, and arrested 14 drivers and helpers. Customs is now tracing the vessel that brought the cargo. # Smuggling # Batangas # BureauOfCustoms # PNP # Philippines https:// astig.ph/batangas-p400-million -smuggled-cigarettes-8-trucks-14-arrested-2026/",
+      "text_excerpt": "8 trucks, P400 million in smuggled cigarettes, 14 arrested in Batangas Police intercepted eight trucks loaded with about 8,000 master cases of smuggled cigarettes in San Juan, Batangas, and arrested 14 drivers and helpers. Customs is now tracing the vessel that brought the cargo. # Smuggling # Batangas # BureauOfCustoms # PNP # Philippines https:// astig.ph/batangas-p400-million -smuggled-cigarettes-8-trucks-14-arres…",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-04T06:31:09Z",
+      "last_collected_at": "2026-12-04T06:31:09Z",
+      "collection_count": 1
     }
   ],
-  "last_archived_at": "2026-12-03T05:52:27.542269+00:00",
+  "last_archived_at": "2026-12-04T06:31:34.334254+00:00",
   "telegram_posts": [
     {
       "source": "TELEGRAM",
