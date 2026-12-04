@@ -133,6 +133,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-04T06:32:30.226475+00:00"
+    },
+    "telegram:1261826972:55372": {
+      "hu_text": "Egy bevándorló felszállt a Cádiz CF buszára, és Ceutából való távozáskor fedezték fel, hogy a jármű alvázában rejtőzött, miután a csapat legyőzte az AD Ceutát.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás egy konkrét eseményről szól, de nincs független megerősítés vagy további bizonyíték a hitelességhez.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-04T06:32:41.698341+00:00"
+    },
+    "telegram:1261826972:55374": {
+      "hu_text": "Marlaska megvédi helyettesét, és azt állítja, hogy ő támogatta a Ceutában kialakult válsággal kapcsolatos döntéseket. Marlaska vállalja a belügyminisztérium döntéseinek felelősségét, és támogatja Aina Calvót, miután az ügyészség kihallgatását kérte.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Politikai nyilatkozat, amely egy hivatalos személy véleményét tükrözi, de nincs további bizonyíték a döntések részleteiről vagy azok hatásairól.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-04T06:32:41.698361+00:00"
+    },
+    "telegram:1261826972:55390": {
+      "hu_text": "Több mint 1200 marokkóit térítettek vissza vagy utasítottak ki Ceutából Marokkóba három nap alatt, ami rekord számadat. Ez nagyrészt a Loma Colmenar és Los Rosales telepek felszámolásával kapcsolatos intézkedésekhez kötődik.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az állítás jelentős migrációs eseményről szól, amely fontos a határbiztonság és migrációs folyamatok szempontjából, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-04T06:32:41.698377+00:00"
+    },
+    "telegram:1261826972:55393": {
+      "hu_text": "Egy különös rejtekhelyen három bevándorlót találtak meg, akik egy pálmafa mögött bújtak meg a Club Natación Caballa közelében, a vízelvezető alagút magasságában. A rendőrség, a katonák és a polgárőrség közösen lépett fel az ügyben.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Konkrét eseményről szóló beszámoló, amely migrációs helyzetet érint, de nincs további bizonyíték vagy független forrás.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-04T06:32:41.698380+00:00"
+    },
+    "telegram:1261826972:55403": {
+      "hu_text": "Ceuta kórházának sürgősségi osztályán július vége óta több mint 34 000 ellátást végeztek. Az utolsó epidemiológiai jelentés szerint a válság kezdete óta a bevándorlók között hét HIV-fertőzést, hat B és C típusú hepatitisz esetet, valamint 15 bárányhimlős esetet regisztráltak.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Egészségügyi és humanitárius helyzetet érintő adatokat közöl, amelyek fontosak a migrációs válság megértéséhez, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-04T06:32:41.698382+00:00"
+    },
+    "telegram:1604168769:12862": {
+      "hu_text": "2027-ben a munkavállalói engedélyek árai Oroszországban tovább emelkednek, és az idei évben rekordmagas szintet értek el. A részletes videóban megtekinthetőek az árak alakulásának részletei.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Árpolitikai információ migránsok számára, amely fontos lehet a migrációs szándékok és feltételek megértéséhez, de nincs további bizonyíték vagy hivatalos forrás.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-04T06:32:41.698385+00:00"
     }
   },
   "legacy_reviews": {}
