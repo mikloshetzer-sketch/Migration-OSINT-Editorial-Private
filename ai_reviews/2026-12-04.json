@@ -342,6 +342,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-04T16:36:10.987430+00:00"
+    },
+    "record:2128885296502583320": {
+      "hu_text": "Szenegál haditengerészete kilenc nap alatt kilenc hajóról 1350 migránst mentett ki, miközben egyre többen próbálják meg az Atlanti-óceán veszélyes átkelését Spanyolország Kanári-szigetei felé.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés konkrét mentési műveletről számol be, amely fontos humanitárius esemény. Az állítás ellenőrzése szükséges, mivel nem hivatalos forrásból származik.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-04T16:36:33.451341+00:00"
+    },
+    "record:2128886042509918252": {
+      "hu_text": "@benonwine Mindenki erre figyel. A mérce megvan: 15 hónap a csónakok megsemmisítésére, amelyeket illegális migránsok szállítására használnak. Az irányelvek szerinti maximális idő megfelelőnek tűnik?",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés egy politikai véleményt vagy javaslatot tartalmaz a migrációs eszközök kezeléséről, de nem tartalmaz konkrét tényeket vagy bizonyítékokat.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-04T16:36:33.451358+00:00"
+    },
+    "record:2128886227915133075": {
+      "hu_text": "Az általam fogyasztott olasz bor olcsó, mert a gyümölcsét szó szerint rabszolgasorban élő pandzsábiak szedik (ha szerencséjük van, túlélnek egy migránshajó alját, és nem deportálják őket láncokkal).",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Ez egy személyes vélemény és állítás a munkaerő kizsákmányolásáról, amely nem bizonyított, és erősen szubjektív, ezért ellenőrzésre szorulhat.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-04T16:36:33.451363+00:00"
+    },
+    "record:2128888622954709390": {
+      "hu_text": "@TheGNPE Micsoda bohóc!!! A BBC hazudik azzal, hogy kihagy tényeket! Például: a bevándorlás csökkent, mert sok (jól képzett) ember elment, és őket csónakos/legális migránsok (korlátozott iskolázottsággal) váltották fel.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy politikai vélemény és kritika a médiáról, amely nem tartalmaz konkrét bizonyítható tényeket, így nem igényel magas prioritású ellenőrzést.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-04T16:36:33.451367+00:00"
+    },
+    "record:2128888808439439449": {
+      "hu_text": "@ueusnajwj87954 @dmills3710 Ezek a programok (IOM utazási kölcsönök és ORR mikro-vállalkozás fejlesztési kölcsönök akár 15 ezer dollárig) csak az ORR jogosultak számára érhetők el, akik az USA-ban öt évnél rövidebb ideje tartózkodnak, és nincs kereskedelmi hitelük vagy vagyonuk. A menekült olyan személy, aki...",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés hivatalos programokra utal, de nem tartalmaz konkrét adatokat vagy bizonyítékokat, ezért ellenőrzésre szorulhat.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-04T16:36:33.451371+00:00"
+    },
+    "record:2128889261164241369": {
+      "hu_text": "FRISS HÍR: Egy gyermek migráns meghalt egy kis hajóval történt incidens következtében az angol csatornában, közölte a kent-i rendőrség.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Halálos balesetről számol be, amely jelentős migrációs esemény. Az állítás ellenőrzése fontos a pontosság miatt.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-04T16:36:33.451374+00:00"
     }
   },
   "legacy_reviews": {}
