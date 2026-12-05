@@ -518,6 +518,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-05T09:59:17.593316+00:00"
+    },
+    "group:801": {
+      "hu_text": "Oroszország nem fog tükörszerűen lezárni határátkelőhelyeket válaszul Észtország lépéseire. Dmitrij Ljubinszkij orosz külügyminiszter-helyettes szerint lesznek válaszintézkedések, de nem tükrözni fogják Észtország döntéseit. Az észt oldal december 1-jén lezárta a szárazföldi határt Oroszországgal, és fél év múlva felülvizsgálhatják ezt a döntést.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás hivatalos orosz külügyi nyilatkozaton alapul, de nincs további független megerősítés. Fontos a határbiztonsági intézkedések megértéséhez.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T18:36:37.075529+00:00"
+    },
+    "information:30335": {
+      "hu_text": "Az alacsony születésszám oka, hogy az emberek nem tudnak házat venni vagy megfizetni az élelmet. Túl nagy a kereslet és kevés a kínálat, amit több tényező okoz, különösen a tömeges bevándorlás. Egyesek szerint migránsokat kell kitoloncolni és lezárni a határt, hogy a fehér emberek újra gyereket vállaljanak.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy politikai vélemény és társadalmi diskurzus része, nem tényállítás. Nem igényel azonnali ellenőrzést.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T18:36:37.075551+00:00"
+    },
+    "information:30336": {
+      "hu_text": "Százak illegális migránsok átkelnek az angol csatornán második napja egymás után, hogy eljussanak Nagy-Britanniába. A helyi média szerint az első három hét után javuló időjárást használták ki. Csak tegnap körülbelül 300 ember érkezett felfújható csónakokon.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az állítás aktuális migrációs eseményről szól, de nincs független megerősítés. Fontos a migrációs nyomás megértéséhez.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T18:36:37.075555+00:00"
+    },
+    "information:30340": {
+      "hu_text": "A csónakokat teljesen meg kell állítani Franciaországból való induláskor, és kampányt kell indítani, hogy minden migránst figyelmeztessenek az átkelés halálos kockázatára. Ha valaki figyelmen kívül hagyja a figyelmeztetést, akkor mindenki megtett mindent, amit lehetett.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy vélemény a migrációs kockázatokról és intézkedésekről, nem tényállítás. Nem igényel azonnali ellenőrzést.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T18:36:37.075558+00:00"
+    },
+    "information:30341": {
+      "hu_text": "Egy 11 éves lány meghalt az angol csatorna átkelése közben, miközben 303 migráns érkezett az Egyesült Királyságba.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az állítás súlyos migrációs eseményről szól, de nincs független megerősítés. Fontos a humanitárius helyzet megértéséhez.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T18:36:37.075560+00:00"
+    },
+    "group:802": {
+      "hu_text": "Ha esetleg lemaradtál: ✈️ LÉGIJÁRAT UTASAIAT AZ ICE ŐRIZETBE VETTE\nKét illegális migránst tartóztattak le az ICE ügynökei, miközben egy Seattle-ben induló Alaska Airlines járaton utaztak.\n\n\"A munkavállalási engedély nem azonos a törvényes bevándorlási státusszal. Tudom, hogy ez érzelmileg megterhelő helyzet, de végső soron a törvény az, ami számít.\"",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás egy konkrét eseményről szól, de nincs megerősített forrás vagy bizonyíték a letartóztatásról. A jogi megállapítás általános, de nem ellenőrzött. Emiatt az állítás ellenőrzése szükséges lehet.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T18:36:56.476646+00:00"
     }
   },
   "legacy_reviews": {}
