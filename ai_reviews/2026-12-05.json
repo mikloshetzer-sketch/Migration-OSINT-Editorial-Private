@@ -485,6 +485,39 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-05T09:59:04.059520+00:00"
+    },
+    "telegram:1604168769:12879": {
+      "hu_text": "„A nyugati országok migrációs bombát akarnak robbantani Oroszországban.” Orosz szakértők nagy veszélyként tekintenek a migránsokra. Igor Siskin, a FÁK országok intézetének szakértője a Szabad sajtónak adott interjúban a jelenlegi migrációs válságot a Szovjetunió felbomlásának és Közép-Ázsia gazdasági nehézségeinek közvetlen következményének tartja. A szakértő szerint a nyugati országok kihasználják ezt a helyzetet, hogy Oroszországon belül „migrációs bombát” robbantsanak, ezért az országnak szigorúan szabályoznia és csökkentenie kell a migrációs áramlatokat.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés egy orosz szakértő véleményét tartalmazza, amely politikai narratívát közvetít, de nincs megerősített bizonyíték a migrációs bomba szándékos robbantására. Ezért ellenőrzésre szorul, de nem bizonyított.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T09:59:17.593291+00:00"
+    },
+    "telegram:1604168769:12880": {
+      "hu_text": "Az Egyesült Államokban több mint 5 ezer migráns sofőrt tartóztattak le. Az amerikai kormány 5 188 migránst vett őrizetbe, akik illegálisan szereztek kereskedelmi vezetői engedélyt, és több mint 31 ezer dokumentumot érvénytelenítettek. A razziák során üzbég, kirgiz és kazah állampolgárokat is elfogtak.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés konkrét adatokat közöl egy amerikai razziáról, de nincs független forrás vagy hivatalos megerősítés. Fontos információ migrációs biztonsági szempontból, ezért ellenőrzés szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T09:59:17.593313+00:00"
+    },
+    "telegram:1604168769:12881": {
+      "hu_text": "Küldj pénzt Oroszországból Üzbegisztánba 0% jutalékkal! Most még kényelmesebb és előnyösebb pénzátutalást végezni Oroszországból Üzbegisztánba az Unired alkalmazáson keresztül. Minden kártyára jutalék nélkül küldhetsz pénzt, és ha Universalbank VISA kártyára utalsz, még kedvezőbb az árfolyam. Töltsd le az Unired alkalmazást, és küldj pénzt szeretteidnek kényelmesen és előnyösen!",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy szolgáltatásreklám, amely migránsok számára pénzküldési lehetőséget kínál. Nem tartalmaz ellenőrizhető tényállítást, de releváns a migrációs pénzügyi támogatás szempontjából.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T09:59:17.593316+00:00"
     }
   },
   "legacy_reviews": {}
