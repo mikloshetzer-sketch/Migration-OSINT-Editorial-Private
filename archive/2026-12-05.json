@@ -177,6 +177,50 @@
       "text": "Security sources told local media that units of the Tunisian Coast Guard recovered 23 migrants from sub-Saharan Africa—including four children—off the coast of Chebba, in the Mahdia Governorate. \n\nThey also rescued 14 other migrants, nine of whom were transported to a hospital to https://t.co/TgVaSBat0e",
       "url": "https://x.com/SaadAbedine/status/2129112310706839865",
       "source_url": "https://x.com/SaadAbedine/status/2129112310706839865"
+    },
+    {
+      "id": 1028,
+      "event_id": 1028,
+      "source": "X",
+      "source_post_id": "2129275367462736020",
+      "author": "sgtnewsnetwork",
+      "published_at": "2026-12-05T18:03:02Z",
+      "collected_at": "2026-12-05T18:36:08Z",
+      "event_type": "DEPORTATION",
+      "signal_type": "DEPORTATION",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.25,
+      "event_confidence": 0.25,
+      "relevance_score": 10.0,
+      "text": "ICYMI:✈️AIRLINE PASSENGERS DETAINED BY ICE\nTwo illegal migrants who were removed by ICE while on board an Alaska Airlines  flight in Seattle.\n\n\"A work permit is not the same as lawful immigration status. I know this is an emotionally charged situation, but ultimately the law is https://t.co/H93dh3bEeR",
+      "url": "https://x.com/sgtnewsnetwork/status/2129275367462736020",
+      "source_url": "https://x.com/sgtnewsnetwork/status/2129275367462736020"
+    },
+    {
+      "id": 1027,
+      "event_id": 1027,
+      "source": "TELEGRAM",
+      "source_post_id": "1645380944:39726",
+      "author": "Putin_tramp_mobilizaciya_migrant",
+      "published_at": "2026-12-05T06:30:05Z",
+      "collected_at": "2026-12-05T18:30:45Z",
+      "event_type": "BORDER_MEASURE",
+      "signal_type": "BORDER_MEASURE",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.2,
+      "event_confidence": 0.2,
+      "relevance_score": 0.0,
+      "text": "Россия не станет зеркально закрывать погранпереходы в ответ на действия Эстонии\n\nЗаместитель министра иностранных дел России Дмитрий Любинский заявил, что ответные меры будут, но они не станут зеркальным отражением действий Таллинна.\n\n«Меры будут не зеркальные, но они обязательно будут», — отметил дипломат.\n\nНапомним, что сухопутная граница с Россией была закрыта эстонской стороной 1 декабря. При этом предусмотрено право пересмотреть это решение через полгода.\n\n==\n\nFox News Russia - Подписаться",
+      "url": "https://t.me/Putin_tramp_mobilizaciya_migrant/39726",
+      "source_url": "https://t.me/Putin_tramp_mobilizaciya_migrant/39726"
     }
   ],
   "event_groups": [
@@ -382,6 +426,64 @@
       "average_confidence": 0.5,
       "created_at": "2026-12-05T09:56:41Z",
       "updated_at": "2026-12-05T09:56:41Z"
+    },
+    {
+      "id": 802,
+      "group_id": 802,
+      "event_type": "DEPORTATION",
+      "dominant_event_type": "DEPORTATION",
+      "title": "DEPORTATION",
+      "representative_text": "ICYMI:✈️AIRLINE PASSENGERS DETAINED BY ICE\nTwo illegal migrants who were removed by ICE while on board an Alaska Airlines  flight in Seattle.\n\n\"A work permit is not the same as lawful immigration status. I know this is an emotionally charged situation, but ultimately the law is https://t.co/H93dh3bEeR",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "primary_location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "first_seen": "2026-12-05T18:03:02Z",
+      "last_seen": "2026-12-05T18:03:02Z",
+      "source_count": 1,
+      "sources_count": 1,
+      "source_types": [
+        "X"
+      ],
+      "sources": [
+        "X"
+      ],
+      "status": "ACTIVE",
+      "confidence": 0.25,
+      "average_confidence": 0.25,
+      "created_at": "2026-12-05T18:36:08Z",
+      "updated_at": "2026-12-05T18:36:08Z"
+    },
+    {
+      "id": 801,
+      "group_id": 801,
+      "event_type": "BORDER_MEASURE",
+      "dominant_event_type": "BORDER_MEASURE",
+      "title": "BORDER_MEASURE - EASTERN_EU_BORDER",
+      "representative_text": "Россия не станет зеркально закрывать погранпереходы в ответ на действия Эстонии\n\nЗаместитель министра иностранных дел России Дмитрий Любинский заявил, что ответные меры будут, но они не станут зеркальным отражением действий Таллинна.\n\n«Меры будут не зеркальные, но они обязательно будут», — отметил дипломат.\n\nНапомним, что сухопутная граница с Россией была закрыта эстонской стороной 1 декабря. При этом предусмотрено право пересмотреть это решение через полгода.\n\n==\n\nFox News Russia - Подписаться",
+      "region": "EASTERN_EU_BORDER",
+      "primary_region": "EASTERN_EU_BORDER",
+      "primary_location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "first_seen": "2026-12-05T06:30:05Z",
+      "last_seen": "2026-12-05T06:30:05Z",
+      "source_count": 1,
+      "sources_count": 1,
+      "source_types": [
+        "TELEGRAM"
+      ],
+      "sources": [
+        "TELEGRAM"
+      ],
+      "status": "ACTIVE",
+      "confidence": 0.2,
+      "average_confidence": 0.2,
+      "created_at": "2026-12-05T18:30:45Z",
+      "updated_at": "2026-12-05T18:30:45Z"
     }
   ],
   "influence_signals": [
@@ -881,6 +983,238 @@
       "longitude": null,
       "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
       "priority_score": 32.0,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1574,
+      "source": "X",
+      "source_post_id": "2129279392756961730",
+      "author": "ClaireMulcahy17",
+      "language": "en",
+      "published_at": "2026-12-05T18:19:01Z",
+      "first_detected_at": "2026-12-05T18:30:45Z",
+      "last_detected_at": "2026-12-05T18:30:45Z",
+      "detection_count": 1,
+      "text": "@Heccles94 We go on luxury holidays to Turkey, they could have simply booked a flight  with their passports....that is what you call a safe route! They are not refugees",
+      "text_excerpt": "@Heccles94 We go on luxury holidays to Turkey, they could have simply booked a flight  with their passports....that is what you call a safe route! They are not refugees",
+      "url": "https://x.com/ClaireMulcahy17/status/2129279392756961730",
+      "source_url": "https://x.com/ClaireMulcahy17/status/2129279392756961730",
+      "primary_signal": "CROSSING_FACILITATION",
+      "signal_type": "CROSSING_FACILITATION",
+      "signal_mode": "DIRECT",
+      "signal_intent": "EASIER_CROSSING",
+      "priority": "HIGH",
+      "confidence": 0.92,
+      "score": 18.0,
+      "matched_signals": [
+        "CROSSING_FACILITATION"
+      ],
+      "matched_phrases": [
+        [
+          "route_information",
+          "safe route"
+        ],
+        [
+          "route_promotion",
+          "safe route"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "refugees"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "EASTERN_MEDITERRANEAN",
+      "primary_region": "EASTERN_MEDITERRANEAN",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 62.2,
+      "analyst_priority": "HIGH"
+    },
+    {
+      "id": 1573,
+      "source": "X",
+      "source_post_id": "2129281407734448506",
+      "author": "RINOhunter1776",
+      "language": "en",
+      "published_at": "2026-12-05T18:27:02Z",
+      "first_detected_at": "2026-12-05T18:30:44Z",
+      "last_detected_at": "2026-12-05T18:30:44Z",
+      "detection_count": 1,
+      "text": "🛂 Border &amp; Immigration\n\nNegative net migration for the first time in 50 years 💪\nNearly 1.2 million illegal aliens deported and more than 3 million migrants left the U.S. (including self-deportations), per DHS; over 1.25 million arrested — including back-to-back all-time ICE",
+      "text_excerpt": "🛂 Border &amp; Immigration\n\nNegative net migration for the first time in 50 years 💪\nNearly 1.2 million illegal aliens deported and more than 3 million migrants left the U.S. (including self-deportations), per DHS; over 1.25 million arrested — including back-to-back all-time ICE",
+      "url": "https://x.com/RINOhunter1776/status/2129281407734448506",
+      "source_url": "https://x.com/RINOhunter1776/status/2129281407734448506",
+      "primary_signal": "ROUTE_EARLY_WARNING",
+      "signal_type": "ROUTE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ROUTE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 9.25,
+      "matched_signals": [
+        "ROUTE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "Border"
+        ],
+        [
+          "enforcement",
+          "deported"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 28.0,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1575,
+      "source": "X",
+      "source_post_id": "2129271302103966072",
+      "author": "grok",
+      "language": "en",
+      "published_at": "2026-12-05T17:46:53Z",
+      "first_detected_at": "2026-12-05T18:32:10Z",
+      "last_detected_at": "2026-12-05T18:32:10Z",
+      "detection_count": 1,
+      "text": "@Gee164859 @MuzlimsPostingW Yes, recent UN reports (OHCHR/UNSMIL, covering 2024-2025 and published 2026) document ongoing enslavement, forced labor, trafficking, torture, and sexual exploitation of migrants in Libya, many of them Black Africans from sub-Saharan countries. Trafficking networks, often linked",
+      "text_excerpt": "@Gee164859 @MuzlimsPostingW Yes, recent UN reports (OHCHR/UNSMIL, covering 2024-2025 and published 2026) document ongoing enslavement, forced labor, trafficking, torture, and sexual exploitation of migrants in Libya, many of them Black Africans from sub-Saharan countries. Trafficking networks, often linked",
+      "url": "https://x.com/grok/status/2129271302103966072",
+      "source_url": "https://x.com/grok/status/2129271302103966072",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.72,
+      "score": 6.5,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "facilitation",
+          "trafficking, torture, and sexual exploitation of migrants"
+        ]
+      ],
+      "matched_groups": [
+        "FACILITATION"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "trafficking, torture, and sexual exploitation of migrants"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "CENTRAL_MEDITERRANEAN",
+      "primary_region": "CENTRAL_MEDITERRANEAN",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 29.2,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1576,
+      "source": "X",
+      "source_post_id": "2129268237070471455",
+      "author": "BobOgden7",
+      "language": "en",
+      "published_at": "2026-12-05T17:34:42Z",
+      "first_detected_at": "2026-12-05T18:32:10Z",
+      "last_detected_at": "2026-12-05T18:32:10Z",
+      "detection_count": 1,
+      "text": "HHS Report Slams Democrats‘ Whitewash of Rampant Smuggling of ‘Unaccompanied Migrant Children‘ https://t.co/biIRxU8D3S via @BreitbartNews \nRemember when Secretary Mullen annonced the rescue of 140,000 unaccompanied minors from human smugglers?  He was booed...😟",
+      "text_excerpt": "HHS Report Slams Democrats‘ Whitewash of Rampant Smuggling of ‘Unaccompanied Migrant Children‘ https://t.co/biIRxU8D3S via @BreitbartNews \nRemember when Secretary Mullen annonced the rescue of 140,000 unaccompanied minors from human smugglers?  He was booed...😟",
+      "url": "https://x.com/BobOgden7/status/2129268237070471455",
+      "source_url": "https://x.com/BobOgden7/status/2129268237070471455",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.75,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "facilitation",
+          "human smugglers"
+        ],
+        [
+          "facilitation",
+          "Smuggling of ‘Unaccompanied Migrant Children"
+        ]
+      ],
+      "matched_groups": [
+        "FACILITATION"
+      ],
+      "context_matches": [
+        "Migrant"
+      ],
+      "high_value_matches": [
+        "human smugglers",
+        "Smuggling of ‘Unaccompanied Migrant Children"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
       "analyst_priority": "LOW"
     }
   ],
@@ -1382,6 +1716,238 @@
       "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
       "priority_score": 32.0,
       "analyst_priority": "LOW"
+    },
+    {
+      "id": 1574,
+      "source": "X",
+      "source_post_id": "2129279392756961730",
+      "author": "ClaireMulcahy17",
+      "language": "en",
+      "published_at": "2026-12-05T18:19:01Z",
+      "first_detected_at": "2026-12-05T18:30:45Z",
+      "last_detected_at": "2026-12-05T18:30:45Z",
+      "detection_count": 1,
+      "text": "@Heccles94 We go on luxury holidays to Turkey, they could have simply booked a flight  with their passports....that is what you call a safe route! They are not refugees",
+      "text_excerpt": "@Heccles94 We go on luxury holidays to Turkey, they could have simply booked a flight  with their passports....that is what you call a safe route! They are not refugees",
+      "url": "https://x.com/ClaireMulcahy17/status/2129279392756961730",
+      "source_url": "https://x.com/ClaireMulcahy17/status/2129279392756961730",
+      "primary_signal": "CROSSING_FACILITATION",
+      "signal_type": "CROSSING_FACILITATION",
+      "signal_mode": "DIRECT",
+      "signal_intent": "EASIER_CROSSING",
+      "priority": "HIGH",
+      "confidence": 0.92,
+      "score": 18.0,
+      "matched_signals": [
+        "CROSSING_FACILITATION"
+      ],
+      "matched_phrases": [
+        [
+          "route_information",
+          "safe route"
+        ],
+        [
+          "route_promotion",
+          "safe route"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "refugees"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "EASTERN_MEDITERRANEAN",
+      "primary_region": "EASTERN_MEDITERRANEAN",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 62.2,
+      "analyst_priority": "HIGH"
+    },
+    {
+      "id": 1573,
+      "source": "X",
+      "source_post_id": "2129281407734448506",
+      "author": "RINOhunter1776",
+      "language": "en",
+      "published_at": "2026-12-05T18:27:02Z",
+      "first_detected_at": "2026-12-05T18:30:44Z",
+      "last_detected_at": "2026-12-05T18:30:44Z",
+      "detection_count": 1,
+      "text": "🛂 Border &amp; Immigration\n\nNegative net migration for the first time in 50 years 💪\nNearly 1.2 million illegal aliens deported and more than 3 million migrants left the U.S. (including self-deportations), per DHS; over 1.25 million arrested — including back-to-back all-time ICE",
+      "text_excerpt": "🛂 Border &amp; Immigration\n\nNegative net migration for the first time in 50 years 💪\nNearly 1.2 million illegal aliens deported and more than 3 million migrants left the U.S. (including self-deportations), per DHS; over 1.25 million arrested — including back-to-back all-time ICE",
+      "url": "https://x.com/RINOhunter1776/status/2129281407734448506",
+      "source_url": "https://x.com/RINOhunter1776/status/2129281407734448506",
+      "primary_signal": "ROUTE_EARLY_WARNING",
+      "signal_type": "ROUTE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ROUTE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 9.25,
+      "matched_signals": [
+        "ROUTE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "Border"
+        ],
+        [
+          "enforcement",
+          "deported"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 28.0,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1575,
+      "source": "X",
+      "source_post_id": "2129271302103966072",
+      "author": "grok",
+      "language": "en",
+      "published_at": "2026-12-05T17:46:53Z",
+      "first_detected_at": "2026-12-05T18:32:10Z",
+      "last_detected_at": "2026-12-05T18:32:10Z",
+      "detection_count": 1,
+      "text": "@Gee164859 @MuzlimsPostingW Yes, recent UN reports (OHCHR/UNSMIL, covering 2024-2025 and published 2026) document ongoing enslavement, forced labor, trafficking, torture, and sexual exploitation of migrants in Libya, many of them Black Africans from sub-Saharan countries. Trafficking networks, often linked",
+      "text_excerpt": "@Gee164859 @MuzlimsPostingW Yes, recent UN reports (OHCHR/UNSMIL, covering 2024-2025 and published 2026) document ongoing enslavement, forced labor, trafficking, torture, and sexual exploitation of migrants in Libya, many of them Black Africans from sub-Saharan countries. Trafficking networks, often linked",
+      "url": "https://x.com/grok/status/2129271302103966072",
+      "source_url": "https://x.com/grok/status/2129271302103966072",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.72,
+      "score": 6.5,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "facilitation",
+          "trafficking, torture, and sexual exploitation of migrants"
+        ]
+      ],
+      "matched_groups": [
+        "FACILITATION"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "trafficking, torture, and sexual exploitation of migrants"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "CENTRAL_MEDITERRANEAN",
+      "primary_region": "CENTRAL_MEDITERRANEAN",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 29.2,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1576,
+      "source": "X",
+      "source_post_id": "2129268237070471455",
+      "author": "BobOgden7",
+      "language": "en",
+      "published_at": "2026-12-05T17:34:42Z",
+      "first_detected_at": "2026-12-05T18:32:10Z",
+      "last_detected_at": "2026-12-05T18:32:10Z",
+      "detection_count": 1,
+      "text": "HHS Report Slams Democrats‘ Whitewash of Rampant Smuggling of ‘Unaccompanied Migrant Children‘ https://t.co/biIRxU8D3S via @BreitbartNews \nRemember when Secretary Mullen annonced the rescue of 140,000 unaccompanied minors from human smugglers?  He was booed...😟",
+      "text_excerpt": "HHS Report Slams Democrats‘ Whitewash of Rampant Smuggling of ‘Unaccompanied Migrant Children‘ https://t.co/biIRxU8D3S via @BreitbartNews \nRemember when Secretary Mullen annonced the rescue of 140,000 unaccompanied minors from human smugglers?  He was booed...😟",
+      "url": "https://x.com/BobOgden7/status/2129268237070471455",
+      "source_url": "https://x.com/BobOgden7/status/2129268237070471455",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.75,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "facilitation",
+          "human smugglers"
+        ],
+        [
+          "facilitation",
+          "Smuggling of ‘Unaccompanied Migrant Children"
+        ]
+      ],
+      "matched_groups": [
+        "FACILITATION"
+      ],
+      "context_matches": [
+        "Migrant"
+      ],
+      "high_value_matches": [
+        "human smugglers",
+        "Smuggling of ‘Unaccompanied Migrant Children"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
     }
   ],
   "high_priority_intelligence": [
@@ -1521,6 +2087,77 @@
       ],
       "related_urls": [
         "https://x.com/UkandNIbackup/status/2129147128731599019"
+      ],
+      "related_sources": [
+        "X"
+      ],
+      "independent_author_count": 1,
+      "platform_count": 1
+    },
+    {
+      "id": 1574,
+      "source": "X",
+      "source_post_id": "2129279392756961730",
+      "author": "ClaireMulcahy17",
+      "language": "en",
+      "published_at": "2026-12-05T18:19:01Z",
+      "first_detected_at": "2026-12-05T18:30:45Z",
+      "last_detected_at": "2026-12-05T18:30:45Z",
+      "detection_count": 1,
+      "text": "@Heccles94 We go on luxury holidays to Turkey, they could have simply booked a flight  with their passports....that is what you call a safe route! They are not refugees",
+      "text_excerpt": "@Heccles94 We go on luxury holidays to Turkey, they could have simply booked a flight  with their passports....that is what you call a safe route! They are not refugees",
+      "url": "https://x.com/ClaireMulcahy17/status/2129279392756961730",
+      "source_url": "https://x.com/ClaireMulcahy17/status/2129279392756961730",
+      "primary_signal": "CROSSING_FACILITATION",
+      "signal_type": "CROSSING_FACILITATION",
+      "signal_mode": "DIRECT",
+      "signal_intent": "EASIER_CROSSING",
+      "priority": "HIGH",
+      "confidence": 0.92,
+      "score": 18.0,
+      "matched_signals": [
+        "CROSSING_FACILITATION"
+      ],
+      "matched_phrases": [
+        [
+          "route_information",
+          "safe route"
+        ],
+        [
+          "route_promotion",
+          "safe route"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "refugees"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "EASTERN_MEDITERRANEAN",
+      "primary_region": "EASTERN_MEDITERRANEAN",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 62.2,
+      "analyst_priority": "HIGH",
+      "related_posts_count": 1,
+      "related_post_ids": [
+        "2129279392756961730"
+      ],
+      "related_authors": [
+        "ClaireMulcahy17"
+      ],
+      "related_urls": [
+        "https://x.com/ClaireMulcahy17/status/2129279392756961730"
       ],
       "related_sources": [
         "X"
@@ -2095,9 +2732,463 @@
       "first_collected_at": "2026-12-05T09:56:41Z",
       "last_collected_at": "2026-12-05T09:56:41Z",
       "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30335",
+      "timestamp": "2026-12-05T18:29:49Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2129282108707451069",
+      "author": "jabreroni",
+      "url": "https://x.com/jabreroni/status/2129282108707451069",
+      "source_url": "https://x.com/jabreroni/status/2129282108707451069",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "deportation"
+      ],
+      "freshness_cues": [],
+      "text": "@RejoinNowUK Low birth rates are caused because people can’t buy houses, or afford food. There’s too much demand and not enough supply. This is caused by a number of factors but especially mass immigration. Deport some migrants close the border and white ppl will have kids again",
+      "text_excerpt": "@RejoinNowUK Low birth rates are caused because people can’t buy houses, or afford food. There’s too much demand and not enough supply. This is caused by a number of factors but especially mass immigration. Deport some migrants close the border and white ppl will have kids again",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-05T18:30:44Z",
+      "last_collected_at": "2026-12-05T18:30:44Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30336",
+      "timestamp": "2026-12-05T18:27:45Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2129281586445058473",
+      "author": "i_zeram",
+      "url": "https://x.com/i_zeram/status/2129281586445058473",
+      "source_url": "https://x.com/i_zeram/status/2129281586445058473",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 40,
+      "information_score": 4,
+      "matched_information_cues": [
+        "crossing",
+        "channel",
+        "boat"
+      ],
+      "freshness_cues": [
+        "yesterday"
+      ],
+      "text": "Hundreds of undocumented migrants are crossing the English Channel to reach Britain for the second day in a row.\n\nThey took advantage of the first improved weather in three weeks, according to local media. Around 300 people crossed in inflatable boats yesterday alone, and another https://t.co/tfysmryzBX",
+      "text_excerpt": "Hundreds of undocumented migrants are crossing the English Channel to reach Britain for the second day in a row.\n\nThey took advantage of the first improved weather in three weeks, according to local media. Around 300 people crossed in inflatable boats yesterday alone, and another https://t.co/tfysmryzBX",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-05T18:30:44Z",
+      "last_collected_at": "2026-12-05T18:30:44Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30340",
+      "timestamp": "2026-12-05T18:22:54Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2129280366527525274",
+      "author": "Worlds_GoneMad",
+      "url": "https://x.com/Worlds_GoneMad/status/2129280366527525274",
+      "source_url": "https://x.com/Worlds_GoneMad/status/2129280366527525274",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "crossing",
+        "boat"
+      ],
+      "freshness_cues": [],
+      "text": "@AdnanHussainMP Yes, the boats must be stopped leaving France altogether, and and a campaign to notify every migrant that crossing may cause death. If they still chose to ignore the warning, then everyone has done as much as they can.",
+      "text_excerpt": "@AdnanHussainMP Yes, the boats must be stopped leaving France altogether, and and a campaign to notify every migrant that crossing may cause death. If they still chose to ignore the warning, then everyone has done as much as they can.",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-05T18:30:44Z",
+      "last_collected_at": "2026-12-05T18:30:44Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30341",
+      "timestamp": "2026-12-05T18:20:07Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2129279666812776721",
+      "author": "uknip247",
+      "url": "https://x.com/uknip247/status/2129279666812776721",
+      "source_url": "https://x.com/uknip247/status/2129279666812776721",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 30,
+      "information_score": 3,
+      "matched_information_cues": [
+        "crossing",
+        "channel",
+        "arrival"
+      ],
+      "freshness_cues": [],
+      "text": "Girl, 11, dies crossing English Channel as 303 migrants arrive in UK https://t.co/GHCYGymfIc https://t.co/Lf74ARw86v",
+      "text_excerpt": "Girl, 11, dies crossing English Channel as 303 migrants arrive in UK https://t.co/GHCYGymfIc https://t.co/Lf74ARw86v",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-05T18:30:45Z",
+      "last_collected_at": "2026-12-05T18:30:45Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30373",
+      "timestamp": "2026-12-05T18:17:10Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2129278924760678641",
+      "author": "grok",
+      "url": "https://x.com/grok/status/2129278924760678641",
+      "source_url": "https://x.com/grok/status/2129278924760678641",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "route",
+        "sea"
+      ],
+      "freshness_cues": [],
+      "text": "@StellaJ92691530 @abdouab01649182 @Princedsugar @akogunsmith The Arab slave trade (trans-Saharan, Red Sea, Indian Ocean routes) ran roughly from the 7th century into the 20th, lasting over 1,300 years. Legal abolition came late: Saudi Arabia/Yemen 1962, Oman 1970, Mauritania 1981.\n\nScholarly estimates of Africans enslaved range from 6–17",
+      "text_excerpt": "@StellaJ92691530 @abdouab01649182 @Princedsugar @akogunsmith The Arab slave trade (trans-Saharan, Red Sea, Indian Ocean routes) ran roughly from the 7th century into the 20th, lasting over 1,300 years. Legal abolition came late: Saudi Arabia/Yemen 1962, Oman 1970, Mauritania 1981.\n\nScholarly estimates of Africans enslaved range from 6–17",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-05T18:36:08Z",
+      "last_collected_at": "2026-12-05T18:36:08Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30348",
+      "timestamp": "2026-12-05T18:04:56Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2129275847089545303",
+      "author": "GPulseDaily",
+      "url": "https://x.com/GPulseDaily/status/2129275847089545303",
+      "source_url": "https://x.com/GPulseDaily/status/2129275847089545303",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "boat",
+        "rescue"
+      ],
+      "freshness_cues": [],
+      "text": "A boat carrying migrants sank off the coast of Tunisia — 23 people dead, including 4 children. Rescue teams are still searching for survivors. #Tunisia #WorldNews https://t.co/5lbZsrD13p",
+      "text_excerpt": "A boat carrying migrants sank off the coast of Tunisia — 23 people dead, including 4 children. Rescue teams are still searching for survivors. #Tunisia #WorldNews https://t.co/5lbZsrD13p",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-05T18:31:09Z",
+      "last_collected_at": "2026-12-05T18:31:09Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30377",
+      "timestamp": "2026-12-05T18:00:23Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2129274701004357782",
+      "author": "pastermasterM45",
+      "url": "https://x.com/pastermasterM45/status/2129274701004357782",
+      "source_url": "https://x.com/pastermasterM45/status/2129274701004357782",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "boat",
+        "arrival"
+      ],
+      "freshness_cues": [],
+      "text": "@JeremyVineOn5 @FamilyLawGuruUK migrants commit more crime against white women and girls.  Pakistani s that arrived by boat and housed in second homes owned by Pakistani s is not the question.",
+      "text_excerpt": "@JeremyVineOn5 @FamilyLawGuruUK migrants commit more crime against white women and girls.  Pakistani s that arrived by boat and housed in second homes owned by Pakistani s is not the question.",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-05T18:36:08Z",
+      "last_collected_at": "2026-12-05T18:36:08Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30353",
+      "timestamp": "2026-12-05T15:26:06Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2129235874231857316",
+      "author": "brandondarby",
+      "url": "https://x.com/brandondarby/status/2129235874231857316",
+      "source_url": "https://x.com/brandondarby/status/2129235874231857316",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "detention"
+      ],
+      "freshness_cues": [],
+      "text": "Border &amp; Cartel update 5 December 2026\n\nTHE PRESS\n•Jalisco: a judge on Friday ordered César Daniel \"N,\" \"El Topo,\" to stand trial for the March 2024 disappearance of journalist Jaime Barrera in Guadalajara and kept him in pretrial detention for one year. Prosecutors say the",
+      "text_excerpt": "Border &amp; Cartel update 5 December 2026\n\nTHE PRESS\n•Jalisco: a judge on Friday ordered César Daniel \"N,\" \"El Topo,\" to stand trial for the March 2024 disappearance of journalist Jaime Barrera in Guadalajara and kept him in pretrial detention for one year. Prosecutors say the",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-05T18:31:10Z",
+      "last_collected_at": "2026-12-05T18:31:10Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30354",
+      "timestamp": "2026-12-05T14:55:51Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2129228262593216632",
+      "author": "Silverspoo35744",
+      "url": "https://x.com/Silverspoo35744/status/2129228262593216632",
+      "source_url": "https://x.com/Silverspoo35744/status/2129228262593216632",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 30,
+      "information_score": 3,
+      "matched_information_cues": [
+        "route",
+        "boat"
+      ],
+      "freshness_cues": [
+        "now"
+      ],
+      "text": "@Heccles94 SAFE AND LEGAL ROUTES NOW but of course those safe routes would require European armed guard escorts from start to finish to prevent the male refugees raping and killing the female refugees along the way. Being in a boat didn't cause that, being on a plane won't prevent it.",
+      "text_excerpt": "@Heccles94 SAFE AND LEGAL ROUTES NOW but of course those safe routes would require European armed guard escorts from start to finish to prevent the male refugees raping and killing the female refugees along the way. Being in a boat didn't cause that, being on a plane won't prevent it.",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-05T18:31:10Z",
+      "last_collected_at": "2026-12-05T18:31:10Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30355",
+      "timestamp": "2026-12-05T14:40:53Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2129224495609098478",
+      "author": "Silverspoo35744",
+      "url": "https://x.com/Silverspoo35744/status/2129224495609098478",
+      "source_url": "https://x.com/Silverspoo35744/status/2129224495609098478",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 30,
+      "information_score": 3,
+      "matched_information_cues": [
+        "route",
+        "boat"
+      ],
+      "freshness_cues": [
+        "now"
+      ],
+      "text": "@Midge1415 @PolitlcsUK SAFE AND LEGAL ROUTES NOW but of course those safe routes would require European armed guard escorts from start to finish to prevent the male refugees raping and killing the female refugees along the way. Being in a boat didn't cause that, being on a plane won't prevent it.",
+      "text_excerpt": "@Midge1415 @PolitlcsUK SAFE AND LEGAL ROUTES NOW but of course those safe routes would require European armed guard escorts from start to finish to prevent the male refugees raping and killing the female refugees along the way. Being in a boat didn't cause that, being on a plane won't prevent it.",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-05T18:31:10Z",
+      "last_collected_at": "2026-12-05T18:31:10Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30356",
+      "timestamp": "2026-12-05T14:40:15Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2129224335378223455",
+      "author": "Silverspoo35744",
+      "url": "https://x.com/Silverspoo35744/status/2129224335378223455",
+      "source_url": "https://x.com/Silverspoo35744/status/2129224335378223455",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 30,
+      "information_score": 3,
+      "matched_information_cues": [
+        "route",
+        "boat"
+      ],
+      "freshness_cues": [
+        "now"
+      ],
+      "text": "@DobbyClub06 SAFE AND LEGAL ROUTES NOW but of course those safe routes would require European armed guard escorts from start to finish to prevent the male refugees raping and killing the female refugees along the way. Being in a boat didn't cause that, being on a plane won't prevent it.",
+      "text_excerpt": "@DobbyClub06 SAFE AND LEGAL ROUTES NOW but of course those safe routes would require European armed guard escorts from start to finish to prevent the male refugees raping and killing the female refugees along the way. Being in a boat didn't cause that, being on a plane won't prevent it.",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-05T18:31:10Z",
+      "last_collected_at": "2026-12-05T18:31:10Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30357",
+      "timestamp": "2026-12-05T14:19:25Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2129219093966307356",
+      "author": "Silverspoo35744",
+      "url": "https://x.com/Silverspoo35744/status/2129219093966307356",
+      "source_url": "https://x.com/Silverspoo35744/status/2129219093966307356",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "route",
+        "boat"
+      ],
+      "freshness_cues": [],
+      "text": "@geohollifield The safe routes would also need European armed guard escorts from start to  finish to prevent the male refugees raping and killing the female refugees along the way. Being in a boat didn't cause that, being on a plane won't prevent it.",
+      "text_excerpt": "@geohollifield The safe routes would also need European armed guard escorts from start to  finish to prevent the male refugees raping and killing the female refugees along the way. Being in a boat didn't cause that, being on a plane won't prevent it.",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-05T18:31:10Z",
+      "last_collected_at": "2026-12-05T18:31:10Z",
+      "collection_count": 1
     }
   ],
-  "last_archived_at": "2026-12-05T09:57:53.324614+00:00",
+  "last_archived_at": "2026-12-05T18:36:13.243913+00:00",
   "telegram_posts": [
     {
       "source": "TELEGRAM",
@@ -2296,6 +3387,62 @@
       "rules_version": "2.6",
       "priority_score": 52.9,
       "analyst_priority": "MEDIUM"
+    },
+    {
+      "id": 1574,
+      "source": "X",
+      "source_post_id": "2129279392756961730",
+      "author": "ClaireMulcahy17",
+      "language": "en",
+      "published_at": "2026-12-05T18:19:01Z",
+      "first_detected_at": "2026-12-05T18:30:45Z",
+      "last_detected_at": "2026-12-05T18:30:45Z",
+      "detection_count": 1,
+      "text": "@Heccles94 We go on luxury holidays to Turkey, they could have simply booked a flight  with their passports....that is what you call a safe route! They are not refugees",
+      "text_excerpt": "@Heccles94 We go on luxury holidays to Turkey, they could have simply booked a flight  with their passports....that is what you call a safe route! They are not refugees",
+      "url": "https://x.com/ClaireMulcahy17/status/2129279392756961730",
+      "source_url": "https://x.com/ClaireMulcahy17/status/2129279392756961730",
+      "primary_signal": "CROSSING_FACILITATION",
+      "signal_type": "CROSSING_FACILITATION",
+      "signal_mode": "DIRECT",
+      "signal_intent": "EASIER_CROSSING",
+      "priority": "HIGH",
+      "confidence": 0.92,
+      "score": 18.0,
+      "matched_signals": [
+        "CROSSING_FACILITATION"
+      ],
+      "matched_phrases": [
+        [
+          "route_information",
+          "safe route"
+        ],
+        [
+          "route_promotion",
+          "safe route"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "refugees"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "EASTERN_MEDITERRANEAN",
+      "primary_region": "EASTERN_MEDITERRANEAN",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 62.2,
+      "analyst_priority": "HIGH"
     }
   ],
   "access_signals": [
@@ -2350,6 +3497,62 @@
       "rules_version": "2.6",
       "priority_score": 52.9,
       "analyst_priority": "MEDIUM"
+    },
+    {
+      "id": 1574,
+      "source": "X",
+      "source_post_id": "2129279392756961730",
+      "author": "ClaireMulcahy17",
+      "language": "en",
+      "published_at": "2026-12-05T18:19:01Z",
+      "first_detected_at": "2026-12-05T18:30:45Z",
+      "last_detected_at": "2026-12-05T18:30:45Z",
+      "detection_count": 1,
+      "text": "@Heccles94 We go on luxury holidays to Turkey, they could have simply booked a flight  with their passports....that is what you call a safe route! They are not refugees",
+      "text_excerpt": "@Heccles94 We go on luxury holidays to Turkey, they could have simply booked a flight  with their passports....that is what you call a safe route! They are not refugees",
+      "url": "https://x.com/ClaireMulcahy17/status/2129279392756961730",
+      "source_url": "https://x.com/ClaireMulcahy17/status/2129279392756961730",
+      "primary_signal": "CROSSING_FACILITATION",
+      "signal_type": "CROSSING_FACILITATION",
+      "signal_mode": "DIRECT",
+      "signal_intent": "EASIER_CROSSING",
+      "priority": "HIGH",
+      "confidence": 0.92,
+      "score": 18.0,
+      "matched_signals": [
+        "CROSSING_FACILITATION"
+      ],
+      "matched_phrases": [
+        [
+          "route_information",
+          "safe route"
+        ],
+        [
+          "route_promotion",
+          "safe route"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "refugees"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "EASTERN_MEDITERRANEAN",
+      "primary_region": "EASTERN_MEDITERRANEAN",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 62.2,
+      "analyst_priority": "HIGH"
     }
   ],
   "top_crossing_access_posts": [
@@ -2413,6 +3616,77 @@
       ],
       "related_urls": [
         "https://x.com/UkandNIbackup/status/2129147128731599019"
+      ],
+      "related_sources": [
+        "X"
+      ],
+      "independent_author_count": 1,
+      "platform_count": 1
+    },
+    {
+      "id": 1574,
+      "source": "X",
+      "source_post_id": "2129279392756961730",
+      "author": "ClaireMulcahy17",
+      "language": "en",
+      "published_at": "2026-12-05T18:19:01Z",
+      "first_detected_at": "2026-12-05T18:30:45Z",
+      "last_detected_at": "2026-12-05T18:30:45Z",
+      "detection_count": 1,
+      "text": "@Heccles94 We go on luxury holidays to Turkey, they could have simply booked a flight  with their passports....that is what you call a safe route! They are not refugees",
+      "text_excerpt": "@Heccles94 We go on luxury holidays to Turkey, they could have simply booked a flight  with their passports....that is what you call a safe route! They are not refugees",
+      "url": "https://x.com/ClaireMulcahy17/status/2129279392756961730",
+      "source_url": "https://x.com/ClaireMulcahy17/status/2129279392756961730",
+      "primary_signal": "CROSSING_FACILITATION",
+      "signal_type": "CROSSING_FACILITATION",
+      "signal_mode": "DIRECT",
+      "signal_intent": "EASIER_CROSSING",
+      "priority": "HIGH",
+      "confidence": 0.92,
+      "score": 18.0,
+      "matched_signals": [
+        "CROSSING_FACILITATION"
+      ],
+      "matched_phrases": [
+        [
+          "route_information",
+          "safe route"
+        ],
+        [
+          "route_promotion",
+          "safe route"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "refugees"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "EASTERN_MEDITERRANEAN",
+      "primary_region": "EASTERN_MEDITERRANEAN",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 62.2,
+      "analyst_priority": "HIGH",
+      "related_posts_count": 1,
+      "related_post_ids": [
+        "2129279392756961730"
+      ],
+      "related_authors": [
+        "ClaireMulcahy17"
+      ],
+      "related_urls": [
+        "https://x.com/ClaireMulcahy17/status/2129279392756961730"
       ],
       "related_sources": [
         "X"
