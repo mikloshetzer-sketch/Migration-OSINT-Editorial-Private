@@ -133,6 +133,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-05T00:24:05.100130+00:00"
+    },
+    "record:2128995263566258448": {
+      "hu_text": "Ezek az üzletemberek menekültként érkeztek Utah-ba, és készségeket, családi recepteket és üzleti ötleteket hoztak magukkal. Ismerje meg az őket és vállalkozásaikat bemutató történeteket a megadott linken.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A bejegyzés pozitív történetet mesél el menekültekről, de nincs benne konkrét bizonyíték vagy adat, így ellenőrizetlennek minősül.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T00:24:18.411991+00:00"
+    },
+    "record:2129003273030156799": {
+      "hu_text": "Spanyol rendőrség 62 marokkói kém azonosításáról számolt be Ceutában, egy nappal a tömeges migrációs átkelés előtt.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés komoly biztonsági állítást tartalmaz, amely migrációs eseményhez kapcsolódik, de nincs megerősített forrás vagy bizonyíték, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T00:24:18.412011+00:00"
+    },
+    "record:2129007846209855707": {
+      "hu_text": "14 hírcím a migráns, migráns kamionsofőr, illegális bevándorló és hasonló kulcsszavakkal, valamint további hírek a DHS-ről és vámokról a megadott linkeken.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A bejegyzés csak hírcímeket sorol fel, nem tartalmaz konkrét állítást vagy bizonyítékot, így ellenőrizetlennek minősül.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T00:24:18.412016+00:00"
+    },
+    "telegram:1261826972:55434": {
+      "hu_text": "Marokkói kémek Ceutában: a rendőrség 62 kém jelenlétét észlelte a tömeges bevándorlás előtt. Új jelentés a CENIF-től a tömeges belépésről és a kémek jelenlétéről napokkal az esemény előtt.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés biztonsági fenyegetést állít, amely migrációs eseményhez kapcsolódik, de nincs megerősített bizonyíték, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T00:24:18.412021+00:00"
+    },
+    "telegram:1604168769:12876": {
+      "hu_text": "Emlékeztető moszkvaiaknak: a migrációs központ a hétvégén is nyitva tart. A moszkvai Szaharovó migrációs központ szombaton és vasárnap is teljes kapacitással működik, lehetőség van dokumentumok benyújtására, orvosi vizsgálatra és vizsgákra.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés hivatalos szolgáltatási információkat tartalmaz, de nincs külső megerősítés, ezért ellenőrizetlennek minősül.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T00:24:18.412024+00:00"
+    },
+    "telegram:1604168769:12877": {
+      "hu_text": "Dél-Szahalinszk repülőterén elkobozták az üzbég utasok által szállított 13 kilogrammnál több nasvayt (fűszeres dohánytermék). Az orosz törvények szerint egy személy legfeljebb 250 gramm dohányterméket hozhat be, a többit elkobozták, és adminisztratív eljárás indult.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A bejegyzés vámellenőrzési eseményt ír le, de nincs további bizonyíték vagy hivatalos forrás, ezért ellenőrizetlen.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T00:24:18.412027+00:00"
     }
   },
   "legacy_reviews": {}
