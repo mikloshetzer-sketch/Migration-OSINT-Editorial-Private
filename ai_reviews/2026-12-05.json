@@ -67,6 +67,73 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-05T00:23:49.022973+00:00"
+    },
+    "information:30243": {
+      "hu_text": "Francia Csatorna migráns bohózat: Amint egy fiatal lány meghal a veszélyes átkelés során, a francia rendőrség brit újságírókat tartóztat le – ahelyett, hogy megállítanák a hajókat, amelyek elindulnak.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az állítás súlyos, de nincs megerősített bizonyíték a rendőrségi intézkedések valódiságára vagy a haláleset körülményeire. Fontos a további ellenőrzés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T00:24:05.100093+00:00"
+    },
+    "information:30244": {
+      "hu_text": "RIADÓ: Két afgán kis hajós migránst elítéltek egy 14 éves autista lány megerőszakolása és szexuális zaklatása miatt egy Londonba tartó vonaton, most kitoloncolással néznek szembe. Baryalai Rahimi (25) és Mirebadurahman Sadat (29), akik 2023-ban érkeztek kis hajóval az Egyesült Királyságba, voltak az elkövetők.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Súlyos bűncselekményről szóló állítás, de nincs megerősített forrás vagy hivatalos közlés. További ellenőrzés szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T00:24:05.100111+00:00"
+    },
+    "record:1983050450:26014": {
+      "hu_text": "Moszkva környékén felszámoltak egy migránsokkal kapcsolatos feketemunka hálózatot logisztikai központokban. A belügyminisztérium migrációs szolgálata, a Roszgvardija és más szervek közösen hajtottak végre nagyszabású műveletet, ellenőrizve, hogy a külföldi munkavállalókat valójában árulják-e ki kiszervezett szolgáltatások álcája alatt. A területet lezárták, minden külföldit ellenőriztek, és több migráns ellen adminisztratív eljárást indítottak a vonatkozó orosz jogszabályok alapján.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "VERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Részletes, hivatalos műveletről szóló beszámoló, amely több állami szerv együttműködését írja le, így megbízhatónak tekinthető.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T00:24:05.100117+00:00"
+    },
+    "record:2128880909038264691": {
+      "hu_text": "Ma reggel Hardelot Plage-nél francia mentők mentőmellényeket osztogattak a tengerbe bemerészkedő migránsoknak, akik kis hajóra vártak. A migránsok maguk döntöttek úgy, hogy bemennek a vízbe, és mire a hatóságok közbeléptek, már mentőmellényeket osztogattak nekik.",
+      "content_category": "MOVEMENT_INTENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Beszámoló egy konkrét eseményről, de nincs független megerősítés vagy hivatalos forrás. Fontos a további ellenőrzés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T00:24:05.100122+00:00"
+    },
+    "record:2128903003356668034": {
+      "hu_text": "Gambiában több mint 200 migráns, köztük nők és gyermekek rekedtek a tengeren Gunjur közelében, miután a hajóskapitány állítólag elhagyta őket. A Gambiai Haditengerészetet és más tengeri mentő szerveket keresés és mentés megindítására szólítják fel.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Sürgős humanitárius helyzetet ír le, de nincs hivatalos megerősítés vagy részletes információ. További ellenőrzés szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T00:24:05.100127+00:00"
+    },
+    "record:2128964424262180882": {
+      "hu_text": "Tunéziában a tengeri határőrség egységei 14 irreguláris migránst mentettek ki, és 23 holttestet találtak, köztük négy gyermeket, különböző afrikai országokból származókat, Chebba és Mahdia közelében, egy csütörtöki halászhajó-süllyedést követően. A mentési műveletek tovább folynak.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "VERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Részletes, több személyt érintő mentési műveletről szóló beszámoló, amely valószínűleg hivatalos forrásokon alapul, így megbízhatónak tekinthető.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T00:24:05.100130+00:00"
     }
-  }
+  },
+  "legacy_reviews": {}
 }
