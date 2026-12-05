@@ -650,6 +650,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-05T18:37:12.643586+00:00"
+    },
+    "information:30373": {
+      "hu_text": "Az arab rabszolga-kereskedelem (Száhára alatti, Vörös-tengeri, Indiai-óceáni útvonalak) nagyjából a 7. századtól a 20. századig tartott, több mint 1300 éven át. A jogi eltörlés későn történt: Szaúd-Arábia/Jemen 1962-ben, Omán 1970-ben, Mauritánia 1981-ben szüntette be.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Történelmi adatokat tartalmaz, amelyek általánosan elfogadottak, de nincs konkrét forrás vagy bizonyíték a pontos számokra, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T18:37:30.700073+00:00"
+    },
+    "information:30377": {
+      "hu_text": "A migránsok több bűncselekményt követnek el fehér nők és lányok ellen. A Pakisztánból érkezett, hajóval érkező migránsok, akiket pakisztáni tulajdonban lévő második otthonokban helyeztek el, nem kérdés.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Állításokat tartalmaz bűnözési arányokról migránsok körében, amelyek nem ellenőrzöttek, és érzékeny társadalmi témát érintenek, ezért magas prioritású az ellenőrzés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T18:37:30.700092+00:00"
+    },
+    "record:1645380944:39726": {
+      "hu_text": "Oroszország nem fog tükörszerűen lezárni határátkelőhelyeket válaszul Észtország lépéseire. Dmitrij Ljubinszkij orosz külügyminiszter-helyettes szerint lesznek válaszintézkedések, de nem tükörszerűek. Az észt oldal december 1-jén lezárta a szárazföldi határt Oroszországgal, és fél év múlva felülvizsgálhatják ezt a döntést.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Hivatalos nyilatkozatot tartalmaz egy határbiztonsági intézkedésről, de nincs független megerősítés, ezért ellenőrizetlen státuszú.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T18:37:30.700095+00:00"
+    },
+    "record:2129268237070471455": {
+      "hu_text": "Az amerikai Egészségügyi és Humán Szolgáltatások Minisztériumának jelentése bírálja a demokraták által elbagatellizált, kísérő nélküli migráns gyermekek embercsempészetét. Emlékezzünk, amikor Mullen titkár bejelentette 140 000 kísérő nélküli kiskorú megmentését embercsempészektől, akit kifütyültek.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Politikai állításokat tartalmaz embercsempészettel kapcsolatban, amelyek nem ellenőrzöttek, és fontos a pontos információ, ezért magas prioritású.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T18:37:30.700098+00:00"
+    },
+    "record:2129271302103966072": {
+      "hu_text": "Igen, a legfrissebb ENSZ-jelentések (OHCHR/UNSMIL, 2024-2025-re vonatkozóan, 2026-ban publikálva) dokumentálják a migránsok, köztük sok fekete afrikai szubszaharai országokból, rabszolgaságát, kényszermunkáját, emberkereskedelmét, kínzását és szexuális kizsákmányolását Líbiában. Az emberkereskedő hálózatok gyakran kapcsolódnak...",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "ENSZ-jelentésekre hivatkozik, de a konkrét állítások ellenőrzése szükséges, mivel súlyos emberi jogi visszaélésekről szól.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T18:37:30.700100+00:00"
+    },
+    "record:2129275367462736020": {
+      "hu_text": "Ha esetleg lemaradtál: Két illegális migránst tartóztatott le az ICE egy Alaska Airlines járaton Seattle-ben. \"A munkavállalási engedély nem egyenlő a törvényes bevándorlási státusszal. Tudom, hogy ez érzelmileg megterhelő helyzet, de végső soron a törvény az irányadó.\"",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Ténymegállapításokat tartalmaz egy konkrét eset kapcsán, de nincs független megerősítés, ezért ellenőrizetlen státuszú.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T18:37:30.700102+00:00"
     }
   },
   "legacy_reviews": {}
