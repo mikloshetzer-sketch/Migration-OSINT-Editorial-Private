@@ -419,6 +419,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-05T09:58:49.817765+00:00"
+    },
+    "record:2129140879310967052": {
+      "hu_text": "Az Europol szerint 12 gyanúsítottat tartóztattak le Franciaországban, Németországban, Hollandiában és az Egyesült Királyságban december 1-jén egy iraki-kurd csempész hálózat ellen, amely kis hajókkal és teherautókkal szállított migránsokat a Csatornán át.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az állítás egy nemzetközi rendőri műveletről szól, amely migránsok csempészésével kapcsolatos. Bár a forrás megbízhatónak tűnik (Europol, BBC), nincs további bizonyíték, ezért előzetesen ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T09:59:04.059486+00:00"
+    },
+    "record:2129143334455152776": {
+      "hu_text": "Francia rendőrök tegnap őrizetbe vettek brit újságírókat, akik az Egyesült Királyságba tartó migránsokat próbálták filmezni, miközben egy hajót átengedtek a Csatornán. Rendőri erők megakadályozták az újságírókat abban, hogy egy akár 60 migránst szállító csónak indulását filmezzék.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás közösségi médiás, nem ellenőrzött, és politikai vélemény is megjelenik benne. Nem áll rendelkezésre független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T09:59:04.059509+00:00"
+    },
+    "record:2129143534615667006": {
+      "hu_text": "Francia rendőrök tegnap őrizetbe vettek brit újságírókat, akik az Egyesült Királyságba tartó migránsokat próbálták filmezni, miközben egy hajót átengedtek a Csatornán. Rendőri erők megakadályozták az újságírókat abban, hogy egy akár 60 migránst szállító csónak indulását filmezzék.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás közösségi médiás, nem ellenőrzött, és politikai vélemény is megjelenik benne. Nem áll rendelkezésre független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T09:59:04.059511+00:00"
+    },
+    "record:2129145717742580086": {
+      "hu_text": "Egy általános iskolás korú lány meghalt december 4-én egy kis migránshajón történt incidens után, amely az angol csatornán próbált átkelni. A kent-i rendőrséget 09:15-kor értesítették, a lányt orvosi ellátásban részesítették, helikopterrel kórházba szállították, ahol halottnak nyilvánították.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az állítás egy tragikus eseményről szól, amelyet rendőrségi értesítésre alapoznak, de nincs független megerősítés. Fontos humanitárius jelentőségű információ.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T09:59:04.059514+00:00"
+    },
+    "record:2129147128731599019": {
+      "hu_text": "Brit határ Franciaországban bal oldalon, összehasonlítva a lengyel határral jobb oldalon. A poszt szerint nincs Emberi Jogok Európai Bírósága, emberi jogi ügyvédek, liberális politikusok, csak biztonságos utcák, karácsonyi vásárok migránsok nélkül.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Politikai vélemény és összehasonlítás, amely nem tartalmaz konkrét tényállítást vagy bizonyítható adatot. Nem ellenőrzött, de nem manipulációgyanús.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T09:59:04.059517+00:00"
+    },
+    "telegram:1604168769:12878": {
+      "hu_text": "Oroszországban a munkaerő-migránsok szervezett toborzásának rendszere 2028-ra halasztódott. Az orosz belügyminisztérium elhalasztotta a szervezett munkaerő-migráns toborzás bevezetését 2027-ről 2028. január 1-jére.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás hivatalos kormányzati intézkedésről szól, de nincs független megerősítés. Fontos a migrációs politika szempontjából.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T09:59:04.059520+00:00"
     }
   },
   "legacy_reviews": {}
