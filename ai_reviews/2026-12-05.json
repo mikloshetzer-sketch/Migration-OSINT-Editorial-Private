@@ -287,6 +287,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-05T09:58:13.637620+00:00"
+    },
+    "information:30285": {
+      "hu_text": "Legalább 23 migráns, köztük négy gyermek veszett életét, miután egy hajó elsüllyedt Tunézia partjainál. A mentőcsapatok állítólag legalább 14 túlélőt mentettek ki, miközben a keresési műveletek folytatódtak.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos migrációs eseményről szól, de nincs megerősített forrás vagy hivatalos jelentés a halálesetekről és a mentésről.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T09:58:27.197108+00:00"
+    },
+    "information:30292": {
+      "hu_text": "Ha a kormány nem bátorítaná az embercsempész bandákat és az illegális migránsokat, valamint a baloldali támogatók nem segítenék ezt, akkor kevesebb vagy egyáltalán nem lenne haláleset a tengeren.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Politikai vélemény és vélekedés az illegális migrációról, nincs tényállítás vagy bizonyított adat.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T09:58:27.197130+00:00"
+    },
+    "information:30294": {
+      "hu_text": "A megtévesztés és az adósrabszolgaság a Modern Rabszolgaság Törvénye szerint embercsempészésből emberkereskedést csinálhat – a beleegyezés nem számít, ha kizsákmányolás a cél. A hamis TikTok ígéretek állásról, lakhatásról és gyors menedékjogról a csempészek szokásos marketingje. A Csatorna-átkelések többsége továbbra is fizetős.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Általános információ az embercsempészés és emberkereskedelem közti különbségről, de nincs konkrét bizonyíték a konkrét esetekre.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T09:58:27.197133+00:00"
+    },
+    "information:30295": {
+      "hu_text": "A vizsgálatok és hivatalos értékelések megerősítik, hogy az alapmodell a fizetős csempészet: a migránsok keresik meg és fizetnek a bandáknak helyekért a gumicsónakokon.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Általános állítás a migránsok fizetős csempészetéről, nincs konkrét bizonyíték vagy hivatalos forrás megjelölve.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T09:58:27.197135+00:00"
+    },
+    "information:30296": {
+      "hu_text": "Többnyire fizetős csempészet zajlik: a migránsok 1000–3000 eurót fizetnek a bandáknak egy helyért a gumicsónakokon. A fizetés készpénzben, hawala rendszeren vagy brit üzleteken keresztül történik. A bandák fenyegetésekkel irányítják az indulásokat.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Részletes leírás a csempészeti módszerekről, de nincs megerősített forrás vagy bizonyíték.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T09:58:27.197137+00:00"
+    },
+    "information:30300": {
+      "hu_text": "Nem támogatom az illegális migrációt, de Johannesburg városának pénzpazarlás a deportálás. Az olcsón deportálhatókat hamar visszahozzák, még mielőtt a deportációs jármű visszaérne. Ezért a deportálás költséges és kevéssé hatékony.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Személyes vélemény a deportálás költségeiről és hatékonyságáról, nincs tényállítás vagy bizonyított adat.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T09:58:27.197139+00:00"
     }
   },
   "legacy_reviews": {}
