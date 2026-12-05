@@ -463,6 +463,28 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-04T16:37:00.286748+00:00"
+    },
+    "information:30219": {
+      "hu_text": "🚨 FIATAL LÁNY HALÁLA EGY KISHAJÓS TRAGÉDIA UTÁN AZ ANGLIAI CSATORNÁBAN\n\nEgy általános iskolás korú fiatal lány tragikusan meghalt egy kis hajóval történt incidens után, amely migránsokat szállított az Angliai Csatornán keresztül.\n\nA Kent Rendőrséget 2023. december 4-én, pénteken 9:15-kor értesítették.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos migrációs eseményről szóló információ, amely tragédiát jelent. Az állítás nem ellenőrzött, mivel nincs megerősített forrás vagy hivatalos jelentés a bemenetben.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T00:23:34.520537+00:00"
+    },
+    "information:30221": {
+      "hu_text": "🚨 FRISS HÍR 🚨 🇹🇳\n\nLegalább 23 afrikai migráns meghalt, amikor egy hajó elsüllyedt Tunézia partjainál, hivatalos médiajelentések szerint.\n\n@grok: Visszahoztak-e a tunéziai mentőcsapatok több túlélőt vagy holttestet?",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Súlyos migrációs tragédiáról szóló állítás, amelyet hivatalos médiajelentésekre hivatkozva közölnek, de a bemenetben nincs közvetlen bizonyíték vagy megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-05T00:23:34.520558+00:00"
     }
   },
   "legacy_reviews": {}
