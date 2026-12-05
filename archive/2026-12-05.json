@@ -1,0 +1,818 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "live_events": [
+    {
+      "id": 1022,
+      "event_id": 1022,
+      "source": "X",
+      "source_post_id": "2128995263566258448",
+      "author": "UtahBusiness",
+      "published_at": "2026-12-04T23:30:00Z",
+      "collected_at": "2026-12-05T00:23:13Z",
+      "event_type": "BORDER_CROSSING",
+      "signal_type": "BORDER_CROSSING",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.2,
+      "event_confidence": 0.2,
+      "relevance_score": 0.0,
+      "text": "Starting over didn’t mean starting from scratch.\n\nThese entrepreneurs arrived in Utah as refugees, bringing skills, family recipes and business ideas. \n\n🔗 Meet the people behind these businesses and see what they’ve built at https://t.co/4hQOleKHu5. https://t.co/z5pzlw7b73",
+      "url": "https://x.com/UtahBusiness/status/2128995263566258448",
+      "source_url": "https://x.com/UtahBusiness/status/2128995263566258448"
+    },
+    {
+      "id": 1020,
+      "event_id": 1020,
+      "source": "X",
+      "source_post_id": "2128964424262180882",
+      "author": "TapNewsAgency",
+      "published_at": "2026-12-04T21:27:27Z",
+      "collected_at": "2026-12-05T00:20:40Z",
+      "event_type": "RESCUE_OPERATION",
+      "signal_type": "RESCUE_OPERATION",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.25,
+      "event_confidence": 0.25,
+      "relevance_score": 10.0,
+      "text": "#Tunisia: Maritime guard units rescued 14 irregular migrants &amp; recovered 23 bodies from \"different #African countries,\" incl. four children, off #Chebba, #Mahdia, Friday, following the sinking of a fishing boat carrying migrants Thursday &amp; search operations are ongoing. #TAP_En https://t.co/jP06IqnEtM",
+      "url": "https://x.com/TapNewsAgency/status/2128964424262180882",
+      "source_url": "https://x.com/TapNewsAgency/status/2128964424262180882"
+    },
+    {
+      "id": 1019,
+      "event_id": 1019,
+      "source": "TELEGRAM",
+      "source_post_id": "1983050450:26014",
+      "author": "migranty_draki",
+      "published_at": "2026-12-04T19:30:09Z",
+      "collected_at": "2026-12-05T00:19:52Z",
+      "event_type": "DETENTION",
+      "signal_type": "DETENTION",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.2,
+      "event_confidence": 0.2,
+      "relevance_score": 0.0,
+      "text": "В Подмосковье накрыли теневой аутстаффинг мигрантов в логистических центрах\n\nМиграционная служба МВД вместе с Росгвардией и другими ведомствами провела масштабную операцию в логистических центрах московского региона. Проверяли, как иностранные работники фактически «продаются» под видом аутсорсинговых услуг — по сути, теневой аутстаффинг.\n\nТерриторию заблокировали, всех иностранцев проверили. В отношении ряда мигрантов составили административные протоколы по статьям 18.8 и 18.10 КоАП РФ.",
+      "url": "https://t.me/migranty_draki/26014",
+      "source_url": "https://t.me/migranty_draki/26014"
+    },
+    {
+      "id": 1021,
+      "event_id": 1021,
+      "source": "X",
+      "source_post_id": "2128903003356668034",
+      "author": "Gatman180",
+      "published_at": "2026-12-04T17:23:23Z",
+      "collected_at": "2026-12-05T00:20:41Z",
+      "event_type": "RESCUE_OPERATION",
+      "signal_type": "RESCUE_OPERATION",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.5,
+      "event_confidence": 0.5,
+      "relevance_score": 10.0,
+      "text": "🇬🇲🇬🇲: Over 200 migrants, including women and children, are reportedly stranded at sea off Gunjur after their boat captain allegedly abandoned them. The Gambia Navy and other maritime rescue agencies are urged to launch a search-and-rescue operation.\n\n(@gambiananews) https://t.co/sVfgzdC4iX",
+      "url": "https://x.com/Gatman180/status/2128903003356668034",
+      "source_url": "https://x.com/Gatman180/status/2128903003356668034"
+    }
+  ],
+  "event_groups": [
+    {
+      "id": 797,
+      "group_id": 797,
+      "event_type": "BORDER_CROSSING",
+      "dominant_event_type": "BORDER_CROSSING",
+      "title": "BORDER_CROSSING",
+      "representative_text": "Starting over didn’t mean starting from scratch.\n\nThese entrepreneurs arrived in Utah as refugees, bringing skills, family recipes and business ideas. \n\n🔗 Meet the people behind these businesses and see what they’ve built at https://t.co/4hQOleKHu5. https://t.co/z5pzlw7b73",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "primary_location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "first_seen": "2026-12-04T23:30:00Z",
+      "last_seen": "2026-12-04T23:30:00Z",
+      "source_count": 1,
+      "sources_count": 1,
+      "source_types": [
+        "X"
+      ],
+      "sources": [
+        "X"
+      ],
+      "status": "ACTIVE",
+      "confidence": 0.2,
+      "average_confidence": 0.2,
+      "created_at": "2026-12-05T00:23:13Z",
+      "updated_at": "2026-12-05T00:23:13Z"
+    },
+    {
+      "id": 795,
+      "group_id": 795,
+      "event_type": "RESCUE_OPERATION",
+      "dominant_event_type": "RESCUE_OPERATION",
+      "title": "RESCUE_OPERATION - CENTRAL_MEDITERRANEAN",
+      "representative_text": "#Tunisia: Maritime guard units rescued 14 irregular migrants &amp; recovered 23 bodies from \"different #African countries,\" incl. four children, off #Chebba, #Mahdia, Friday, following the sinking of a fishing boat carrying migrants Thursday &amp; search operations are ongoing. #TAP_En https://t.co/jP06IqnEtM",
+      "region": "CENTRAL_MEDITERRANEAN",
+      "primary_region": "CENTRAL_MEDITERRANEAN",
+      "primary_location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "first_seen": "2026-12-04T21:27:27Z",
+      "last_seen": "2026-12-04T21:27:27Z",
+      "source_count": 1,
+      "sources_count": 1,
+      "source_types": [
+        "X"
+      ],
+      "sources": [
+        "X"
+      ],
+      "status": "ACTIVE",
+      "confidence": 0.25,
+      "average_confidence": 0.25,
+      "created_at": "2026-12-05T00:20:41Z",
+      "updated_at": "2026-12-05T00:20:41Z"
+    },
+    {
+      "id": 794,
+      "group_id": 794,
+      "event_type": "DETENTION",
+      "dominant_event_type": "DETENTION",
+      "title": "DETENTION",
+      "representative_text": "В Подмосковье накрыли теневой аутстаффинг мигрантов в логистических центрах\n\nМиграционная служба МВД вместе с Росгвардией и другими ведомствами провела масштабную операцию в логистических центрах московского региона. Проверяли, как иностранные работники фактически «продаются» под видом аутсорсинговых услуг — по сути, теневой аутстаффинг.\n\nТерриторию заблокировали, всех иностранцев проверили. В отношении ряда мигрантов составили административные протоколы по статьям 18.8 и 18.10 КоАП РФ.",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "primary_location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "first_seen": "2026-12-04T19:30:09Z",
+      "last_seen": "2026-12-04T19:30:09Z",
+      "source_count": 1,
+      "sources_count": 1,
+      "source_types": [
+        "TELEGRAM"
+      ],
+      "sources": [
+        "TELEGRAM"
+      ],
+      "status": "ACTIVE",
+      "confidence": 0.2,
+      "average_confidence": 0.2,
+      "created_at": "2026-12-05T00:19:52Z",
+      "updated_at": "2026-12-05T00:19:52Z"
+    },
+    {
+      "id": 796,
+      "group_id": 796,
+      "event_type": "RESCUE_OPERATION",
+      "dominant_event_type": "RESCUE_OPERATION",
+      "title": "RESCUE_OPERATION",
+      "representative_text": "🇬🇲🇬🇲: Over 200 migrants, including women and children, are reportedly stranded at sea off Gunjur after their boat captain allegedly abandoned them. The Gambia Navy and other maritime rescue agencies are urged to launch a search-and-rescue operation.\n\n(@gambiananews) https://t.co/sVfgzdC4iX",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "primary_location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "first_seen": "2026-12-04T17:23:23Z",
+      "last_seen": "2026-12-04T17:23:23Z",
+      "source_count": 1,
+      "sources_count": 1,
+      "source_types": [
+        "X"
+      ],
+      "sources": [
+        "X"
+      ],
+      "status": "ACTIVE",
+      "confidence": 0.5,
+      "average_confidence": 0.5,
+      "created_at": "2026-12-05T00:20:41Z",
+      "updated_at": "2026-12-05T00:20:41Z"
+    }
+  ],
+  "influence_signals": [
+    {
+      "id": 1565,
+      "source": "X",
+      "source_post_id": "2129003273030156799",
+      "author": "MEGTZ1",
+      "language": "en",
+      "published_at": "2026-12-05T00:01:49Z",
+      "first_detected_at": "2026-12-05T00:20:17Z",
+      "last_detected_at": "2026-12-05T00:20:17Z",
+      "detection_count": 1,
+      "text": "Spanish police identify 62 Moroccan spies in Ceuta a day before mass migrant crossing https://t.co/u6Yufq7fjW https://t.co/wYRgl04fwD",
+      "text_excerpt": "Spanish police identify 62 Moroccan spies in Ceuta a day before mass migrant crossing https://t.co/u6Yufq7fjW https://t.co/wYRgl04fwD",
+      "url": "https://x.com/MEGTZ1/status/2129003273030156799",
+      "source_url": "https://x.com/MEGTZ1/status/2129003273030156799",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 8.75,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrant crossing"
+        ],
+        [
+          "enforcement",
+          "police"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "migrant"
+      ],
+      "high_value_matches": [
+        "migrant crossing"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "Ceuta",
+      "primary_location": "Ceuta",
+      "country": "Spain",
+      "region": "WESTERN_MEDITERRANEAN",
+      "primary_region": "WESTERN_MEDITERRANEAN",
+      "latitude": 35.8894,
+      "longitude": -5.3213,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 39.0,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1566,
+      "source": "X",
+      "source_post_id": "2128880909038264691",
+      "author": "thenowherephoto",
+      "language": "en",
+      "published_at": "2026-12-04T15:55:36Z",
+      "first_detected_at": "2026-12-05T00:20:41Z",
+      "last_detected_at": "2026-12-05T00:20:41Z",
+      "detection_count": 1,
+      "text": "This morning at Hardelot Plage, I filmed French rescue workers handing out life jackets to migrants who had waded into the sea to wait for a small boat to pick them up.\n\nThey chose to enter the water. By the time the authorities stepped in, they were handing out life jackets. https://t.co/eyY3OCnR1n",
+      "text_excerpt": "This morning at Hardelot Plage, I filmed French rescue workers handing out life jackets to migrants who had waded into the sea to wait for a small boat to pick them up.\n\nThey chose to enter the water. By the time the authorities stepped in, they were handing out life jackets. https://t.co/eyY3OCnR1n",
+      "url": "https://x.com/thenowherephoto/status/2128880909038264691",
+      "source_url": "https://x.com/thenowherephoto/status/2128880909038264691",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 8.25,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrants who had waded into the sea to wait for a small boat to pick them up. They chose to enter"
+        ],
+        [
+          "route",
+          "sea"
+        ],
+        [
+          "route",
+          "boat"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT",
+        "ROUTE"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "migrants who had waded into the sea to wait for a small boat to pick them up. They chose to enter"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 28.0,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1567,
+      "source": "X",
+      "source_post_id": "2129007846209855707",
+      "author": "borderObserver",
+      "language": "en",
+      "published_at": "2026-12-05T00:20:00Z",
+      "first_detected_at": "2026-12-05T00:21:05Z",
+      "last_detected_at": "2026-12-05T00:21:05Z",
+      "detection_count": 1,
+      "text": "14 headlines with the keyword Migrant | Migrant Trucker | immigrant | illegal migrant | illegal immigrant | .. | Driver | Overstayed Visa\nhttps://t.co/Cw1UegbKXO\n4 headlines with the keyword DHS\nhttps://t.co/5CNgwAPYz6\n3 headlines with the keyword Tariff\nhttps://t.co/brEwM88jAb https://t.co/P0q3Yvnz4f",
+      "text_excerpt": "14 headlines with the keyword Migrant | Migrant Trucker | immigrant | illegal migrant | illegal immigrant | .. | Driver | Overstayed Visa\nhttps://t.co/Cw1UegbKXO\n4 headlines with the keyword DHS\nhttps://t.co/5CNgwAPYz6\n3 headlines with the keyword Tariff\nhttps://t.co/brEwM88jAb https://t.co/P0q3Yvnz4f",
+      "url": "https://x.com/borderObserver/status/2129007846209855707",
+      "source_url": "https://x.com/borderObserver/status/2129007846209855707",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.75,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "facilitation",
+          "Migrant | Migrant Trucker | immigrant | illegal migrant | illegal immigrant | .. | Driver"
+        ]
+      ],
+      "matched_groups": [
+        "FACILITATION"
+      ],
+      "context_matches": [
+        "Migrant",
+        "migrant",
+        "immigrant"
+      ],
+      "high_value_matches": [
+        "Migrant | Migrant Trucker | immigrant | illegal migrant | illegal immigrant | .. | Driver"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
+    }
+  ],
+  "early_warning_signals": [
+    {
+      "id": 1565,
+      "source": "X",
+      "source_post_id": "2129003273030156799",
+      "author": "MEGTZ1",
+      "language": "en",
+      "published_at": "2026-12-05T00:01:49Z",
+      "first_detected_at": "2026-12-05T00:20:17Z",
+      "last_detected_at": "2026-12-05T00:20:17Z",
+      "detection_count": 1,
+      "text": "Spanish police identify 62 Moroccan spies in Ceuta a day before mass migrant crossing https://t.co/u6Yufq7fjW https://t.co/wYRgl04fwD",
+      "text_excerpt": "Spanish police identify 62 Moroccan spies in Ceuta a day before mass migrant crossing https://t.co/u6Yufq7fjW https://t.co/wYRgl04fwD",
+      "url": "https://x.com/MEGTZ1/status/2129003273030156799",
+      "source_url": "https://x.com/MEGTZ1/status/2129003273030156799",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 8.75,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrant crossing"
+        ],
+        [
+          "enforcement",
+          "police"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "migrant"
+      ],
+      "high_value_matches": [
+        "migrant crossing"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "Ceuta",
+      "primary_location": "Ceuta",
+      "country": "Spain",
+      "region": "WESTERN_MEDITERRANEAN",
+      "primary_region": "WESTERN_MEDITERRANEAN",
+      "latitude": 35.8894,
+      "longitude": -5.3213,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 39.0,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1566,
+      "source": "X",
+      "source_post_id": "2128880909038264691",
+      "author": "thenowherephoto",
+      "language": "en",
+      "published_at": "2026-12-04T15:55:36Z",
+      "first_detected_at": "2026-12-05T00:20:41Z",
+      "last_detected_at": "2026-12-05T00:20:41Z",
+      "detection_count": 1,
+      "text": "This morning at Hardelot Plage, I filmed French rescue workers handing out life jackets to migrants who had waded into the sea to wait for a small boat to pick them up.\n\nThey chose to enter the water. By the time the authorities stepped in, they were handing out life jackets. https://t.co/eyY3OCnR1n",
+      "text_excerpt": "This morning at Hardelot Plage, I filmed French rescue workers handing out life jackets to migrants who had waded into the sea to wait for a small boat to pick them up.\n\nThey chose to enter the water. By the time the authorities stepped in, they were handing out life jackets. https://t.co/eyY3OCnR1n",
+      "url": "https://x.com/thenowherephoto/status/2128880909038264691",
+      "source_url": "https://x.com/thenowherephoto/status/2128880909038264691",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 8.25,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrants who had waded into the sea to wait for a small boat to pick them up. They chose to enter"
+        ],
+        [
+          "route",
+          "sea"
+        ],
+        [
+          "route",
+          "boat"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT",
+        "ROUTE"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "migrants who had waded into the sea to wait for a small boat to pick them up. They chose to enter"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 28.0,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1567,
+      "source": "X",
+      "source_post_id": "2129007846209855707",
+      "author": "borderObserver",
+      "language": "en",
+      "published_at": "2026-12-05T00:20:00Z",
+      "first_detected_at": "2026-12-05T00:21:05Z",
+      "last_detected_at": "2026-12-05T00:21:05Z",
+      "detection_count": 1,
+      "text": "14 headlines with the keyword Migrant | Migrant Trucker | immigrant | illegal migrant | illegal immigrant | .. | Driver | Overstayed Visa\nhttps://t.co/Cw1UegbKXO\n4 headlines with the keyword DHS\nhttps://t.co/5CNgwAPYz6\n3 headlines with the keyword Tariff\nhttps://t.co/brEwM88jAb https://t.co/P0q3Yvnz4f",
+      "text_excerpt": "14 headlines with the keyword Migrant | Migrant Trucker | immigrant | illegal migrant | illegal immigrant | .. | Driver | Overstayed Visa\nhttps://t.co/Cw1UegbKXO\n4 headlines with the keyword DHS\nhttps://t.co/5CNgwAPYz6\n3 headlines with the keyword Tariff\nhttps://t.co/brEwM88jAb https://t.co/P0q3Yvnz4f",
+      "url": "https://x.com/borderObserver/status/2129007846209855707",
+      "source_url": "https://x.com/borderObserver/status/2129007846209855707",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.75,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "facilitation",
+          "Migrant | Migrant Trucker | immigrant | illegal migrant | illegal immigrant | .. | Driver"
+        ]
+      ],
+      "matched_groups": [
+        "FACILITATION"
+      ],
+      "context_matches": [
+        "Migrant",
+        "migrant",
+        "immigrant"
+      ],
+      "high_value_matches": [
+        "Migrant | Migrant Trucker | immigrant | illegal migrant | illegal immigrant | .. | Driver"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
+    }
+  ],
+  "high_priority_intelligence": [
+    {
+      "id": 1565,
+      "source": "X",
+      "source_post_id": "2129003273030156799",
+      "author": "MEGTZ1",
+      "language": "en",
+      "published_at": "2026-12-05T00:01:49Z",
+      "first_detected_at": "2026-12-05T00:20:17Z",
+      "last_detected_at": "2026-12-05T00:20:17Z",
+      "detection_count": 1,
+      "text": "Spanish police identify 62 Moroccan spies in Ceuta a day before mass migrant crossing https://t.co/u6Yufq7fjW https://t.co/wYRgl04fwD",
+      "text_excerpt": "Spanish police identify 62 Moroccan spies in Ceuta a day before mass migrant crossing https://t.co/u6Yufq7fjW https://t.co/wYRgl04fwD",
+      "url": "https://x.com/MEGTZ1/status/2129003273030156799",
+      "source_url": "https://x.com/MEGTZ1/status/2129003273030156799",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 8.75,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrant crossing"
+        ],
+        [
+          "enforcement",
+          "police"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "migrant"
+      ],
+      "high_value_matches": [
+        "migrant crossing"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "Ceuta",
+      "primary_location": "Ceuta",
+      "country": "Spain",
+      "region": "WESTERN_MEDITERRANEAN",
+      "primary_region": "WESTERN_MEDITERRANEAN",
+      "latitude": 35.8894,
+      "longitude": -5.3213,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 39.0,
+      "analyst_priority": "LOW",
+      "related_posts_count": 1,
+      "related_post_ids": [
+        "2129003273030156799"
+      ],
+      "related_authors": [
+        "MEGTZ1"
+      ],
+      "related_urls": [
+        "https://x.com/MEGTZ1/status/2129003273030156799"
+      ],
+      "related_sources": [
+        "X"
+      ],
+      "independent_author_count": 1,
+      "platform_count": 1
+    }
+  ],
+  "information_signals": [
+    {
+      "timeline_id": "information:30217",
+      "timestamp": "2026-12-04T23:55:30Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2129001679810936897",
+      "author": "GunnyRoyRogers",
+      "url": "https://x.com/GunnyRoyRogers/status/2129001679810936897",
+      "source_url": "https://x.com/GunnyRoyRogers/status/2129001679810936897",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.6,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "crossing"
+      ],
+      "freshness_cues": [],
+      "text": "If migrants crossing the border looked like this, I'd put on an ICE uniform https://t.co/CXSa5L7hrP",
+      "text_excerpt": "If migrants crossing the border looked like this, I'd put on an ICE uniform https://t.co/CXSa5L7hrP",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-05T00:20:17Z",
+      "last_collected_at": "2026-12-05T00:20:17Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30241",
+      "timestamp": "2026-12-04T23:42:46Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2128998477312954433",
+      "author": "sussexbiker5360",
+      "url": "https://x.com/sussexbiker5360/status/2128998477312954433",
+      "source_url": "https://x.com/sussexbiker5360/status/2128998477312954433",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "boat",
+        "arrival"
+      ],
+      "freshness_cues": [],
+      "text": "@Teamdressel @ToDareIsToDo73 @ThomasEvansAdur @dave43law This twat stated there were no small boats before Brexit.\n\nOf course he ignores the 1000s of illegal migrants who arrived in the backs of lorries from the late 1990s.\n\nIf only he was capable of research. https://t.co/VeXnfBvbGP",
+      "text_excerpt": "@Teamdressel @ToDareIsToDo73 @ThomasEvansAdur @dave43law This twat stated there were no small boats before Brexit.\n\nOf course he ignores the 1000s of illegal migrants who arrived in the backs of lorries from the late 1990s.\n\nIf only he was capable of research. https://t.co/VeXnfBvbGP",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-05T00:23:13Z",
+      "last_collected_at": "2026-12-05T00:23:13Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30243",
+      "timestamp": "2026-12-04T23:25:34Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2128994149198123436",
+      "author": "DailyMail",
+      "url": "https://x.com/DailyMail/status/2128994149198123436",
+      "source_url": "https://x.com/DailyMail/status/2128994149198123436",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 40,
+      "information_score": 4,
+      "matched_information_cues": [
+        "crossing",
+        "channel",
+        "boat",
+        "detention"
+      ],
+      "freshness_cues": [],
+      "text": "French Channel migrant farce: As young girl dies on perilous crossing, French police detain British journalists - rather than stopping the boats leaving https://t.co/ftOXCQvuiq",
+      "text_excerpt": "French Channel migrant farce: As young girl dies on perilous crossing, French police detain British journalists - rather than stopping the boats leaving https://t.co/ftOXCQvuiq",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-05T00:23:13Z",
+      "last_collected_at": "2026-12-05T00:23:13Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30244",
+      "timestamp": "2026-12-04T23:16:58Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2128991982387359835",
+      "author": "sgtnewsnetwork",
+      "url": "https://x.com/sgtnewsnetwork/status/2128991982387359835",
+      "source_url": "https://x.com/sgtnewsnetwork/status/2128991982387359835",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 40,
+      "information_score": 4,
+      "matched_information_cues": [
+        "boat",
+        "deportation",
+        "arrival"
+      ],
+      "freshness_cues": [
+        "now"
+      ],
+      "text": "WAKE UP CALL:⚠️🇬🇧 TWO AFGHAN SMALL-BOAT MIGRANTS CONVICTED OF RAPING AND SEXUALLY ASSAULTING A 14-YEAR-OLD AUTISTIC GIRL ON A LONDON-BOUND TRAIN, NOW FACE DEPORTATION\n\nBaryalai Rahimi, 25, and Mirebadurahman Sadat, 29, who arrived in the UK by small boat in 2023, targeted the https://t.co/F95ntfOiGY",
+      "text_excerpt": "WAKE UP CALL:⚠️🇬🇧 TWO AFGHAN SMALL-BOAT MIGRANTS CONVICTED OF RAPING AND SEXUALLY ASSAULTING A 14-YEAR-OLD AUTISTIC GIRL ON A LONDON-BOUND TRAIN, NOW FACE DEPORTATION\n\nBaryalai Rahimi, 25, and Mirebadurahman Sadat, 29, who arrived in the UK by small boat in 2023, targeted the https://t.co/F95ntfOiGY",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-05T00:23:13Z",
+      "last_collected_at": "2026-12-05T00:23:13Z",
+      "collection_count": 1
+    }
+  ],
+  "last_archived_at": "2026-12-05T00:23:20.709657+00:00"
+}
