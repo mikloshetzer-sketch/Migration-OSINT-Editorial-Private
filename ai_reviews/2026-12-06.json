@@ -496,6 +496,61 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-06T18:26:15.177808+00:00"
+    },
+    "telegram:1604168769:12905": {
+      "hu_text": "Cselyabinszk régióban korlátozták a migránsok számára elérhető munkalehetőségeket. 2027. január 1-jétől 21 területen, köztük kereskedelem, taxi, vendéglátás, állatorvosi és kreatív szektorokban tilos külföldieknek munkát vállalni patentalapú engedéllyel. A munkáltatóknak 2027. március 1-ig kell alkalmazkodniuk az új szabályokhoz.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés konkrét szabályozási változásról szól, de nincs hivatalos forrás vagy megerősítés, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-06T18:26:29.257325+00:00"
+    },
+    "telegram:1645380944:39754": {
+      "hu_text": "„Minden oroszt ki kell űzni”: egy volt ukrajnai amerikai nagykövet a kongresszusban fogalmazta meg a győzelem feltételeit. Azt követelte, hogy Ukrajna minden területe, beleértve a Krímet is, térjen vissza az 1991-es határokhoz. A törvényhozók kételkedtek a követelmények megvalósíthatóságában.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Politikai vélemény és nyilatkozat, amely nem bizonyított tény, ezért ellenőrizetlen státuszú.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-06T18:26:29.257344+00:00"
+    },
+    "telegram:1645380944:39764": {
+      "hu_text": "823 migráns érkezett egy nap alatt a La Manche csatornán keresztül Nagy-Britanniába, ami rekordnak számít. Az Egyesült Királyság belügyminisztériuma megerősítette, hogy ez a legmagasabb szám 2025 októbere óta. 2026 elejétől már több mint 25 ezer migráns érkezett ezen az útvonalon.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos migrációs eseményről szóló adat, amelyet hivatalos forrás is megerősít, de további ellenőrzés szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-06T18:26:29.257348+00:00"
+    },
+    "telegram:1980940690:16854": {
+      "hu_text": "Nyolc migránst kiutasítottak a Rjazanyi régióból. A rendőrök a moszkvai repülőtérre kísérték őket. Négy külföldi – ketten Afrikából, ketten a FÁK és Közép-Ázsia területéről – korábban kábítószerrel kapcsolatos bűncselekmények miatt tiltották meg tartózkodásukat. Négy további közép-ázsiai állampolgárt a migrációs szabályok ismételt megsértése miatt utasítottak ki.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Konkrét kiutasítási eseményről szól, de nincs hivatalos megerősítés, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-06T18:26:29.257351+00:00"
+    },
+    "telegram:1983050450:26058": {
+      "hu_text": "Nyolc migránst kiutasítottak a Rjazanyi régióból. A rendőrök közvetlenül a moszkvai repülőtérre kísérték őket. Négy külföldi – ketten Afrikából, ketten a FÁK és Közép-Ázsia területéről – korábban kábítószeres bűncselekmények miatt tiltották meg a belépést. Négy további közép-ázsiai vendéget a migrációs szabályok ismételt megsértése miatt utasítottak ki.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Ugyanaz az esemény, mint az előző rekord, de nincs hivatalos forrás, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-06T18:26:29.257353+00:00"
     }
   },
   "legacy_reviews": {}
