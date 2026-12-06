@@ -1,0 +1,72 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-06",
+  "reviews": {
+    "group:803": {
+      "hu_text": "2. rész\n\n„Egy a HM Coastguard által vezetett összehangolt keresési és mentési művelet után sajnálattal erősíthetjük meg két ember halálát. Gondolataink mindazokkal vannak, akiket ez a pusztító esemény érintett.\n\nEz a legutóbbi tragédia rámutat a kis hajókkal való utazás borzalmas veszélyeire.”",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos humanitárius eseményről számol be, de nincs további bizonyíték a halálesetek pontos körülményeiről.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-06T01:25:30.947922+00:00"
+    },
+    "group:804": {
+      "hu_text": "@BGypsy66 Nem. Az előző számok a jövedelem, családméret és jogi státusz alapján bármely jogosult, jövedelem nélküli 5 fős család lehetséges összlétszámát mutatták, nem pedig etnikumot vagy illegális belépést. A dokumentum nélküli bevándorlók nem jogosultak MFIP-re és Section 8-ra. A legtöbb minnesotai szomáli menekültként érkezett vagy…",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Közösségi médiás vélemény vagy magyarázat, amely nem tartalmaz konkrét bizonyítható tényt.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-06T01:25:30.947941+00:00"
+    },
+    "information:30428": {
+      "hu_text": "🇪🇸 A KANÁRI-SZIGETEKEN MEGNŐTT A MIGRÁNSOK ÉRKEZÉSE\n\nKörülbelül 650 migráns érkezett állítólag hét hajóval egyetlen nap alatt a Kanári-szigetekre. Novemberben mintegy 16 000 érkezést regisztráltak, ami több mint 500%-kal magasabb az előző év azonos hónapjához képest.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos migrációs eseményről szóló információ, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-06T01:25:30.947944+00:00"
+    },
+    "record:2129349236219101441": {
+      "hu_text": "2. rész\n\n„Egy a HM Coastguard által vezetett összehangolt keresési és mentési művelet után sajnálattal erősíthetjük meg két ember halálát. Gondolataink mindazokkal vannak, akiket ez a pusztító esemény érintett.\n\nEz a legutóbbi tragédia rámutat a kis hajókkal való utazás borzalmas veszélyeire.”",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Ugyanaz a tartalom, mint a group:803, fontos humanitárius esemény, de nincs további bizonyíték.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-06T01:25:30.947948+00:00"
+    },
+    "record:2129370234025062866": {
+      "hu_text": "Több mint egy évszázad után először csökkenhet az Egyesült Államok népessége idén.\n\nA Brookings és AEI becslése szerint 2026-ban 340 000 és 890 000 közötti migráns hagyta el az országot, mint ahány érkezett. A születések száma csak mintegy 500 000-rel haladja meg a halálozásokat.\n\nA lakhatás és a társadalombiztosítás rendszere a növekvő népességre épült.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Fontos demográfiai előrejelzés migrációs vonatkozással, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-06T01:25:30.947951+00:00"
+    },
+    "record:2129374032923615584": {
+      "hu_text": "🔴 FRISS HÍR: Legalább 23 migráns, köztük négy gyermek, meghalt, amikor hajójuk Tunézia partjainál elsüllyedt.\n\nA parti őrség 15 túlélőt mentett ki, a keresési műveletek tovább folytatódnak.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Súlyos humanitárius tragédia, de nincs független megerősítés a túlélők és halottak pontos számáról.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-06T01:25:30.947953+00:00"
+    }
+  }
+}
