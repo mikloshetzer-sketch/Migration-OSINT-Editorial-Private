@@ -155,6 +155,72 @@
       "text": "⚡️С 1 января 2027 года мигрантов обяжут содержать себя и свои семьи официально. \n\n1) Иностранный гражданин будет вносить фиксированный авансовый платеж за себя и каждого члена семьи, находящегося на его иждивении.\n\nНапример, при московском патенте в 10 000 ₽ с одним ребёнком выйдет 10 000 руб. + 10 000 руб. / 2 = 15 000 руб.\n\n2) Требование к минимальному доходу.\n\nНапример, для Москвы с региональным коэффициентом равным 1, иностранец должен будет зарабатывать в среднем за месяц 101 368 ₽: 25 342 ₽ × 1 × 4 человека. Это семья из четырёх человек, где работает только отец.\n\nСведения о доходах МВД получает от налоговой. С 1 октября 2026 года ФНС начала передавать в МВД России данные о доходах мигрантов. \n\nЕсли у налоговых органов нет данных о доходе мигранта или доход ниже установленного уровня, патент не выдадут или не продлят.\n\nЕсли годовой доход ниже порога, аннулируют патент, разрешение на работу, РВП или ВНЖ. Мигрант и его несовершеннолетние дети должны выехать из России в течение 15 дней.\n\nЗакон бомба. До завываний о притеснениях осталось 3 ... 2 ... 1\n\nP.S. Думаю, противодействие будет огромным. Сейчас диаспоры подключат всех своих агентов влияния, чтобы меру отложить или вовсе отменить. Удивительно, что они вообще его пропустили.",
       "url": "https://t.me/migranty_RUS/16853",
       "source_url": "https://t.me/migranty_RUS/16853"
+    },
+    {
+      "id": 1038,
+      "event_id": 1038,
+      "source": "X",
+      "source_post_id": "2129641670023020975",
+      "author": "colinsm52125223",
+      "published_at": "2026-12-06T18:18:35Z",
+      "collected_at": "2026-12-06T18:24:39Z",
+      "event_type": "BORDER_CROSSING",
+      "signal_type": "BORDER_CROSSING",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.55,
+      "event_confidence": 0.55,
+      "relevance_score": 30.0,
+      "text": "Record 823 small-boat migrants arrived yesterday https://t.co/Lkj15v82mm via @DailyMail",
+      "url": "https://x.com/colinsm52125223/status/2129641670023020975",
+      "source_url": "https://x.com/colinsm52125223/status/2129641670023020975"
+    },
+    {
+      "id": 1037,
+      "event_id": 1037,
+      "source": "X",
+      "source_post_id": "2129555643203719518",
+      "author": "bodie18473549",
+      "published_at": "2026-12-06T12:36:45Z",
+      "collected_at": "2026-12-06T18:23:35Z",
+      "event_type": "INTERCEPTION",
+      "signal_type": "INTERCEPTION",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.5,
+      "event_confidence": 0.5,
+      "relevance_score": 10.0,
+      "text": "@KirstieMAllsopp \"Another migrant boat intercepted attempting to cross the channel\"",
+      "url": "https://x.com/bodie18473549/status/2129555643203719518",
+      "source_url": "https://x.com/bodie18473549/status/2129555643203719518"
+    },
+    {
+      "id": 1036,
+      "event_id": 1036,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_117738800895661622",
+      "author": null,
+      "published_at": "2026-12-06T10:05:27Z",
+      "collected_at": "2026-12-06T18:22:29Z",
+      "event_type": "RESCUE_OPERATION",
+      "signal_type": "RESCUE_OPERATION",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.25,
+      "event_confidence": 0.25,
+      "relevance_score": 10.0,
+      "text": "Salvamento Marítimo busca a siete migrantes que se lanzaron al mar rumbo a Gran Canaria. Otras 23 personas fueron rescatadas. https:// aidoo.news/noticia/xBXJwz # Migración # RescateMarítimo # GranCanaria # Noticias",
+      "url": "https://masto.es/@aidoo/117738800895661622",
+      "source_url": "https://masto.es/@aidoo/117738800895661622"
     }
   ],
   "event_groups": [
@@ -273,6 +339,93 @@
       "average_confidence": 0.45,
       "created_at": "2026-12-06T09:35:56Z",
       "updated_at": "2026-12-06T09:35:56Z"
+    },
+    {
+      "id": 809,
+      "group_id": 809,
+      "event_type": "BORDER_CROSSING",
+      "dominant_event_type": "BORDER_CROSSING",
+      "title": "BORDER_CROSSING",
+      "representative_text": "Record 823 small-boat migrants arrived yesterday https://t.co/Lkj15v82mm via @DailyMail",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "primary_location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "first_seen": "2026-12-06T18:18:35Z",
+      "last_seen": "2026-12-06T18:18:35Z",
+      "source_count": 1,
+      "sources_count": 1,
+      "source_types": [
+        "X"
+      ],
+      "sources": [
+        "X"
+      ],
+      "status": "ACTIVE",
+      "confidence": 0.55,
+      "average_confidence": 0.55,
+      "created_at": "2026-12-06T18:24:39Z",
+      "updated_at": "2026-12-06T18:24:39Z"
+    },
+    {
+      "id": 808,
+      "group_id": 808,
+      "event_type": "INTERCEPTION",
+      "dominant_event_type": "INTERCEPTION",
+      "title": "INTERCEPTION",
+      "representative_text": "@KirstieMAllsopp \"Another migrant boat intercepted attempting to cross the channel\"",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "primary_location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "first_seen": "2026-12-06T12:36:45Z",
+      "last_seen": "2026-12-06T12:36:45Z",
+      "source_count": 1,
+      "sources_count": 1,
+      "source_types": [
+        "X"
+      ],
+      "sources": [
+        "X"
+      ],
+      "status": "ACTIVE",
+      "confidence": 0.5,
+      "average_confidence": 0.5,
+      "created_at": "2026-12-06T18:23:35Z",
+      "updated_at": "2026-12-06T18:23:35Z"
+    },
+    {
+      "id": 807,
+      "group_id": 807,
+      "event_type": "RESCUE_OPERATION",
+      "dominant_event_type": "RESCUE_OPERATION",
+      "title": "RESCUE_OPERATION",
+      "representative_text": "Salvamento Marítimo busca a siete migrantes que se lanzaron al mar rumbo a Gran Canaria. Otras 23 personas fueron rescatadas. https:// aidoo.news/noticia/xBXJwz # Migración # RescateMarítimo # GranCanaria # Noticias",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "primary_location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "first_seen": "2026-12-06T10:05:27Z",
+      "last_seen": "2026-12-06T10:05:27Z",
+      "source_count": 1,
+      "sources_count": 1,
+      "source_types": [
+        "MASTODON"
+      ],
+      "sources": [
+        "MASTODON"
+      ],
+      "status": "ACTIVE",
+      "confidence": 0.25,
+      "average_confidence": 0.25,
+      "created_at": "2026-12-06T18:22:29Z",
+      "updated_at": "2026-12-06T18:22:29Z"
     }
   ],
   "influence_signals": [
@@ -577,6 +730,245 @@
       "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
       "priority_score": 25.7,
       "analyst_priority": "LOW"
+    },
+    {
+      "id": 1582,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_c10e396c10738362f855",
+      "author": null,
+      "language": null,
+      "published_at": "2026-12-06T17:12:12Z",
+      "first_detected_at": "2026-12-06T18:22:28Z",
+      "last_detected_at": "2026-12-06T18:22:28Z",
+      "detection_count": 1,
+      "text": "Police have arrested two men on suspicion of manslaughter after an 11-year-old girl died during what's believed to be a migrant boat crossing in the English Channel # Violence # Homicide # Politics # Lawenforcement # Immigration # Worldnews # Generalnews 2 men arrested after 11-year-old girl dies crossing English Channel",
+      "text_excerpt": "Police have arrested two men on suspicion of manslaughter after an 11-year-old girl died during what's believed to be a migrant boat crossing in the English Channel # Violence # Homicide # Politics # Lawenforcement # Immigration # Worldnews # Generalnews 2 men arrested after 11-year-old girl dies crossing English Channel",
+      "url": "https://www.urbanmind.net/display/f7dd981d-40477665-1b79f09a4ef048e8",
+      "source_url": "https://www.urbanmind.net/display/f7dd981d-40477665-1b79f09a4ef048e8",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.9,
+      "score": 12.25,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrant boat crossing"
+        ],
+        [
+          "route",
+          "boat"
+        ],
+        [
+          "enforcement",
+          "arrested"
+        ],
+        [
+          "enforcement",
+          "Police"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT",
+        "ROUTE",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "migrant"
+      ],
+      "high_value_matches": [
+        "migrant boat crossing"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 31.5,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1585,
+      "source": "X",
+      "source_post_id": "2129639912249098306",
+      "author": "notsryamerica17",
+      "language": "en",
+      "published_at": "2026-12-06T18:11:36Z",
+      "first_detected_at": "2026-12-06T18:23:03Z",
+      "last_detected_at": "2026-12-06T18:23:03Z",
+      "detection_count": 1,
+      "text": "@AlexisNieuwenh1 @BlakeKresses You filthy communists trafficked 400k migrant children through the southern border because securing permanent political power by way of replacing Americans was more important to you than winning on policy. Now the Trump Administration is rescuing those children and returning them",
+      "text_excerpt": "@AlexisNieuwenh1 @BlakeKresses You filthy communists trafficked 400k migrant children through the southern border because securing permanent political power by way of replacing Americans was more important to you than winning on policy. Now the Trump Administration is rescuing those children and returning them",
+      "url": "https://x.com/notsryamerica17/status/2129639912249098306",
+      "source_url": "https://x.com/notsryamerica17/status/2129639912249098306",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 8.25,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "border"
+        ],
+        [
+          "facilitation",
+          "trafficked 400k migrant children"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "FACILITATION"
+      ],
+      "context_matches": [
+        "migrant"
+      ],
+      "high_value_matches": [
+        "trafficked 400k migrant children"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 28.0,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1583,
+      "source": "TELEGRAM",
+      "source_post_id": "1983050450:26058",
+      "author": "migranty_draki",
+      "language": null,
+      "published_at": "2026-12-06T18:00:26Z",
+      "first_detected_at": "2026-12-06T18:22:29Z",
+      "last_detected_at": "2026-12-06T18:22:29Z",
+      "detection_count": 1,
+      "text": "Восьмерых мигрантов-нарушителей выдворили из Рязанской области\n\nПацанов сопроводили прямиком в московский аэропорт. Четверо иностранцев — двое из Африки и двое из СНГ и Средней Азии — ранее уже сидели за наркотики, так что въезд им закрыли насовсем. Ещё четверых гостей из Средней Азии выпилили за систематические нарушения миграционных правил.",
+      "text_excerpt": "Восьмерых мигрантов-нарушителей выдворили из Рязанской области\n\nПацанов сопроводили прямиком в московский аэропорт. Четверо иностранцев — двое из Африки и двое из СНГ и Средней Азии — ранее уже сидели за наркотики, так что въезд им закрыли насовсем. Ещё четверых гостей из Средней Азии выпилили за систематические нарушения миграционных правил.",
+      "url": "https://t.me/migranty_draki/26058",
+      "source_url": "https://t.me/migranty_draki/26058",
+      "primary_signal": "ENFORCEMENT_EARLY_WARNING",
+      "signal_type": "ENFORCEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ENFORCEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 6.0,
+      "matched_signals": [
+        "ENFORCEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "enforcement",
+          "выдворили"
+        ]
+      ],
+      "matched_groups": [
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "мигрантов"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1584,
+      "source": "TELEGRAM",
+      "source_post_id": "1980940690:16854",
+      "author": "migranty_RUS",
+      "language": null,
+      "published_at": "2026-12-06T16:34:29Z",
+      "first_detected_at": "2026-12-06T18:22:29Z",
+      "last_detected_at": "2026-12-06T18:22:29Z",
+      "detection_count": 1,
+      "text": "Восемь мигрантов-нарушителей выдворили из Рязанской области\n\nПолицейские сопроводили их в московский аэропорт. Четверо иностранцев — двое из Африки и двое из СНГ и Средней Азии — ранее были судимы за наркотики, поэтому им запретили дальнейшее пребывание в стране. Ещё четверых граждан Средней Азии выгнали за регулярные нарушения миграционных правил.",
+      "text_excerpt": "Восемь мигрантов-нарушителей выдворили из Рязанской области\n\nПолицейские сопроводили их в московский аэропорт. Четверо иностранцев — двое из Африки и двое из СНГ и Средней Азии — ранее были судимы за наркотики, поэтому им запретили дальнейшее пребывание в стране. Ещё четверых граждан Средней Азии выгнали за регулярные нарушения миграционных правил.",
+      "url": "https://t.me/migranty_RUS/16854",
+      "source_url": "https://t.me/migranty_RUS/16854",
+      "primary_signal": "ENFORCEMENT_EARLY_WARNING",
+      "signal_type": "ENFORCEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ENFORCEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 6.0,
+      "matched_signals": [
+        "ENFORCEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "enforcement",
+          "выдворили"
+        ]
+      ],
+      "matched_groups": [
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "мигрантов"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
     }
   ],
   "early_warning_signals": [
@@ -880,6 +1272,245 @@
       "longitude": null,
       "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
       "priority_score": 25.7,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1582,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_c10e396c10738362f855",
+      "author": null,
+      "language": null,
+      "published_at": "2026-12-06T17:12:12Z",
+      "first_detected_at": "2026-12-06T18:22:28Z",
+      "last_detected_at": "2026-12-06T18:22:28Z",
+      "detection_count": 1,
+      "text": "Police have arrested two men on suspicion of manslaughter after an 11-year-old girl died during what's believed to be a migrant boat crossing in the English Channel # Violence # Homicide # Politics # Lawenforcement # Immigration # Worldnews # Generalnews 2 men arrested after 11-year-old girl dies crossing English Channel",
+      "text_excerpt": "Police have arrested two men on suspicion of manslaughter after an 11-year-old girl died during what's believed to be a migrant boat crossing in the English Channel # Violence # Homicide # Politics # Lawenforcement # Immigration # Worldnews # Generalnews 2 men arrested after 11-year-old girl dies crossing English Channel",
+      "url": "https://www.urbanmind.net/display/f7dd981d-40477665-1b79f09a4ef048e8",
+      "source_url": "https://www.urbanmind.net/display/f7dd981d-40477665-1b79f09a4ef048e8",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.9,
+      "score": 12.25,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrant boat crossing"
+        ],
+        [
+          "route",
+          "boat"
+        ],
+        [
+          "enforcement",
+          "arrested"
+        ],
+        [
+          "enforcement",
+          "Police"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT",
+        "ROUTE",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "migrant"
+      ],
+      "high_value_matches": [
+        "migrant boat crossing"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 31.5,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1585,
+      "source": "X",
+      "source_post_id": "2129639912249098306",
+      "author": "notsryamerica17",
+      "language": "en",
+      "published_at": "2026-12-06T18:11:36Z",
+      "first_detected_at": "2026-12-06T18:23:03Z",
+      "last_detected_at": "2026-12-06T18:23:03Z",
+      "detection_count": 1,
+      "text": "@AlexisNieuwenh1 @BlakeKresses You filthy communists trafficked 400k migrant children through the southern border because securing permanent political power by way of replacing Americans was more important to you than winning on policy. Now the Trump Administration is rescuing those children and returning them",
+      "text_excerpt": "@AlexisNieuwenh1 @BlakeKresses You filthy communists trafficked 400k migrant children through the southern border because securing permanent political power by way of replacing Americans was more important to you than winning on policy. Now the Trump Administration is rescuing those children and returning them",
+      "url": "https://x.com/notsryamerica17/status/2129639912249098306",
+      "source_url": "https://x.com/notsryamerica17/status/2129639912249098306",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 8.25,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "border"
+        ],
+        [
+          "facilitation",
+          "trafficked 400k migrant children"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "FACILITATION"
+      ],
+      "context_matches": [
+        "migrant"
+      ],
+      "high_value_matches": [
+        "trafficked 400k migrant children"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 28.0,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1583,
+      "source": "TELEGRAM",
+      "source_post_id": "1983050450:26058",
+      "author": "migranty_draki",
+      "language": null,
+      "published_at": "2026-12-06T18:00:26Z",
+      "first_detected_at": "2026-12-06T18:22:29Z",
+      "last_detected_at": "2026-12-06T18:22:29Z",
+      "detection_count": 1,
+      "text": "Восьмерых мигрантов-нарушителей выдворили из Рязанской области\n\nПацанов сопроводили прямиком в московский аэропорт. Четверо иностранцев — двое из Африки и двое из СНГ и Средней Азии — ранее уже сидели за наркотики, так что въезд им закрыли насовсем. Ещё четверых гостей из Средней Азии выпилили за систематические нарушения миграционных правил.",
+      "text_excerpt": "Восьмерых мигрантов-нарушителей выдворили из Рязанской области\n\nПацанов сопроводили прямиком в московский аэропорт. Четверо иностранцев — двое из Африки и двое из СНГ и Средней Азии — ранее уже сидели за наркотики, так что въезд им закрыли насовсем. Ещё четверых гостей из Средней Азии выпилили за систематические нарушения миграционных правил.",
+      "url": "https://t.me/migranty_draki/26058",
+      "source_url": "https://t.me/migranty_draki/26058",
+      "primary_signal": "ENFORCEMENT_EARLY_WARNING",
+      "signal_type": "ENFORCEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ENFORCEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 6.0,
+      "matched_signals": [
+        "ENFORCEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "enforcement",
+          "выдворили"
+        ]
+      ],
+      "matched_groups": [
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "мигрантов"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1584,
+      "source": "TELEGRAM",
+      "source_post_id": "1980940690:16854",
+      "author": "migranty_RUS",
+      "language": null,
+      "published_at": "2026-12-06T16:34:29Z",
+      "first_detected_at": "2026-12-06T18:22:29Z",
+      "last_detected_at": "2026-12-06T18:22:29Z",
+      "detection_count": 1,
+      "text": "Восемь мигрантов-нарушителей выдворили из Рязанской области\n\nПолицейские сопроводили их в московский аэропорт. Четверо иностранцев — двое из Африки и двое из СНГ и Средней Азии — ранее были судимы за наркотики, поэтому им запретили дальнейшее пребывание в стране. Ещё четверых граждан Средней Азии выгнали за регулярные нарушения миграционных правил.",
+      "text_excerpt": "Восемь мигрантов-нарушителей выдворили из Рязанской области\n\nПолицейские сопроводили их в московский аэропорт. Четверо иностранцев — двое из Африки и двое из СНГ и Средней Азии — ранее были судимы за наркотики, поэтому им запретили дальнейшее пребывание в стране. Ещё четверых граждан Средней Азии выгнали за регулярные нарушения миграционных правил.",
+      "url": "https://t.me/migranty_RUS/16854",
+      "source_url": "https://t.me/migranty_RUS/16854",
+      "primary_signal": "ENFORCEMENT_EARLY_WARNING",
+      "signal_type": "ENFORCEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ENFORCEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 6.0,
+      "matched_signals": [
+        "ENFORCEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "enforcement",
+          "выдворили"
+        ]
+      ],
+      "matched_groups": [
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "мигрантов"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
       "analyst_priority": "LOW"
     }
   ],
@@ -1191,9 +1822,237 @@
       "first_collected_at": "2026-12-06T09:36:59Z",
       "last_collected_at": "2026-12-06T09:36:59Z",
       "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30529",
+      "timestamp": "2026-12-06T18:23:21Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2129642870155997510",
+      "author": "grok",
+      "url": "https://x.com/grok/status/2129642870155997510",
+      "source_url": "https://x.com/grok/status/2129642870155997510",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 60,
+      "information_score": 6,
+      "matched_information_cues": [
+        "crossing",
+        "channel",
+        "route",
+        "boat",
+        "dinghy",
+        "smuggling"
+      ],
+      "freshness_cues": [],
+      "text": "@insane_voice @Cherry_Nosed @Russell0123456 @ChrisClayt81094 @narindertweets Common routes from Turkey to the UK for irregular migrants typically go overland via the Balkans (or by boat to Greece/Italy), then through Europe to northern France. From Calais-area beaches they cross the Channel in small boats run by smuggling gangs. Many of the dinghies and",
+      "text_excerpt": "@insane_voice @Cherry_Nosed @Russell0123456 @ChrisClayt81094 @narindertweets Common routes from Turkey to the UK for irregular migrants typically go overland via the Balkans (or by boat to Greece/Italy), then through Europe to northern France. From Calais-area beaches they cross the Channel in small boats run by smuggling gangs. Many of the dinghies and",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-06T18:24:06Z",
+      "last_collected_at": "2026-12-06T18:24:06Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30511",
+      "timestamp": "2026-12-06T18:20:42Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2129642203693932671",
+      "author": "AlexisNieuwenh1",
+      "url": "https://x.com/AlexisNieuwenh1/status/2129642203693932671",
+      "source_url": "https://x.com/AlexisNieuwenh1/status/2129642203693932671",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 30,
+      "information_score": 3,
+      "matched_information_cues": [
+        "border",
+        "rescue",
+        "detention"
+      ],
+      "freshness_cues": [],
+      "text": "@notsryamerica17 @BlakeKresses Lol rescuing children. They are sending those migrant kids to Ice detention camps. Those camp have horrible conditions. So stfu you pos. You call that recusing them fuck you. No wonder you lost Hispanic and every border district went blue.",
+      "text_excerpt": "@notsryamerica17 @BlakeKresses Lol rescuing children. They are sending those migrant kids to Ice detention camps. Those camp have horrible conditions. So stfu you pos. You call that recusing them fuck you. No wonder you lost Hispanic and every border district went blue.",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-06T18:23:02Z",
+      "last_collected_at": "2026-12-06T18:23:02Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30514",
+      "timestamp": "2026-12-06T18:16:01Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2129641023320347062",
+      "author": "JasonBe31525924",
+      "url": "https://x.com/JasonBe31525924/status/2129641023320347062",
+      "source_url": "https://x.com/JasonBe31525924/status/2129641023320347062",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "route",
+        "boat"
+      ],
+      "freshness_cues": [],
+      "text": "@DHKITCH @boneidolfitness Clearly her family and the criminals supplying the boats put her in that danger and are responsible for her death. Blame them and hold them responsible, rather than use it as an excuse to open a free for all route.  We are full and don't want or need any more economic migrants...",
+      "text_excerpt": "@DHKITCH @boneidolfitness Clearly her family and the criminals supplying the boats put her in that danger and are responsible for her death. Blame them and hold them responsible, rather than use it as an excuse to open a free for all route.  We are full and don't want or need any more economic migrants...",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-06T18:23:03Z",
+      "last_collected_at": "2026-12-06T18:23:03Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30543",
+      "timestamp": "2026-12-06T18:00:01Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2129636998461923487",
+      "author": "Vincent41127222",
+      "url": "https://x.com/Vincent41127222/status/2129636998461923487",
+      "source_url": "https://x.com/Vincent41127222/status/2129636998461923487",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "dinghy",
+        "departure"
+      ],
+      "freshness_cues": [],
+      "text": "@ZiaYusufUK By 2029 we will have paid France a total of \n“£1.4 BILLION”\nFor supervising the departure \nOf migrant dinghies \nYou couldn’t make it up\nStarmer &amp; Burnham bent over by the little shite Macron\nLaughing all the way to the bank \nA Kakistocracy Government \nOf Total Incompetence",
+      "text_excerpt": "@ZiaYusufUK By 2029 we will have paid France a total of \n“£1.4 BILLION”\nFor supervising the departure \nOf migrant dinghies \nYou couldn’t make it up\nStarmer &amp; Burnham bent over by the little shite Macron\nLaughing all the way to the bank \nA Kakistocracy Government \nOf Total Incompetence",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-06T18:24:40Z",
+      "last_collected_at": "2026-12-06T18:24:40Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30523",
+      "timestamp": "2026-12-06T17:23:47Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2129627880304816536",
+      "author": "rick_29273",
+      "url": "https://x.com/rick_29273/status/2129627880304816536",
+      "source_url": "https://x.com/rick_29273/status/2129627880304816536",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 30,
+      "information_score": 3,
+      "matched_information_cues": [
+        "channel",
+        "sea",
+        "rescue"
+      ],
+      "freshness_cues": [],
+      "text": "@thenowherephoto Funny isn’t it, that France has a sea rescue organization (the SNSM) which does the exact same job as Britain’s RNLI. But the SNSM completely ignores these migrants in the Channel, and it is only at the midpoint of their journey that they suddenly need “rescuing” by the RNLI! 😠",
+      "text_excerpt": "@thenowherephoto Funny isn’t it, that France has a sea rescue organization (the SNSM) which does the exact same job as Britain’s RNLI. But the SNSM completely ignores these migrants in the Channel, and it is only at the midpoint of their journey that they suddenly need “rescuing” by the RNLI! 😠",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-06T18:23:34Z",
+      "last_collected_at": "2026-12-06T18:23:34Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30524",
+      "timestamp": "2026-12-06T13:15:18Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2129565345820074082",
+      "author": "rationalist44",
+      "url": "https://x.com/rationalist44/status/2129565345820074082",
+      "source_url": "https://x.com/rationalist44/status/2129565345820074082",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "boat",
+        "rescue"
+      ],
+      "freshness_cues": [],
+      "text": "@Nigel_Farage It's really quite simple in that regard:  needs parked 'capture crews' distributed up the coast / in the canal entrance;   drone cameras  can easily monitor the beach / vehicle dispatched on first sight / ALL boats slit so unusable / rescue migrants back to a shelter / ARREST ops",
+      "text_excerpt": "@Nigel_Farage It's really quite simple in that regard:  needs parked 'capture crews' distributed up the coast / in the canal entrance;   drone cameras  can easily monitor the beach / vehicle dispatched on first sight / ALL boats slit so unusable / rescue migrants back to a shelter / ARREST ops",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-06T18:23:35Z",
+      "last_collected_at": "2026-12-06T18:23:35Z",
+      "collection_count": 1
     }
   ],
-  "last_archived_at": "2026-12-06T09:38:12.661017+00:00",
+  "last_archived_at": "2026-12-06T18:24:45.288352+00:00",
   "telegram_posts": [
     {
       "source": "TELEGRAM",
