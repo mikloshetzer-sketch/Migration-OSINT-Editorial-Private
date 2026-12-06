@@ -430,6 +430,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-06T18:25:59.528632+00:00"
+    },
+    "record:2129639912249098306": {
+      "hu_text": "@AlexisNieuwenh1 @BlakeKresses Ti mocskos kommunisták 400 ezer migráns gyereket csempésztek át a déli határon, mert a politikai hatalom megszerzése az amerikaiak lecserélésével fontosabb volt számukra, mint a szakpolitikai győzelem. Most a Trump-kormányzat menti meg ezeket a gyerekeket és visszaküldi őket.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az állítás súlyos és politikailag érzékeny, de nincs megerősített bizonyíték a csempészésre vagy a Trump-kormányzat mentési akciójára, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-06T18:26:15.177778+00:00"
+    },
+    "record:2129641670023020975": {
+      "hu_text": "Tegnap rekord, 823 kis hajós migráns érkezett.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A számadat konkrét, de nincs további megerősítés vagy részletek, ezért ellenőrizetlennek tekinthető.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-06T18:26:15.177797+00:00"
+    },
+    "record:mastodon_117738800895661622": {
+      "hu_text": "A tengeri mentőszolgálat hét migránst keres, akik a Gran Canaria felé tartó tengeren vetették magukat a vízbe. További 23 embert kimentettek.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Mentési eseményről szól, de nincs független megerősítés, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-06T18:26:15.177800+00:00"
+    },
+    "record:mastodon_c10e396c10738362f855": {
+      "hu_text": "A rendőrség két férfit őrizetbe vett gondatlanságból elkövetett emberölés gyanújával, miután egy 11 éves lány meghalt egy feltételezett migráns hajó átkelés során az angol csatornán.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Súlyos bűncselekményről és migrációs eseményről szól, de nincs független megerősítés, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-06T18:26:15.177803+00:00"
+    },
+    "telegram:1261826972:55478": {
+      "hu_text": "Aina Calvo nyugodtan néz szembe a kihallgatásával, amelyben a ceutai invázióval kapcsolatos vizsgálat alá vonták. A biztonsági államtitkár december 18-án fog megjelenni a Nemzeti Bíróság előtt, hogy tisztázza, milyen információkat kapott és milyen döntéseket hoztak a júliusi tömeges bevándorlási esemény során.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Hivatalos vizsgálatról szóló információ, de nincs további megerősítés vagy részletek, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-06T18:26:15.177806+00:00"
+    },
+    "telegram:1604168769:12904": {
+      "hu_text": "Egy migráns megkéselt egy vele együtt élő nőt. Novoszibirszkben egy 30 éves külföldi állampolgár több késszúrással bántalmazta szobatársát egy szálláson, majd a helyszínen elfogták. Az áldozat súlyos sérülésekkel került kórházba.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Bűncselekményről szóló állítás, de nincs független megerősítés, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-06T18:26:15.177808+00:00"
     }
   },
   "legacy_reviews": {}
