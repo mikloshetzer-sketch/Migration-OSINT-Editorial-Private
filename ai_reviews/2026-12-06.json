@@ -298,6 +298,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-06T09:39:24.239004+00:00"
+    },
+    "group:807": {
+      "hu_text": "A Salvamento Marítimo hét migránst keres, akik a Gran Canaria felé tartva a tengerbe ugrottak. További 23 embert kimentettek.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés egy konkrét mentési műveletről szól, de nincs megerősített forrás vagy részletes bizonyíték, ezért ellenőrizetlennek minősül. Fontos a humanitárius események miatt.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-06T18:25:09.510154+00:00"
+    },
+    "group:808": {
+      "hu_text": "\"Egy másik migránshajót fogtak el, amely megpróbált átkelni a Csatornán.\"",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Állítás egy határbiztonsági eseményről, de nincs további bizonyíték vagy részletek, ezért ellenőrizetlen. Fontos a határbiztonsági helyzet megértéséhez.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-06T18:25:09.510175+00:00"
+    },
+    "group:809": {
+      "hu_text": "Tegnap rekord, 823 kis hajós migráns érkezett.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Konkrét számadatot közöl egy migrációs eseményről, de nincs megerősített forrás vagy részletes bizonyíték, ezért ellenőrizetlen. Fontos a migrációs trendek követéséhez.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-06T18:25:09.510180+00:00"
+    },
+    "information:30511": {
+      "hu_text": "@notsryamerica17 @BlakeKresses Nevetve mondja, hogy gyerekeket mentenek, miközben azokat a migráns gyerekeket ICE fogvatartó táborokba küldik, ahol szörnyű körülmények vannak. Szóval fogd be. Ezt nevezed mentésnek? Basszus. Nem csoda, hogy elvesztették a spanyolajkú szavazókat, és minden határ menti körzet kék lett.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Politikai vélemény és kritika a migrációs intézkedésekről, nem tényállítás, ezért ellenőrizetlen. Fontos a társadalmi diskurzus megértéséhez.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-06T18:25:09.510184+00:00"
+    },
+    "information:30514": {
+      "hu_text": "@DHKITCH @boneidolfitness Egyértelmű, hogy a családja és a bűnözők, akik a hajókat biztosítják, tették ki őt veszélynek és felelősek a haláláért. Őket kell hibáztatni és felelősségre vonni, nem pedig ürügyként használni a korlátlan bevándorlási út megnyitásához. Tele vagyunk, és nem akarunk több gazdasági migránst.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Politikai vélemény és véleményformálás a migrációs politikáról, nem tényállítás, ezért ellenőrizetlen. Fontos a társadalmi diskurzus megértéséhez.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-06T18:25:09.510186+00:00"
+    },
+    "information:30523": {
+      "hu_text": "@thenowherephoto Érdekes, hogy Franciaországnak van egy tengeri mentő szervezete (SNSM), amely ugyanazt a munkát végzi, mint a brit RNLI. De az SNSM teljesen figyelmen kívül hagyja ezeket a migránsokat a Csatornában, és csak az útjuk közepén van szükségük az RNLI „mentésére”! 😠",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Kritika a tengeri mentő szervezetek működéséről, vélemény jellegű állítás, nincs bizonyíték, ezért ellenőrizetlen. Fontos a társadalmi diskurzus szempontjából.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-06T18:25:09.510189+00:00"
     }
   },
   "legacy_reviews": {}
