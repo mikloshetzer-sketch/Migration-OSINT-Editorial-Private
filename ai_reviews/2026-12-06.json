@@ -67,6 +67,40 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-06T01:25:30.947953+00:00"
+    },
+    "record:2129375925032591366": {
+      "hu_text": "@BGypsy66 Nem. Az előző számok a jogosult, nulla jövedelmű, 5 fős családok lehetséges összesített adatait mutatták jövedelem, családméret és jogi státusz alapján – nem etnikum vagy illegális belépés szerint. A dokumentum nélküli bevándorlók nem jogosultak MFIP-re és Section 8-ra. A legtöbb minnesotai szomáli menekültként érkezett vagy az.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A szöveg egy politikai és jogi témájú állítást tartalmaz a jogosultságokról és bevándorlók státuszáról, de nincs hozzá közvetlen bizonyíték vagy hivatalos forrás, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-06T01:25:39.677938+00:00"
+    },
+    "record:mastodon_117735502468573321": {
+      "hu_text": "A Salvamento Marítimo 523 migránst mentett ki kilenc hajóról a Kanári-szigetek felé tartva. Továbbra is keresnek hét embert, akik a tengerbe estek.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés egy konkrét mentési műveletről számol be, amely humanitárius jelentőségű. Bár nincs közvetlen bizonyíték, a forrás hitelesnek tűnik, ezért fontos a további ellenőrzés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-06T01:25:39.677956+00:00"
+    },
+    "telegram:1261826972:55458": {
+      "hu_text": "Ceutában egy új migráns telep alakult ki Benzúban, ahol legalább öt marokkói személy alszik egy rejtett helyen, matracokkal, takarókkal és szeméttel körülvéve. Ceuta továbbra is szenved az invázió következményeitől. Egy helyi lakos elmondása szerint „sosem tudhatod, mit találsz”.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés egy helyi társadalmi jelenséget ír le, amely migrációs társadalmi diskurzus része. Nincs közvetlen bizonyíték, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-06T01:25:39.677959+00:00"
     }
-  }
+  },
+  "legacy_reviews": {}
 }
