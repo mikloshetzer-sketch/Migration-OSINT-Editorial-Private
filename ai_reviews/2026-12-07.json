@@ -133,6 +133,39 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-07T01:35:46.668394+00:00"
+    },
+    "record:2129746517934195033": {
+      "hu_text": "A rendőrség szerint két embert letartóztattak gondatlan emberölés miatt, miután egy 11 éves kislány meghalt egy, a La Manche csatornán történt, feltételezett migráns hajóátkelés során.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos eseményről számol be, amely migrációs kontextusban történt halálesettel kapcsolatos, de az állítások még nem ellenőrzöttek.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-07T01:35:55.199521+00:00"
+    },
+    "record:2129747090657910826": {
+      "hu_text": "2026. december 5-én körülbelül 800 katonai korú migráns érkezett kis hajókon az Egyesült Királyságba, ami az év legmagasabb napi száma. A poszt szerint ez a legnagyobb probléma, nem Oroszország.",
+      "content_category": "MOVEMENT_INTENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés migránsok érkezéséről szól, de nem tartalmaz konkrét bizonyítékot, és politikai vélemény is megjelenik benne.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-07T01:35:55.199539+00:00"
+    },
+    "record:2129748671428210715": {
+      "hu_text": "Friss hír: Két illegális migránst tartóztattak le az Egyesült Királyságban Sierra Leone-ből, akiket egy 11 éves török kislány halálával gyanúsítanak, aki a La Manche csatornán egy csónakban utazott.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos, halálesettel kapcsolatos migrációs eseményről számol be, de az információk még nem ellenőrzöttek.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-07T01:35:55.199542+00:00"
     }
   },
   "legacy_reviews": {}
