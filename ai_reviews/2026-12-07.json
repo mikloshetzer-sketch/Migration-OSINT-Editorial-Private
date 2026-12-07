@@ -232,6 +232,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-07T10:42:17.649160+00:00"
+    },
+    "record:2129865171027816475": {
+      "hu_text": "Legalább 23 afrikai migráns halt meg a tunéziai partoknál a téli vízben, amelyet Európa fizetett a rendfenntartásra. Az Arab News szerint a hajó december 6-án süllyedt el Tunézia partjainál, miközben az utasok Szaharától délre fekvő Afrikából Olaszországba próbáltak eljutni a közép-mediterrán útvonalon.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A tragikus eseményről szóló állítás súlyos, de nincs megerősített forrás vagy hivatalos jelentés a halálesetekről, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-07T10:42:36.312831+00:00"
+    },
+    "record:2129879347007746203": {
+      "hu_text": "A migrációs számok csökkenéséről beszélnek, miközben tegnap rekord, 823 kis hajós migráns érkezett.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás ellentmondásos, mivel egyszerre állít csökkenést és rekord érkezést, nincs pontos adatforrás, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-07T10:42:36.312847+00:00"
+    },
+    "record:2129879688797462541": {
+      "hu_text": "Összefoglaló: Az EU megközelítése szigorú határőrizetet, gyors menekültügyi és visszatérítési eljárásokat, csempészet elleni fellépést és tagállamok közötti koordinált együttműködést ötvöz az irreguláris migráció kezelése érdekében, miközben tiszteletben tartja az alapvető jogokat. Mindez az Emberi Jogok Európai Egyezménye keretein belül történik.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az EU migrációs politikájára vonatkozó összefoglaló, amely politikai véleményként értelmezhető, de nincs konkrét bizonyíték a pontos végrehajtásról, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-07T10:42:36.312852+00:00"
+    },
+    "record:2129880962955636911": {
+      "hu_text": "Két férfi, Sierra Leone-ből érkezett illegális migránst őrizetbe vettek emberölés gyanújával, miután egy 11 éves lány meghalt egy kis hajón való átkelés közben.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Súlyos bűncselekményről szóló állítás, de nincs hivatalos megerősítés vagy részletes információ, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-07T10:42:36.312858+00:00"
+    },
+    "record:2129883922636878209": {
+      "hu_text": "Egy 11 éves lány meghalt a Csatornán való kis hajós átkelés után. Két vele utazó migránst őrizetbe vettek emberölés gyanújával. Ezek az ellenőrizetlen kis hajós migráció kockázatai, amelyet Nagy-Britannia engedélyez. Hány életnek kell még elvesznie?",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Súlyos tragédiáról szóló állítás, amely fontos figyelmeztetés a migrációs kockázatokra, de nincs hivatalos megerősítés, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-07T10:42:36.312862+00:00"
+    },
+    "record:2129886651275206778": {
+      "hu_text": "A zsidók menekültként érkeztek Palesztinába Egyiptomból. Királyságot alapítottak, amely hamarosan összeomlott a perzsák és a rómaiak alatt. Jézus születése előtt elhagyták a területet, de Palesztina megmaradt.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Történelmi összefoglaló, amely politikai véleményként is értelmezhető, de nem migrációs esemény vagy aktuális helyzet, ezért alacsony prioritású és ellenőrizetlen.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-07T10:42:36.312866+00:00"
     }
   },
   "legacy_reviews": {}
