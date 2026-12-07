@@ -1,0 +1,72 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-07",
+  "reviews": {
+    "group:810": {
+      "hu_text": "FRISS HÍR: Két illegális migránst tartóztattak le az Egyesült Királyságban, Sierra Leonéból, akiket egy 11 éves török kislány halálával gyanúsítanak, aki egy csónakon próbált átkelni a Csatornán.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Súlyos bűncselekményről szóló állítás, amely migrációs eseményhez kapcsolódik, de nincs megerősített forrás vagy bizonyíték a szövegben.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-07T01:35:16.222733+00:00"
+    },
+    "group:811": {
+      "hu_text": "Kis csónakokat elfognak a Csatornán, és a migránsokat a Határőrség szállítja az Egyesült Királyság partjaira. A migránsok nem maguk partra szállnak a csónakokról. A tengeren elkobzott csónakokat átvizsgálják, majd megsemmisítik. Összefoglalva: az illető téves információkat terjeszt a fegyvercsempészetről ezen járműveken.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Határbiztonsági eljárásokról szóló állítás, amely cáfolja a fegyvercsempészetet, de nincs hivatalos megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-07T01:35:16.222754+00:00"
+    },
+    "group:812": {
+      "hu_text": "Tegnap 823 illegális migráns érkezett az Egyesült Királyságba 13 csónakon. Idén eddig több mint 25 000 illegális csónakos migráns érkezett az országba. Sokukat luxusszállodákban helyezik el a brit adófizetők pénzén.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Migrációs eseményről és a migránsok elhelyezéséről szóló állítások, amelyek fontosak a migrációs helyzet megértéséhez, de nincs megerősített adat.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-07T01:35:16.222757+00:00"
+    },
+    "information:30568": {
+      "hu_text": "Egy nap alatt több mint 800 migráns érkezett az Egyesült Királyságba kis csónakos átkeléssel.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Rövid információs jelzés a migrációs eseményről, de nincs részletes bizonyíték vagy forrás.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-07T01:35:16.222759+00:00"
+    },
+    "information:30576": {
+      "hu_text": "Soha nem felejtem el a BBC dokumentumfilmjeit, amelyek minden illegális belépés megelőzését Görögországban \"visszatoloncolásként\" címkézték, miközben török parti őrségi felvételeket használtak illegális migránsokat szállító csónakokról.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Politikai és társadalmi diskurzus a migráció kezeléséről, nem tényállítás, nincs bizonyíték a szövegben.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-07T01:35:16.222762+00:00"
+    },
+    "information:30598": {
+      "hu_text": "Bocsánat, ez egy hosszabb olvasmány, de megéri. A kormány azt állítja, hogy a migráció csökken, de ez egyértelműen nem igaz. Az Otthon Minisztériuma összesen 31 077 illegális belépőt észlelt illegális belépési útvonalakon.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Kormányzati statisztikák és azok megkérdőjelezése, társadalmi diskurzus, de nincs független megerősítés a szövegben.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-07T01:35:16.222764+00:00"
+    }
+  }
+}
