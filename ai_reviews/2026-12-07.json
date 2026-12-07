@@ -166,6 +166,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-07T01:35:55.199542+00:00"
+    },
+    "group:813": {
+      "hu_text": "Az egyik három haláleset történt migráns átkelések során 48 órán belül, köztük két férfi, akik szombaton haltak meg egy külön esetben. Egy 11 éves török lány is érintett volt, aki az édesanyjával és egy fiatalabb testvérével utazott. Egy összehangolt mentőakció zajlott.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos humanitárius eseményről szól, de nincs megerősített forrás vagy bizonyíték, ezért ellenőrizetlen státusz.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-07T10:42:17.649119+00:00"
+    },
+    "group:814": {
+      "hu_text": "A zsidók menekültként érkeztek Egyiptomból Palesztinába, ahol egy királyságot alapítottak, amely hamarosan összeomlott a perzsák és rómaiak alatt. Elhagyták a területet Jézus születése előtt, de Palesztina megmaradt.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Történelmi háttérinformáció, amely nem kapcsolódik közvetlenül a migrációs aktuális eseményekhez, és nincs forrásmegjelölés.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-07T10:42:17.649141+00:00"
+    },
+    "information:30627": {
+      "hu_text": "Az érvek Európa távol tartására most erősebbek, mint valaha. Még a miniszterelnöknek is fel kell ismernie, hogy a szombaton érkezett 832 csatornán át érkező migráns – az elmúlt több mint egy év legnagyobb napi száma – nevetségessé tette a Munkáspárt 662 millió fontos költségvetését.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Politikai vélemény és információk keveréke, nincs megerősített adat a migránsok számáról, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-07T10:42:17.649147+00:00"
+    },
+    "information:30631": {
+      "hu_text": "De kell a szándék – Nagy-Britanniának van csatornája a határ őrzésére, de a szocialista kormányban nincs akarat a migránsok megállítására.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Politikai vélemény, amely nem tartalmaz bizonyítható tényt, ezért ellenőrizetlen.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-07T10:42:17.649151+00:00"
+    },
+    "information:30646": {
+      "hu_text": "A Szövetségi Nyomozó Ügynökség (FIA) megmentett egy bangladesi apát és fiát, és letartóztatott egy kulcsfontosságú gyanúsítottat Karacsi városában egy nemzetközi embercsempészettel kapcsolatos művelet során.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos bűnügyi és embercsempészés elleni művelet, de nincs független megerősítés, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-07T10:42:17.649156+00:00"
+    },
+    "record:2129756787259920509": {
+      "hu_text": "Az egyik három haláleset történt migráns átkelések során 48 órán belül, köztük két férfi, akik szombaton haltak meg egy külön esetben. Egy 11 éves török lány is érintett volt, aki az édesanyjával és egy fiatalabb testvérével utazott. Egy összehangolt mentőakció zajlott.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Ugyanaz az információ, mint a group:813 rekordban, fontos humanitárius esemény, de nincs megerősített forrás.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-07T10:42:17.649160+00:00"
     }
   },
   "legacy_reviews": {}
