@@ -67,6 +67,73 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-07T01:35:16.222764+00:00"
+    },
+    "record:2129645588216193482": {
+      "hu_text": "@Veteran_MC Kis hajókat elfognak a Csatornában, és a migránsokat a Határőrség szállítja az Egyesült Királyság partjaira. A migránsok nem maguk partra szállnak a csónakokból. A tengeren elkobzott hajókat átvizsgálják, majd megsemmisítik. Röviden: hülyeségeket beszél a fegyvercsempészetről ezeken a hajókon.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés egy állítást tartalmaz a határbiztonsági eljárásokról, de nincs megerősített bizonyíték a tartalom hitelességére.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-07T01:35:29.583880+00:00"
+    },
+    "record:2129739268188930315": {
+      "hu_text": "Tegnap rekord, 823 kis hajós migráns érkezett. (Forrás: DailyMail)",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés migrációs eseményről számol be, amely fontos adat lehet, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-07T01:35:29.583902+00:00"
+    },
+    "record:2129745394661834793": {
+      "hu_text": "Tegnap 823 illegális hajós migráns érkezett az Egyesült Királyságba 13 hajón. Idén eddig több mint 25 000 illegális hajós migráns érkezett az országba. Sokukat luxusszállodákban helyezik el a brit adófizetők pénzéből.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos migrációs adatokat tartalmaz, de nincs független megerősítés a számokról és a szálláshelyekről.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-07T01:35:29.583905+00:00"
+    },
+    "record:2129746347884703904": {
+      "hu_text": "@thethorny1 Főbb 2025-ös műveletek és eredmények: Az Interpol Liberterra III műveletében (2025. november 10–21.) 119 országban mintegy 14 000 tiszt vett részt, 3 744 letartóztatást hajtottak végre, ebből több mint 1 800-at emberkereskedelem és migráció miatt.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Nemzetközi műveletről szóló információ, amely fontos lehet, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-07T01:35:29.583909+00:00"
+    },
+    "record:2129739414192767129": {
+      "hu_text": "A spanyol rendőrség 62 feltételezett marokkói hírszerző ügynököt azonosított, akik a helyi EL ESPANOL napilap pénteki jelentése szerint a nyári migránshullámot megelőző napon jelen voltak Ceuta észak-afrikai spanyol enklávéjában. Több mint 90 000 migráns érkezett Ceutába.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejelentés fontos biztonsági információkat tartalmaz a migrációs nyomásról és hírszerzői tevékenységről, de nincs megerősített forrás vagy hivatalos igazolás, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-07T01:35:37.792671+00:00"
+    },
+    "record:2129746324434391070": {
+      "hu_text": "RIADÓ: ⚠️🇸🇱🇬🇧 Két illegális bevándorlót tartóztattak le az Egyesült Királyságban, Sierra Leone-ból származnak, és azzal gyanúsítják őket, hogy megöltek egy 11 éves török lányt, aki egy migránshajón próbált átkelni az angol csatornán. A lány a pénteki átkelés során halt meg.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az állítás súlyos bűncselekményről szól, amely migrációs eseményhez kapcsolódik, de nincs megerősített forrás vagy bizonyíték a szövegben, ezért ellenőrizetlennek kell minősíteni. Fontos a gyors ellenőrzés a hitelesség miatt.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-07T01:35:46.668394+00:00"
     }
-  }
+  },
+  "legacy_reviews": {}
 }
