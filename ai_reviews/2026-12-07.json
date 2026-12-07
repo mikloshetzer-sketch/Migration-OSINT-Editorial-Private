@@ -298,6 +298,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-07T10:42:36.312866+00:00"
+    },
+    "record:2129887226569850937": {
+      "hu_text": "Egy biztonságos útvonal az, ha valaki repülőre száll érvényes dokumentumokkal. Ők török állampolgárok voltak, így könnyen megtehették volna, ahogy évente több ezer török is teszi, akik ide érkeznek. Valószínűleg nem volt okuk menedéket kérni, mivel Törökország biztonságos ország, de az apa esetében ez más lehetett.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás egyéni véleményen alapul, nincs megerősített bizonyíték arra, hogy az érintettek valóban török állampolgárok voltak, vagy hogy nem volt okuk menedéket kérni. A tartalom migrációs segítésről szól, de nem ellenőrzött.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-07T10:42:56.628491+00:00"
+    },
+    "telegram:1261826972:55501": {
+      "hu_text": "A Nemzeti Rendőrség négy bevándorlót talált az Albacete busz alvázában. Három marokkóit fedeztek fel Ceutában a beszállás előtt, egy negyediket pedig Algecirasban egy rendőrkutya segítségével.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A hír egy hivatalos rendőrségi akcióról számol be, amit egy megbízható helyi hírportál is közöl, így részben ellenőrzöttnek tekinthető. Fontos a határbiztonsági esemény miatt.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-07T10:42:56.628509+00:00"
+    },
+    "telegram:2240007404:1429": {
+      "hu_text": "Moszkvában sürgősen keresnek szobalányokat egy 5 csillagos szállodába, fizetés műszakonként 4600 rubeltől, ingyenes étkezéssel, kétszeri fizetéssel havonta, orosz nyelvtudás kötelező, állampolgárság: FÁK országok. Kötelező orvosi könyv.",
+      "content_category": "MOVEMENT_INTENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Álláshirdetés, amely migránsok munkavállalási szándékát tükrözi, de nincs hivatalos megerősítés a hirdetés hitelességéről.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-07T10:42:56.628514+00:00"
+    },
+    "telegram:2240007404:1430": {
+      "hu_text": "Moszkvában és Hímkiben autószalonokba keresnek takarítókat, fizetés műszakonként 3800-4000 rubel, hivatalos munkaviszony, fizetés kétszer havonta, állampolgárság: Üzbegisztán, Tádzsikisztán, Kirgizisztán, Oroszország.",
+      "content_category": "MOVEMENT_INTENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Álláshirdetés, amely migránsok munkavállalási szándékát tükrözi, de nincs hivatalos megerősítés a hirdetés hitelességéről.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-07T10:42:56.628518+00:00"
+    },
+    "telegram:2240007404:1431": {
+      "hu_text": "Éjszakai műszakban hideg raktárban csomagoló munkatársat keresnek Moszkva közelében, fizetés műszakonként átlagosan 5000 rubel, kétszeri fizetés havonta, ingyenes munkaruházat és étkezés biztosított.",
+      "content_category": "MOVEMENT_INTENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Álláshirdetés, amely migránsok munkavállalási szándékát tükrözi, de nincs hivatalos megerősítés a hirdetés hitelességéről.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-07T10:42:56.628522+00:00"
+    },
+    "telegram:2240007404:1432": {
+      "hu_text": "Sürgősen keresnek különböző szakmájú építőket szerződéses szolgálatra Moszkvában, állami támogatással, hivatalos munkaviszonnyal, magas fizetéssel, lakhatással és étkezéssel, valamint orosz állampolgárság kérelmezési lehetőséggel egy év szolgálat után.",
+      "content_category": "MOVEMENT_INTENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Álláshirdetés, amely migránsok munkavállalási szándékát és esetleges bevándorlási lehetőséget tükröz, de nincs hivatalos megerősítés a hirdetés hitelességéről.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-07T10:42:56.628525+00:00"
     }
   },
   "legacy_reviews": {}
