@@ -254,6 +254,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-08T12:34:21.126698+00:00"
+    },
+    "information:30773": {
+      "hu_text": "A Vöröskereszt egy globális, iparosodott gyermek- és emberkereskedelmi kartell. A Vöröskereszt térképeket és erőforrásokat biztosít a migránsoknak. Soha ne felejtsük el, hogy miért kezdtük, mindig a gyermekekről szólt.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás súlyos vádakat tartalmaz a Vöröskereszttel kapcsolatban, de nincs megbízható bizonyíték vagy forrás a megerősítéshez, ezért ellenőrizetlen marad.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-08T12:34:39.666002+00:00"
+    },
+    "information:30783": {
+      "hu_text": "George Kedge szerint az első 100 napban a Reform UK „Erőd Művelet” célja a Csatorna-menti hajók elfogása, míg a „Igazság Visszaállítása Művelet” az illegális migránsok kitoloncolását célozza. A Reform UK javasolja a jogi és vízumrendszer átalakítását.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés politikai programról szól, de nem tartalmaz konkrét bizonyítékot vagy hivatalos dokumentumot, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-08T12:34:39.666019+00:00"
+    },
+    "record:2130218782085845358": {
+      "hu_text": "Görögország: Kréta szigetén jelentősen nő a Líbiából érkező tengeri migránsok száma. Az ENSZ menekültügyi szervezete (UNHCR) figyelmeztet a befogadási kapacitás növekvő nyomására.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az ENSZ szervezet figyelmeztetésére hivatkozik a migrációs nyomás növekedéséről, ami fontos migrációs esemény, de további megerősítés szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-08T12:34:39.666025+00:00"
+    },
+    "record:2130261459498070274": {
+      "hu_text": "Egy 60 migránst szállító gumicsónakot egy járőrhajó nekihajtott a Földközi-tengeren, miután elfogták őket.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A határbiztonsági incidens fontos információ, de egyetlen forrásból származik, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-08T12:34:39.666029+00:00"
+    },
+    "record:2130261735252582412": {
+      "hu_text": "Hír: Egy 60 migránst szállító gumicsónakot egy járőrhajó nekihajtott a Földközi-tengeren, miután elfogták őket.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Ugyanaz az esemény, mint az előző rekord, fontos határbiztonsági információ, de további megerősítés szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-08T12:34:39.666033+00:00"
+    },
+    "record:2130266592181436678": {
+      "hu_text": "Spanyolországban egy algériai migráns brutális utcai támadás során többször rálépett Arturo fejére, aki 134 napig kómában volt, és most meghalt. A támadónak 18 korábbi letartóztatása volt.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Személyes támadásról szóló információ, amely migránsokkal kapcsolatos társadalmi diskurzust érint, de nincs megerősített forrása.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-08T12:34:39.666036+00:00"
     }
   },
   "legacy_reviews": {}
