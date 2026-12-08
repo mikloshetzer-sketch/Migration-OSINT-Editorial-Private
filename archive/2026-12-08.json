@@ -23,6 +23,28 @@
       "text": "\"Dozens of migrants the # Trump admin deported to countries where they'd no ties💔had symptoms consistent with # PTSD , & several bore signs of phys # abuse . >1/3 of the migrants reported💔being physically harmed in 3rd Cs, leaving sev with injuries & bodily markings➡️clinicians said were consistent w the # trauma described.\" I'm just a messenger, but some days, it's excruciating➡️our taxpayer$ are going to # kill , # torture , & # injure # immigrants /others. # Deportations # ICE # USPol https://www. nytimes.com/2026/12/07/world/a mericas/third-country-deportations-trauma.html?unlocked_article_code=1.WFE.30l_.k7ACqXTDqA2R&smid=url-share",
       "url": "https://toad.social/@KimPerales/117747134493655072",
       "source_url": "https://toad.social/@KimPerales/117747134493655072"
+    },
+    {
+      "id": 1049,
+      "event_id": 1049,
+      "source": "X",
+      "source_post_id": "2130269847112273937",
+      "author": "ifactoreal",
+      "published_at": "2026-12-08T11:54:44Z",
+      "collected_at": "2026-12-08T12:33:18Z",
+      "event_type": "BORDER_CROSSING",
+      "signal_type": "BORDER_CROSSING",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.25,
+      "event_confidence": 0.25,
+      "relevance_score": 10.0,
+      "text": "In Thailand, Trut Chin and Wan Wai Phra Chan arrived via Teochew and Hokkien maritime migrants—integrating deeply into Thai culture and even inventing durian mooncakes that later exported back to Hong Kong and Malaysia.",
+      "url": "https://x.com/ifactoreal/status/2130269847112273937",
+      "source_url": "https://x.com/ifactoreal/status/2130269847112273937"
     }
   ],
   "event_groups": [
@@ -54,6 +76,35 @@
       "average_confidence": 0.25,
       "created_at": "2026-12-08T00:54:50Z",
       "updated_at": "2026-12-08T00:54:50Z"
+    },
+    {
+      "id": 816,
+      "group_id": 816,
+      "event_type": "BORDER_CROSSING",
+      "dominant_event_type": "BORDER_CROSSING",
+      "title": "BORDER_CROSSING - ASIA_PACIFIC",
+      "representative_text": "In Thailand, Trut Chin and Wan Wai Phra Chan arrived via Teochew and Hokkien maritime migrants—integrating deeply into Thai culture and even inventing durian mooncakes that later exported back to Hong Kong and Malaysia.",
+      "region": "ASIA_PACIFIC",
+      "primary_region": "ASIA_PACIFIC",
+      "primary_location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "first_seen": "2026-12-08T11:54:44Z",
+      "last_seen": "2026-12-08T11:54:44Z",
+      "source_count": 1,
+      "sources_count": 1,
+      "source_types": [
+        "X"
+      ],
+      "sources": [
+        "X"
+      ],
+      "status": "ACTIVE",
+      "confidence": 0.25,
+      "average_confidence": 0.25,
+      "created_at": "2026-12-08T12:33:18Z",
+      "updated_at": "2026-12-08T12:33:18Z"
     }
   ],
   "influence_signals": [
@@ -172,6 +223,332 @@
       "longitude": -5.3213,
       "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
       "priority_score": 32.7,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1599,
+      "source": "X",
+      "source_post_id": "2130218782085845358",
+      "author": "waslnew",
+      "language": "en",
+      "published_at": "2026-12-08T08:31:49Z",
+      "first_detected_at": "2026-12-08T12:31:49Z",
+      "last_detected_at": "2026-12-08T12:31:49Z",
+      "detection_count": 1,
+      "text": "Greece: Rising Migrant Arrivals on Crete Prompt UN Warnings\n\nThe Greek island of Crete is witnessing a significant increase in the number of migrants arriving by sea from the Libyan coast.\n\nThe United Nations refugee agency (UNHCR) warned of growing pressure on reception https://t.co/KtCM8h3HPb",
+      "text_excerpt": "Greece: Rising Migrant Arrivals on Crete Prompt UN Warnings\n\nThe Greek island of Crete is witnessing a significant increase in the number of migrants arriving by sea from the Libyan coast.\n\nThe United Nations refugee agency (UNHCR) warned of growing pressure on reception https://t.co/KtCM8h3HPb",
+      "url": "https://x.com/waslnew/status/2130218782085845358",
+      "source_url": "https://x.com/waslnew/status/2130218782085845358",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.9,
+      "score": 10.5,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrants arriving"
+        ],
+        [
+          "movement",
+          "arriving by sea from the Libyan coast. The United Nations refugee"
+        ],
+        [
+          "movement",
+          "Migrant Arrivals"
+        ],
+        [
+          "route",
+          "sea"
+        ],
+        [
+          "route",
+          "coast"
+        ],
+        [
+          "pressure",
+          "Rising Migrant Arrivals"
+        ],
+        [
+          "pressure",
+          "increase in the number of migrants"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT",
+        "ROUTE",
+        "PRESSURE"
+      ],
+      "context_matches": [
+        "Migrant",
+        "migrants",
+        "refugee"
+      ],
+      "high_value_matches": [
+        "migrants arriving",
+        "arriving by sea from the Libyan coast. The United Nations refugee",
+        "Migrant Arrivals",
+        "Rising Migrant Arrivals",
+        "increase in the number of migrants"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "Crete",
+      "primary_location": "Crete",
+      "country": "Greece",
+      "region": "EASTERN_MEDITERRANEAN",
+      "primary_region": "EASTERN_MEDITERRANEAN",
+      "latitude": 35.2401,
+      "longitude": 24.8093,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 42.5,
+      "analyst_priority": "MEDIUM"
+    },
+    {
+      "id": 1596,
+      "source": "X",
+      "source_post_id": "2130272797528408285",
+      "author": "WinKaung41",
+      "language": "en",
+      "published_at": "2026-12-08T12:06:28Z",
+      "first_detected_at": "2026-12-08T12:31:20Z",
+      "last_detected_at": "2026-12-08T12:31:20Z",
+      "detection_count": 1,
+      "text": "Police detained one Myanmar national for unlawful entry in San Pu Loei and two more in Pa Lan during coordinated sweeps across Doi Saket and San Sai. For desperate Myanmar migrants with no legal safety net, border crime rings are an easy trap",
+      "text_excerpt": "Police detained one Myanmar national for unlawful entry in San Pu Loei and two more in Pa Lan during coordinated sweeps across Doi Saket and San Sai. For desperate Myanmar migrants with no legal safety net, border crime rings are an easy trap",
+      "url": "https://x.com/WinKaung41/status/2130272797528408285",
+      "source_url": "https://x.com/WinKaung41/status/2130272797528408285",
+      "primary_signal": "ROUTE_EARLY_WARNING",
+      "signal_type": "ROUTE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ROUTE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 8.5,
+      "matched_signals": [
+        "ROUTE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "border"
+        ],
+        [
+          "enforcement",
+          "detained"
+        ],
+        [
+          "enforcement",
+          "Police"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "ASIA_PACIFIC",
+      "primary_region": "ASIA_PACIFIC",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 32.0,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1600,
+      "source": "X",
+      "source_post_id": "2130266592181436678",
+      "author": "scopethetruth",
+      "language": "en",
+      "published_at": "2026-12-08T11:41:48Z",
+      "first_detected_at": "2026-12-08T12:33:18Z",
+      "last_detected_at": "2026-12-08T12:33:18Z",
+      "detection_count": 1,
+      "text": "An Algerian migrant repeatedly stomped on Arturo's head during a brutal street attack in Spain, leaving him in a coma for 134 days.\n\nThe 46-year-old Spaniard has now died. His attacker had 18 previous arrests.\nhttps://t.co/EgmErJZRSn",
+      "text_excerpt": "An Algerian migrant repeatedly stomped on Arturo's head during a brutal street attack in Spain, leaving him in a coma for 134 days.\n\nThe 46-year-old Spaniard has now died. His attacker had 18 previous arrests.\nhttps://t.co/EgmErJZRSn",
+      "url": "https://x.com/scopethetruth/status/2130266592181436678",
+      "source_url": "https://x.com/scopethetruth/status/2130266592181436678",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.72,
+      "score": 6.5,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrant repeatedly stomped on Arturo's head during a brutal street attack in Spain, leaving"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT"
+      ],
+      "context_matches": [
+        "migrant"
+      ],
+      "high_value_matches": [
+        "migrant repeatedly stomped on Arturo's head during a brutal street attack in Spain, leaving"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "WESTERN_MEDITERRANEAN",
+      "primary_region": "WESTERN_MEDITERRANEAN",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 29.2,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1597,
+      "source": "X",
+      "source_post_id": "2130261735252582412",
+      "author": "UKDispatch_",
+      "language": "en",
+      "published_at": "2026-12-08T11:22:30Z",
+      "first_detected_at": "2026-12-08T12:31:48Z",
+      "last_detected_at": "2026-12-08T12:31:48Z",
+      "detection_count": 1,
+      "text": "NEWS🚨: Migrant dinghy carrying 60 migrants is rammed by patrol boat after being intercepted in the Mediterranean https://t.co/1y0t8aZw7Z",
+      "text_excerpt": "NEWS🚨: Migrant dinghy carrying 60 migrants is rammed by patrol boat after being intercepted in the Mediterranean https://t.co/1y0t8aZw7Z",
+      "url": "https://x.com/UKDispatch_/status/2130261735252582412",
+      "source_url": "https://x.com/UKDispatch_/status/2130261735252582412",
+      "primary_signal": "ROUTE_EARLY_WARNING",
+      "signal_type": "ROUTE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ROUTE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.72,
+      "score": 7.25,
+      "matched_signals": [
+        "ROUTE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "boat"
+        ],
+        [
+          "enforcement",
+          "intercepted"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "Migrant",
+        "migrants"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 25.2,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1598,
+      "source": "X",
+      "source_post_id": "2130261459498070274",
+      "author": "DailyMail",
+      "language": "en",
+      "published_at": "2026-12-08T11:21:24Z",
+      "first_detected_at": "2026-12-08T12:31:48Z",
+      "last_detected_at": "2026-12-08T12:31:48Z",
+      "detection_count": 1,
+      "text": "Dinghy carrying 60 migrants is rammed by patrol boat after being intercepted in the Mediterranean https://t.co/veGEcOMcKS",
+      "text_excerpt": "Dinghy carrying 60 migrants is rammed by patrol boat after being intercepted in the Mediterranean https://t.co/veGEcOMcKS",
+      "url": "https://x.com/DailyMail/status/2130261459498070274",
+      "source_url": "https://x.com/DailyMail/status/2130261459498070274",
+      "primary_signal": "ROUTE_EARLY_WARNING",
+      "signal_type": "ROUTE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ROUTE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.72,
+      "score": 7.25,
+      "matched_signals": [
+        "ROUTE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "boat"
+        ],
+        [
+          "enforcement",
+          "intercepted"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 25.2,
       "analyst_priority": "LOW"
     }
   ],
@@ -292,6 +669,332 @@
       "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
       "priority_score": 32.7,
       "analyst_priority": "LOW"
+    },
+    {
+      "id": 1599,
+      "source": "X",
+      "source_post_id": "2130218782085845358",
+      "author": "waslnew",
+      "language": "en",
+      "published_at": "2026-12-08T08:31:49Z",
+      "first_detected_at": "2026-12-08T12:31:49Z",
+      "last_detected_at": "2026-12-08T12:31:49Z",
+      "detection_count": 1,
+      "text": "Greece: Rising Migrant Arrivals on Crete Prompt UN Warnings\n\nThe Greek island of Crete is witnessing a significant increase in the number of migrants arriving by sea from the Libyan coast.\n\nThe United Nations refugee agency (UNHCR) warned of growing pressure on reception https://t.co/KtCM8h3HPb",
+      "text_excerpt": "Greece: Rising Migrant Arrivals on Crete Prompt UN Warnings\n\nThe Greek island of Crete is witnessing a significant increase in the number of migrants arriving by sea from the Libyan coast.\n\nThe United Nations refugee agency (UNHCR) warned of growing pressure on reception https://t.co/KtCM8h3HPb",
+      "url": "https://x.com/waslnew/status/2130218782085845358",
+      "source_url": "https://x.com/waslnew/status/2130218782085845358",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.9,
+      "score": 10.5,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrants arriving"
+        ],
+        [
+          "movement",
+          "arriving by sea from the Libyan coast. The United Nations refugee"
+        ],
+        [
+          "movement",
+          "Migrant Arrivals"
+        ],
+        [
+          "route",
+          "sea"
+        ],
+        [
+          "route",
+          "coast"
+        ],
+        [
+          "pressure",
+          "Rising Migrant Arrivals"
+        ],
+        [
+          "pressure",
+          "increase in the number of migrants"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT",
+        "ROUTE",
+        "PRESSURE"
+      ],
+      "context_matches": [
+        "Migrant",
+        "migrants",
+        "refugee"
+      ],
+      "high_value_matches": [
+        "migrants arriving",
+        "arriving by sea from the Libyan coast. The United Nations refugee",
+        "Migrant Arrivals",
+        "Rising Migrant Arrivals",
+        "increase in the number of migrants"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "Crete",
+      "primary_location": "Crete",
+      "country": "Greece",
+      "region": "EASTERN_MEDITERRANEAN",
+      "primary_region": "EASTERN_MEDITERRANEAN",
+      "latitude": 35.2401,
+      "longitude": 24.8093,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 42.5,
+      "analyst_priority": "MEDIUM"
+    },
+    {
+      "id": 1596,
+      "source": "X",
+      "source_post_id": "2130272797528408285",
+      "author": "WinKaung41",
+      "language": "en",
+      "published_at": "2026-12-08T12:06:28Z",
+      "first_detected_at": "2026-12-08T12:31:20Z",
+      "last_detected_at": "2026-12-08T12:31:20Z",
+      "detection_count": 1,
+      "text": "Police detained one Myanmar national for unlawful entry in San Pu Loei and two more in Pa Lan during coordinated sweeps across Doi Saket and San Sai. For desperate Myanmar migrants with no legal safety net, border crime rings are an easy trap",
+      "text_excerpt": "Police detained one Myanmar national for unlawful entry in San Pu Loei and two more in Pa Lan during coordinated sweeps across Doi Saket and San Sai. For desperate Myanmar migrants with no legal safety net, border crime rings are an easy trap",
+      "url": "https://x.com/WinKaung41/status/2130272797528408285",
+      "source_url": "https://x.com/WinKaung41/status/2130272797528408285",
+      "primary_signal": "ROUTE_EARLY_WARNING",
+      "signal_type": "ROUTE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ROUTE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 8.5,
+      "matched_signals": [
+        "ROUTE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "border"
+        ],
+        [
+          "enforcement",
+          "detained"
+        ],
+        [
+          "enforcement",
+          "Police"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "ASIA_PACIFIC",
+      "primary_region": "ASIA_PACIFIC",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 32.0,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1600,
+      "source": "X",
+      "source_post_id": "2130266592181436678",
+      "author": "scopethetruth",
+      "language": "en",
+      "published_at": "2026-12-08T11:41:48Z",
+      "first_detected_at": "2026-12-08T12:33:18Z",
+      "last_detected_at": "2026-12-08T12:33:18Z",
+      "detection_count": 1,
+      "text": "An Algerian migrant repeatedly stomped on Arturo's head during a brutal street attack in Spain, leaving him in a coma for 134 days.\n\nThe 46-year-old Spaniard has now died. His attacker had 18 previous arrests.\nhttps://t.co/EgmErJZRSn",
+      "text_excerpt": "An Algerian migrant repeatedly stomped on Arturo's head during a brutal street attack in Spain, leaving him in a coma for 134 days.\n\nThe 46-year-old Spaniard has now died. His attacker had 18 previous arrests.\nhttps://t.co/EgmErJZRSn",
+      "url": "https://x.com/scopethetruth/status/2130266592181436678",
+      "source_url": "https://x.com/scopethetruth/status/2130266592181436678",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.72,
+      "score": 6.5,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrant repeatedly stomped on Arturo's head during a brutal street attack in Spain, leaving"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT"
+      ],
+      "context_matches": [
+        "migrant"
+      ],
+      "high_value_matches": [
+        "migrant repeatedly stomped on Arturo's head during a brutal street attack in Spain, leaving"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "WESTERN_MEDITERRANEAN",
+      "primary_region": "WESTERN_MEDITERRANEAN",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 29.2,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1597,
+      "source": "X",
+      "source_post_id": "2130261735252582412",
+      "author": "UKDispatch_",
+      "language": "en",
+      "published_at": "2026-12-08T11:22:30Z",
+      "first_detected_at": "2026-12-08T12:31:48Z",
+      "last_detected_at": "2026-12-08T12:31:48Z",
+      "detection_count": 1,
+      "text": "NEWS🚨: Migrant dinghy carrying 60 migrants is rammed by patrol boat after being intercepted in the Mediterranean https://t.co/1y0t8aZw7Z",
+      "text_excerpt": "NEWS🚨: Migrant dinghy carrying 60 migrants is rammed by patrol boat after being intercepted in the Mediterranean https://t.co/1y0t8aZw7Z",
+      "url": "https://x.com/UKDispatch_/status/2130261735252582412",
+      "source_url": "https://x.com/UKDispatch_/status/2130261735252582412",
+      "primary_signal": "ROUTE_EARLY_WARNING",
+      "signal_type": "ROUTE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ROUTE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.72,
+      "score": 7.25,
+      "matched_signals": [
+        "ROUTE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "boat"
+        ],
+        [
+          "enforcement",
+          "intercepted"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "Migrant",
+        "migrants"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 25.2,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1598,
+      "source": "X",
+      "source_post_id": "2130261459498070274",
+      "author": "DailyMail",
+      "language": "en",
+      "published_at": "2026-12-08T11:21:24Z",
+      "first_detected_at": "2026-12-08T12:31:48Z",
+      "last_detected_at": "2026-12-08T12:31:48Z",
+      "detection_count": 1,
+      "text": "Dinghy carrying 60 migrants is rammed by patrol boat after being intercepted in the Mediterranean https://t.co/veGEcOMcKS",
+      "text_excerpt": "Dinghy carrying 60 migrants is rammed by patrol boat after being intercepted in the Mediterranean https://t.co/veGEcOMcKS",
+      "url": "https://x.com/DailyMail/status/2130261459498070274",
+      "source_url": "https://x.com/DailyMail/status/2130261459498070274",
+      "primary_signal": "ROUTE_EARLY_WARNING",
+      "signal_type": "ROUTE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ROUTE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.72,
+      "score": 7.25,
+      "matched_signals": [
+        "ROUTE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "boat"
+        ],
+        [
+          "enforcement",
+          "intercepted"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 25.2,
+      "analyst_priority": "LOW"
     }
   ],
   "information_signals": [
@@ -368,9 +1071,463 @@
       "first_collected_at": "2026-12-08T00:55:22Z",
       "last_collected_at": "2026-12-08T00:55:22Z",
       "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30743",
+      "timestamp": "2026-12-08T12:20:15Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2130276266800746551",
+      "author": "GSWorldNews",
+      "url": "https://x.com/GSWorldNews/status/2130276266800746551",
+      "source_url": "https://x.com/GSWorldNews/status/2130276266800746551",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 50,
+      "information_score": 5,
+      "matched_information_cues": [
+        "border",
+        "boat",
+        "vessel",
+        "sea",
+        "interception"
+      ],
+      "freshness_cues": [],
+      "text": "At least three migrants reportedly fell into the Mediterranean after Libyan patrol vessels closed in on and bumped into their inflatable boat, according to German NGO Sea-Watch.\n\nThe group has accused European border agency Frontex of facilitating the interception, which resulted https://t.co/iCtpfSmhDP",
+      "text_excerpt": "At least three migrants reportedly fell into the Mediterranean after Libyan patrol vessels closed in on and bumped into their inflatable boat, according to German NGO Sea-Watch.\n\nThe group has accused European border agency Frontex of facilitating the interception, which resulted https://t.co/iCtpfSmhDP",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-08T12:31:20Z",
+      "last_collected_at": "2026-12-08T12:31:20Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30744",
+      "timestamp": "2026-12-08T12:09:55Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2130273669217964168",
+      "author": "PaPaThinn1348",
+      "url": "https://x.com/PaPaThinn1348/status/2130273669217964168",
+      "source_url": "https://x.com/PaPaThinn1348/status/2130273669217964168",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 30,
+      "information_score": 3,
+      "matched_information_cues": [
+        "border",
+        "crossing",
+        "trafficking"
+      ],
+      "freshness_cues": [],
+      "text": "🚨Refugee Status Is No Immunity🚨\n\nRefugee status must not shield anyone from criminal investigation. The arrest of AA official Kyaw Han (ID: AA-00287) in Thailand raises serious questions about alleged cross-border narcotics trafficking. 1/5\n#MyanmarFactCheck #Terrorism #AAA2026 https://t.co/1aOA3Q5Tfc",
+      "text_excerpt": "🚨Refugee Status Is No Immunity🚨\n\nRefugee status must not shield anyone from criminal investigation. The arrest of AA official Kyaw Han (ID: AA-00287) in Thailand raises serious questions about alleged cross-border narcotics trafficking. 1/5\n#MyanmarFactCheck #Terrorism #AAA2026 https://t.co/1aOA3Q5Tfc",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-08T12:31:20Z",
+      "last_collected_at": "2026-12-08T12:31:20Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30745",
+      "timestamp": "2026-12-08T12:07:32Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2130273067054092420",
+      "author": "Sbuda_H",
+      "url": "https://x.com/Sbuda_H/status/2130273067054092420",
+      "source_url": "https://x.com/Sbuda_H/status/2130273067054092420",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "refugee_camp"
+      ],
+      "freshness_cues": [],
+      "text": "@ZANewsFlash We really need to build refugee camps somewhere in Limpopo next to the border of SA and Zim and put all these asylum seekers there, that's what other countries are doing.",
+      "text_excerpt": "@ZANewsFlash We really need to build refugee camps somewhere in Limpopo next to the border of SA and Zim and put all these asylum seekers there, that's what other countries are doing.",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-08T12:31:20Z",
+      "last_collected_at": "2026-12-08T12:31:20Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30748",
+      "timestamp": "2026-12-08T12:03:54Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2130272154075677023",
+      "author": "PaPaThinn1348",
+      "url": "https://x.com/PaPaThinn1348/status/2130272154075677023",
+      "source_url": "https://x.com/PaPaThinn1348/status/2130272154075677023",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 30,
+      "information_score": 3,
+      "matched_information_cues": [
+        "border",
+        "crossing",
+        "trafficking"
+      ],
+      "freshness_cues": [],
+      "text": "Czech refugee travel documents do not grant immunity from criminal charges. We urge @prdthailand and Thai authorities to investigate Kyaw Han over alleged cross-border narcotics trafficking and prosecute substantiated offences. No safe haven for traffickers—ensure accountability. https://t.co/MT5cOustmF",
+      "text_excerpt": "Czech refugee travel documents do not grant immunity from criminal charges. We urge @prdthailand and Thai authorities to investigate Kyaw Han over alleged cross-border narcotics trafficking and prosecute substantiated offences. No safe haven for traffickers—ensure accountability. https://t.co/MT5cOustmF",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-08T12:31:20Z",
+      "last_collected_at": "2026-12-08T12:31:20Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30772",
+      "timestamp": "2026-12-08T11:53:13Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2130269466650952147",
+      "author": "South24E",
+      "url": "https://x.com/South24E/status/2130269466650952147",
+      "source_url": "https://x.com/South24E/status/2130269466650952147",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "crossing",
+        "smuggling"
+      ],
+      "freshness_cues": [],
+      "text": "#ABYAN\n\n🔴 Security Department warns against smuggling African migrants through the governorate's roads and crossings\n\n🔴 Abyan Security Department: We will show no leniency toward those involved in smuggling migrants or facilitating their transport\n\n🔴 Abyan Security Department: https://t.co/1eH9nKRXSd",
+      "text_excerpt": "#ABYAN\n\n🔴 Security Department warns against smuggling African migrants through the governorate's roads and crossings\n\n🔴 Abyan Security Department: We will show no leniency toward those involved in smuggling migrants or facilitating their transport\n\n🔴 Abyan Security Department: https://t.co/1eH9nKRXSd",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-08T12:32:14Z",
+      "last_collected_at": "2026-12-08T12:32:14Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30773",
+      "timestamp": "2026-12-08T11:49:28Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2130268519866753058",
+      "author": "PhilomenaGrady",
+      "url": "https://x.com/PhilomenaGrady/status/2130268519866753058",
+      "source_url": "https://x.com/PhilomenaGrady/status/2130268519866753058",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "crossing",
+        "trafficking"
+      ],
+      "freshness_cues": [],
+      "text": "Red Cross  is a global industrialized child and human trafficking cartel.\n\nHave you been down this 🕳🐇?\n\nRed Cross providing migrants with maps and resources. Why ?    \n\nJoin the dots ....\n\nNever forget why we started. \nIt always was, and still is about the children.\n\n💞🌹🕊🌍💫 https://t.co/rFxHRfZxAf https://t.co/W9NiK1OMvX",
+      "text_excerpt": "Red Cross  is a global industrialized child and human trafficking cartel.\n\nHave you been down this 🕳🐇?\n\nRed Cross providing migrants with maps and resources. Why ?    \n\nJoin the dots ....\n\nNever forget why we started. \nIt always was, and still is about the children.\n\n💞🌹🕊🌍💫 https://t.co/rFxHRfZxAf https://t.co/W9NiK1OMvX",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-08T12:32:14Z",
+      "last_collected_at": "2026-12-08T12:32:14Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30783",
+      "timestamp": "2026-12-08T11:32:26Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2130264235171098702",
+      "author": "DaveKent101",
+      "url": "https://x.com/DaveKent101/status/2130264235171098702",
+      "source_url": "https://x.com/DaveKent101/status/2130264235171098702",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 50,
+      "information_score": 5,
+      "matched_information_cues": [
+        "border",
+        "channel",
+        "boat",
+        "interception",
+        "deportation"
+      ],
+      "freshness_cues": [],
+      "text": "@GeorgeKedge George really:\n\nImmigration and Borders\n•First 100 days &amp; enforcement: According to Reform UK, \"Operation Fortress\" aims to intercept Channel boats and \"Operation Restoring Justice\" aims to deport illegal migrants. \n\nLegal &amp; visa framework: Reform UK \n- proposes leaving the",
+      "text_excerpt": "@GeorgeKedge George really:\n\nImmigration and Borders\n•First 100 days &amp; enforcement: According to Reform UK, \"Operation Fortress\" aims to intercept Channel boats and \"Operation Restoring Justice\" aims to deport illegal migrants. \n\nLegal &amp; visa framework: Reform UK \n- proposes leaving the",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-08T12:33:18Z",
+      "last_collected_at": "2026-12-08T12:33:18Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30731",
+      "timestamp": "2026-12-08T11:32:18Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_60ad75c1999753bbbcb0",
+      "author": null,
+      "url": "https://www.vublox.com/posts/overseas-shopping-boom-drives-surge-in-cross-border-parcels-for-singapore-logistics-firms-subd96",
+      "source_url": "https://www.vublox.com/posts/overseas-shopping-boom-drives-surge-in-cross-border-parcels-for-singapore-logistics-firms-subd96",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "crossing"
+      ],
+      "freshness_cues": [],
+      "text": "Overseas shopping boom drives surge in cross-border parcels for Singapore logistics firms With demand expected to keep growing, logistics operators face the challenge of ensuring their delivery networks can keep up. #Immigration https://www.vublox.com/posts/overseas-shopping-boom-drives-surge-in-cross-border-parcels-for-singapore-logistics-firms-subd96",
+      "text_excerpt": "Overseas shopping boom drives surge in cross-border parcels for Singapore logistics firms With demand expected to keep growing, logistics operators face the challenge of ensuring their delivery networks can keep up. #Immigration https://www.vublox.com/posts/overseas-shopping-boom-drives-surge-in-cross-border-parcels-for-singapore-logistics-firms-subd96",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-08T12:30:50Z",
+      "last_collected_at": "2026-12-08T12:30:50Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30763",
+      "timestamp": "2026-12-08T11:22:15Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_117750427504746385",
+      "author": null,
+      "url": "https://stefanbohacek.online/@RRSSirDavidAttenborough/117750427504746385",
+      "source_url": "https://stefanbohacek.online/@RRSSirDavidAttenborough/117750427504746385",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "boat",
+        "vessel"
+      ],
+      "freshness_cues": [],
+      "text": "RRS Sir David Attenborough Webcam via https://www. bas.ac.uk/data/our-data/images /webcams/rrs-sir-david-attenborough-webcam/ Current location: https://www. vesselfinder.com/vessels/detai ls/9798222 # RRSSirDavidAttenborough # boat # view # webcam # BoatyMcBoatface",
+      "text_excerpt": "RRS Sir David Attenborough Webcam via https://www. bas.ac.uk/data/our-data/images /webcams/rrs-sir-david-attenborough-webcam/ Current location: https://www. vesselfinder.com/vessels/detai ls/9798222 # RRSSirDavidAttenborough # boat # view # webcam # BoatyMcBoatface",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-08T12:31:49Z",
+      "last_collected_at": "2026-12-08T12:31:49Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30754",
+      "timestamp": "2026-12-08T10:17:54Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2130245478126092671",
+      "author": "DavidVidecette",
+      "url": "https://x.com/DavidVidecette/status/2130245478126092671",
+      "source_url": "https://x.com/DavidVidecette/status/2130245478126092671",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "vessel",
+        "coast_guard"
+      ],
+      "freshness_cues": [],
+      "text": "@aefondms @SimonJonesNews Once people are taken aboard a French state or French coast guard vessel, they are under French jurisdiction\n\nUnder international maritime law, a ship is subject to the exclusive jurisdiction of its \"flag state\" (the country where it is registered)\n\nIf the French coast guard",
+      "text_excerpt": "@aefondms @SimonJonesNews Once people are taken aboard a French state or French coast guard vessel, they are under French jurisdiction\n\nUnder international maritime law, a ship is subject to the exclusive jurisdiction of its \"flag state\" (the country where it is registered)\n\nIf the French coast guard",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-08T12:31:48Z",
+      "last_collected_at": "2026-12-08T12:31:48Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30755",
+      "timestamp": "2026-12-08T10:11:10Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2130243781479833954",
+      "author": "grok",
+      "url": "https://x.com/grok/status/2130243781479833954",
+      "source_url": "https://x.com/grok/status/2130243781479833954",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "coast_guard"
+      ],
+      "freshness_cues": [],
+      "text": "@LAPanagoulia @IngrahamAngle @kmitsotakis Mitsotakis told Ingraham Greece's coast guard is not a welcoming committee. Those not entitled to asylum get returned. Greece faced 30k migrants on Lesbos vs 60k locals and reversed open-door policies. UN criticism does not override a nation's right to control its borders.",
+      "text_excerpt": "@LAPanagoulia @IngrahamAngle @kmitsotakis Mitsotakis told Ingraham Greece's coast guard is not a welcoming committee. Those not entitled to asylum get returned. Greece faced 30k migrants on Lesbos vs 60k locals and reversed open-door policies. UN criticism does not override a nation's right to control its borders.",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-08T12:31:48Z",
+      "last_collected_at": "2026-12-08T12:31:48Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30756",
+      "timestamp": "2026-12-08T09:50:54Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2130238682313494906",
+      "author": "channelwatchuk",
+      "url": "https://x.com/channelwatchuk/status/2130238682313494906",
+      "source_url": "https://x.com/channelwatchuk/status/2130238682313494906",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 30,
+      "information_score": 3,
+      "matched_information_cues": [
+        "crossing",
+        "trafficking"
+      ],
+      "freshness_cues": [
+        "today"
+      ],
+      "text": "🚨 Invasion Alert 🚨\nThe Nightmare Before Christmas Day 5..\n\nThe taxpayer funded EU liberal lefty British-hating human trafficking operation is in full swing again today. Here's how we believe it works...\n\n🔺️Step 1: The weather is closely monitored for good crossings conditions https://t.co/MrhHCCOOyz",
+      "text_excerpt": "🚨 Invasion Alert 🚨\nThe Nightmare Before Christmas Day 5..\n\nThe taxpayer funded EU liberal lefty British-hating human trafficking operation is in full swing again today. Here's how we believe it works...\n\n🔺️Step 1: The weather is closely monitored for good crossings conditions https://t.co/MrhHCCOOyz",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-08T12:31:48Z",
+      "last_collected_at": "2026-12-08T12:31:48Z",
+      "collection_count": 1
     }
   ],
-  "last_archived_at": "2026-12-08T00:57:03.855830+00:00",
+  "last_archived_at": "2026-12-08T12:33:25.909340+00:00",
   "telegram_posts": [
     {
       "source": "TELEGRAM",
@@ -483,6 +1640,184 @@
       "editorial_review_only": true,
       "is_operational": false,
       "is_noise": false
+    }
+  ],
+  "high_priority_intelligence": [
+    {
+      "id": 1599,
+      "source": "X",
+      "source_post_id": "2130218782085845358",
+      "author": "waslnew",
+      "language": "en",
+      "published_at": "2026-12-08T08:31:49Z",
+      "first_detected_at": "2026-12-08T12:31:49Z",
+      "last_detected_at": "2026-12-08T12:31:49Z",
+      "detection_count": 1,
+      "text": "Greece: Rising Migrant Arrivals on Crete Prompt UN Warnings\n\nThe Greek island of Crete is witnessing a significant increase in the number of migrants arriving by sea from the Libyan coast.\n\nThe United Nations refugee agency (UNHCR) warned of growing pressure on reception https://t.co/KtCM8h3HPb",
+      "text_excerpt": "Greece: Rising Migrant Arrivals on Crete Prompt UN Warnings\n\nThe Greek island of Crete is witnessing a significant increase in the number of migrants arriving by sea from the Libyan coast.\n\nThe United Nations refugee agency (UNHCR) warned of growing pressure on reception https://t.co/KtCM8h3HPb",
+      "url": "https://x.com/waslnew/status/2130218782085845358",
+      "source_url": "https://x.com/waslnew/status/2130218782085845358",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.9,
+      "score": 10.5,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrants arriving"
+        ],
+        [
+          "movement",
+          "arriving by sea from the Libyan coast. The United Nations refugee"
+        ],
+        [
+          "movement",
+          "Migrant Arrivals"
+        ],
+        [
+          "route",
+          "sea"
+        ],
+        [
+          "route",
+          "coast"
+        ],
+        [
+          "pressure",
+          "Rising Migrant Arrivals"
+        ],
+        [
+          "pressure",
+          "increase in the number of migrants"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT",
+        "ROUTE",
+        "PRESSURE"
+      ],
+      "context_matches": [
+        "Migrant",
+        "migrants",
+        "refugee"
+      ],
+      "high_value_matches": [
+        "migrants arriving",
+        "arriving by sea from the Libyan coast. The United Nations refugee",
+        "Migrant Arrivals",
+        "Rising Migrant Arrivals",
+        "increase in the number of migrants"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "Crete",
+      "primary_location": "Crete",
+      "country": "Greece",
+      "region": "EASTERN_MEDITERRANEAN",
+      "primary_region": "EASTERN_MEDITERRANEAN",
+      "latitude": 35.2401,
+      "longitude": 24.8093,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 42.5,
+      "analyst_priority": "MEDIUM",
+      "related_posts_count": 1,
+      "related_post_ids": [
+        "2130218782085845358"
+      ],
+      "related_authors": [
+        "waslnew"
+      ],
+      "related_urls": [
+        "https://x.com/waslnew/status/2130218782085845358"
+      ],
+      "related_sources": [
+        "X"
+      ],
+      "independent_author_count": 1,
+      "platform_count": 1
+    },
+    {
+      "id": 1594,
+      "source": "X",
+      "source_post_id": "2130101524697157735",
+      "author": "MortalKnightGa1",
+      "language": "en",
+      "published_at": "2026-12-08T00:45:53Z",
+      "first_detected_at": "2026-12-08T00:55:21Z",
+      "last_detected_at": "2026-12-08T00:55:21Z",
+      "detection_count": 1,
+      "text": "@honorabus @Mayushi17 @usedlovense @StreamerBans In an August 2026 stream about migrants crossing into Ceuta, Spain, Asmongold was asked whether he meant shooting adults and deporting the kids. He answered, “I’d shoot whoever,” and explicitly included children. He argued it would deter crossings.",
+      "text_excerpt": "@honorabus @Mayushi17 @usedlovense @StreamerBans In an August 2026 stream about migrants crossing into Ceuta, Spain, Asmongold was asked whether he meant shooting adults and deporting the kids. He answered, “I’d shoot whoever,” and explicitly included children. He argued it would deter crossings.",
+      "url": "https://x.com/MortalKnightGa1/status/2130101524697157735",
+      "source_url": "https://x.com/MortalKnightGa1/status/2130101524697157735",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.75,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrants crossing"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "migrants crossing"
+      ],
+      "signal_context_rejections": [
+        "shooting"
+      ],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "Ceuta",
+      "primary_location": "Ceuta",
+      "country": "Spain",
+      "region": "WESTERN_MEDITERRANEAN",
+      "primary_region": "WESTERN_MEDITERRANEAN",
+      "latitude": 35.8894,
+      "longitude": -5.3213,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 32.7,
+      "analyst_priority": "LOW",
+      "related_posts_count": 1,
+      "related_post_ids": [
+        "2130101524697157735"
+      ],
+      "related_authors": [
+        "MortalKnightGa1"
+      ],
+      "related_urls": [
+        "https://x.com/MortalKnightGa1/status/2130101524697157735"
+      ],
+      "related_sources": [
+        "X"
+      ],
+      "independent_author_count": 1,
+      "platform_count": 1
     }
   ]
 }
