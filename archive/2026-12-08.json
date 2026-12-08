@@ -1,0 +1,374 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "live_events": [
+    {
+      "id": 1048,
+      "event_id": 1048,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_117747134493655072",
+      "author": null,
+      "published_at": "2026-12-07T21:24:47Z",
+      "collected_at": "2026-12-08T00:54:50Z",
+      "event_type": "DEPORTATION",
+      "signal_type": "DEPORTATION",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.25,
+      "event_confidence": 0.25,
+      "relevance_score": 10.0,
+      "text": "\"Dozens of migrants the # Trump admin deported to countries where they'd no ties💔had symptoms consistent with # PTSD , & several bore signs of phys # abuse . >1/3 of the migrants reported💔being physically harmed in 3rd Cs, leaving sev with injuries & bodily markings➡️clinicians said were consistent w the # trauma described.\" I'm just a messenger, but some days, it's excruciating➡️our taxpayer$ are going to # kill , # torture , & # injure # immigrants /others. # Deportations # ICE # USPol https://www. nytimes.com/2026/12/07/world/a mericas/third-country-deportations-trauma.html?unlocked_article_code=1.WFE.30l_.k7ACqXTDqA2R&smid=url-share",
+      "url": "https://toad.social/@KimPerales/117747134493655072",
+      "source_url": "https://toad.social/@KimPerales/117747134493655072"
+    }
+  ],
+  "event_groups": [
+    {
+      "id": 815,
+      "group_id": 815,
+      "event_type": "DEPORTATION",
+      "dominant_event_type": "DEPORTATION",
+      "title": "DEPORTATION",
+      "representative_text": "\"Dozens of migrants the # Trump admin deported to countries where they'd no ties💔had symptoms consistent with # PTSD , & several bore signs of phys # abuse . >1/3 of the migrants reported💔being physically harmed in 3rd Cs, leaving sev with injuries & bodily markings➡️clinicians said were consistent w the # trauma described.\" I'm just a messenger, but some days, it's excruciating➡️our taxpayer$ are going to # kill , # torture , & # injure # immigrants /others. # Deportations # ICE # USPol https://www. nytimes.com/2026/12/07/world/a mericas/third-country-deportations-trauma.html?unlocked_article_code=1.WFE.30l_.k7ACqXTDqA2R&smid=url-share",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "primary_location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "first_seen": "2026-12-07T21:24:47Z",
+      "last_seen": "2026-12-07T21:24:47Z",
+      "source_count": 1,
+      "sources_count": 1,
+      "source_types": [
+        "MASTODON"
+      ],
+      "sources": [
+        "MASTODON"
+      ],
+      "status": "ACTIVE",
+      "confidence": 0.25,
+      "average_confidence": 0.25,
+      "created_at": "2026-12-08T00:54:50Z",
+      "updated_at": "2026-12-08T00:54:50Z"
+    }
+  ],
+  "influence_signals": [
+    {
+      "id": 1595,
+      "source": "X",
+      "source_post_id": "2130101264172318766",
+      "author": "trumpsmysavior",
+      "language": "en",
+      "published_at": "2026-12-08T00:44:51Z",
+      "first_detected_at": "2026-12-08T00:55:22Z",
+      "last_detected_at": "2026-12-08T00:55:22Z",
+      "detection_count": 1,
+      "text": "BIDEN'S BORDER, YOUR BILL. 🇺🇸 VP Vance: \"31 people arrested and 30 of them were in the United States illegally.\" Democrats pretended every caravan migrant \"was just a miniature Jeff Bezos.\" \"That is absurd.\" Never again! https://t.co/xkY6Y9Cfwh",
+      "text_excerpt": "BIDEN'S BORDER, YOUR BILL. 🇺🇸 VP Vance: \"31 people arrested and 30 of them were in the United States illegally.\" Democrats pretended every caravan migrant \"was just a miniature Jeff Bezos.\" \"That is absurd.\" Never again! https://t.co/xkY6Y9Cfwh",
+      "url": "https://x.com/trumpsmysavior/status/2130101264172318766",
+      "source_url": "https://x.com/trumpsmysavior/status/2130101264172318766",
+      "primary_signal": "ROUTE_EARLY_WARNING",
+      "signal_type": "ROUTE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ROUTE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.72,
+      "score": 7.25,
+      "matched_signals": [
+        "ROUTE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "BORDER"
+        ],
+        [
+          "enforcement",
+          "arrested"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "migrant"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "AMERICAS",
+      "primary_region": "AMERICAS",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 29.2,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1594,
+      "source": "X",
+      "source_post_id": "2130101524697157735",
+      "author": "MortalKnightGa1",
+      "language": "en",
+      "published_at": "2026-12-08T00:45:53Z",
+      "first_detected_at": "2026-12-08T00:55:21Z",
+      "last_detected_at": "2026-12-08T00:55:21Z",
+      "detection_count": 1,
+      "text": "@honorabus @Mayushi17 @usedlovense @StreamerBans In an August 2026 stream about migrants crossing into Ceuta, Spain, Asmongold was asked whether he meant shooting adults and deporting the kids. He answered, “I’d shoot whoever,” and explicitly included children. He argued it would deter crossings.",
+      "text_excerpt": "@honorabus @Mayushi17 @usedlovense @StreamerBans In an August 2026 stream about migrants crossing into Ceuta, Spain, Asmongold was asked whether he meant shooting adults and deporting the kids. He answered, “I’d shoot whoever,” and explicitly included children. He argued it would deter crossings.",
+      "url": "https://x.com/MortalKnightGa1/status/2130101524697157735",
+      "source_url": "https://x.com/MortalKnightGa1/status/2130101524697157735",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.75,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrants crossing"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "migrants crossing"
+      ],
+      "signal_context_rejections": [
+        "shooting"
+      ],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "Ceuta",
+      "primary_location": "Ceuta",
+      "country": "Spain",
+      "region": "WESTERN_MEDITERRANEAN",
+      "primary_region": "WESTERN_MEDITERRANEAN",
+      "latitude": 35.8894,
+      "longitude": -5.3213,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 32.7,
+      "analyst_priority": "LOW"
+    }
+  ],
+  "early_warning_signals": [
+    {
+      "id": 1595,
+      "source": "X",
+      "source_post_id": "2130101264172318766",
+      "author": "trumpsmysavior",
+      "language": "en",
+      "published_at": "2026-12-08T00:44:51Z",
+      "first_detected_at": "2026-12-08T00:55:22Z",
+      "last_detected_at": "2026-12-08T00:55:22Z",
+      "detection_count": 1,
+      "text": "BIDEN'S BORDER, YOUR BILL. 🇺🇸 VP Vance: \"31 people arrested and 30 of them were in the United States illegally.\" Democrats pretended every caravan migrant \"was just a miniature Jeff Bezos.\" \"That is absurd.\" Never again! https://t.co/xkY6Y9Cfwh",
+      "text_excerpt": "BIDEN'S BORDER, YOUR BILL. 🇺🇸 VP Vance: \"31 people arrested and 30 of them were in the United States illegally.\" Democrats pretended every caravan migrant \"was just a miniature Jeff Bezos.\" \"That is absurd.\" Never again! https://t.co/xkY6Y9Cfwh",
+      "url": "https://x.com/trumpsmysavior/status/2130101264172318766",
+      "source_url": "https://x.com/trumpsmysavior/status/2130101264172318766",
+      "primary_signal": "ROUTE_EARLY_WARNING",
+      "signal_type": "ROUTE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ROUTE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.72,
+      "score": 7.25,
+      "matched_signals": [
+        "ROUTE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "BORDER"
+        ],
+        [
+          "enforcement",
+          "arrested"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "migrant"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "AMERICAS",
+      "primary_region": "AMERICAS",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 29.2,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1594,
+      "source": "X",
+      "source_post_id": "2130101524697157735",
+      "author": "MortalKnightGa1",
+      "language": "en",
+      "published_at": "2026-12-08T00:45:53Z",
+      "first_detected_at": "2026-12-08T00:55:21Z",
+      "last_detected_at": "2026-12-08T00:55:21Z",
+      "detection_count": 1,
+      "text": "@honorabus @Mayushi17 @usedlovense @StreamerBans In an August 2026 stream about migrants crossing into Ceuta, Spain, Asmongold was asked whether he meant shooting adults and deporting the kids. He answered, “I’d shoot whoever,” and explicitly included children. He argued it would deter crossings.",
+      "text_excerpt": "@honorabus @Mayushi17 @usedlovense @StreamerBans In an August 2026 stream about migrants crossing into Ceuta, Spain, Asmongold was asked whether he meant shooting adults and deporting the kids. He answered, “I’d shoot whoever,” and explicitly included children. He argued it would deter crossings.",
+      "url": "https://x.com/MortalKnightGa1/status/2130101524697157735",
+      "source_url": "https://x.com/MortalKnightGa1/status/2130101524697157735",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.75,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrants crossing"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "migrants crossing"
+      ],
+      "signal_context_rejections": [
+        "shooting"
+      ],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "Ceuta",
+      "primary_location": "Ceuta",
+      "country": "Spain",
+      "region": "WESTERN_MEDITERRANEAN",
+      "primary_region": "WESTERN_MEDITERRANEAN",
+      "latitude": 35.8894,
+      "longitude": -5.3213,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 32.7,
+      "analyst_priority": "LOW"
+    }
+  ],
+  "information_signals": [
+    {
+      "timeline_id": "information:30689",
+      "timestamp": "2026-12-08T00:48:16Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2130102124553904160",
+      "author": "Koena967040",
+      "url": "https://x.com/Koena967040/status/2130102124553904160",
+      "source_url": "https://x.com/Koena967040/status/2130102124553904160",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "refugee_camp"
+      ],
+      "freshness_cues": [],
+      "text": "@1NationMediaX I also attack that satanic belief and we don't want such devils near us in our communities. They all should go to refugee camps outside our border gates. We are with  @JacintaNgobese as South Africans so no foreigner will tell us to hate Jacinta Foreigners must Go https://t.co/579wF2e1V5",
+      "text_excerpt": "@1NationMediaX I also attack that satanic belief and we don't want such devils near us in our communities. They all should go to refugee camps outside our border gates. We are with  @JacintaNgobese as South Africans so no foreigner will tell us to hate Jacinta Foreigners must Go https://t.co/579wF2e1V5",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-08T00:55:21Z",
+      "last_collected_at": "2026-12-08T00:55:21Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30692",
+      "timestamp": "2026-12-08T00:41:32Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2130100430415724766",
+      "author": "Koena967040",
+      "url": "https://x.com/Koena967040/status/2130100430415724766",
+      "source_url": "https://x.com/Koena967040/status/2130100430415724766",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "refugee_camp"
+      ],
+      "freshness_cues": [],
+      "text": "@LCabonena Party led by racist and foreigners will never be better @Our_DA @HermanMashaba is the best and even in 2029 we will vote for him. All foreigners must be taken to refugee camps outside of SA border gates and you see no DA will win here",
+      "text_excerpt": "@LCabonena Party led by racist and foreigners will never be better @Our_DA @HermanMashaba is the best and even in 2029 we will vote for him. All foreigners must be taken to refugee camps outside of SA border gates and you see no DA will win here",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-08T00:55:22Z",
+      "last_collected_at": "2026-12-08T00:55:22Z",
+      "collection_count": 1
+    }
+  ],
+  "last_archived_at": "2026-12-08T00:56:59.185439+00:00"
+}
