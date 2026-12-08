@@ -1,0 +1,50 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-08",
+  "reviews": {
+    "information:30689": {
+      "hu_text": "@1NationMediaX Támadom ezt az ördögi hitet, és nem akarjuk, hogy ilyen ördögök legyenek a közösségeinkben. Mindannyian menjenek menekülttáborokba a határainkon kívül. Dél-afrikaiakként Jacinta Ngobese mellett állunk, így egyetlen külföldi sem mondhatja meg nekünk, hogy gyűlöljük Jacintát. A külföldieknek menniük kell.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Ez egy politikai vélemény és társadalmi diskurzus, amely nem tartalmaz ellenőrizhető tényállítást.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-08T00:57:33.924414+00:00"
+    },
+    "information:30692": {
+      "hu_text": "@LCabonena A pártot rasszisták vezetik, és a külföldiek soha nem lesznek jobbak. @Our_DA @HermanMashaba a legjobb, és 2029-ben is rá szavazunk. Minden külföldit menekülttáborokba kell vinni a dél-afrikai határokon kívül, és látni fogjátok, hogy a DA nem fog itt nyerni.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Ez egy politikai vélemény és társadalmi diskurzus, nem ellenőrizhető tényállítás.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-08T00:57:33.924436+00:00"
+    },
+    "record:2130101264172318766": {
+      "hu_text": "BIDEN HATÁRA, A TE SZÁMLÁD. Az amerikai alelnök, Vance: \"31 embert tartóztattak le, és közülük 30-an illegálisan tartózkodtak az Egyesült Államokban.\" A demokraták úgy tettek, mintha minden karavánmigráns \"csak egy mini Jeff Bezos\" lenne. \"Ez abszurd.\" Soha többé!",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Politikai nyilatkozat és határbiztonsági állítás, de nincs független bizonyíték a bemenetben, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-08T00:57:33.924440+00:00"
+    },
+    "record:2130101524697157735": {
+      "hu_text": "2026 augusztusában egy streamben, amelyben a Ceutába érkező migránsokról beszéltek, Asmongoldot megkérdezték, hogy felnőtteket lőne-e le és a gyerekeket deportálná-e. Azt válaszolta: „Le lőném bárkit”, és kifejezetten beleértve a gyerekeket is. Azzal érvelt, hogy ez elrettentené a határátlépéseket.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Ez egy erősen provokatív kijelentés, amely társadalmi diskurzust érint, de nincs bizonyíték a valóságtartalmára a bemenetben.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-08T00:57:33.924442+00:00"
+    }
+  }
+}
