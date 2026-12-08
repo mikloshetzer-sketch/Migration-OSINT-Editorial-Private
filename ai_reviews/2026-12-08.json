@@ -122,6 +122,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-08T00:58:58.127597+00:00"
+    },
+    "group:815": {
+      "hu_text": "Tucatnyi migránst a Trump-kormány deportált olyan országokba, ahol nem voltak kapcsolataik. Többüknél a poszttraumás stressz zavar (PTSD) tünetei jelentkeztek, és több esetben fizikai bántalmazás jelei voltak megfigyelhetők. A migránsok több mint egyharmada számolt be arról, hogy harmadik országokban fizikai bántalmazás érte őket, ami sérüléseket és testi nyomokat hagyott, melyeket az orvosok a leírt traumákkal összhangban állapítottak meg. Az állítás szerint az adófizetők pénze olyan intézkedésekre megy el, amelyek során bevándorlókat ölnek, kínoznak és bántalmaznak.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az állítás súlyos emberi jogi aggályokat vet fel a deportálásokkal kapcsolatban, de nincs közvetlen bizonyíték a szövegben, ezért ellenőrizetlennek minősül. Fontos a téma, ezért magas prioritású.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-08T12:34:01.652388+00:00"
+    },
+    "group:816": {
+      "hu_text": "Thaiföldön Trut Chin és Wan Wai Phra Chan a Teochew és Hokkien tengeri migránsokon keresztül érkeztek, akik mélyen beilleszkedtek a thai kultúrába, és még duriános holdtortát is kitaláltak, amit később visszaexportáltak Hongkongba és Malajziába.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Történeti jellegű információ migrációs háttérről, nincs benne állítás, ami ellenőrizhető lenne, ezért alacsony prioritású és ellenőrizetlen.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-08T12:34:01.652409+00:00"
+    },
+    "information:30731": {
+      "hu_text": "A külföldi vásárlási láz növeli a határokon átnyúló csomagok számát a szingapúri logisztikai cégeknél. A kereslet várhatóan tovább nő, ami kihívást jelent a szállítási hálózatok számára.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Gazdasági és társadalmi jelenségre utaló információ, nem közvetlenül migrációs esemény vagy politika, ezért alacsony prioritású és ellenőrizetlen.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-08T12:34:01.652416+00:00"
+    },
+    "information:30743": {
+      "hu_text": "Legalább három migráns a Földközi-tengerbe esett, miután líbiai járőrhajók közelítettek és nekimentek a gumicsónakjuknak, a német Sea-Watch NGO szerint. A csoport azzal vádolja az európai határügynökséget, a Frontexet, hogy segítette az elfogást.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Súlyos határbiztonsági incidensről szóló állítás, amely emberi életet veszélyeztethet, de nincs független megerősítés, ezért ellenőrizetlen és magas prioritású.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-08T12:34:01.652421+00:00"
+    },
+    "information:30744": {
+      "hu_text": "A menekült státusz nem jelent mentességet a bűnügyi vizsgálatok alól. Egy AA tisztviselőt, Kyaw Han-t Thaiföldön letartóztatták, ami komoly kérdéseket vet fel a határokon átnyúló kábítószer-kereskedelemmel kapcsolatban.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Jogszabályi és bűnügyi vonatkozású információ, amely menekült státusz és bűnügyi eljárás kapcsolatát érinti, de nincs megerősített bizonyíték, ezért ellenőrizetlen és közepes prioritású.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-08T12:34:01.652425+00:00"
+    },
+    "information:30745": {
+      "hu_text": "Szükség lenne menekülttáborokat építeni Limpopo közelében, Dél-Afrika és Zimbabwe határán, és oda helyezni az összes menedékkérőt, ahogy más országok is teszik.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy vélemény vagy javaslat a menekülttáborok elhelyezéséről, nem tényállítás, ezért ellenőrizetlen és alacsony prioritású.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-08T12:34:01.652429+00:00"
     }
   },
   "legacy_reviews": {}
