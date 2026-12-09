@@ -1,0 +1,72 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-09",
+  "reviews": {
+    "group:817": {
+      "hu_text": "Egy laoszi menekült 7 évesen érkezett az Egyesült Államokba, és majdnem 40 évig élt ott. A Trump-kormányzat azonban egy afrikai kis országba deportálta, amelyhez semmilyen kapcsolata nem volt. Milyen határai vannak Trump kegyetlen és költséges politikájának?",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás konkrét esetet ír le, de nincs megerősített forrás vagy bizonyíték a deportálás részleteiről, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-09T00:29:53.806612+00:00"
+    },
+    "record:2130457977836474654": {
+      "hu_text": "Egy laoszi menekült 7 évesen érkezett az Egyesült Államokba, és majdnem 40 évig élt ott. A Trump-kormányzat azonban egy afrikai kis országba deportálta, amelyhez semmilyen kapcsolata nem volt. Milyen határai vannak Trump kegyetlen és költséges politikájának?",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás konkrét esetet ír le, de nincs megerősített forrás vagy bizonyíték a deportálás részleteiről, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-09T00:29:53.806635+00:00"
+    },
+    "record:2130458592633311412": {
+      "hu_text": "Egy felhasználó panaszkodik, hogy egy egész folyosó tele van migránsokkal, akik egész nap ott lógnak, isznak és marihuánát árulnak, ami sok életminőségi problémát okoz. Emiatt tavaly elköltöztek a 27/Broadway-ről.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy személyes vélemény és tapasztalat, amely nem bizonyított tény, így ellenőrizetlennek minősül.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-09T00:29:53.806642+00:00"
+    },
+    "telegram:1173707041:9829": {
+      "hu_text": "Az iraki Migrációs Minisztérium sürgősségi értekezletet tartott az ENSZ és más nemzetközi szervezetek képviselőivel, hogy felgyorsítsák a belső menekültek visszatérését és elősegítsék a fenntartható stabilitást. Megvitatták a visszatérés előtt álló kihívásokat, különösen azokon a területeken, ahol még akadályok vannak, és hangsúlyozták az együttműködés fontosságát az akadályok leküzdésében.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "VERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az információ hivatalos minisztériumi közleményen alapul, amely részletesen beszámol a találkozóról és a témákról, így megbízhatónak tekinthető.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-09T00:29:53.806647+00:00"
+    },
+    "telegram:1173707041:9835": {
+      "hu_text": "Az iraki Migrációs Minisztérium Nőügyi Egysége tudatosságnövelő szemináriumot szervezett Bagdadban a nők elleni erőszak elleni 16 napos kampány részeként. A rendezvényen a nők jogairól, az erőszak elleni fellépés fontosságáról és a biztonságos, tiszteletteljes környezet megteremtéséről beszéltek, valamint tájékoztató anyagokat osztottak ki.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "VERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Hivatalos minisztériumi eseményről szóló beszámoló, amely hiteles forrásból származik.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-09T00:29:53.806651+00:00"
+    },
+    "telegram:1173707041:9840": {
+      "hu_text": "Az iraki Migrációs Minisztérium képviselője részt vett a Kairóban rendezett arab migrációs fórumon, amely az adatok nemzetközi szabványok szerinti kezelését és a migrációs adatkezelés fejlesztését célozta. Irak kiemelte a nemzeti migrációs adatstratégia fontosságát, amely támogatja a fenntartható fejlődést és a nemzetközi kötelezettségvállalásokat.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "VERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Hivatalos minisztériumi részvételről és stratégiáról szóló beszámoló, amely megbízható forrásból származik.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-09T00:29:53.806655+00:00"
+    }
+  }
+}
