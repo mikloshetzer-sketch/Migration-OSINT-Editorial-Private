@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-09",
+  "live_events": [
+    {
+      "id": 1050,
+      "event_id": 1050,
+      "source": "X",
+      "source_post_id": "2130457977836474654",
+      "author": "BettyMcCollum04",
+      "published_at": "2026-12-09T00:22:18Z",
+      "collected_at": "2026-12-09T00:29:18Z",
+      "event_type": "DEPORTATION",
+      "signal_type": "DEPORTATION",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.2,
+      "event_confidence": 0.2,
+      "relevance_score": 0.0,
+      "text": "A Lao refugee arrived to the U.S. as a 7 year-old and lived here for nearly 40 years. Then the Trump admin. deported him to a small country in Africa that he had no connection to. What are the limits to Trump’s cruel and costly policies?\n\nhttps://t.co/VJuB3WdM2p",
+      "url": "https://x.com/BettyMcCollum04/status/2130457977836474654",
+      "source_url": "https://x.com/BettyMcCollum04/status/2130457977836474654"
+    }
+  ],
+  "event_groups": [
+    {
+      "id": 817,
+      "group_id": 817,
+      "event_type": "DEPORTATION",
+      "dominant_event_type": "DEPORTATION",
+      "title": "DEPORTATION",
+      "representative_text": "A Lao refugee arrived to the U.S. as a 7 year-old and lived here for nearly 40 years. Then the Trump admin. deported him to a small country in Africa that he had no connection to. What are the limits to Trump’s cruel and costly policies?\n\nhttps://t.co/VJuB3WdM2p",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "primary_location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "first_seen": "2026-12-09T00:22:18Z",
+      "last_seen": "2026-12-09T00:22:18Z",
+      "source_count": 1,
+      "sources_count": 1,
+      "source_types": [
+        "X"
+      ],
+      "sources": [
+        "X"
+      ],
+      "status": "ACTIVE",
+      "confidence": 0.2,
+      "average_confidence": 0.2,
+      "created_at": "2026-12-09T00:29:18Z",
+      "updated_at": "2026-12-09T00:29:18Z"
+    }
+  ],
+  "influence_signals": [
+    {
+      "id": 1601,
+      "source": "X",
+      "source_post_id": "2130458592633311412",
+      "author": "brianbrianbryan",
+      "language": "en",
+      "published_at": "2026-12-09T00:24:45Z",
+      "first_detected_at": "2026-12-09T00:25:29Z",
+      "last_detected_at": "2026-12-09T00:25:29Z",
+      "detection_count": 1,
+      "text": "@NYCBikeWatch that sucks man, that whole corridor has turned into such a mess.  we left 27/broadway last year because the migrants hanging out all day drinking, selling weed caused a lot of QOL problems.  They just chill on the benches and tables set up along that whole strip",
+      "text_excerpt": "@NYCBikeWatch that sucks man, that whole corridor has turned into such a mess.  we left 27/broadway last year because the migrants hanging out all day drinking, selling weed caused a lot of QOL problems.  They just chill on the benches and tables set up along that whole strip",
+      "url": "https://x.com/brianbrianbryan/status/2130458592633311412",
+      "source_url": "https://x.com/brianbrianbryan/status/2130458592633311412",
+      "primary_signal": "ROUTE_EARLY_WARNING",
+      "signal_type": "ROUTE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ROUTE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 6.25,
+      "matched_signals": [
+        "ROUTE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "corridor"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
+    }
+  ],
+  "early_warning_signals": [
+    {
+      "id": 1601,
+      "source": "X",
+      "source_post_id": "2130458592633311412",
+      "author": "brianbrianbryan",
+      "language": "en",
+      "published_at": "2026-12-09T00:24:45Z",
+      "first_detected_at": "2026-12-09T00:25:29Z",
+      "last_detected_at": "2026-12-09T00:25:29Z",
+      "detection_count": 1,
+      "text": "@NYCBikeWatch that sucks man, that whole corridor has turned into such a mess.  we left 27/broadway last year because the migrants hanging out all day drinking, selling weed caused a lot of QOL problems.  They just chill on the benches and tables set up along that whole strip",
+      "text_excerpt": "@NYCBikeWatch that sucks man, that whole corridor has turned into such a mess.  we left 27/broadway last year because the migrants hanging out all day drinking, selling weed caused a lot of QOL problems.  They just chill on the benches and tables set up along that whole strip",
+      "url": "https://x.com/brianbrianbryan/status/2130458592633311412",
+      "source_url": "https://x.com/brianbrianbryan/status/2130458592633311412",
+      "primary_signal": "ROUTE_EARLY_WARNING",
+      "signal_type": "ROUTE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ROUTE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 6.25,
+      "matched_signals": [
+        "ROUTE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "corridor"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
+    }
+  ],
+  "last_archived_at": "2026-12-09T00:29:25.780256+00:00"
+}
