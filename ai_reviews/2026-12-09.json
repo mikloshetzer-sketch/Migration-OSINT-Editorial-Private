@@ -100,6 +100,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-09T00:30:11.010372+00:00"
+    },
+    "group:818": {
+      "hu_text": "NÉZZE MEG A HATÁRNÁL: Ez a seriff helyettes és K-9 kutyája keresik az eltűnt migránsokat a nehéz dél-texasi bozótosban. De @GinaHinojosaTX megszüntetheti a programot, amikor hivatalba lép. Nézze meg a @BorderReportcom történetemet/videómat itt: https://t.co/hitGkS7P4z",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés egy határ menti keresőprogramról szól, amely migránsokat keres, és politikai döntésről is beszámol, de nincs megerősített bizonyíték a program megszüntetésére vagy annak hatásaira.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-09T13:54:05.208876+00:00"
+    },
+    "group:819": {
+      "hu_text": "Jelentették, hogy jótékonysági munkások megállítják az afrikai migránsokat interjúvoló újságírókat Tenerifén? Kíváncsi vagyok, mitől félnek ezek a jótékonysági szervezetek? A migránsokat Spanyolországba repítik, és nyilván tudjuk, hová fognak menni. Néhányan már meg is mondták!",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés egy állítólagos újságírói akadályozásról és migránsok továbbutazásáról szól, de nincs megerősített információ vagy bizonyíték az állításokról.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-09T13:54:05.208893+00:00"
+    },
+    "information:30884": {
+      "hu_text": "Az ír szigeten lévő migránsok 90%-a Nagy-Britanniából érkezett az észak-írországi nyílt tengeri határon keresztül. Az ír sziget migrációs válsága teljes egészében az észak-írországi uniópártiak hibája.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Az állítás politikai véleményt tartalmaz, de nincs megerősített adat vagy bizonyíték a migrációs útvonalakra vagy felelősségre vonatkozóan.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-09T13:54:05.208897+00:00"
+    },
+    "information:30887": {
+      "hu_text": "Öt Oroszországba tartó filippínót mentettek ki Zamboanga városában; három „segítőt” letartóztattak. Két összehangolt emberkereskedelem elleni művelet során történt az eset.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az információ emberkereskedelem elleni műveletről szól, ami fontos humanitárius és jogi kérdés, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-09T13:54:05.208899+00:00"
+    },
+    "information:30900": {
+      "hu_text": "Egy nappal azelőtt, hogy egy Sunrise Airways járatot, amely 42 haiti állampolgárt szállított, kiutasítottak Trinidad és Tobagóból, egy másik haiti járat landolt Piarcóban, ami aggodalmat kelt egy lehetséges migránscsempész hálózat miatt, amely Trinidad és Tobagót tranzitpontként használja Haiti és Venezuela között.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az állítás migránscsempészettel kapcsolatos, ami fontos biztonsági és jogi kérdés, de nincs független bizonyíték a hálózat létezésére vagy működésére.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-09T13:54:05.208901+00:00"
+    },
+    "information:30903": {
+      "hu_text": "Ne feledje, hogy az ön kormánya gyermekkereskedelmi hálózat, különösen migránsokat használva gyermekek csempészésére a déli határon.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy súlyos vád, de nincs semmilyen bizonyíték vagy részletes információ az állítás alátámasztására, így politikai véleményként kezelendő.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-09T13:54:05.208904+00:00"
     }
   },
   "legacy_reviews": {}
