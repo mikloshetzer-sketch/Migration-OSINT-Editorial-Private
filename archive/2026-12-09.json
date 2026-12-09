@@ -23,6 +23,50 @@
       "text": "A Lao refugee arrived to the U.S. as a 7 year-old and lived here for nearly 40 years. Then the Trump admin. deported him to a small country in Africa that he had no connection to. What are the limits to Trump’s cruel and costly policies?\n\nhttps://t.co/VJuB3WdM2p",
       "url": "https://x.com/BettyMcCollum04/status/2130457977836474654",
       "source_url": "https://x.com/BettyMcCollum04/status/2130457977836474654"
+    },
+    {
+      "id": 1051,
+      "event_id": 1051,
+      "source": "X",
+      "source_post_id": "2130660396520681972",
+      "author": "SandraESanchez",
+      "published_at": "2026-12-09T13:46:38Z",
+      "collected_at": "2026-12-09T13:52:04Z",
+      "event_type": "CASUALTY",
+      "signal_type": "CASUALTY",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.5,
+      "event_confidence": 0.5,
+      "relevance_score": 10.0,
+      "text": "WATCH FROM THE BORDER: This sheriff’s deputy and his K-9 who search for missing migrants in the tough South Texas brush. But @GinaHinojosaTX could end the program when she takes office. WATCH my @BorderReportcom story/video here: https://t.co/hitGkS7P4z",
+      "url": "https://x.com/SandraESanchez/status/2130660396520681972",
+      "source_url": "https://x.com/SandraESanchez/status/2130660396520681972"
+    },
+    {
+      "id": 1052,
+      "event_id": 1052,
+      "source": "X",
+      "source_post_id": "2130658988299587742",
+      "author": "JohnTaylor90481",
+      "published_at": "2026-12-09T13:41:03Z",
+      "collected_at": "2026-12-09T13:53:22Z",
+      "event_type": "BORDER_CROSSING",
+      "signal_type": "BORDER_CROSSING",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.25,
+      "event_confidence": 0.25,
+      "relevance_score": 10.0,
+      "text": "It has been reported that charity workers are stopping reporters interviewing the African migrants who arrived in Tenerife? I wonder what these charities are afraid of? The migrants are to be flown to Spain, no doubt we know where they will head for? Some have stated it!",
+      "url": "https://x.com/JohnTaylor90481/status/2130658988299587742",
+      "source_url": "https://x.com/JohnTaylor90481/status/2130658988299587742"
     }
   ],
   "event_groups": [
@@ -54,6 +98,64 @@
       "average_confidence": 0.2,
       "created_at": "2026-12-09T00:29:18Z",
       "updated_at": "2026-12-09T00:29:18Z"
+    },
+    {
+      "id": 818,
+      "group_id": 818,
+      "event_type": "CASUALTY",
+      "dominant_event_type": "CASUALTY",
+      "title": "CASUALTY",
+      "representative_text": "WATCH FROM THE BORDER: This sheriff’s deputy and his K-9 who search for missing migrants in the tough South Texas brush. But @GinaHinojosaTX could end the program when she takes office. WATCH my @BorderReportcom story/video here: https://t.co/hitGkS7P4z",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "primary_location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "first_seen": "2026-12-09T13:46:38Z",
+      "last_seen": "2026-12-09T13:46:38Z",
+      "source_count": 1,
+      "sources_count": 1,
+      "source_types": [
+        "X"
+      ],
+      "sources": [
+        "X"
+      ],
+      "status": "ACTIVE",
+      "confidence": 0.5,
+      "average_confidence": 0.5,
+      "created_at": "2026-12-09T13:52:04Z",
+      "updated_at": "2026-12-09T13:52:04Z"
+    },
+    {
+      "id": 819,
+      "group_id": 819,
+      "event_type": "BORDER_CROSSING",
+      "dominant_event_type": "BORDER_CROSSING",
+      "title": "BORDER_CROSSING - WESTERN_MEDITERRANEAN",
+      "representative_text": "It has been reported that charity workers are stopping reporters interviewing the African migrants who arrived in Tenerife? I wonder what these charities are afraid of? The migrants are to be flown to Spain, no doubt we know where they will head for? Some have stated it!",
+      "region": "WESTERN_MEDITERRANEAN",
+      "primary_region": "WESTERN_MEDITERRANEAN",
+      "primary_location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "first_seen": "2026-12-09T13:41:03Z",
+      "last_seen": "2026-12-09T13:41:03Z",
+      "source_count": 1,
+      "sources_count": 1,
+      "source_types": [
+        "X"
+      ],
+      "sources": [
+        "X"
+      ],
+      "status": "ACTIVE",
+      "confidence": 0.25,
+      "average_confidence": 0.25,
+      "created_at": "2026-12-09T13:53:22Z",
+      "updated_at": "2026-12-09T13:53:22Z"
     }
   ],
   "influence_signals": [
@@ -109,6 +211,71 @@
       "longitude": null,
       "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
       "priority_score": 21.7,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1602,
+      "source": "X",
+      "source_post_id": "2130654287122362636",
+      "author": "tensiontimes",
+      "language": "en",
+      "published_at": "2026-12-09T13:22:22Z",
+      "first_detected_at": "2026-12-09T13:52:55Z",
+      "last_detected_at": "2026-12-09T13:52:55Z",
+      "detection_count": 1,
+      "text": "🚨 🇱🇹🇱🇻 Lithuanian police stopped a truck carrying 120 migrants from Latvia\n\nThe vehicle was stopped overnight on Wednesday. The driver, preliminarily identified as a Serbian citizen, has been temporarily detained, LRT reports.",
+      "text_excerpt": "🚨 🇱🇹🇱🇻 Lithuanian police stopped a truck carrying 120 migrants from Latvia\n\nThe vehicle was stopped overnight on Wednesday. The driver, preliminarily identified as a Serbian citizen, has been temporarily detained, LRT reports.",
+      "url": "https://x.com/tensiontimes/status/2130654287122362636",
+      "source_url": "https://x.com/tensiontimes/status/2130654287122362636",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 8.75,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "facilitation",
+          "migrants from Latvia The vehicle was stopped overnight on Wednesday. The driver"
+        ],
+        [
+          "enforcement",
+          "detained"
+        ],
+        [
+          "enforcement",
+          "police"
+        ]
+      ],
+      "matched_groups": [
+        "FACILITATION",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "migrants from Latvia The vehicle was stopped overnight on Wednesday. The driver"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "EASTERN_EU_BORDER",
+      "primary_region": "EASTERN_EU_BORDER",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 32.0,
       "analyst_priority": "LOW"
     }
   ],
@@ -166,9 +333,74 @@
       "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
       "priority_score": 21.7,
       "analyst_priority": "LOW"
+    },
+    {
+      "id": 1602,
+      "source": "X",
+      "source_post_id": "2130654287122362636",
+      "author": "tensiontimes",
+      "language": "en",
+      "published_at": "2026-12-09T13:22:22Z",
+      "first_detected_at": "2026-12-09T13:52:55Z",
+      "last_detected_at": "2026-12-09T13:52:55Z",
+      "detection_count": 1,
+      "text": "🚨 🇱🇹🇱🇻 Lithuanian police stopped a truck carrying 120 migrants from Latvia\n\nThe vehicle was stopped overnight on Wednesday. The driver, preliminarily identified as a Serbian citizen, has been temporarily detained, LRT reports.",
+      "text_excerpt": "🚨 🇱🇹🇱🇻 Lithuanian police stopped a truck carrying 120 migrants from Latvia\n\nThe vehicle was stopped overnight on Wednesday. The driver, preliminarily identified as a Serbian citizen, has been temporarily detained, LRT reports.",
+      "url": "https://x.com/tensiontimes/status/2130654287122362636",
+      "source_url": "https://x.com/tensiontimes/status/2130654287122362636",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 8.75,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "facilitation",
+          "migrants from Latvia The vehicle was stopped overnight on Wednesday. The driver"
+        ],
+        [
+          "enforcement",
+          "detained"
+        ],
+        [
+          "enforcement",
+          "police"
+        ]
+      ],
+      "matched_groups": [
+        "FACILITATION",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "migrants from Latvia The vehicle was stopped overnight on Wednesday. The driver"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "EASTERN_EU_BORDER",
+      "primary_region": "EASTERN_EU_BORDER",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 32.0,
+      "analyst_priority": "LOW"
     }
   ],
-  "last_archived_at": "2026-12-09T00:29:29.353872+00:00",
+  "last_archived_at": "2026-12-09T13:53:30.564709+00:00",
   "telegram_posts": [
     {
       "source": "TELEGRAM",
@@ -265,6 +497,344 @@
       "editorial_review_only": true,
       "is_operational": false,
       "is_noise": false
+    }
+  ],
+  "high_priority_intelligence": [
+    {
+      "id": 1602,
+      "source": "X",
+      "source_post_id": "2130654287122362636",
+      "author": "tensiontimes",
+      "language": "en",
+      "published_at": "2026-12-09T13:22:22Z",
+      "first_detected_at": "2026-12-09T13:52:55Z",
+      "last_detected_at": "2026-12-09T13:52:55Z",
+      "detection_count": 1,
+      "text": "🚨 🇱🇹🇱🇻 Lithuanian police stopped a truck carrying 120 migrants from Latvia\n\nThe vehicle was stopped overnight on Wednesday. The driver, preliminarily identified as a Serbian citizen, has been temporarily detained, LRT reports.",
+      "text_excerpt": "🚨 🇱🇹🇱🇻 Lithuanian police stopped a truck carrying 120 migrants from Latvia\n\nThe vehicle was stopped overnight on Wednesday. The driver, preliminarily identified as a Serbian citizen, has been temporarily detained, LRT reports.",
+      "url": "https://x.com/tensiontimes/status/2130654287122362636",
+      "source_url": "https://x.com/tensiontimes/status/2130654287122362636",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 8.75,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "facilitation",
+          "migrants from Latvia The vehicle was stopped overnight on Wednesday. The driver"
+        ],
+        [
+          "enforcement",
+          "detained"
+        ],
+        [
+          "enforcement",
+          "police"
+        ]
+      ],
+      "matched_groups": [
+        "FACILITATION",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "migrants from Latvia The vehicle was stopped overnight on Wednesday. The driver"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "EASTERN_EU_BORDER",
+      "primary_region": "EASTERN_EU_BORDER",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 32.0,
+      "analyst_priority": "LOW",
+      "related_posts_count": 1,
+      "related_post_ids": [
+        "2130654287122362636"
+      ],
+      "related_authors": [
+        "tensiontimes"
+      ],
+      "related_urls": [
+        "https://x.com/tensiontimes/status/2130654287122362636"
+      ],
+      "related_sources": [
+        "X"
+      ],
+      "independent_author_count": 1,
+      "platform_count": 1
+    },
+    {
+      "id": 1601,
+      "source": "X",
+      "source_post_id": "2130458592633311412",
+      "author": "brianbrianbryan",
+      "language": "en",
+      "published_at": "2026-12-09T00:24:45Z",
+      "first_detected_at": "2026-12-09T00:25:29Z",
+      "last_detected_at": "2026-12-09T00:25:29Z",
+      "detection_count": 1,
+      "text": "@NYCBikeWatch that sucks man, that whole corridor has turned into such a mess.  we left 27/broadway last year because the migrants hanging out all day drinking, selling weed caused a lot of QOL problems.  They just chill on the benches and tables set up along that whole strip",
+      "text_excerpt": "@NYCBikeWatch that sucks man, that whole corridor has turned into such a mess.  we left 27/broadway last year because the migrants hanging out all day drinking, selling weed caused a lot of QOL problems.  They just chill on the benches and tables set up along that whole strip",
+      "url": "https://x.com/brianbrianbryan/status/2130458592633311412",
+      "source_url": "https://x.com/brianbrianbryan/status/2130458592633311412",
+      "primary_signal": "ROUTE_EARLY_WARNING",
+      "signal_type": "ROUTE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ROUTE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 6.25,
+      "matched_signals": [
+        "ROUTE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "corridor"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW",
+      "related_posts_count": 1,
+      "related_post_ids": [
+        "2130458592633311412"
+      ],
+      "related_authors": [
+        "brianbrianbryan"
+      ],
+      "related_urls": [
+        "https://x.com/brianbrianbryan/status/2130458592633311412"
+      ],
+      "related_sources": [
+        "X"
+      ],
+      "independent_author_count": 1,
+      "platform_count": 1
+    }
+  ],
+  "information_signals": [
+    {
+      "timeline_id": "information:30900",
+      "timestamp": "2026-12-09T13:42:46Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2130659422573842611",
+      "author": "tv6tnt",
+      "url": "https://x.com/tv6tnt/status/2130659422573842611",
+      "source_url": "https://x.com/tv6tnt/status/2130659422573842611",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.8,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "smuggling",
+        "landing"
+      ],
+      "freshness_cues": [],
+      "text": "One day before a Sunrise Airways flight carrying 42 Haitian nationals was ordered out of Trinidad and Tobago, another flight from Haiti landed at Piarco, deepening concerns about a possible migrant-smuggling network using T&amp;T as a transit point between Haiti and Venezuela. https://t.co/Te5bAxJVnw",
+      "text_excerpt": "One day before a Sunrise Airways flight carrying 42 Haitian nationals was ordered out of Trinidad and Tobago, another flight from Haiti landed at Piarco, deepening concerns about a possible migrant-smuggling network using T&amp;T as a transit point between Haiti and Venezuela. https://t.co/Te5bAxJVnw",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-09T13:52:54Z",
+      "last_collected_at": "2026-12-09T13:52:54Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30884",
+      "timestamp": "2026-12-09T13:41:47Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2130659172421124527",
+      "author": "SlushMuppyPup23",
+      "url": "https://x.com/SlushMuppyPup23/status/2130659172421124527",
+      "source_url": "https://x.com/SlushMuppyPup23/status/2130659172421124527",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "sea"
+      ],
+      "freshness_cues": [],
+      "text": "@brianjohnspencr 90% of all migrants on the island of Ireland have come in from Britain through the open sea border with Northern Ireland. The migrant crisis on the island of Ireland is entirely the fault of Unionist fuckwits in NI.\nhttps://t.co/6TvZMcfUkt",
+      "text_excerpt": "@brianjohnspencr 90% of all migrants on the island of Ireland have come in from Britain through the open sea border with Northern Ireland. The migrant crisis on the island of Ireland is entirely the fault of Unionist fuckwits in NI.\nhttps://t.co/6TvZMcfUkt",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-09T13:52:04Z",
+      "last_collected_at": "2026-12-09T13:52:04Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30903",
+      "timestamp": "2026-12-09T13:30:24Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2130656308869091573",
+      "author": "jrod__pr",
+      "url": "https://x.com/jrod__pr/status/2130656308869091573",
+      "source_url": "https://x.com/jrod__pr/status/2130656308869091573",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "trafficking"
+      ],
+      "freshness_cues": [],
+      "text": "Remember that your government is a child trafficking ring,,, using especially migrants to traffic children across the south border,,,,,,,,",
+      "text_excerpt": "Remember that your government is a child trafficking ring,,, using especially migrants to traffic children across the south border,,,,,,,,",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-09T13:52:55Z",
+      "last_collected_at": "2026-12-09T13:52:55Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30887",
+      "timestamp": "2026-12-09T10:14:04Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2130606902216368252",
+      "author": "pnagovph",
+      "url": "https://x.com/pnagovph/status/2130606902216368252",
+      "source_url": "https://x.com/pnagovph/status/2130606902216368252",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "rescue",
+        "trafficking"
+      ],
+      "freshness_cues": [],
+      "text": "5 Russia-bound Filipinos rescued in Zamboanga City; 3 ‘facilitators’ arrested\n\nBy Teofilo Garcia Jr. and Edwin Fernandez\n\nZAMBOANGA CITY – Five Filipino nationals were rescued and three alleged “facilitators” were arrested in two coordinated anti-human trafficking operations https://t.co/UIfw6UZSgn",
+      "text_excerpt": "5 Russia-bound Filipinos rescued in Zamboanga City; 3 ‘facilitators’ arrested\n\nBy Teofilo Garcia Jr. and Edwin Fernandez\n\nZAMBOANGA CITY – Five Filipino nationals were rescued and three alleged “facilitators” were arrested in two coordinated anti-human trafficking operations https://t.co/UIfw6UZSgn",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-09T13:52:29Z",
+      "last_collected_at": "2026-12-09T13:52:29Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30921",
+      "timestamp": "2026-12-09T04:58:28Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_c530f4728058b0347fea",
+      "author": null,
+      "url": "https://yichinglin.wordpress.com/2026/12/08/the-ingredient-3/",
+      "source_url": "https://yichinglin.wordpress.com/2026/12/08/the-ingredient-3/",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "arrival",
+        "departure"
+      ],
+      "freshness_cues": [],
+      "text": "the ingredient the ingredient to making it home is looking ahead and bringing memories forward only when you require it the most . 20261208:2357 y #arrival #bringForward #dailyPost #departure #depend #desire #home #homeward #ingredient #lookAhead #makeItHome #memories #memory #most #poem #poetry #postaday #relationships #rely #require #tanka #travel #waka #yearn #yearning",
+      "text_excerpt": "the ingredient the ingredient to making it home is looking ahead and bringing memories forward only when you require it the most . 20261208:2357 y #arrival #bringForward #dailyPost #departure #depend #desire #home #homeward #ingredient #lookAhead #makeItHome #memories #memory #most #poem #poetry #postaday #relationships #rely #require #tanka #travel #waka #yearn #yearning",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-09T13:53:22Z",
+      "last_collected_at": "2026-12-09T13:53:22Z",
+      "collection_count": 1
     }
   ]
 }
