@@ -166,6 +166,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-09T13:54:05.208904+00:00"
+    },
+    "information:30921": {
+      "hu_text": "Az otthonteremtés összetevője az előretekintés és az emlékek előhívása csak akkor, amikor a leginkább szükség van rájuk. (Ez egy költői szöveg, amely az otthon és vágyakozás témáját járja körül.)",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy költői, filozofikus szöveg, nem tartalmaz konkrét migrációs eseményre vagy tényre vonatkozó információt.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-09T13:54:32.026083+00:00"
+    },
+    "record:2130654287122362636": {
+      "hu_text": "🚨 🇱🇹🇱🇻 A litván rendőrség megállított egy teherautót, amely 120 migránst szállított Lettországból. A járművet szerdán éjszaka állították meg. A sofőrt, akit előzetesen szerb állampolgárnak azonosítottak, ideiglenesen őrizetbe vették, jelentette az LRT.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Konkrét határbiztonsági eseményről szóló jelentés, amely fontos a migrációs helyzet megértéséhez, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-09T13:54:32.026103+00:00"
+    },
+    "record:2130658988299587742": {
+      "hu_text": "Jelentések szerint jótékonysági munkások megakadályozzák az afrikai migránsokat Tenerife-n interjúvoló újságírókat. Kérdés, mitől félnek ezek a szervezetek? A migránsokat Spanyolországba repítik, és valószínűleg tudjuk, merre tartanak tovább. Egyesek ezt már meg is mondták.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Állításokat tartalmaz migránsok mozgatásáról és szervezetek viselkedéséről, de nincs bizonyíték, így ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-09T13:54:32.026106+00:00"
+    },
+    "record:2130660396520681972": {
+      "hu_text": "NÉZD A HATÁRNÁL: Ez a seriff helyettes és kutyája keresik az eltűnt migránsokat a nehéz dél-texasi bozótos területen. Gina Hinojosa azonban megszüntetheti a programot, amikor hivatalba lép. Nézd meg a @BorderReportcom történetemet/videómat itt: https://t.co/hitGkS7P4z",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Beszámol egy határ menti keresőprogramról és annak lehetséges megszüntetéséről, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-09T13:54:32.026108+00:00"
+    },
+    "telegram:1261826972:55565": {
+      "hu_text": "🚩 Vivas bírálja Sánchez kormányának hanyagságát a kiskorúak visszatérésének ügyében: „Bejelentették, hogy Marokkó együttműködik, de nem lépnek.”\n\n➡ A városban 3.912 kiskorút tartanak nyilván, de a központi kormány csak 260 ügyet kezelt, ami kevesebb mint 10%, és egyetlen esethez sincs marokkói hatósági jelentés.\n\n➡ Emlékeztet arra, hogy Pedro Sánchez kormánya a visszatérést megoldásként támogatta a július 30-i invázió után, és követeli a vállalt kötelezettség teljesítését.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos politikai és jogi állításokat tartalmaz a kiskorú migránsok visszatérésével kapcsolatban, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-09T13:54:32.026110+00:00"
+    },
+    "telegram:1261826972:55566": {
+      "hu_text": "🚩 Madrid feljelenti Ceuta kormánymegbízottját a kiskorúak elosztásával kapcsolatos állítólagos jogsértések miatt.\n\n➡ Az autonóm közösség szerint David de la Encina önkényes döntéseket hozott a kiskorúak áthelyezésében, és kéri az összes 2026 novembere óta kezelt ügyiratot.\n\n➡ A madridi kormány három új esetet észlelt az elmúlt hétvégén.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Jelentős jogi és politikai ügyet tárgyal, amely a migráns kiskorúak kezelésével kapcsolatos, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-09T13:54:32.026112+00:00"
     }
   },
   "legacy_reviews": {}
