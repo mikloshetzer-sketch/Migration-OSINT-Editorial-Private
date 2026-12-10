@@ -232,6 +232,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-10T04:50:19.944920+00:00"
+    },
+    "group:822": {
+      "hu_text": "„Nestor, ragaszkodsz még a koronavírus témához, vagy áttérsz az ICE-ellenes, Trump-ellenes narratívára azokkal a szegény 'menekültekkel' kapcsolatban, akik átlépik a határt?”",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy politikai vélemény vagy beszélgetés egy közösségi médiás bejegyzésben, amely nem tartalmaz konkrét tényállítást migrációs eseményről vagy politikáról.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-10T21:35:55.948241+00:00"
+    },
+    "group:823": {
+      "hu_text": "„Tehát földrajzi kifejezésként használták félrevezetően, mivel a szerbek késői bevándorlóként érkeztek oda. Mely népekkel állnak genetikailag és történelmileg legközelebb az illírek ma?”",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy történelmi és etnikai vita egy közösségi médiás bejegyzésben, amely nem kapcsolódik közvetlenül migrációs eseményhez vagy aktuális politikához.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-10T21:35:55.948263+00:00"
+    },
+    "information:31048": {
+      "hu_text": "Az eredeti poszt valószínűleg Spanyolország tényleges szigeteire, a Kanári- vagy Baleár-szigetekre utal. Mindkettőn rekord számú migráns érkezik hajóval, nem pedig távozik. Az állítólagos tömeges elvándorlás egy alaptalan pletyka, amely online terjed. A spanyol kormány nem hozott döntést arról, hogy „kiűzze” őket.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés cáfolja az online terjedő pletykát, és pontosítja a migrációs eseményeket a Kanári- és Baleár-szigeteken. A forrás hitelesnek tűnik, de további megerősítés szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-10T21:35:55.948267+00:00"
+    },
+    "information:31057": {
+      "hu_text": "Legalább tizedszer nézem az Arrival című filmet. Szerintem ez egy tökéletes film: intelligens sci-fi, lenyűgöző nemlineáris történetmesélés, fantasztikus szereplők, a történetre fókuszál az akció helyett, és természetesen a nyelvészetre. A hajók gyönyörűek, akárcsak a filmfotózás és a zene. Ted Chiang Az életed története című műve, amely alapján készült, szintén majdnem tökéletes.",
+      "content_category": "IRRELEVANT",
+      "verification_status": "VERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy filmkritika, amely nem kapcsolódik migrációs témához, ezért irreleváns a migrációs OSINT szempontjából.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-10T21:35:55.948284+00:00"
+    },
+    "group:821": {
+      "hu_text": "Perm régióból 129 külföldi állampolgár írt alá szerződést katonai szolgálatra a különleges katonai műveletben. A Perm régióban a migrációs jogszabályok és katonai nyilvántartási szabályok alapján végzett razziák során 129 külföldi állampolgár írt alá katonai szolgálati szerződést. Emellett az idei év eleje óta 90 személy szerzett orosz állampolgárságot, közülük 64-et behívtak határozott idejű katonai szolgálatra.",
+      "content_category": "MOVEMENT_INTENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás konkrét számokat és eseményeket tartalmaz, de nincs megerősített forrás vagy további bizonyíték a hitelességére, ezért ellenőrizetlennek minősül. A téma migrációs és katonai mozgás szempontjából releváns.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-10T21:36:25.954425+00:00"
+    },
+    "record:1604168769:12971": {
+      "hu_text": "Perm régióból 129 külföldi állampolgár írt alá szerződést katonai szolgálatra a különleges katonai műveletben. A Perm régióban a migrációs jogszabályok és katonai nyilvántartási szabályok betartását ellenőrző razziák során 129 külföldi állampolgár kötött szerződést katonai szolgálatra. Emellett az idei év eleje óta 90 személy szerzett orosz állampolgárságot, közülük 64-et katonai szolgálatra hívtak be határozott időre.",
+      "content_category": "MOVEMENT_INTENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítások konkrét számokat és eseményeket tartalmaznak, de nincs független, megbízható forrás által megerősítve, ezért előzetesen ellenőrizetlennek minősülnek. A téma jelentős, mert katonai szolgálatra vonatkozó migrációs szándékot érint.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-10T21:36:31.898396+00:00"
     }
   },
   "legacy_reviews": {}
