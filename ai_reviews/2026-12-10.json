@@ -67,6 +67,73 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-10T04:49:28.048947+00:00"
+    },
+    "record:1980940690:16882": {
+      "hu_text": "Egy idegen szakember felgyújtotta a szomszédja autóját, amely teljesen kiégett. A tettes elmenekült, de a kamerafelvételek alapján a rendőrség gyorsan elfogta. A migráns elismerte a tettét, amelyet személyes ellenszenv miatt követett el, és egy hónapig nem beszélt a szomszéddal, hogy elkerülje a gyanút. Büntetőeljárás indult, akár öt év börtönbüntetés is várhat rá.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A történet egyedi bűncselekményről szól migráns szereplővel, de nincs megerősített forrás vagy további bizonyíték. A közösségi médiás állítás ellenőrzése szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-10T04:49:48.542768+00:00"
+    },
+    "record:2130741777447506134": {
+      "hu_text": "Egy német mentőszervezet, a Sea-Watch azt állítja, hogy a líbiai parti őrség veszélyeztette mintegy 60 migráns életét a Földközi-tengeren. A szervezet december 7-én légi felvételeket tett közzé, amelyeken két líbiai parti őrségi járőrhajó látható, amint nekiütközik egy másik hajónak.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A felvétel és az állítás komoly humanitárius aggályokat vet fel, de a forrás nem függetlenül ellenőrzött. További hitelesítés szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-10T04:49:48.542786+00:00"
+    },
+    "record:2130866516375519638": {
+      "hu_text": "Egy Twitter-bejegyzés szerint az Egyesült Királyság határőrizeti szervei támogatják és szállítják az ellenőrizetlen, dokumentum nélküli férfi migránsokat, ami embercsempészetnek minősül, és állítólag a brit kormány segíti ezt. Eközben az Egyesült Királyságban további adókat vetnek ki a háztartásokra, hogy egy nem kedvelt kereskedelmi műsorszolgáltatót finanszírozzanak.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Politikai vélemény és állítások keverednek, nincs bizonyíték az állítások igazolására, ezért ellenőrzés szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-10T04:49:48.542791+00:00"
+    },
+    "record:2130879805096677447": {
+      "hu_text": "Egy Twitter-bejegyzés szerint a második generációs migránsok gyereket vállalnak, és a COVID előtti időszakban évente 40-66 ezer ember érkezett az országba, mostanra ez 140 ezerre nőtt, ami a lakosság 11%-a 2022 és 2025 között. Az oktatott helyiek elhagyják az országot, és buszsofőröket importálnak. Sok állás nincs meghirdetve, és női munkakörök vannak fenntartva.",
+      "content_category": "MOVEMENT_INTENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Demográfiai és munkaerőpiaci állításokat tartalmaz, de nincs hivatalos adat vagy forrás, ezért ellenőrzés szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-10T04:49:48.542795+00:00"
+    },
+    "record:2130880199977746923": {
+      "hu_text": "Egy Twitter-bejegyzés szerint a határőrizeti találkozások 95%-kal csökkentek, ami történelmi mélypont, csökkentve a migránsok szabadon engedését, halálozását és embercsempészetet. A bűnözés Biden alatt csökkent, 2025-ben pedig rekord alacsonyra esett, a gyilkosságok száma több évtizedes mélyponton van. A medián háztartási jövedelem emelkedett.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Statisztikai állításokat tartalmaz hivatalos adatok nélkül, ezért további ellenőrzés szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-10T04:49:48.542798+00:00"
+    },
+    "record:2130881543967011297": {
+      "hu_text": "Egy Twitter-bejegyzés szerint valaki az ellenség segítésével vádolja azokat, akik a déli határon illegális migránsokat segítik, és további részletek várhatók.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Politikai vélemény és vádaskodás, nincs bizonyíték vagy részletes információ, ezért ellenőrzés szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-10T04:49:48.542802+00:00"
     }
-  }
+  },
+  "legacy_reviews": {}
 }
