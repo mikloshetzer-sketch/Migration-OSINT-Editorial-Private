@@ -298,6 +298,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-10T21:36:31.898396+00:00"
+    },
+    "record:2131009233785127257": {
+      "hu_text": "A Sea-Watch nemzetközi tengeri mentő szervezet azt állítja, hogy december 5-én líbiai hatóságok nekimentek és elsüllyesztettek egy migránshajót. A Sea-Watch felvételei szerint két líbiai járőrhajó áthajtott a hajón. A migránsokat visszavitték Líbiába, állítja a szervezet.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos humanitárius eseményről van szó, amely súlyos jogsértést feltételez, de az állítás nem ellenőrzött, csak a NGO közlése alapján ismert.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-10T21:36:47.571237+00:00"
+    },
+    "record:2131131507620401496": {
+      "hu_text": "Egy Twitter-bejegyzésben valaki ironikusan kérdezi, hogy a másik személy a koronavírus témájánál marad-e, vagy áttér az amerikai bevándorlási hivatal (ICE) és Trump ellenes, a határon átkelő 'szegény menekültek' témájára.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy politikai vélemény és társadalmi diskurzus, nem tényállítás vagy esemény.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-10T21:36:47.571256+00:00"
+    },
+    "record:2131136290364248317": {
+      "hu_text": "Egy Twitter-bejegyzésben valaki arról beszél, hogy az 'illyrek' kifejezést földrajzi értelemben használták félrevezetően, mivel a szerbek később érkeztek, és kérdezi, hogy genetikailag és történelmileg mely népcsoportok állnak legközelebb az illyrekhez ma.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Történelmi és etnikai kérdésfelvetés, nem migrációs esemény vagy állítás.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-10T21:36:47.571259+00:00"
+    },
+    "telegram:1261826972:55606": {
+      "hu_text": "◼️ UIP művelet szubszaharai migránsok Marokkónak történő átadására\n\n➡ Több tucat Nemzeti Rendőrségi tisztviselő hajtott végre műveletet Ceutában hajnalban, hogy visszaküldjék az Loma Margarita táborban tartózkodó migránsokat.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Határbiztonsági műveletről szóló jelentés, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-10T21:36:47.571277+00:00"
+    },
+    "telegram:1261826972:55611": {
+      "hu_text": "◼️ Videóval ▶ A rendőrség behatol a Loma Colmenar táborba, hogy migránsokat szállítson el\n\n➡ Az ügynökök ismét behatoltak a létesítménybe, hogy megtalálják a marokkóiakat és átszállítsák őket a CATE központba.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Határbiztonsági intézkedésről szóló jelentés videóval, de nincs független ellenőrzés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-10T21:36:47.571279+00:00"
+    },
+    "telegram:1261826972:55619": {
+      "hu_text": "🚩 A rendőrség egyes marokkói kormányzati szereplőket vádol az invázióval kapcsolatban\n\n➡ María Tardón, a Nemzeti Bíróság bírója egy információs jelentést kapott a Nemzeti Információs Főosztálytól, amely ezt a teóriát tartja a \"legkevésbé ellentmondásosnak\".",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos politikai és jogi állítás, amely migrációs eseményhez kapcsolódik, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-10T21:36:47.571282+00:00"
     }
   },
   "legacy_reviews": {}
