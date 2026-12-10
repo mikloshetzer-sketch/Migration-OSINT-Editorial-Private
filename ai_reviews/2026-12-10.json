@@ -430,6 +430,50 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-10T21:37:04.919673+00:00"
+    },
+    "telegram:1604168769:12971": {
+      "hu_text": "Perm régióból 129 külföldi állampolgár írt alá szerződést katonai szolgálatra a különleges katonai műveletben. A Perm régióban végzett ellenőrzések során 129 külföldi állampolgár kötött katonai szolgálati szerződést. Emellett az idei év eleje óta 90 személy kapott orosz állampolgárságot, közülük 64-et behívtak határozott idejű katonai szolgálatra.",
+      "content_category": "MOVEMENT_INTENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés katonai szolgálatra vonatkozó migrációs szándékot tartalmaz, ami fontos információ lehet a migrációs folyamatok megértéséhez. Az állítások nem ellenőrzöttek, ezért UNVERIFIED státusz.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-10T21:37:20.269112+00:00"
+    },
+    "telegram:1604168769:12973": {
+      "hu_text": "Szentpéterváron öt Közép-Ázsiai FÁK-állampolgárt ítéltek el hosszú börtönbüntetésre illegális migráció szervezése miatt. A bűnszervezet tagjait 3,5-4 év szabadságvesztésre és 250-300 ezer rubel közötti bírságra ítélték.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés jogi intézkedésekről szól illegális migrációval kapcsolatban, ami releváns a migrációs jogi és biztonsági témákban. Az állítások nem ellenőrzöttek, ezért UNVERIFIED státusz.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-10T21:37:20.269133+00:00"
+    },
+    "telegram:2240007404:1514": {
+      "hu_text": "DNS raktárban (elektronikai és háztartási gépek raktára) munkalehetőség Puskinszkij városban, Moszkva régióban. Oroszország, Fehéroroszország és FÁK állampolgárok jelentkezését várják, férfiaknak 50 éves korig. Ingyenes szállás és munkába járás biztosított, fizetés műszakonként 3500-4000 rubel, hivatalos szerződéssel. A munka nappali és éjszakai műszakban zajlik, speciális ruházatot adnak.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Állásajánlatot tartalmaz migránsok számára, ami a migrációs folyamatok támogatásához kapcsolódik. Nem tartalmaz ellenőrizhető tényeket, ezért UNVERIFIED státusz.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-10T21:37:20.269137+00:00"
+    },
+    "telegram:2240007404:1519": {
+      "hu_text": "Zöldség tisztítására keresnek dolgozókat Dmitrov városában, Gorškovo településen. Fizetés műszakonként 3700-4000 rubel, munka 5/2 vagy 6/1 beosztásban, hivatalos foglalkoztatás, orosz vagy FÁK állampolgároknak. Meleg étkezés és szükség esetén szállássegítség biztosított.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Állásajánlat migránsoknak, ami a migrációs folyamatok támogatásához kapcsolódik. Nem ellenőrzött információ, ezért UNVERIFIED státusz.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-10T21:37:20.269139+00:00"
     }
   },
   "legacy_reviews": {}
