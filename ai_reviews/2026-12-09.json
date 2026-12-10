@@ -331,6 +331,28 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-09T13:55:30.430116+00:00"
+    },
+    "information:30960": {
+      "hu_text": "A GMT Games által készített COAST WATCHERS (szólójáték a japánok ellen). Ez a Coral Sea szcenárió kezdete. Néhány ausztrál menekült ellenséges területen, akiket meg kell menteni. Emellett potenciális ellenséges katonai felvonulás is van a közelben, amit jelenteni szeretnénk. @gmtgames",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A bejegyzés egy történelmi témájú játék szimulációját írja le, nem valós migrációs eseményt vagy aktuális helyzetet. Ezért alacsony prioritású és ellenőrizetlen.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-10T04:49:11.871766+00:00"
+    },
+    "information:30963": {
+      "hu_text": "Az Ocean Viking legénysége az elmúlt napokban több művelet során 95 migráns életét mentette meg a Földközi-tengeren. Egy másik tengeri mentőcsoport, a @SeaWatch_intl, súlyos erőszakos incidensről számolt be, amelyben líbiai hatóságok vettek részt a tengeren.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés aktuális humanitárius mentési eseményeket ír le, amelyek fontosak a migrációs helyzet megértéséhez, de nincs független megerősítésük, ezért ellenőrizetlen státuszúak és magas prioritásúak.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-10T04:49:11.871787+00:00"
     }
   },
   "legacy_reviews": {}
