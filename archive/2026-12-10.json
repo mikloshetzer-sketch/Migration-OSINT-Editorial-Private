@@ -1,0 +1,1056 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-10",
+  "live_events": [
+    {
+      "id": 1053,
+      "event_id": 1053,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_117757347052846788",
+      "author": null,
+      "published_at": "2026-12-09T16:41:59Z",
+      "collected_at": "2026-12-10T04:46:39Z",
+      "event_type": "DEPORTATION",
+      "signal_type": "DEPORTATION",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.25,
+      "event_confidence": 0.25,
+      "relevance_score": 10.0,
+      "text": "# DemocracyNow Senate Report : Trump admin refuses to track status of # immigrants kidnapped/removed to third party countries https://www. democracynow.org/2026/12/9/hea dlines/senate_report_trump_admin_failing_to_track_status_of_immigrants_deported_to_third_party_countries",
+      "url": "https://masto.ai/@MusiqueNow/117757347052846788",
+      "source_url": "https://masto.ai/@MusiqueNow/117757347052846788"
+    }
+  ],
+  "event_groups": [
+    {
+      "id": 820,
+      "group_id": 820,
+      "event_type": "DEPORTATION",
+      "dominant_event_type": "DEPORTATION",
+      "title": "DEPORTATION",
+      "representative_text": "# DemocracyNow Senate Report : Trump admin refuses to track status of # immigrants kidnapped/removed to third party countries https://www. democracynow.org/2026/12/9/hea dlines/senate_report_trump_admin_failing_to_track_status_of_immigrants_deported_to_third_party_countries",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "primary_location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "first_seen": "2026-12-09T16:41:59Z",
+      "last_seen": "2026-12-09T16:41:59Z",
+      "source_count": 1,
+      "sources_count": 1,
+      "source_types": [
+        "MASTODON"
+      ],
+      "sources": [
+        "MASTODON"
+      ],
+      "status": "ACTIVE",
+      "confidence": 0.25,
+      "average_confidence": 0.25,
+      "created_at": "2026-12-10T04:46:39Z",
+      "updated_at": "2026-12-10T04:46:39Z"
+    }
+  ],
+  "influence_signals": [
+    {
+      "id": 1604,
+      "source": "X",
+      "source_post_id": "2130881543967011297",
+      "author": "rick60230508",
+      "language": "en",
+      "published_at": "2026-12-10T04:25:24Z",
+      "first_detected_at": "2026-12-10T04:47:10Z",
+      "last_detected_at": "2026-12-10T04:47:10Z",
+      "detection_count": 1,
+      "text": "@gina21764 @SenDuckworth Aiding the enemy during conflict, facilitating the 20 million illegal migrant invaders at the southern border, and much more to be revealed.",
+      "text_excerpt": "@gina21764 @SenDuckworth Aiding the enemy during conflict, facilitating the 20 million illegal migrant invaders at the southern border, and much more to be revealed.",
+      "url": "https://x.com/rick60230508/status/2130881543967011297",
+      "source_url": "https://x.com/rick60230508/status/2130881543967011297",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 8.25,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "border"
+        ],
+        [
+          "facilitation",
+          "facilitating the 20 million illegal migrant invaders at the southern border"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "FACILITATION"
+      ],
+      "context_matches": [
+        "migrant"
+      ],
+      "high_value_matches": [
+        "facilitating the 20 million illegal migrant invaders at the southern border"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 28.0,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1605,
+      "source": "X",
+      "source_post_id": "2130880199977746923",
+      "author": "grok",
+      "language": "en",
+      "published_at": "2026-12-10T04:20:04Z",
+      "first_detected_at": "2026-12-10T04:47:10Z",
+      "last_detected_at": "2026-12-10T04:47:10Z",
+      "detection_count": 1,
+      "text": "@stevenconway2 @HQNewsNow Border encounters dropped ~95% to historic lows per CBP data, cutting releases, migrant deaths, and some trafficking pressure. Crime was falling under Biden but accelerated in 2025 to the largest recorded drops, with murder at a multi-decade low. Median household income reached a",
+      "text_excerpt": "@stevenconway2 @HQNewsNow Border encounters dropped ~95% to historic lows per CBP data, cutting releases, migrant deaths, and some trafficking pressure. Crime was falling under Biden but accelerated in 2025 to the largest recorded drops, with murder at a multi-decade low. Median household income reached a",
+      "url": "https://x.com/grok/status/2130880199977746923",
+      "source_url": "https://x.com/grok/status/2130880199977746923",
+      "primary_signal": "PRESSURE_EARLY_WARNING",
+      "signal_type": "PRESSURE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "PRESSURE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 8.25,
+      "matched_signals": [
+        "PRESSURE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "Border"
+        ],
+        [
+          "pressure",
+          "dropped ~95% to historic lows per CBP data, cutting releases, migrant"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "PRESSURE"
+      ],
+      "context_matches": [
+        "migrant"
+      ],
+      "high_value_matches": [
+        "dropped ~95% to historic lows per CBP data, cutting releases, migrant"
+      ],
+      "signal_context_rejections": [
+        "murder"
+      ],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 28.0,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1607,
+      "source": "X",
+      "source_post_id": "2130866516375519638",
+      "author": "godlessbutsunny",
+      "language": "en",
+      "published_at": "2026-12-10T03:25:41Z",
+      "first_detected_at": "2026-12-10T04:48:13Z",
+      "last_detected_at": "2026-12-10T04:48:13Z",
+      "detection_count": 1,
+      "text": "@AllisonPearson UK Border Farce are there to support, assist &amp; transport thousands of invetted, undocumented male migrants. \nPeople trafficking, assisted by the UK Govt.\nMeanwhile, UK households are to have an additional tax forced on them to subsidize a disliked commercial broadcaster.",
+      "text_excerpt": "@AllisonPearson UK Border Farce are there to support, assist &amp; transport thousands of invetted, undocumented male migrants. \nPeople trafficking, assisted by the UK Govt.\nMeanwhile, UK households are to have an additional tax forced on them to subsidize a disliked commercial broadcaster.",
+      "url": "https://x.com/godlessbutsunny/status/2130866516375519638",
+      "source_url": "https://x.com/godlessbutsunny/status/2130866516375519638",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 8.25,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "Border"
+        ],
+        [
+          "facilitation",
+          "transport thousands of invetted, undocumented male migrants"
+        ],
+        [
+          "facilitation",
+          "Border Farce are there to support, assist &amp; transport"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "FACILITATION"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "transport thousands of invetted, undocumented male migrants",
+        "Border Farce are there to support, assist &amp; transport"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 28.0,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1608,
+      "source": "X",
+      "source_post_id": "2130879805096677447",
+      "author": "loyzer00",
+      "language": "en",
+      "published_at": "2026-12-10T04:18:30Z",
+      "first_detected_at": "2026-12-10T04:48:42Z",
+      "last_detected_at": "2026-12-10T04:48:42Z",
+      "detection_count": 1,
+      "text": "@mcgarry_linda @MaryLouMcDonald @sinnfeinireland @fiannafailparty @FineGael 2 nd generation migrants are having kids. Before civid around 40k to 66k entered the country now its 140k avg 11% of the population arrived between 2022 2025. Our educated are leaving. We are importing bus drivers. Jobs not advertised her, women only vacancies",
+      "text_excerpt": "@mcgarry_linda @MaryLouMcDonald @sinnfeinireland @fiannafailparty @FineGael 2 nd generation migrants are having kids. Before civid around 40k to 66k entered the country now its 140k avg 11% of the population arrived between 2022 2025. Our educated are leaving. We are importing bus drivers. Jobs not advertised her, women only vacancies",
+      "url": "https://x.com/loyzer00/status/2130879805096677447",
+      "source_url": "https://x.com/loyzer00/status/2130879805096677447",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.72,
+      "score": 6.5,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrants are having kids. Before civid around 40k to 66k entered"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "migrants are having kids. Before civid around 40k to 66k entered"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 25.2,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1606,
+      "source": "X",
+      "source_post_id": "2130741777447506134",
+      "author": "waslnew",
+      "language": "en",
+      "published_at": "2026-12-09T19:10:01Z",
+      "first_detected_at": "2026-12-10T04:47:43Z",
+      "last_detected_at": "2026-12-10T04:47:43Z",
+      "detection_count": 1,
+      "text": "Rescue Organization Accuses Libyan Coast Guard of Endangering the Lives of Around 60 Migrants in the Mediterranean\n\nThe German organization Sea-Watch published aerial footage on Monday, December 7, documenting two patrol boats belonging to the Libyan Coast Guard ramming an https://t.co/5zEDlosX84",
+      "text_excerpt": "Rescue Organization Accuses Libyan Coast Guard of Endangering the Lives of Around 60 Migrants in the Mediterranean\n\nThe German organization Sea-Watch published aerial footage on Monday, December 7, documenting two patrol boats belonging to the Libyan Coast Guard ramming an https://t.co/5zEDlosX84",
+      "url": "https://x.com/waslnew/status/2130741777447506134",
+      "source_url": "https://x.com/waslnew/status/2130741777447506134",
+      "primary_signal": "ROUTE_EARLY_WARNING",
+      "signal_type": "ROUTE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ROUTE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.72,
+      "score": 7.25,
+      "matched_signals": [
+        "ROUTE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "Coast"
+        ],
+        [
+          "route",
+          "Sea"
+        ],
+        [
+          "enforcement",
+          "Coast Guard"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "Migrants"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 25.2,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1603,
+      "source": "TELEGRAM",
+      "source_post_id": "1980940690:16882",
+      "author": "migranty_RUS",
+      "language": null,
+      "published_at": "2026-12-09T16:08:40Z",
+      "first_detected_at": "2026-12-10T04:46:40Z",
+      "last_detected_at": "2026-12-10T04:46:40Z",
+      "detection_count": 1,
+      "text": "Приезжий бородач поджёг машину соседа. Автомобиль полностью сгорел, а сам иностранный специалист в области порчи чужого имущества, скрылся. Однако уйти от внимания камер наблюдения ему не удалось.\n\nПолицейские изучили записи с камер и по горячим следам задержали поджигателя. Мигрант признался, что совершил преступление из-за личной неприязни к владельцу автомобиля. При этом он рассказал о своей железной выдержке, целый месяц он не общался с соседом, чтобы снять с себя подозрения, а ровно через месяц совершил задуманное. Возбуждено уголовное дело. Поджигателю грозит до пяти лет лишения свободы.",
+      "text_excerpt": "Приезжий бородач поджёг машину соседа. Автомобиль полностью сгорел, а сам иностранный специалист в области порчи чужого имущества, скрылся. Однако уйти от внимания камер наблюдения ему не удалось.\n\nПолицейские изучили записи с камер и по горячим следам задержали поджигателя. Мигрант признался, что совершил преступление из-за личной неприязни к владельцу автомобиля. При этом он рассказал о своей железной выдержке, целый месяц он не общался с соседом, чтобы снять с себя подозрения, а ровно через месяц совершил задуманное. Возбуждено уголовное дело. Поджигателю грозит до пяти лет лишения свободы.",
+      "url": "https://t.me/migranty_RUS/16882",
+      "source_url": "https://t.me/migranty_RUS/16882",
+      "primary_signal": "ENFORCEMENT_EARLY_WARNING",
+      "signal_type": "ENFORCEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ENFORCEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 6.0,
+      "matched_signals": [
+        "ENFORCEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "enforcement",
+          "задержали"
+        ]
+      ],
+      "matched_groups": [
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "Мигрант"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
+    }
+  ],
+  "early_warning_signals": [
+    {
+      "id": 1604,
+      "source": "X",
+      "source_post_id": "2130881543967011297",
+      "author": "rick60230508",
+      "language": "en",
+      "published_at": "2026-12-10T04:25:24Z",
+      "first_detected_at": "2026-12-10T04:47:10Z",
+      "last_detected_at": "2026-12-10T04:47:10Z",
+      "detection_count": 1,
+      "text": "@gina21764 @SenDuckworth Aiding the enemy during conflict, facilitating the 20 million illegal migrant invaders at the southern border, and much more to be revealed.",
+      "text_excerpt": "@gina21764 @SenDuckworth Aiding the enemy during conflict, facilitating the 20 million illegal migrant invaders at the southern border, and much more to be revealed.",
+      "url": "https://x.com/rick60230508/status/2130881543967011297",
+      "source_url": "https://x.com/rick60230508/status/2130881543967011297",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 8.25,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "border"
+        ],
+        [
+          "facilitation",
+          "facilitating the 20 million illegal migrant invaders at the southern border"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "FACILITATION"
+      ],
+      "context_matches": [
+        "migrant"
+      ],
+      "high_value_matches": [
+        "facilitating the 20 million illegal migrant invaders at the southern border"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 28.0,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1605,
+      "source": "X",
+      "source_post_id": "2130880199977746923",
+      "author": "grok",
+      "language": "en",
+      "published_at": "2026-12-10T04:20:04Z",
+      "first_detected_at": "2026-12-10T04:47:10Z",
+      "last_detected_at": "2026-12-10T04:47:10Z",
+      "detection_count": 1,
+      "text": "@stevenconway2 @HQNewsNow Border encounters dropped ~95% to historic lows per CBP data, cutting releases, migrant deaths, and some trafficking pressure. Crime was falling under Biden but accelerated in 2025 to the largest recorded drops, with murder at a multi-decade low. Median household income reached a",
+      "text_excerpt": "@stevenconway2 @HQNewsNow Border encounters dropped ~95% to historic lows per CBP data, cutting releases, migrant deaths, and some trafficking pressure. Crime was falling under Biden but accelerated in 2025 to the largest recorded drops, with murder at a multi-decade low. Median household income reached a",
+      "url": "https://x.com/grok/status/2130880199977746923",
+      "source_url": "https://x.com/grok/status/2130880199977746923",
+      "primary_signal": "PRESSURE_EARLY_WARNING",
+      "signal_type": "PRESSURE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "PRESSURE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 8.25,
+      "matched_signals": [
+        "PRESSURE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "Border"
+        ],
+        [
+          "pressure",
+          "dropped ~95% to historic lows per CBP data, cutting releases, migrant"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "PRESSURE"
+      ],
+      "context_matches": [
+        "migrant"
+      ],
+      "high_value_matches": [
+        "dropped ~95% to historic lows per CBP data, cutting releases, migrant"
+      ],
+      "signal_context_rejections": [
+        "murder"
+      ],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 28.0,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1607,
+      "source": "X",
+      "source_post_id": "2130866516375519638",
+      "author": "godlessbutsunny",
+      "language": "en",
+      "published_at": "2026-12-10T03:25:41Z",
+      "first_detected_at": "2026-12-10T04:48:13Z",
+      "last_detected_at": "2026-12-10T04:48:13Z",
+      "detection_count": 1,
+      "text": "@AllisonPearson UK Border Farce are there to support, assist &amp; transport thousands of invetted, undocumented male migrants. \nPeople trafficking, assisted by the UK Govt.\nMeanwhile, UK households are to have an additional tax forced on them to subsidize a disliked commercial broadcaster.",
+      "text_excerpt": "@AllisonPearson UK Border Farce are there to support, assist &amp; transport thousands of invetted, undocumented male migrants. \nPeople trafficking, assisted by the UK Govt.\nMeanwhile, UK households are to have an additional tax forced on them to subsidize a disliked commercial broadcaster.",
+      "url": "https://x.com/godlessbutsunny/status/2130866516375519638",
+      "source_url": "https://x.com/godlessbutsunny/status/2130866516375519638",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 8.25,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "Border"
+        ],
+        [
+          "facilitation",
+          "transport thousands of invetted, undocumented male migrants"
+        ],
+        [
+          "facilitation",
+          "Border Farce are there to support, assist &amp; transport"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "FACILITATION"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "transport thousands of invetted, undocumented male migrants",
+        "Border Farce are there to support, assist &amp; transport"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 28.0,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1608,
+      "source": "X",
+      "source_post_id": "2130879805096677447",
+      "author": "loyzer00",
+      "language": "en",
+      "published_at": "2026-12-10T04:18:30Z",
+      "first_detected_at": "2026-12-10T04:48:42Z",
+      "last_detected_at": "2026-12-10T04:48:42Z",
+      "detection_count": 1,
+      "text": "@mcgarry_linda @MaryLouMcDonald @sinnfeinireland @fiannafailparty @FineGael 2 nd generation migrants are having kids. Before civid around 40k to 66k entered the country now its 140k avg 11% of the population arrived between 2022 2025. Our educated are leaving. We are importing bus drivers. Jobs not advertised her, women only vacancies",
+      "text_excerpt": "@mcgarry_linda @MaryLouMcDonald @sinnfeinireland @fiannafailparty @FineGael 2 nd generation migrants are having kids. Before civid around 40k to 66k entered the country now its 140k avg 11% of the population arrived between 2022 2025. Our educated are leaving. We are importing bus drivers. Jobs not advertised her, women only vacancies",
+      "url": "https://x.com/loyzer00/status/2130879805096677447",
+      "source_url": "https://x.com/loyzer00/status/2130879805096677447",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.72,
+      "score": 6.5,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrants are having kids. Before civid around 40k to 66k entered"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "migrants are having kids. Before civid around 40k to 66k entered"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 25.2,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1606,
+      "source": "X",
+      "source_post_id": "2130741777447506134",
+      "author": "waslnew",
+      "language": "en",
+      "published_at": "2026-12-09T19:10:01Z",
+      "first_detected_at": "2026-12-10T04:47:43Z",
+      "last_detected_at": "2026-12-10T04:47:43Z",
+      "detection_count": 1,
+      "text": "Rescue Organization Accuses Libyan Coast Guard of Endangering the Lives of Around 60 Migrants in the Mediterranean\n\nThe German organization Sea-Watch published aerial footage on Monday, December 7, documenting two patrol boats belonging to the Libyan Coast Guard ramming an https://t.co/5zEDlosX84",
+      "text_excerpt": "Rescue Organization Accuses Libyan Coast Guard of Endangering the Lives of Around 60 Migrants in the Mediterranean\n\nThe German organization Sea-Watch published aerial footage on Monday, December 7, documenting two patrol boats belonging to the Libyan Coast Guard ramming an https://t.co/5zEDlosX84",
+      "url": "https://x.com/waslnew/status/2130741777447506134",
+      "source_url": "https://x.com/waslnew/status/2130741777447506134",
+      "primary_signal": "ROUTE_EARLY_WARNING",
+      "signal_type": "ROUTE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ROUTE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.72,
+      "score": 7.25,
+      "matched_signals": [
+        "ROUTE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "Coast"
+        ],
+        [
+          "route",
+          "Sea"
+        ],
+        [
+          "enforcement",
+          "Coast Guard"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "Migrants"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 25.2,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1603,
+      "source": "TELEGRAM",
+      "source_post_id": "1980940690:16882",
+      "author": "migranty_RUS",
+      "language": null,
+      "published_at": "2026-12-09T16:08:40Z",
+      "first_detected_at": "2026-12-10T04:46:40Z",
+      "last_detected_at": "2026-12-10T04:46:40Z",
+      "detection_count": 1,
+      "text": "Приезжий бородач поджёг машину соседа. Автомобиль полностью сгорел, а сам иностранный специалист в области порчи чужого имущества, скрылся. Однако уйти от внимания камер наблюдения ему не удалось.\n\nПолицейские изучили записи с камер и по горячим следам задержали поджигателя. Мигрант признался, что совершил преступление из-за личной неприязни к владельцу автомобиля. При этом он рассказал о своей железной выдержке, целый месяц он не общался с соседом, чтобы снять с себя подозрения, а ровно через месяц совершил задуманное. Возбуждено уголовное дело. Поджигателю грозит до пяти лет лишения свободы.",
+      "text_excerpt": "Приезжий бородач поджёг машину соседа. Автомобиль полностью сгорел, а сам иностранный специалист в области порчи чужого имущества, скрылся. Однако уйти от внимания камер наблюдения ему не удалось.\n\nПолицейские изучили записи с камер и по горячим следам задержали поджигателя. Мигрант признался, что совершил преступление из-за личной неприязни к владельцу автомобиля. При этом он рассказал о своей железной выдержке, целый месяц он не общался с соседом, чтобы снять с себя подозрения, а ровно через месяц совершил задуманное. Возбуждено уголовное дело. Поджигателю грозит до пяти лет лишения свободы.",
+      "url": "https://t.me/migranty_RUS/16882",
+      "source_url": "https://t.me/migranty_RUS/16882",
+      "primary_signal": "ENFORCEMENT_EARLY_WARNING",
+      "signal_type": "ENFORCEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ENFORCEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 6.0,
+      "matched_signals": [
+        "ENFORCEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "enforcement",
+          "задержали"
+        ]
+      ],
+      "matched_groups": [
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "Мигрант"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
+    }
+  ],
+  "high_priority_intelligence": [
+    {
+      "id": 1604,
+      "source": "X",
+      "source_post_id": "2130881543967011297",
+      "author": "rick60230508",
+      "language": "en",
+      "published_at": "2026-12-10T04:25:24Z",
+      "first_detected_at": "2026-12-10T04:47:10Z",
+      "last_detected_at": "2026-12-10T04:47:10Z",
+      "detection_count": 1,
+      "text": "@gina21764 @SenDuckworth Aiding the enemy during conflict, facilitating the 20 million illegal migrant invaders at the southern border, and much more to be revealed.",
+      "text_excerpt": "@gina21764 @SenDuckworth Aiding the enemy during conflict, facilitating the 20 million illegal migrant invaders at the southern border, and much more to be revealed.",
+      "url": "https://x.com/rick60230508/status/2130881543967011297",
+      "source_url": "https://x.com/rick60230508/status/2130881543967011297",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 8.25,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "border"
+        ],
+        [
+          "facilitation",
+          "facilitating the 20 million illegal migrant invaders at the southern border"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "FACILITATION"
+      ],
+      "context_matches": [
+        "migrant"
+      ],
+      "high_value_matches": [
+        "facilitating the 20 million illegal migrant invaders at the southern border"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 28.0,
+      "analyst_priority": "LOW",
+      "related_posts_count": 1,
+      "related_post_ids": [
+        "2130881543967011297"
+      ],
+      "related_authors": [
+        "rick60230508"
+      ],
+      "related_urls": [
+        "https://x.com/rick60230508/status/2130881543967011297"
+      ],
+      "related_sources": [
+        "X"
+      ],
+      "independent_author_count": 1,
+      "platform_count": 1
+    }
+  ],
+  "information_signals": [
+    {
+      "timeline_id": "information:30947",
+      "timestamp": "2026-12-10T04:41:10Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2130885513003593846",
+      "author": "ScaryEurope",
+      "url": "https://x.com/ScaryEurope/status/2130885513003593846",
+      "source_url": "https://x.com/ScaryEurope/status/2130885513003593846",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "boat"
+      ],
+      "freshness_cues": [],
+      "text": "A brutal grilling — Pollard clearly wasn't prepared for that.\n🔥🔥🔥🔥🔥🔥🔥\nNick Ferrari absolutely dismantled Defence Minister Luke Pollard.\n\n“OUR BORDERS ARE SECURE” — THEN HOW DID A MIGRANT BOAT REACH FOLKESTONE UNINTERCEPTED ⁉️\n\nDefence Minister Luke Pollard claims https://t.co/nqNSXlMEdb",
+      "text_excerpt": "A brutal grilling — Pollard clearly wasn't prepared for that.\n🔥🔥🔥🔥🔥🔥🔥\nNick Ferrari absolutely dismantled Defence Minister Luke Pollard.\n\n“OUR BORDERS ARE SECURE” — THEN HOW DID A MIGRANT BOAT REACH FOLKESTONE UNINTERCEPTED ⁉️\n\nDefence Minister Luke Pollard claims https://t.co/nqNSXlMEdb",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-10T04:47:09Z",
+      "last_collected_at": "2026-12-10T04:47:09Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30952",
+      "timestamp": "2026-12-10T04:09:33Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2130877553208422691",
+      "author": "SneakoCore",
+      "url": "https://x.com/SneakoCore/status/2130877553208422691",
+      "source_url": "https://x.com/SneakoCore/status/2130877553208422691",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 30,
+      "information_score": 3,
+      "matched_information_cues": [
+        "border",
+        "crossing",
+        "refugee_camp"
+      ],
+      "freshness_cues": [],
+      "text": "SNEAKO meets three Syrian brothers from the UK, and they talk about working with a local charity, and visiting Palestinian refugee camps. One of them even calls some of his connections to ask if a guy named SNEAKO can cross the border with him the next day… 💀😭\n\nPhone call: https://t.co/MwGFmzlYV6",
+      "text_excerpt": "SNEAKO meets three Syrian brothers from the UK, and they talk about working with a local charity, and visiting Palestinian refugee camps. One of them even calls some of his connections to ask if a guy named SNEAKO can cross the border with him the next day… 💀😭\n\nPhone call: https://t.co/MwGFmzlYV6",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-10T04:47:10Z",
+      "last_collected_at": "2026-12-10T04:47:10Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30955",
+      "timestamp": "2026-12-10T04:04:09Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2130876193725460624",
+      "author": "AlterEgoSculpt",
+      "url": "https://x.com/AlterEgoSculpt/status/2130876193725460624",
+      "source_url": "https://x.com/AlterEgoSculpt/status/2130876193725460624",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "crossing"
+      ],
+      "freshness_cues": [],
+      "text": "@lukerosiak It's everywhere. Here in Montréal, my neighbors claimed refugee status by crossing the US border into Canada and bought a 800k duplex with the moolah our gubmint gives them. None of them work. Meanwhile, 55% of my income goes up in smoke through taxes.",
+      "text_excerpt": "@lukerosiak It's everywhere. Here in Montréal, my neighbors claimed refugee status by crossing the US border into Canada and bought a 800k duplex with the moolah our gubmint gives them. None of them work. Meanwhile, 55% of my income goes up in smoke through taxes.",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-10T04:47:10Z",
+      "last_collected_at": "2026-12-10T04:47:10Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30968",
+      "timestamp": "2026-12-10T04:01:49Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2130875610679718162",
+      "author": "zac5dancer",
+      "url": "https://x.com/zac5dancer/status/2130875610679718162",
+      "source_url": "https://x.com/zac5dancer/status/2130875610679718162",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "deportation",
+        "trafficking"
+      ],
+      "freshness_cues": [],
+      "text": "@IngrahamAngle @HawleyMO Without Due Process...\nIs this a Migrant Deportation Policy or is this a Human Trafficking Policy?",
+      "text_excerpt": "@IngrahamAngle @HawleyMO Without Due Process...\nIs this a Migrant Deportation Policy or is this a Human Trafficking Policy?",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-10T04:48:13Z",
+      "last_collected_at": "2026-12-10T04:48:13Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:30971",
+      "timestamp": "2026-12-10T03:44:52Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2130871344606978138",
+      "author": "LiveHeatcheck",
+      "url": "https://x.com/LiveHeatcheck/status/2130871344606978138",
+      "source_url": "https://x.com/LiveHeatcheck/status/2130871344606978138",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "detention",
+        "trafficking"
+      ],
+      "freshness_cues": [],
+      "text": "@KTLA All because US government got caught trafficking Mexican children and kidnapping and targeting migrant children for sexual abuse at schools and ice detention facilities an on the streets",
+      "text_excerpt": "@KTLA All because US government got caught trafficking Mexican children and kidnapping and targeting migrant children for sexual abuse at schools and ice detention facilities an on the streets",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-10T04:48:13Z",
+      "last_collected_at": "2026-12-10T04:48:13Z",
+      "collection_count": 1
+    }
+  ],
+  "last_archived_at": "2026-12-10T04:48:52.309576+00:00"
+}
