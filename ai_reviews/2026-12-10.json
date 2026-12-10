@@ -133,6 +133,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-10T04:49:48.542802+00:00"
+    },
+    "record:mastodon_117757347052846788": {
+      "hu_text": "DemocracyNow Szenátusi Jelentés: A Trump-kormány megtagadja az állapotkövetést a harmadik országokba elhurcolt/kitelepített bevándorlókról.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés egy fontos politikai állítást tartalmaz, amely a bevándorlók harmadik országokba történő kitelepítésének nyomon követésével kapcsolatos, de nincs közvetlen bizonyíték a hitelességére.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-10T04:50:06.881365+00:00"
+    },
+    "telegram:1261826972:55586": {
+      "hu_text": "A spanyolok fele Marokkót tartja a fő külső fenyegetésnek. A Real Instituto Elcano felmérése szerint a megkérdezettek 80%-a úgy véli, hogy megismétlődik a júliusi ceutai válság, és 73% szerint a jelenlegi törvények nem megfelelőek a kezelésére.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés közvélemény-kutatási eredményeket ismertet, amelyek relevánsak a társadalmi diskurzus szempontjából, de az adatok ellenőrzése szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-10T04:50:06.881383+00:00"
+    },
+    "telegram:1261826972:55589": {
+      "hu_text": "Egy ceutai lakos egy rejtett bevándorlótábort fedezett fel a García Aldave környékén, ahol legalább öt kunyhó található a növényzet között. A helyszín egy kezdeti nyomornegyed kialakulására utal.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés egy konkrét migrációs eseményt ír le, de a forrás és a részletek ellenőrzése szükséges a hitelesség megállapításához.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-10T04:50:06.881389+00:00"
+    },
+    "telegram:1261826972:55590": {
+      "hu_text": "A Marokkói Emberi Jogi Szervezet vizsgálatot követel a ceutai invázió során történt halálesetek és nemi erőszak ügyében, és azzal kapcsolatban, hogyan kezelték a határügyi ügyeket.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az állítás súlyos emberi jogi aggályokat vet fel, ezért fontos a hitelesség ellenőrzése.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-10T04:50:06.881393+00:00"
+    },
+    "telegram:1261826972:55593": {
+      "hu_text": "Börtönbüntetésre ítéltek egy férfit, aki hasist próbált átcsempészni a Tarajal határon, a drogot a nadrágjában rejtette el. A vádlott korábbi hasonló bűncselekmények miatt büntetett előéletű.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés egy határbiztonsági eseményt ismertet, de a részletek és a forrás ellenőrzése szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-10T04:50:06.881396+00:00"
+    },
+    "telegram:1604168769:12951": {
+      "hu_text": "Hanti-Manysi Autonóm Körzetben (Oroszország) korlátozták a szociális juttatásokat az újonnan állampolgárságot szerzettek számára. Az 5 évnél rövidebb ideje orosz állampolgársággal rendelkező nagycsaládosok nem jogosultak közlekedési, közüzemi és tanévkezdési támogatásokra. 2027-től a migránsok számára 30 tiltott munkakör lesz, és csak sürgősségi orvosi ellátást kapnak.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés jelentős jogszabályi változásokat ismertet migránsokra vonatkozóan, ezért fontos a hitelesség ellenőrzése.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-10T04:50:06.881400+00:00"
     }
   },
   "legacy_reviews": {}
