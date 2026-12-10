@@ -1,0 +1,72 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-10",
+  "reviews": {
+    "group:820": {
+      "hu_text": "DemocracyNow Szenátusi jelentés: A Trump-kormányzat megtagadja az illegális bevándorlók harmadik országokba történő eltávolításának nyomon követését.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés egy szenátusi jelentésről szól, amely fontos állítást tesz a Trump-kormányzat bevándorlási politikájáról, de nincs közvetlen bizonyíték a szövegben.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-10T04:49:28.048918+00:00"
+    },
+    "information:30947": {
+      "hu_text": "Nick Ferrari keményen bírálta Luke Pollard védelmi minisztert, aki azt állította, hogy a határok biztonságosak, miközben egy migráns hajó zavartalanul eljutott Folkestone-ig.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés egy politikai vitát idéz, amely a határbiztonságot érinti, de nincs megerősített bizonyíték a migráns hajó érkezésére.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-10T04:49:28.048932+00:00"
+    },
+    "information:30952": {
+      "hu_text": "SNEAKO találkozott három szíriai testvérrel az Egyesült Királyságból, akik helyi jótékonysági szervezettel dolgoznak és palesztin menekülttáborokat látogatnak. Az egyikük telefonon érdeklődött, hogy SNEAKO másnap átlépheti-e a határt egy ismerősével.",
+      "content_category": "MOVEMENT_INTENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A bejegyzés személyes találkozóról és határátlépési szándékról szól, de nincs bizonyíték a tényleges eseményekre.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-10T04:49:28.048937+00:00"
+    },
+    "information:30955": {
+      "hu_text": "Montrealban a szomszédok menekültstátuszt kértek az USA-ból Kanadába átlépve, és az állami támogatásból 800 ezer dolláros duplexet vásároltak, miközben egyikük sem dolgozik, és az adókból a felhasználó 55%-át elveszíti.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés személyes véleményt és állítást tartalmaz a menekültek gazdasági helyzetéről, de nincs megerősített adat.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-10T04:49:28.048941+00:00"
+    },
+    "information:30968": {
+      "hu_text": "Az állítás szerint a migránsok kitoloncolási politikája nem jogszerű eljáráson alapul, hanem emberkereskedelmi politikának tűnik.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés súlyos állítást tesz a kitoloncolási politikáról, amely jogi és emberi jogi kérdéseket vet fel, de nincs bizonyíték a szövegben.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-10T04:49:28.048944+00:00"
+    },
+    "information:30971": {
+      "hu_text": "Az Egyesült Államok kormányát azzal vádolják, hogy mexikói gyermekeket csempész, elrabol és migráns gyermekeket céloz meg szexuális bántalmazásra iskolákban, őrizetben és az utcán.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Súlyos emberi jogi vádakat tartalmaz a bejegyzés, de nincs megerősített bizonyíték a szövegben.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-10T04:49:28.048947+00:00"
+    }
+  }
+}
