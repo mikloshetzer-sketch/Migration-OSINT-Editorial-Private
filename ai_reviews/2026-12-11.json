@@ -67,6 +67,73 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-11T11:17:39.833555+00:00"
+    },
+    "information:31094": {
+      "hu_text": "@KadeAtVetrus 1977-től 1981-ig szolgáltam. 1980-ban az iráni túszválság idején és a túszmentési kísérlet során (1980. április 24-25.) az iráni partoknál voltam, de soha nem hagytam el a hajót. 1980-ban és 1981-ben megkaptam az Expedíciós Érdemrendet, és mi voltunk az első generáció a vietnámi háború óta, akik második sorozatot kaptak.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A bejegyzés személyes katonai szolgálati élményről szól, amely nem kapcsolódik közvetlenül migrációs eseményhez vagy politikához. Nem áll rendelkezésre további bizonyíték a hitelesség ellenőrzéséhez.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-11T11:17:55.349190+00:00"
+    },
+    "information:31105": {
+      "hu_text": "Karib-térség: Egy nemzetközi művelet, amely az embercsempészeti és migránsszállítási hálózatokat célozza az Amerikák és a Karib-térség területén, 252 letartóztatást eredményezett, és 148 potenciális áldozatot azonosítottak, köztük két kiskorút, akiket egy rajtaütés során szabadítottak ki Trinidad déli részén.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az állítás konkrét műveleti eredményeket közöl, de nincs független forrás vagy hivatalos megerősítés. Fontos információ a migrációs bűnözés elleni küzdelemről, ezért magas prioritású.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-11T11:17:55.349214+00:00"
+    },
+    "record:2131336157057241337": {
+      "hu_text": "\"Az indiai kérelmezők végső célként letelepedési lehetőséget szerettek volna\" – azonban 2026. szeptember 30-ig még mindig ők alkotják az egyik legnagyobb migráns csoportot Új-Zélandon. 17 523 indiai állampolgár érkezett migránsként Új-Zélandra, míg az új-zélandi fehérek közül senki sem igényelt indiai vízumot.",
+      "content_category": "MOVEMENT_INTENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás migrációs statisztikákat és szándékokat közöl, de nincs hivatalos adatforrás megjelölve, így ellenőrzésre szorul.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-11T11:17:55.349218+00:00"
+    },
+    "record:2131347036242911449": {
+      "hu_text": "20 témakör a hírekből: 27 cím a migránsokkal, illegális bevándorlókkal, gyerekekkel, karavánnal, menekültekkel kapcsolatosan; 22 cím Trump és Big Bend témában; 14 cím kitoloncolással és kapcsolódó jogi kérdésekkel.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A bejegyzés összefoglaló jellegű, nem tartalmaz konkrét állítást vagy eseményt, hanem a médiában megjelenő témák gyűjtését mutatja be.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-11T11:17:55.349222+00:00"
+    },
+    "telegram:1604168769:12985": {
+      "hu_text": "Egy 20 éves üzbég állampolgár ellen bírósági eljárás indult, aki Nagy Novgorodban csalás céljából szimboksz eszközöket használt. Az illető illegális kommunikációs hálózatokat működtetett heti 17 ezer rubelért, és akár 6 év börtönbüntetést is kaphat.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés jogi eljárásról szól migrációval kapcsolatos bűncselekmény kapcsán, de nincs hivatalos forrás vagy további bizonyíték a hitelességre.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-11T11:17:55.349225+00:00"
+    },
+    "telegram:2240007404:1531": {
+      "hu_text": "Raktári csomagoló munkakör Moszkva környékén (Sofjino településen), korlátozott létszámú felvétel. Fizetés havi 195 000-220 000 rubel között, heti előleg 5000 rubel, ingyenes szállás és étkezés, hivatalos munkaszerződés, női jelentkezőket várnak Oroszországból, Fehéroroszországból, EAEU és FÁK országaiból, váltott műszakban.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Állásajánlat migránsok számára, amely segítheti a munkavállalást, de nincs megerősített forrás vagy hivatalos közlés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-11T11:17:55.349228+00:00"
     }
-  }
+  },
+  "legacy_reviews": {}
 }
