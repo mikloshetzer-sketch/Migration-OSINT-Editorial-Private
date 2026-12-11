@@ -1,0 +1,538 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-11",
+  "live_events": [
+    {
+      "id": 1057,
+      "event_id": 1057,
+      "source": "X",
+      "source_post_id": "2131336157057241337",
+      "author": "chittaPotta",
+      "published_at": "2026-12-11T10:31:52Z",
+      "collected_at": "2026-12-11T11:16:51Z",
+      "event_type": "BORDER_CROSSING",
+      "signal_type": "BORDER_CROSSING",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.25,
+      "event_confidence": 0.25,
+      "relevance_score": 10.0,
+      "text": "@kushal_mehra \"applicants from India wanted an eventual pathway to residence\" however they are still the largest migrant population in NZ till 30-Sep-2026...17,523 Indian citizens arrived in New Zealand as migrants, while how many NZ whites applied for indian Visa... Guess what this is a big 0",
+      "url": "https://x.com/chittaPotta/status/2131336157057241337",
+      "source_url": "https://x.com/chittaPotta/status/2131336157057241337"
+    }
+  ],
+  "event_groups": [
+    {
+      "id": 824,
+      "group_id": 824,
+      "event_type": "BORDER_CROSSING",
+      "dominant_event_type": "BORDER_CROSSING",
+      "title": "BORDER_CROSSING",
+      "representative_text": "@kushal_mehra \"applicants from India wanted an eventual pathway to residence\" however they are still the largest migrant population in NZ till 30-Sep-2026...17,523 Indian citizens arrived in New Zealand as migrants, while how many NZ whites applied for indian Visa... Guess what this is a big 0",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "primary_location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "first_seen": "2026-12-11T10:31:52Z",
+      "last_seen": "2026-12-11T10:31:52Z",
+      "source_count": 1,
+      "sources_count": 1,
+      "source_types": [
+        "X"
+      ],
+      "sources": [
+        "X"
+      ],
+      "status": "ACTIVE",
+      "confidence": 0.25,
+      "average_confidence": 0.25,
+      "created_at": "2026-12-11T11:16:51Z",
+      "updated_at": "2026-12-11T11:16:51Z"
+    }
+  ],
+  "influence_signals": [
+    {
+      "id": 1610,
+      "source": "X",
+      "source_post_id": "2131347036242911449",
+      "author": "borderObserver",
+      "language": "en",
+      "published_at": "2026-12-11T11:15:06Z",
+      "first_detected_at": "2026-12-11T11:16:19Z",
+      "last_detected_at": "2026-12-11T11:16:19Z",
+      "detection_count": 1,
+      "text": "20 clusters from headlines\nhttps://t.co/2BXqLEJc9D\n— 27 headlines — Migrant | immigrant | illegal migrant | illegal immigrant | Children | kids | caravan | Refugee | Driver\n— 22 headlines — Trump | Big Bend\n— 14 headlines — Deport | Deported | Deportation | Self-deport | SCOTUS https://t.co/BmVrLkmDqd",
+      "text_excerpt": "20 clusters from headlines\nhttps://t.co/2BXqLEJc9D\n— 27 headlines — Migrant | immigrant | illegal migrant | illegal immigrant | Children | kids | caravan | Refugee | Driver\n— 22 headlines — Trump | Big Bend\n— 14 headlines — Deport | Deported | Deportation | Self-deport | SCOTUS https://t.co/BmVrLkmDqd",
+      "url": "https://x.com/borderObserver/status/2131347036242911449",
+      "source_url": "https://x.com/borderObserver/status/2131347036242911449",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 8.75,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "facilitation",
+          "Migrant | immigrant | illegal migrant | illegal immigrant | Children | kids | caravan | Refugee | Driver"
+        ],
+        [
+          "enforcement",
+          "Deported"
+        ]
+      ],
+      "matched_groups": [
+        "FACILITATION",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "Migrant",
+        "migrant",
+        "Refugee",
+        "immigrant"
+      ],
+      "high_value_matches": [
+        "Migrant | immigrant | illegal migrant | illegal immigrant | Children | kids | caravan | Refugee | Driver"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 28.0,
+      "analyst_priority": "LOW"
+    }
+  ],
+  "early_warning_signals": [
+    {
+      "id": 1610,
+      "source": "X",
+      "source_post_id": "2131347036242911449",
+      "author": "borderObserver",
+      "language": "en",
+      "published_at": "2026-12-11T11:15:06Z",
+      "first_detected_at": "2026-12-11T11:16:19Z",
+      "last_detected_at": "2026-12-11T11:16:19Z",
+      "detection_count": 1,
+      "text": "20 clusters from headlines\nhttps://t.co/2BXqLEJc9D\n— 27 headlines — Migrant | immigrant | illegal migrant | illegal immigrant | Children | kids | caravan | Refugee | Driver\n— 22 headlines — Trump | Big Bend\n— 14 headlines — Deport | Deported | Deportation | Self-deport | SCOTUS https://t.co/BmVrLkmDqd",
+      "text_excerpt": "20 clusters from headlines\nhttps://t.co/2BXqLEJc9D\n— 27 headlines — Migrant | immigrant | illegal migrant | illegal immigrant | Children | kids | caravan | Refugee | Driver\n— 22 headlines — Trump | Big Bend\n— 14 headlines — Deport | Deported | Deportation | Self-deport | SCOTUS https://t.co/BmVrLkmDqd",
+      "url": "https://x.com/borderObserver/status/2131347036242911449",
+      "source_url": "https://x.com/borderObserver/status/2131347036242911449",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 8.75,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "facilitation",
+          "Migrant | immigrant | illegal migrant | illegal immigrant | Children | kids | caravan | Refugee | Driver"
+        ],
+        [
+          "enforcement",
+          "Deported"
+        ]
+      ],
+      "matched_groups": [
+        "FACILITATION",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "Migrant",
+        "migrant",
+        "Refugee",
+        "immigrant"
+      ],
+      "high_value_matches": [
+        "Migrant | immigrant | illegal migrant | illegal immigrant | Children | kids | caravan | Refugee | Driver"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 28.0,
+      "analyst_priority": "LOW"
+    }
+  ],
+  "high_priority_intelligence": [
+    {
+      "id": 1610,
+      "source": "X",
+      "source_post_id": "2131347036242911449",
+      "author": "borderObserver",
+      "language": "en",
+      "published_at": "2026-12-11T11:15:06Z",
+      "first_detected_at": "2026-12-11T11:16:19Z",
+      "last_detected_at": "2026-12-11T11:16:19Z",
+      "detection_count": 1,
+      "text": "20 clusters from headlines\nhttps://t.co/2BXqLEJc9D\n— 27 headlines — Migrant | immigrant | illegal migrant | illegal immigrant | Children | kids | caravan | Refugee | Driver\n— 22 headlines — Trump | Big Bend\n— 14 headlines — Deport | Deported | Deportation | Self-deport | SCOTUS https://t.co/BmVrLkmDqd",
+      "text_excerpt": "20 clusters from headlines\nhttps://t.co/2BXqLEJc9D\n— 27 headlines — Migrant | immigrant | illegal migrant | illegal immigrant | Children | kids | caravan | Refugee | Driver\n— 22 headlines — Trump | Big Bend\n— 14 headlines — Deport | Deported | Deportation | Self-deport | SCOTUS https://t.co/BmVrLkmDqd",
+      "url": "https://x.com/borderObserver/status/2131347036242911449",
+      "source_url": "https://x.com/borderObserver/status/2131347036242911449",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 8.75,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "facilitation",
+          "Migrant | immigrant | illegal migrant | illegal immigrant | Children | kids | caravan | Refugee | Driver"
+        ],
+        [
+          "enforcement",
+          "Deported"
+        ]
+      ],
+      "matched_groups": [
+        "FACILITATION",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "Migrant",
+        "migrant",
+        "Refugee",
+        "immigrant"
+      ],
+      "high_value_matches": [
+        "Migrant | immigrant | illegal migrant | illegal immigrant | Children | kids | caravan | Refugee | Driver"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 28.0,
+      "analyst_priority": "LOW",
+      "related_posts_count": 1,
+      "related_post_ids": [
+        "2131347036242911449"
+      ],
+      "related_authors": [
+        "borderObserver"
+      ],
+      "related_urls": [
+        "https://x.com/borderObserver/status/2131347036242911449"
+      ],
+      "related_sources": [
+        "X"
+      ],
+      "independent_author_count": 1,
+      "platform_count": 1
+    }
+  ],
+  "information_signals": [
+    {
+      "timeline_id": "information:31083",
+      "timestamp": "2026-12-11T11:08:46Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2131345443808542850",
+      "author": "casw909",
+      "url": "https://x.com/casw909/status/2131345443808542850",
+      "source_url": "https://x.com/casw909/status/2131345443808542850",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "deportation"
+      ],
+      "freshness_cues": [],
+      "text": "@GBNEWS This should read: \nAndy Burnham has insisted that Labour is NOT \"taking a tough approach\" to deporting foreign offenders and failed asylum seekers.\nHe is too weak to do anything to secure our own border and stop illegal migrants pouring into our country in the first place!",
+      "text_excerpt": "@GBNEWS This should read: \nAndy Burnham has insisted that Labour is NOT \"taking a tough approach\" to deporting foreign offenders and failed asylum seekers.\nHe is too weak to do anything to secure our own border and stop illegal migrants pouring into our country in the first place!",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-11T11:15:15Z",
+      "last_collected_at": "2026-12-11T11:15:15Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31085",
+      "timestamp": "2026-12-11T11:03:00Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2131343990200979884",
+      "author": "ladyMargaretmar",
+      "url": "https://x.com/ladyMargaretmar/status/2131343990200979884",
+      "source_url": "https://x.com/ladyMargaretmar/status/2131343990200979884",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.6,
+      "priority": "INFO",
+      "priority_score": 30,
+      "information_score": 3,
+      "matched_information_cues": [
+        "route",
+        "smuggling"
+      ],
+      "freshness_cues": [
+        "now"
+      ],
+      "text": "Migrant smugglers open up massive 350-mile ‘new route’ to evade French patrols\n#Migrantsmugglers #Frenchpatrols\n\nhttps://t.co/rPK9cLreDT\n\nDownload Now\nhttps://t.co/7O88K2sI0U",
+      "text_excerpt": "Migrant smugglers open up massive 350-mile ‘new route’ to evade French patrols\n#Migrantsmugglers #Frenchpatrols\n\nhttps://t.co/rPK9cLreDT\n\nDownload Now\nhttps://t.co/7O88K2sI0U",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-11T11:15:16Z",
+      "last_collected_at": "2026-12-11T11:15:16Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31090",
+      "timestamp": "2026-12-11T10:37:51Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2131337661591830812",
+      "author": "Real_monica_an",
+      "url": "https://x.com/Real_monica_an/status/2131337661591830812",
+      "source_url": "https://x.com/Real_monica_an/status/2131337661591830812",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "crossing"
+      ],
+      "freshness_cues": [],
+      "text": "President Trump used a pocket rescission to cancel roughly $810 million in previously approved spending, much of it tied to programs serving non-citizens, refugees, and related efforts. The administration argued the funds were no longer needed after border crossings dropped https://t.co/2ycWAs0jQy",
+      "text_excerpt": "President Trump used a pocket rescission to cancel roughly $810 million in previously approved spending, much of it tied to programs serving non-citizens, refugees, and related efforts. The administration argued the funds were no longer needed after border crossings dropped https://t.co/2ycWAs0jQy",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-11T11:15:16Z",
+      "last_collected_at": "2026-12-11T11:15:16Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31105",
+      "timestamp": "2026-12-11T10:37:01Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2131337450018718177",
+      "author": "caribbeannewsuk",
+      "url": "https://x.com/caribbeannewsuk/status/2131337450018718177",
+      "source_url": "https://x.com/caribbeannewsuk/status/2131337450018718177",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.6,
+      "priority": "INFO",
+      "priority_score": 30,
+      "information_score": 3,
+      "matched_information_cues": [
+        "rescue",
+        "smuggling",
+        "trafficking"
+      ],
+      "freshness_cues": [],
+      "text": "#CARIBBEAN: An international operation targeting human trafficking and migrant smuggling networks across the Americas and Caribbean has resulted in 252 arrests and the identification of 148 potential victims, including two minors rescued during a raid in southern #Trinidad. https://t.co/rY06m8u631",
+      "text_excerpt": "#CARIBBEAN: An international operation targeting human trafficking and migrant smuggling networks across the Americas and Caribbean has resulted in 252 arrests and the identification of 148 potential victims, including two minors rescued during a raid in southern #Trinidad. https://t.co/rY06m8u631",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-11T11:16:19Z",
+      "last_collected_at": "2026-12-11T11:16:19Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31068",
+      "timestamp": "2026-12-11T10:32:00Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_117767216833120810",
+      "author": "africa@journa.host",
+      "url": "https://journa.host/@africa/117767216833120810",
+      "source_url": "https://journa.host/@africa/117767216833120810",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 30,
+      "information_score": 3,
+      "matched_information_cues": [
+        "border",
+        "crossing",
+        "route"
+      ],
+      "freshness_cues": [],
+      "text": "Africa: Significant Surge in Migration Through the Canary Islands - Frontex: [DW] Irregular border crossing attempts along the Atlantic migration route to Spain's Canary Islands have increased by 73% compared with last year, despite an overall decline across the European Union. http:// newsfeed.facilit8.network/TWgr Lq # Migration # CanaryIslands # Frontex # BorderCrossing # EUMigration",
+      "text_excerpt": "Africa: Significant Surge in Migration Through the Canary Islands - Frontex: [DW] Irregular border crossing attempts along the Atlantic migration route to Spain's Canary Islands have increased by 73% compared with last year, despite an overall decline across the European Union. http:// newsfeed.facilit8.network/TWgr Lq # Migration # CanaryIslands # Frontex # BorderCrossing # EUMigration",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-11T11:14:45Z",
+      "last_collected_at": "2026-12-11T11:14:45Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31093",
+      "timestamp": "2026-12-11T10:01:10Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2131328431237316826",
+      "author": "NewsTongueX",
+      "url": "https://x.com/NewsTongueX/status/2131328431237316826",
+      "source_url": "https://x.com/NewsTongueX/status/2131328431237316826",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "crossing",
+        "route"
+      ],
+      "freshness_cues": [],
+      "text": "🔴 Nearly 29,100 migrant crossings to Canary Islands in 2026, up 73% year-on-year\n\nNearly 29,100 attempted irregular entries to the EU were recorded along the Atlantic route between West Africa and the Spanish Canary Islands between January and November 2026, according to https://t.co/aUqBW6Pk2g",
+      "text_excerpt": "🔴 Nearly 29,100 migrant crossings to Canary Islands in 2026, up 73% year-on-year\n\nNearly 29,100 attempted irregular entries to the EU were recorded along the Atlantic route between West Africa and the Spanish Canary Islands between January and November 2026, according to https://t.co/aUqBW6Pk2g",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-11T11:15:48Z",
+      "last_collected_at": "2026-12-11T11:15:48Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31094",
+      "timestamp": "2026-12-11T03:25:11Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2131228776247722344",
+      "author": "JimBancroft2023",
+      "url": "https://x.com/JimBancroft2023/status/2131228776247722344",
+      "source_url": "https://x.com/JimBancroft2023/status/2131228776247722344",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "boat",
+        "rescue"
+      ],
+      "freshness_cues": [],
+      "text": "@KadeAtVetrus I served 1977 to 1981. I was off the coast of Iran for the hostage crisis 1980 and the hostage rescue attempt April 24-25, 1980, but I never left the boat.\n\n I received the Expeditionary Medal in 1980 and in 1981 and we were the first generation since Vietnam to get a second row https://t.co/OqaBFcRnN3",
+      "text_excerpt": "@KadeAtVetrus I served 1977 to 1981. I was off the coast of Iran for the hostage crisis 1980 and the hostage rescue attempt April 24-25, 1980, but I never left the boat.\n\n I received the Expeditionary Medal in 1980 and in 1981 and we were the first generation since Vietnam to get a second row https://t.co/OqaBFcRnN3",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-11T11:15:49Z",
+      "last_collected_at": "2026-12-11T11:15:49Z",
+      "collection_count": 1
+    }
+  ],
+  "last_archived_at": "2026-12-11T11:17:04.073506+00:00"
+}
