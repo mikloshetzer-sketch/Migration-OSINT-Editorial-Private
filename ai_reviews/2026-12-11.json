@@ -1,0 +1,72 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-11",
+  "reviews": {
+    "group:824": {
+      "hu_text": "@kushal_mehra „Az indiai kérelmezők végső célja a letelepedés volt”, ugyanakkor 2026. szeptember 30-ig ők maradnak az Új-Zélandon élő legnagyobb migráns csoport... 17 523 indiai állampolgár érkezett Új-Zélandra migránsként, míg hány új-zélandi fehér kérvényezett indiai vízumot... Találd ki, ez nagyjából nulla.",
+      "content_category": "MOVEMENT_INTENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás migrációs szándékra és statisztikára vonatkozik, de nincs megbízható forrás vagy adat a pontos számok ellenőrzésére, ezért nem ellenőrzött.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-11T11:17:39.833516+00:00"
+    },
+    "information:31068": {
+      "hu_text": "Afrika: Jelentős növekedés a migrációban a Kanári-szigeteken keresztül - Frontex: [DW] Az illegális határátlépési kísérletek az Atlanti-óceáni migrációs útvonalon Spanyolország Kanári-szigetei felé 73%-kal nőttek az előző évhez képest, miközben az EU egészében csökkenés tapasztalható.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A Frontex és DW forrásokra hivatkozik, de a bemenet nem tartalmaz közvetlen bizonyítékot, ezért ellenőrzésre szorul.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-11T11:17:39.833540+00:00"
+    },
+    "information:31083": {
+      "hu_text": "@GBNEWS Ez így kellene, hogy szóljon: Andy Burnham ragaszkodik hozzá, hogy a Munkáspárt NEM \"szigorú fellépést\" alkalmaz a külföldi bűnözők és elutasított menedékkérők kitoloncolásában. Túl gyenge ahhoz, hogy megvédje a határainkat és megállítsa az illegális migránsok beáramlását.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Politikai vélemény és kritika, nincs tényállítás vagy bizonyítható adat, így nem ellenőrizhető.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-11T11:17:39.833544+00:00"
+    },
+    "information:31085": {
+      "hu_text": "Migráns csempészek egy új, 350 mérföld hosszú útvonalat nyitottak, hogy elkerüljék a francia járőröket.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás migráns csempészettel kapcsolatos, de nincs megerősített bizonyíték vagy részletes információ a forrásban, ezért ellenőrizendő.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-11T11:17:39.833547+00:00"
+    },
+    "information:31090": {
+      "hu_text": "Trump elnök egy zsebtörvénnyel mintegy 810 millió dollár korábban jóváhagyott kiadást vont vissza, melyek nagy része nem állampolgárokat, menekülteket és kapcsolódó programokat szolgált. Az adminisztráció azzal érvelt, hogy a határátlépések csökkenése miatt ezekre a forrásokra már nincs szükség.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás politikai döntésről szól, de nincs közvetlen bizonyíték vagy hivatalos dokumentum a bemenetben, ezért ellenőrizendő.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-11T11:17:39.833551+00:00"
+    },
+    "information:31093": {
+      "hu_text": "🔴 Közel 29 100 migráns próbált meg illegálisan belépni a Kanári-szigetekre 2026-ban, ami 73%-os növekedést jelent az előző évhez képest. Az atlanti útvonalon, Nyugat-Afrika és a spanyol Kanári-szigetek között január és november között regisztrálták ezeket az eseteket.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A statisztikai adat fontos migrációs trendet jelez, de nincs közvetlen forrás vagy hivatalos adat a bemenetben, ezért ellenőrizendő.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-11T11:17:39.833555+00:00"
+    }
+  }
+}
