@@ -199,6 +199,61 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-12T04:45:35.399501+00:00"
+    },
+    "information:31207": {
+      "hu_text": "Határátkelőktől a tranzitközpontokig és menekültfogadó területekig egészségügyi dolgozók, közösségi önkéntesek és hatóságok támogatják Kenya ebolaválaszát. Az @OCHAFunds támogatásával a partnerek segítik azokat a rendszereket megerősíteni, amelyekre a közösségek támaszkodnak járványok esetén.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás humanitárius segítségnyújtásról szól, de nincs közvetlen bizonyíték a forrásban, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T06:24:01.203617+00:00"
+    },
+    "information:31208": {
+      "hu_text": "Naponta több száz migráns lépi át az USA határát. Igen, tényleg elértél valamit.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy véleményes megjegyzés, amely egy állítást tartalmaz, de nincs bizonyíték a számokra, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T06:24:01.203637+00:00"
+    },
+    "information:31210": {
+      "hu_text": "Közép-afrikai Köztársaság szembesül a szudáni háború következményeivel, amelyek határ menti rajtaütéseket, fegyverelterjedést és menekülthullámot eredményeznek.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás konfliktus és migrációs következményekről szól, de nincs részletes bizonyíték, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T06:24:01.203642+00:00"
+    },
+    "telegram:1604168769:12992": {
+      "hu_text": "Az elnök találkozott az Egyesült Államokban élő honfitársaival. Mirziyojev elnök december 11-én Miamiban találkozott az USA-ban élő üzbég állampolgárokkal, megvitatva a támogatásukat és a hazával való kapcsolatok erősítését. Az államfő külön díjakat javasolt a külföldön élő honfitársak ösztönzésére, valamint kezdeményezte tudásuk és tapasztalatuk hasznosítását Üzbegisztán fejlődése érdekében.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás politikai találkozóról és közösségi támogatásról szól, de nincs független forrásból megerősítve.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T06:24:01.203646+00:00"
+    },
+    "record:2131627490531783129": {
+      "hu_text": "Körülbelül 1500 mianmari migráns érkezett vissza hazájába szombaton (december 12-én), közölte egy haditengerészeti tiszt az AFP-vel. Ez a második csoport, amelyet Malajzia tengeri úton visszaküldött, annak ellenére, hogy aggályok merültek fel, miszerint a visszaküldés veszélybe sodorhatja őket.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás egy konkrét migrációs eseményről szól, de az információt egyetlen forrásból (egy haditengerészeti tiszt az AFP-nek) ismerjük, és nincs további bizonyíték a visszaküldés körülményeiről vagy a veszélyeztetettség mértékéről. Ezért az állítás ellenőrzése szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T06:24:40.095915+00:00"
     }
   },
   "legacy_reviews": {}
