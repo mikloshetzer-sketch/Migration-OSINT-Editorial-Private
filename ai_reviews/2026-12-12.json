@@ -364,6 +364,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-12T12:19:26.128177+00:00"
+    },
+    "information:31283": {
+      "hu_text": "Nagy köszönet a Mearsnek is, hogy 30 kupadöntő jegyet biztosít a Rangers szektorába holnap, azoknak a menekülteknek, akiket Mears új luxuslakásokban szállásol Glasgow-ban. A legtöbben nemrég érkeztek az Egyesült Királyságba nehéz kis hajós átkelések után, a futball ajándéka felbecsülhetetlen.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Az állítás humanitárius jellegű, de nincs megerősített forrás vagy bizonyíték a jegyek kiosztásáról és a menekültek helyzetéről, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T12:19:41.914378+00:00"
+    },
+    "record:2131720759198249019": {
+      "hu_text": "Szombaton majdnem 1500 mianmari migráns érkezett vissza hazájába, amit az AFP újságírói láttak, ez a második csoport, amelyet tengeren keresztül telepítettek vissza Malajziából, amely régóta menedéket nyújt a mianmari száműzötteknek, de idén több ezret küld haza.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az AFP újságíróira hivatkozás növeli a hitelességet, de további megerősítés szükséges a visszaküldések pontos körülményeiről és számáról.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T12:19:41.914395+00:00"
+    },
+    "record:2131723420622790889": {
+      "hu_text": "Először Pakisztán juttatta hatalomra a tálibokat Afganisztánban, most pedig női menekülteket küld vissza, erőszakosan deportálva őket. Azok, akik nem távoznak, verésnek vannak kitéve. Az ENSZ Nők szervezetét felszólítják az afgán női menekültek biztonságának követelésére Pakisztánban.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos emberi jogi és politikai állításokat tartalmaz, amelyek komoly következményekkel járnak, de nincs megerősített bizonyíték a deportálásokra vagy erőszakra, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T12:19:41.914399+00:00"
+    },
+    "telegram:1261826972:55675": {
+      "hu_text": "Három hír az elfarodeceuta.es oldalról szombatra: 1. Rendőrségi jelentés részletei, amely marokkói vezetők jelenlétét mutatja a Ceuta határán az invázió napján. 2. Egy személyt Marokkóba való kiutasításra ítéltek egy Benzúban történt támadás miatt, amelyben 11 marokkóit ítéltek el, köztük katonát is. 3. Több mint 13 000 kg hasist foglaltak le három művelet során Huelva partjainál, 11 embert tartóztattak le, fegyvereket és hajókat foglaltak le.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Helyi rendőrségi és határbiztonsági eseményeket ismertet, de nincs független megerősítés vagy részletes bizonyíték, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T12:19:41.914402+00:00"
+    },
+    "telegram:1261826972:55682": {
+      "hu_text": "Tűzoltók kimentettek egy bevándorlót, aki egy teherautó alján rekedt Ceutában. A Nemzeti Rendőrség a jármű ellenőrzésekor négy személyt talált, köztük azt, aki beszorult, mielőtt a teherautó Algeciras felé indult volna.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Eseményjelentés, amely határbiztonsági és migrációs vonatkozású, de nincs független megerősítés, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T12:19:41.914415+00:00"
+    },
+    "telegram:2240007404:1550": {
+      "hu_text": "Csomagolói munkára keresnek jelentkezőket élelmiszeripari gyártósoron Moszkvában, a Szlávszkij bulvár metróállomás közelében. Csak Moszkvában tartózkodó jelölteket vesznek figyelembe. A munkakörbe tartozik a termékek töltése, csomagolása, a munkahely tisztán tartása. A fizetés műszakonként 4500 rubel, átlagosan 5500-7000 rubel. Jelentkezni lehet Telegramon vagy telefonon.",
+      "content_category": "IRRELEVANT",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Állásajánlat, amely nem kapcsolódik migrációs eseményekhez vagy politikához, ezért irreleváns a migrációs OSINT szempontjából.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T12:19:41.914419+00:00"
     }
   },
   "legacy_reviews": {}
