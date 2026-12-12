@@ -683,6 +683,28 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-12T21:16:56.851075+00:00"
+    },
+    "telegram:1604168769:13008": {
+      "hu_text": "A moszkvai „KROST” építkezésen az üzbég munkások két hónapja nem kapták meg a bérüket, amit a Migrációs Ügynökség felügyel. A vállalat képviselője közölte, hogy a fizetéseket 10 napon belül teljes egészében kifizetik.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás konkrét eseményről szól, de nincs független megerősítés vagy hivatalos dokumentum, ezért ellenőrizetlennek minősül. Fontos a munkavállalók helyzete miatt, de nem kritikus migrációs esemény.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T21:17:03.845954+00:00"
+    },
+    "telegram:2240007404:1560": {
+      "hu_text": "Éjszakai műszakos raktári összeállító munkát kínálnak Reutov városában, Moszkva környékén. A fizetés műszakonként 5950 rubel, tapasztalt dolgozóknak akár 9000 rubel, ingyenes szállással, hivatalos munkaszerződéssel és heti előleggel.",
+      "content_category": "MOVEMENT_INTENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Állásajánlat, amely potenciálisan migrációs szándékot jelez, de önmagában nem bizonyított tény vagy esemény. Nem tartalmaz ellenőrzött információt a migrációs folyamatokról.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T21:17:03.845971+00:00"
     }
   },
   "legacy_reviews": {}
