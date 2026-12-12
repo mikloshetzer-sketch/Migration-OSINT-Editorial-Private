@@ -1,0 +1,72 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-12",
+  "reviews": {
+    "group:825": {
+      "hu_text": "Szombaton mintegy 1500 mianmari migráns érkezett vissza hazájába, amit az AFP újságírói láttak; ez a második csoport, amelyet tengeren keresztül telepítettek vissza Malajziából, annak ellenére, hogy aggályok merültek fel a háború sújtotta országban rájuk váró helyzettel kapcsolatban.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés konkrét migrációs eseményt ír le, de nincs megerősített forrás vagy hivatalos adat, ezért ellenőrizetlen státuszú. Fontos a migrációs folyamatok megértése szempontjából.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T04:44:38.457053+00:00"
+    },
+    "group:826": {
+      "hu_text": "Az ausztrál nép egyértelműen elutasította a Voice-t és (alapértelmezés szerint) a Szerződést, és a közvélemény-kutatások szerint az ellenállás csak nőtt azóta. Érdekes módon a nemrég érkezett migránsok véleménye is megegyezik a többségével. Miért? Mert rasszisták vagyunk?",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Politikai vélemény és társadalmi diskurzus, amely nem tartalmaz konkrét tényállítást vagy bizonyítható adatot, ezért ellenőrizetlen státuszú.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T04:44:38.457073+00:00"
+    },
+    "group:827": {
+      "hu_text": "New York-i ázsiaiak 25%-a a szegénységi küszöb alatt él, ugyanúgy, mint a fekete közösség tagjai, mégis ők dominálnak az elit állami középiskolákban. A vietnami menekültek pénz nélkül érkeztek és életet építettek. Az ön véleménye tudatlan és szánalmas. Filozófia szakos vagyok – hamarosan találkozunk a Starbucksban.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy személyes vélemény és társadalmi vita része, nem tartalmaz ellenőrizhető tényeket, ezért ellenőrizetlen státuszú.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T04:44:38.457076+00:00"
+    },
+    "information:31155": {
+      "hu_text": "Mit mutatnak a kongresszusi feljegyzések a Demokrata párti szavazásokról az H.R. 2 Secure the Border, a Laken Riley Act, a SAVE Act, valamint az illegális migránsok szexuális bűncselekmények miatt történő kitoloncolását vagy az ICE letartóztatásainak és eltűnt gyermekek felkutatásának finanszírozását célzó törvényjavaslatokról? Az ICE kétpárti támogatással jött létre.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Információs jelzés politikai és jogi témában, de nem tartalmaz konkrét tényállítást vagy hivatalos adatot, ezért ellenőrizetlen státuszú.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T04:44:38.457079+00:00"
+    },
+    "information:31160": {
+      "hu_text": "A parti őrség megállított egy hajót, amely kínai és ecuadori migránsokat csempészett, közölték a szövetségi hatóságok.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Határbiztonsági eseményről szóló információ, de nincs megerősített forrás vagy részletes bizonyíték, ezért ellenőrizetlen státuszú.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T04:44:38.457081+00:00"
+    },
+    "record:2131565755405926867": {
+      "hu_text": "New York-i ázsiaiak 25%-a a szegénységi küszöb alatt él, ugyanúgy, mint a fekete közösség tagjai, mégis ők dominálnak az elit állami középiskolákban. A vietnami menekültek pénz nélkül érkeztek és életet építettek. Az ön véleménye tudatlan és szánalmas. Filozófia szakos vagyok – hamarosan találkozunk a Starbucksban.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez a rekord megegyezik a group:827 bejegyzéssel, személyes vélemény és társadalmi vita része, nem tartalmaz ellenőrizhető tényeket.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T04:44:38.457083+00:00"
+    }
+  }
+}
