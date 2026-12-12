@@ -617,6 +617,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-12T21:16:39.444598+00:00"
+    },
+    "record:2131859109398163834": {
+      "hu_text": "@Terryljohns67 Évtizedekbe telik majd helyrehozni a jelenlegi helyzetet, de a Chobani üzlet és az ezzel járó elkerülhetetlen iszlám „menekültek” beáramlása visszavinné minket a kőkorszakba. Nem fogadom el, és nem fogom elfogadni, hogy ezt megállítani nem lehet.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Ez egy politikai vélemény és előrejelzés, amely nem tartalmaz konkrét bizonyítható tényeket, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T21:16:56.851045+00:00"
+    },
+    "record:mastodon_583d3154f7771fe4bcd7": {
+      "hu_text": "Migránsok tiltakoznak az ICE Krome Központjában fogva tartva, 'SOS' feliratú táblával. (Link: https://www.telesurenglish.net/migrants-detained-at-ices-krome-center-protest-with-sos-sign/)",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés egy konkrét eseményről számol be, de a forrás és az állítás ellenőrzése szükséges a hitelesség megállapításához.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T21:16:56.851063+00:00"
+    },
+    "telegram:1261826972:55706": {
+      "hu_text": "Videóval együtt: Menekültek szöktek meg a táborokból – a rendőri akciók másik oldala. A rendőri rajtaütések miatt a már regisztráltak elrejtőznek a rendőrség elől, hogy elkerüljék a Marokkóba történő kiadatást. (Link: https://elfarodeceuta.es/actualidad/frontera-inmigracion/inmigrantes-fugados-asentamientos-otra-cara-operativos-policiales/)",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés egy konkrét helyzetet ír le, de a hitelesség ellenőrzése szükséges a pontos információkért.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T21:16:56.851066+00:00"
+    },
+    "telegram:1604168769:13004": {
+      "hu_text": "Moszkvában erős hóvihar várható, amely december 16-ig tart. December 13-án 21:00 óráig havazás és jegesedés várható az utakon. A közlekedési osztály azt javasolja a sofőröknek, hogy a kedvezőtlen időjárási körülmények miatt inkább metróval vagy tömegközlekedéssel utazzanak a személygépkocsi helyett.",
+      "content_category": "IRRELEVANT",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Az időjárási figyelmeztetés nem kapcsolódik közvetlenül a migrációhoz vagy határbiztonsághoz, így nem releváns a migrációs OSINT szempontjából.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T21:16:56.851070+00:00"
+    },
+    "telegram:1604168769:13005": {
+      "hu_text": "Indulás előtt ellenőrizze a repülőjegyét! Az orosz Védelmi Minisztérium jelentése szerint december 12-én éjjel Moszkva, Moszkva környéke és további 16 régió, valamint a Krím és a Fekete-tenger felett összesen 892 drónt lőttek le – ez majdnem kétszer annyi, mint az előző nap (482 drón). A drónok támadása miatt a légitársaságoknál gyakoriak a járattörlések, ezért indulás előtt mindenképp ellenőrizze a jegyét a légitársaság hivatalos oldalán, hogy a járata nem került-e törlésre.",
+      "content_category": "IRRELEVANT",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A drónok elleni védekezés és a járattörlések nem kapcsolódnak közvetlenül migrációs témához, így nem relevánsak a migrációs OSINT szempontjából.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T21:16:56.851072+00:00"
+    },
+    "telegram:1604168769:13006": {
+      "hu_text": "Különleges videó azoknak, akik az „Arany bölcsőben” szeretnének feküdni! Azt hiszem, ön sem feküdt még ott… vagy mégis? Én például még a „Sátánországot” sem láttam, mert akkoriban nem volt DVD-nk. Ha ön is szeretne pénzt küldeni Oroszországból Üzbegisztánba 0% jutalékkal, töltse le az Unired alkalmazást! (Link az alkalmazáshoz: https://uniredaf.onelink.me/jGfL/migrant24)",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az üzenet egy pénzküldő alkalmazás népszerűsítése migránsok számára, ami a migrációs támogatás kategóriába tartozik, de az állítás ellenőrzése szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T21:16:56.851075+00:00"
     }
   },
   "legacy_reviews": {}
