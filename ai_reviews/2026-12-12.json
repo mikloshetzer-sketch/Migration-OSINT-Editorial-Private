@@ -67,6 +67,73 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-12T04:44:38.457083+00:00"
+    },
+    "record:2131580318738157951": {
+      "hu_text": "Az ausztrál nép egyértelműen elutasította a Voice kezdeményezést és ezzel együtt az Alkotmányos Szerződést is, és a közvélemény-kutatások szerint az ellenállás csak nőtt azóta. Érdekes módon az újonnan érkezett migránsok véleménye is megegyezik a többségével. Vajon azért, mert rasszisták vagyunk?",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy politikai vélemény és társadalmi vita, amely nem tartalmaz ellenőrizhető tényállítást.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T04:44:52.340469+00:00"
+    },
+    "record:2131597418567176355": {
+      "hu_text": "Nem igaz az az állítás, hogy a minneapolisi ICE művelet során több mint 3000 emberkereskedelem áldozatává vált gyermeket mentettek meg. A tisztviselők 3364 korábban nyilvántartásban nem szereplő kísérő nélküli migráns gyermeket azonosítottak, ami adminisztratív nyomon követést jelent, nem tényleges mentést.",
+      "content_category": "FACILITATION",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás részben cáfolt, mivel a számok adminisztratív adatokat jelentenek, nem tényleges mentéseket.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T04:44:52.340490+00:00"
+    },
+    "record:2131610187308187936": {
+      "hu_text": "Melyik országból lenne megfelelő migráció az Ön számára? Az újonnan érkezett migránsok nem jogosultak jóléti támogatásra; ha állandó lakosok lesznek, az ausztrál állampolgárokká válhatnak, ami akár 10 évig is eltarthat. A humanitárius vízumok nem jelentenek fenyegetést az Ön életére.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Általános tájékoztatás a migrációs politikáról, de nincs konkrét bizonyíték vagy hivatalos forrás megjelölve.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T04:44:52.340494+00:00"
+    },
+    "telegram:1261826972:55662": {
+      "hu_text": "Magas rangú politikai és rendőri vezetők voltak jelen a határon az invázió idején. A Nemzeti Rendőrség Információs Főosztálya jelentést adott ki, amelyben további hatóságokat azonosítottak, köztük az információs szolgálatok vezetőjét is.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos információ a határbiztonságról és a hatóságok részvételéről, de a forrás nem függetlenül ellenőrzött.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T04:44:52.340496+00:00"
+    },
+    "record:2131574260833398955": {
+      "hu_text": "Körülbelül 1500 mianmari migráns érkezett vissza hazájába szombaton, egy haditengerészeti tisztviselő szerint, aki az AFP-nek nyilatkozott. Ez a második csoport, amelyet Malajzia tengeri úton visszaküldött, annak ellenére, hogy aggályok merültek fel a visszatérések biztonságosságával kapcsolatban.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás egy konkrét migrációs eseményről szól, de nincs független megerősítés vagy további bizonyíték a visszaküldések körülményeiről és biztonságosságáról.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T04:45:14.252774+00:00"
+    },
+    "record:2131609754120393136": {
+      "hu_text": "Szombaton mintegy 1500 mianmari migráns érkezett vissza hazájába, amit az AFP újságírói is láttak; ez a második csoport, amelyet tengeren keresztül telepítettek vissza Malajziából, annak ellenére, hogy aggályok merülnek fel azzal kapcsolatban, mi vár rájuk a háború sújtotta országban.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás egy konkrét migrációs eseményről szól, de nincs független, megbízható forrás által megerősítve, ezért előzetesen ellenőrizendő. Az AFP újságírói megfigyelése hitelesnek tűnik, de további bizonyíték szükséges a teljes megerősítéshez.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T04:45:17.280339+00:00"
     }
-  }
+  },
+  "legacy_reviews": {}
 }
