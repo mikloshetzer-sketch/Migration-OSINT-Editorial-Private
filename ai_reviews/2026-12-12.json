@@ -551,6 +551,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-12T21:16:25.422930+00:00"
+    },
+    "information:31332": {
+      "hu_text": "\"Az ilyen srácok\" soha nem hazafiak. Tegyük fel, hogy munkát kapsz a Parti Őrségnél. AOC elnök azt mondja, hogy engedned kell a kábítószer- és harci korú férfi \"menekülteket\" szállító hajókat áthaladni. Lemondasz? Természetesen nem. Célzottan cselekszel, és a célod a két kormány támogatása.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Politikai vélemény és feltételezés, nincs bizonyíték az állításokra, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T21:16:39.444570+00:00"
+    },
+    "information:31333": {
+      "hu_text": "A Parti Őrség megállított egy hajót, amely kínai és ecuadori migránsokat csempészett, közölték a szövetségi hatóságok.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Konkrét eseményről szóló állítás, de nincs további bizonyíték, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T21:16:39.444587+00:00"
+    },
+    "information:31338": {
+      "hu_text": "Az ENSZ migrációs magas szintű reggelije a globális migrációs kormányzás kulcsfontosságú prioritásait tárgyalta, beleértve a fenntartható finanszírozást, az emberkereskedelem és migránscsempészet elleni küzdelmet, a szabályos migrációs útvonalak bővítését, a korai figyelmeztető rendszereket és a megbízható migrációs adatokhoz való jobb hozzáférést.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "VERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az ENSZ hivatalos eseményéről szóló információ, amely megbízható forrásból származik.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T21:16:39.444591+00:00"
+    },
+    "record:2131851306457289043": {
+      "hu_text": "A gének biológiai tulajdonságokat örökítenek, nem a 20. századi politikai ideológiákat. Az angolszász migránsok a mai Németország/Dánia területéről érkeztek Britanniába kb. 450 körül, és angolokká váltak jóval azelőtt, hogy a modern Németország vagy a nácizmus létezett volna. Az USA alapító népessége elsősorban angol volt.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Történelmi állítás, amely nem kapcsolódik közvetlenül migrációs eseményhez, és nincs további bizonyíték.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T21:16:39.444593+00:00"
+    },
+    "record:2131853587118747733": {
+      "hu_text": "Bármit is teszel, ne szúrj ki azzal a gumicsónakkal, mert egy csempész banda panaszt tesz, és letartóztatnak, elutasítják a óvadékot, és elítélnek a francia és brit migráns invázió megzavarásáért.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Fenntartásokkal teli, közösségi médiás vélemény, nincs bizonyíték a valós eseményre.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T21:16:39.444596+00:00"
+    },
+    "record:2131855538623291659": {
+      "hu_text": "A haiti forradalom kulcsszerepet játszott az 1803-as Louisiana eladásában – Napóleon elvesztette karibi bázisát és csapatait. Ezután kb. 10 ezer Saint-Domingue-i menekült érkezett Kubán keresztül 1809-10-ben, ami megduplázta New Orleans lakosságát és alakította kreol kultúráját, valamint a színesbőrű szabad emberek közösségét.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Történelmi összefüggés, amely migrációs hátteret ad, de nincs közvetlen bizonyíték a jelenlegi migrációs eseményekre.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T21:16:39.444598+00:00"
     }
   },
   "legacy_reviews": {}
