@@ -133,6 +133,28 @@
       "text": "Nearly 1,500 Myanmar migrants arrived back home on Saturday, a navy official told AFP, the second group Malaysia has repatriated by sea despite concerns the returns put them in jeopardy.\n\nLink in comments\n\n#MyanmarMigrants #MalaysiaRepatriation #MigrantRights #newagebd https://t.co/nBjaB6mIkg",
       "url": "https://x.com/NewAgeBDcom/status/2131612261919940932",
       "source_url": "https://x.com/NewAgeBDcom/status/2131612261919940932"
+    },
+    {
+      "id": 1064,
+      "event_id": 1064,
+      "source": "X",
+      "source_post_id": "2131720759198249019",
+      "author": "AFP",
+      "published_at": "2026-12-12T12:00:09Z",
+      "collected_at": "2026-12-12T12:18:57Z",
+      "event_type": "DEPORTATION",
+      "signal_type": "DEPORTATION",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.25,
+      "event_confidence": 0.25,
+      "relevance_score": 10.0,
+      "text": "Nearly 1,500 Myanmar migrants arrived back home on Saturday, AFP journalists saw, the second group repatriated by sea from Malaysia, which has long offered sanctuary to Myanmar exiles but which this year is sending thousands of them home. \nhttps://t.co/DN69wgrAAo",
+      "url": "https://x.com/AFP/status/2131720759198249019",
+      "source_url": "https://x.com/AFP/status/2131720759198249019"
     }
   ],
   "event_groups": [
@@ -333,6 +355,62 @@
       "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
       "priority_score": 21.7,
       "analyst_priority": "LOW"
+    },
+    {
+      "id": 1613,
+      "source": "X",
+      "source_post_id": "2131723420622790889",
+      "author": "mariajones0j",
+      "language": "en",
+      "published_at": "2026-12-12T12:10:43Z",
+      "first_detected_at": "2026-12-12T12:18:57Z",
+      "last_detected_at": "2026-12-12T12:18:57Z",
+      "detection_count": 1,
+      "text": "First, #Pakistan brought the Taliban to power in #Afghanistan! \nAnd now it is sending back women refugees, forcibly deporting them. \nThose who are not leaving are being beaten up like this!\n\n@UN_Women must demand the safety of Afghan women refugees in Pakistan.\n@NilofarAyoubi https://t.co/MSwNxxg8xk",
+      "text_excerpt": "First, #Pakistan brought the Taliban to power in #Afghanistan! \nAnd now it is sending back women refugees, forcibly deporting them. \nThose who are not leaving are being beaten up like this!\n\n@UN_Women must demand the safety of Afghan women refugees in Pakistan.\n@NilofarAyoubi https://t.co/MSwNxxg8xk",
+      "url": "https://x.com/mariajones0j/status/2131723420622790889",
+      "source_url": "https://x.com/mariajones0j/status/2131723420622790889",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.75,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "refugees, forcibly deporting them. Those who are not leaving"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT"
+      ],
+      "context_matches": [
+        "refugees"
+      ],
+      "high_value_matches": [
+        "refugees, forcibly deporting them. Those who are not leaving"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
     }
   ],
   "early_warning_signals": [
@@ -444,6 +522,62 @@
       "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
       "priority_score": 21.7,
       "analyst_priority": "LOW"
+    },
+    {
+      "id": 1613,
+      "source": "X",
+      "source_post_id": "2131723420622790889",
+      "author": "mariajones0j",
+      "language": "en",
+      "published_at": "2026-12-12T12:10:43Z",
+      "first_detected_at": "2026-12-12T12:18:57Z",
+      "last_detected_at": "2026-12-12T12:18:57Z",
+      "detection_count": 1,
+      "text": "First, #Pakistan brought the Taliban to power in #Afghanistan! \nAnd now it is sending back women refugees, forcibly deporting them. \nThose who are not leaving are being beaten up like this!\n\n@UN_Women must demand the safety of Afghan women refugees in Pakistan.\n@NilofarAyoubi https://t.co/MSwNxxg8xk",
+      "text_excerpt": "First, #Pakistan brought the Taliban to power in #Afghanistan! \nAnd now it is sending back women refugees, forcibly deporting them. \nThose who are not leaving are being beaten up like this!\n\n@UN_Women must demand the safety of Afghan women refugees in Pakistan.\n@NilofarAyoubi https://t.co/MSwNxxg8xk",
+      "url": "https://x.com/mariajones0j/status/2131723420622790889",
+      "source_url": "https://x.com/mariajones0j/status/2131723420622790889",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.75,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "refugees, forcibly deporting them. Those who are not leaving"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT"
+      ],
+      "context_matches": [
+        "refugees"
+      ],
+      "high_value_matches": [
+        "refugees, forcibly deporting them. Those who are not leaving"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
     }
   ],
   "high_priority_intelligence": [
@@ -508,6 +642,77 @@
       ],
       "related_urls": [
         "https://x.com/samjackson1341/status/2131610187308187936"
+      ],
+      "related_sources": [
+        "X"
+      ],
+      "independent_author_count": 1,
+      "platform_count": 1
+    },
+    {
+      "id": 1613,
+      "source": "X",
+      "source_post_id": "2131723420622790889",
+      "author": "mariajones0j",
+      "language": "en",
+      "published_at": "2026-12-12T12:10:43Z",
+      "first_detected_at": "2026-12-12T12:18:57Z",
+      "last_detected_at": "2026-12-12T12:18:57Z",
+      "detection_count": 1,
+      "text": "First, #Pakistan brought the Taliban to power in #Afghanistan! \nAnd now it is sending back women refugees, forcibly deporting them. \nThose who are not leaving are being beaten up like this!\n\n@UN_Women must demand the safety of Afghan women refugees in Pakistan.\n@NilofarAyoubi https://t.co/MSwNxxg8xk",
+      "text_excerpt": "First, #Pakistan brought the Taliban to power in #Afghanistan! \nAnd now it is sending back women refugees, forcibly deporting them. \nThose who are not leaving are being beaten up like this!\n\n@UN_Women must demand the safety of Afghan women refugees in Pakistan.\n@NilofarAyoubi https://t.co/MSwNxxg8xk",
+      "url": "https://x.com/mariajones0j/status/2131723420622790889",
+      "source_url": "https://x.com/mariajones0j/status/2131723420622790889",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.75,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "refugees, forcibly deporting them. Those who are not leaving"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT"
+      ],
+      "context_matches": [
+        "refugees"
+      ],
+      "high_value_matches": [
+        "refugees, forcibly deporting them. Those who are not leaving"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW",
+      "related_posts_count": 1,
+      "related_post_ids": [
+        "2131723420622790889"
+      ],
+      "related_authors": [
+        "mariajones0j"
+      ],
+      "related_urls": [
+        "https://x.com/mariajones0j/status/2131723420622790889"
       ],
       "related_sources": [
         "X"
@@ -702,9 +907,272 @@
       "first_collected_at": "2026-12-12T06:18:46Z",
       "last_collected_at": "2026-12-12T06:18:46Z",
       "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31283",
+      "timestamp": "2026-12-12T12:16:21Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2131724836359549178",
+      "author": "TheHibsAreHere",
+      "url": "https://x.com/TheHibsAreHere/status/2131724836359549178",
+      "source_url": "https://x.com/TheHibsAreHere/status/2131724836359549178",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 30,
+      "information_score": 3,
+      "matched_information_cues": [
+        "crossing",
+        "boat",
+        "arrival"
+      ],
+      "freshness_cues": [],
+      "text": "Big up to Mears, too, for providing 30 cup final tickets in the Rangers end tomorrow, for refugees whom Mears houses in new luxury flats in Glasgow. \nMost have recently arrived in the UK via arduous small boat crossings, giving the gift of football is priceless ❤️",
+      "text_excerpt": "Big up to Mears, too, for providing 30 cup final tickets in the Rangers end tomorrow, for refugees whom Mears houses in new luxury flats in Glasgow. \nMost have recently arrived in the UK via arduous small boat crossings, giving the gift of football is priceless ❤️",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-12T12:18:56Z",
+      "last_collected_at": "2026-12-12T12:18:56Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31255",
+      "timestamp": "2026-12-12T12:12:25Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2131723846759727171",
+      "author": "NeilBamforth",
+      "url": "https://x.com/NeilBamforth/status/2131723846759727171",
+      "source_url": "https://x.com/NeilBamforth/status/2131723846759727171",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 40,
+      "information_score": 4,
+      "matched_information_cues": [
+        "border",
+        "dinghy",
+        "deportation",
+        "landing"
+      ],
+      "freshness_cues": [],
+      "text": "@uk_decoded @GBNEWS @VictoriaAtkins Speaking of being misinformed. If the dinghies landed on a UK beach they would be illegals and could be deported. Only by Border Force and the RNLI ferrying them in can all those mostly young male migrants claim asylum. Why ferry them in I wonder?🤔",
+      "text_excerpt": "@uk_decoded @GBNEWS @VictoriaAtkins Speaking of being misinformed. If the dinghies landed on a UK beach they would be illegals and could be deported. Only by Border Force and the RNLI ferrying them in can all those mostly young male migrants claim asylum. Why ferry them in I wonder?🤔",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-12T12:15:59Z",
+      "last_collected_at": "2026-12-12T12:15:59Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31259",
+      "timestamp": "2026-12-12T11:51:08Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2131718492856680900",
+      "author": "johncha68422699",
+      "url": "https://x.com/johncha68422699/status/2131718492856680900",
+      "source_url": "https://x.com/johncha68422699/status/2131718492856680900",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "deportation"
+      ],
+      "freshness_cues": [],
+      "text": "@SenJackyRosen Deport the DACA and TPS scammers. Biden &amp; Democrats deliberately opened the border to bring in tens of millions of Third World impoverished, low education/low skill, unvetted economic migrants to create a permanent underclass of Democrat voters dependent upon government handouts. https://t.co/fJ1iPOQhmG",
+      "text_excerpt": "@SenJackyRosen Deport the DACA and TPS scammers. Biden &amp; Democrats deliberately opened the border to bring in tens of millions of Third World impoverished, low education/low skill, unvetted economic migrants to create a permanent underclass of Democrat voters dependent upon government handouts. https://t.co/fJ1iPOQhmG",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-12T12:15:59Z",
+      "last_collected_at": "2026-12-12T12:15:59Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31260",
+      "timestamp": "2026-12-12T11:36:36Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2131714832466374696",
+      "author": "BFirstParty",
+      "url": "https://x.com/BFirstParty/status/2131714832466374696",
+      "source_url": "https://x.com/BFirstParty/status/2131714832466374696",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 30,
+      "information_score": 3,
+      "matched_information_cues": [
+        "crossing",
+        "channel",
+        "boat"
+      ],
+      "freshness_cues": [],
+      "text": "FRENCH POLICE PATROL CHANNEL BEACHES AT NIGHT\n\nFootage released by France's Police nationale shows officers patrolling the northern French coast at night to stop migrant boats setting off across the Channel, with the force saying whole families still attempt the crossing in https://t.co/rI9HIFabd1",
+      "text_excerpt": "FRENCH POLICE PATROL CHANNEL BEACHES AT NIGHT\n\nFootage released by France's Police nationale shows officers patrolling the northern French coast at night to stop migrant boats setting off across the Channel, with the force saying whole families still attempt the crossing in https://t.co/rI9HIFabd1",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-12T12:15:59Z",
+      "last_collected_at": "2026-12-12T12:15:59Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31263",
+      "timestamp": "2026-12-12T11:31:28Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2131713543196033515",
+      "author": "iwn_news",
+      "url": "https://x.com/iwn_news/status/2131713543196033515",
+      "source_url": "https://x.com/iwn_news/status/2131713543196033515",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "crossing",
+        "sea"
+      ],
+      "freshness_cues": [],
+      "text": "A North African migrant showed how they crossing the Mediterranean Sea.\n\n#migration https://t.co/YjD8K7EHs6",
+      "text_excerpt": "A North African migrant showed how they crossing the Mediterranean Sea.\n\n#migration https://t.co/YjD8K7EHs6",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-12T12:15:59Z",
+      "last_collected_at": "2026-12-12T12:15:59Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31273",
+      "timestamp": "2026-12-12T11:15:18Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2131709472196219184",
+      "author": "OwenGregorian",
+      "url": "https://x.com/OwenGregorian/status/2131709472196219184",
+      "source_url": "https://x.com/OwenGregorian/status/2131709472196219184",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "rescue",
+        "trafficking"
+      ],
+      "freshness_cues": [],
+      "text": "Trump’s FBI Rescues Over 2,200 Human Trafficking Victims in Global Crackdown. | Christopher Tomlinson, The National Pulse\n\nThe Federal Bureau of Investigation (FBI), working alongside international law enforcement agencies, has helped rescue more than 2,200 victims of human https://t.co/KDE1bwCdVo",
+      "text_excerpt": "Trump’s FBI Rescues Over 2,200 Human Trafficking Victims in Global Crackdown. | Christopher Tomlinson, The National Pulse\n\nThe Federal Bureau of Investigation (FBI), working alongside international law enforcement agencies, has helped rescue more than 2,200 victims of human https://t.co/KDE1bwCdVo",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-12T12:17:05Z",
+      "last_collected_at": "2026-12-12T12:17:05Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31244",
+      "timestamp": "2026-12-12T05:28:53Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_b64af9a7f57da2f9a48c",
+      "author": null,
+      "url": "https://www.urbanmind.net/display/f7dd981d-fb39c3ce-3a356f1d846fed51",
+      "source_url": "https://www.urbanmind.net/display/f7dd981d-fb39c3ce-3a356f1d846fed51",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "sea",
+        "arrival"
+      ],
+      "freshness_cues": [],
+      "text": "A group of 1,450 Myanmar nationals sent back from Malaysia earlier this week arrived in the country’s largest city on Saturday as the two countries continued their cooperation on a second large-scale repatriation by sea # Genocide # Asylum # Militaryanddefense # Immigration # Politics # Humanrights # Worldnews # Generalnews 1,450 Myanmar nationals arrive from Malaysia in 2nd sea-based repatriation despite safety concerns",
+      "text_excerpt": "A group of 1,450 Myanmar nationals sent back from Malaysia earlier this week arrived in the country’s largest city on Saturday as the two countries continued their cooperation on a second large-scale repatriation by sea # Genocide # Asylum # Militaryanddefense # Immigration # Politics # Humanrights # Worldnews # Generalnews 1,450 Myanmar nationals arrive from Malaysia in 2nd sea-based repatriation despite safety conc…",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-12T12:15:34Z",
+      "last_collected_at": "2026-12-12T12:15:34Z",
+      "collection_count": 1
     }
   ],
-  "last_archived_at": "2026-12-12T06:23:32.265378+00:00",
+  "last_archived_at": "2026-12-12T12:19:03.591386+00:00",
   "telegram_posts": [
     {
       "source": "TELEGRAM",
