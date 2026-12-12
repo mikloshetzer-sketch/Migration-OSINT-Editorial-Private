@@ -1,0 +1,553 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-12",
+  "live_events": [
+    {
+      "id": 1058,
+      "event_id": 1058,
+      "source": "X",
+      "source_post_id": "2131609754120393136",
+      "author": "BangkokPostNews",
+      "published_at": "2026-12-12T04:39:03Z",
+      "collected_at": "2026-12-12T04:43:56Z",
+      "event_type": "DEPORTATION",
+      "signal_type": "DEPORTATION",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.55,
+      "event_confidence": 0.55,
+      "relevance_score": 30.0,
+      "text": "Nearly 1,500 Myanmar migrants arrived back home on Saturday, AFP journalists saw, the second group repatriated by sea from Malaysia despite concerns about what awaits them in the war-ravaged country.\n\nListen to the story or get the full story in the 1st comment. https://t.co/5LOrs81EY2",
+      "url": "https://x.com/BangkokPostNews/status/2131609754120393136",
+      "source_url": "https://x.com/BangkokPostNews/status/2131609754120393136"
+    },
+    {
+      "id": 1059,
+      "event_id": 1059,
+      "source": "X",
+      "source_post_id": "2131580318738157951",
+      "author": "Ineedathneed2",
+      "published_at": "2026-12-12T02:42:05Z",
+      "collected_at": "2026-12-12T04:43:56Z",
+      "event_type": "BORDER_CROSSING",
+      "signal_type": "BORDER_CROSSING",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.25,
+      "event_confidence": 0.25,
+      "relevance_score": 10.0,
+      "text": "@PaulBongiorno The Australian people outright rejected the Voice and (by default, Treaty) and polls show that opposition has only grown since. Interestingly, recently arrived migrants’ opinions align with the majority. Why? Because we’re a bunch of racists??",
+      "url": "https://x.com/Ineedathneed2/status/2131580318738157951",
+      "source_url": "https://x.com/Ineedathneed2/status/2131580318738157951"
+    },
+    {
+      "id": 1060,
+      "event_id": 1060,
+      "source": "X",
+      "source_post_id": "2131574260833398955",
+      "author": "NST_Online",
+      "published_at": "2026-12-12T02:18:01Z",
+      "collected_at": "2026-12-12T04:43:56Z",
+      "event_type": "DEPORTATION",
+      "signal_type": "DEPORTATION",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.55,
+      "event_confidence": 0.55,
+      "relevance_score": 30.0,
+      "text": "#NSTworld Nearly 1,500 Myanmar migrants arrived back home on Saturday, a navy official told AFP, the second group Malaysia has repatriated by sea despite concerns the returns put them in jeopardy.\n\nhttps://t.co/OX9Eiz7e8l https://t.co/tRiPZe9Yan",
+      "url": "https://x.com/NST_Online/status/2131574260833398955",
+      "source_url": "https://x.com/NST_Online/status/2131574260833398955"
+    },
+    {
+      "id": 1061,
+      "event_id": 1061,
+      "source": "X",
+      "source_post_id": "2131565755405926867",
+      "author": "TheSmartOneX",
+      "published_at": "2026-12-12T01:44:13Z",
+      "collected_at": "2026-12-12T04:43:56Z",
+      "event_type": "BORDER_CROSSING",
+      "signal_type": "BORDER_CROSSING",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.5,
+      "event_confidence": 0.5,
+      "relevance_score": 20.0,
+      "text": "@felpix_ 25% of Asians in NYC below poverty line- same as blacks, and yet they dominate the elite public high schools\n\nThe Vietnamese refugees arrived penniless and built a life. \n\nyour take is ignorant and pathetic\n\nphilosophy grad- will see you at starbucks soon enough",
+      "url": "https://x.com/TheSmartOneX/status/2131565755405926867",
+      "source_url": "https://x.com/TheSmartOneX/status/2131565755405926867"
+    }
+  ],
+  "event_groups": [
+    {
+      "id": 825,
+      "group_id": 825,
+      "event_type": "DEPORTATION",
+      "dominant_event_type": "DEPORTATION",
+      "title": "DEPORTATION - ASIA_PACIFIC",
+      "representative_text": "Nearly 1,500 Myanmar migrants arrived back home on Saturday, AFP journalists saw, the second group repatriated by sea from Malaysia despite concerns about what awaits them in the war-ravaged country.\n\nListen to the story or get the full story in the 1st comment. https://t.co/5LOrs81EY2",
+      "region": "ASIA_PACIFIC",
+      "primary_region": "ASIA_PACIFIC",
+      "primary_location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "first_seen": "2026-12-12T02:18:01Z",
+      "last_seen": "2026-12-12T04:39:03Z",
+      "source_count": 2,
+      "sources_count": 2,
+      "source_types": [
+        "X"
+      ],
+      "sources": [
+        "X"
+      ],
+      "status": "ACTIVE",
+      "confidence": 0.55,
+      "average_confidence": 0.55,
+      "created_at": "2026-12-12T04:43:56Z",
+      "updated_at": "2026-12-12T04:43:56Z"
+    },
+    {
+      "id": 826,
+      "group_id": 826,
+      "event_type": "BORDER_CROSSING",
+      "dominant_event_type": "BORDER_CROSSING",
+      "title": "BORDER_CROSSING",
+      "representative_text": "@PaulBongiorno The Australian people outright rejected the Voice and (by default, Treaty) and polls show that opposition has only grown since. Interestingly, recently arrived migrants’ opinions align with the majority. Why? Because we’re a bunch of racists??",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "primary_location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "first_seen": "2026-12-12T02:42:05Z",
+      "last_seen": "2026-12-12T02:42:05Z",
+      "source_count": 1,
+      "sources_count": 1,
+      "source_types": [
+        "X"
+      ],
+      "sources": [
+        "X"
+      ],
+      "status": "ACTIVE",
+      "confidence": 0.25,
+      "average_confidence": 0.25,
+      "created_at": "2026-12-12T04:43:56Z",
+      "updated_at": "2026-12-12T04:43:56Z"
+    },
+    {
+      "id": 827,
+      "group_id": 827,
+      "event_type": "BORDER_CROSSING",
+      "dominant_event_type": "BORDER_CROSSING",
+      "title": "BORDER_CROSSING",
+      "representative_text": "@felpix_ 25% of Asians in NYC below poverty line- same as blacks, and yet they dominate the elite public high schools\n\nThe Vietnamese refugees arrived penniless and built a life. \n\nyour take is ignorant and pathetic\n\nphilosophy grad- will see you at starbucks soon enough",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "primary_location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "first_seen": "2026-12-12T01:44:13Z",
+      "last_seen": "2026-12-12T01:44:13Z",
+      "source_count": 1,
+      "sources_count": 1,
+      "source_types": [
+        "X"
+      ],
+      "sources": [
+        "X"
+      ],
+      "status": "ACTIVE",
+      "confidence": 0.5,
+      "average_confidence": 0.5,
+      "created_at": "2026-12-12T04:43:56Z",
+      "updated_at": "2026-12-12T04:43:56Z"
+    }
+  ],
+  "influence_signals": [
+    {
+      "id": 1611,
+      "source": "X",
+      "source_post_id": "2131610187308187936",
+      "author": "samjackson1341",
+      "language": "en",
+      "published_at": "2026-12-12T04:40:46Z",
+      "first_detected_at": "2026-12-12T04:41:52Z",
+      "last_detected_at": "2026-12-12T04:41:52Z",
+      "detection_count": 1,
+      "text": "@CatherineMihho @J_C_deVries Which country would migration be suitable to come from for you?Newly arrived migrants are not eligible for welfare? Once they are a PR they are Australian which can take up to 10 years to achieve. Humanitarian Visas are not a threat to your bubble.",
+      "text_excerpt": "@CatherineMihho @J_C_deVries Which country would migration be suitable to come from for you?Newly arrived migrants are not eligible for welfare? Once they are a PR they are Australian which can take up to 10 years to achieve. Humanitarian Visas are not a threat to your bubble.",
+      "url": "https://x.com/samjackson1341/status/2131610187308187936",
+      "source_url": "https://x.com/samjackson1341/status/2131610187308187936",
+      "primary_signal": "POLICY_SIGNAL",
+      "signal_type": "POLICY_SIGNAL",
+      "signal_mode": "DIRECT",
+      "signal_intent": "POLICY_CHANGE",
+      "priority": "MEDIUM",
+      "confidence": 0.79,
+      "score": 12.0,
+      "matched_signals": [
+        "POLICY_SIGNAL"
+      ],
+      "matched_phrases": [
+        [
+          "policy_signal",
+          "Humanitarian Visas"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "migrants",
+        "migration"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 35.65,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1612,
+      "source": "X",
+      "source_post_id": "2131597418567176355",
+      "author": "grok",
+      "language": "en",
+      "published_at": "2026-12-12T03:50:02Z",
+      "first_detected_at": "2026-12-12T04:43:24Z",
+      "last_detected_at": "2026-12-12T04:43:24Z",
+      "detection_count": 1,
+      "text": "@JerBearJits @KSquared1919 @ToniGering @hbomax No. The claim of rescuing over 3,000 trafficked kids during the Minneapolis ICE operation is not accurate. Officials stated they located 3,364 unaccompanied migrant children previously unaccounted for in records. Fact-checks show this refers to administrative tracking, not",
+      "text_excerpt": "@JerBearJits @KSquared1919 @ToniGering @hbomax No. The claim of rescuing over 3,000 trafficked kids during the Minneapolis ICE operation is not accurate. Officials stated they located 3,364 unaccompanied migrant children previously unaccounted for in records. Fact-checks show this refers to administrative tracking, not",
+      "url": "https://x.com/grok/status/2131597418567176355",
+      "source_url": "https://x.com/grok/status/2131597418567176355",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.75,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "facilitation",
+          "trafficked kids during the Minneapolis ICE operation is not accurate. Officials stated they located 3,364 unaccompanied migrant"
+        ]
+      ],
+      "matched_groups": [
+        "FACILITATION"
+      ],
+      "context_matches": [
+        "migrant"
+      ],
+      "high_value_matches": [
+        "trafficked kids during the Minneapolis ICE operation is not accurate. Officials stated they located 3,364 unaccompanied migrant"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
+    }
+  ],
+  "early_warning_signals": [
+    {
+      "id": 1611,
+      "source": "X",
+      "source_post_id": "2131610187308187936",
+      "author": "samjackson1341",
+      "language": "en",
+      "published_at": "2026-12-12T04:40:46Z",
+      "first_detected_at": "2026-12-12T04:41:52Z",
+      "last_detected_at": "2026-12-12T04:41:52Z",
+      "detection_count": 1,
+      "text": "@CatherineMihho @J_C_deVries Which country would migration be suitable to come from for you?Newly arrived migrants are not eligible for welfare? Once they are a PR they are Australian which can take up to 10 years to achieve. Humanitarian Visas are not a threat to your bubble.",
+      "text_excerpt": "@CatherineMihho @J_C_deVries Which country would migration be suitable to come from for you?Newly arrived migrants are not eligible for welfare? Once they are a PR they are Australian which can take up to 10 years to achieve. Humanitarian Visas are not a threat to your bubble.",
+      "url": "https://x.com/samjackson1341/status/2131610187308187936",
+      "source_url": "https://x.com/samjackson1341/status/2131610187308187936",
+      "primary_signal": "POLICY_SIGNAL",
+      "signal_type": "POLICY_SIGNAL",
+      "signal_mode": "DIRECT",
+      "signal_intent": "POLICY_CHANGE",
+      "priority": "MEDIUM",
+      "confidence": 0.79,
+      "score": 12.0,
+      "matched_signals": [
+        "POLICY_SIGNAL"
+      ],
+      "matched_phrases": [
+        [
+          "policy_signal",
+          "Humanitarian Visas"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "migrants",
+        "migration"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 35.65,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1612,
+      "source": "X",
+      "source_post_id": "2131597418567176355",
+      "author": "grok",
+      "language": "en",
+      "published_at": "2026-12-12T03:50:02Z",
+      "first_detected_at": "2026-12-12T04:43:24Z",
+      "last_detected_at": "2026-12-12T04:43:24Z",
+      "detection_count": 1,
+      "text": "@JerBearJits @KSquared1919 @ToniGering @hbomax No. The claim of rescuing over 3,000 trafficked kids during the Minneapolis ICE operation is not accurate. Officials stated they located 3,364 unaccompanied migrant children previously unaccounted for in records. Fact-checks show this refers to administrative tracking, not",
+      "text_excerpt": "@JerBearJits @KSquared1919 @ToniGering @hbomax No. The claim of rescuing over 3,000 trafficked kids during the Minneapolis ICE operation is not accurate. Officials stated they located 3,364 unaccompanied migrant children previously unaccounted for in records. Fact-checks show this refers to administrative tracking, not",
+      "url": "https://x.com/grok/status/2131597418567176355",
+      "source_url": "https://x.com/grok/status/2131597418567176355",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.75,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "facilitation",
+          "trafficked kids during the Minneapolis ICE operation is not accurate. Officials stated they located 3,364 unaccompanied migrant"
+        ]
+      ],
+      "matched_groups": [
+        "FACILITATION"
+      ],
+      "context_matches": [
+        "migrant"
+      ],
+      "high_value_matches": [
+        "trafficked kids during the Minneapolis ICE operation is not accurate. Officials stated they located 3,364 unaccompanied migrant"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
+    }
+  ],
+  "high_priority_intelligence": [
+    {
+      "id": 1611,
+      "source": "X",
+      "source_post_id": "2131610187308187936",
+      "author": "samjackson1341",
+      "language": "en",
+      "published_at": "2026-12-12T04:40:46Z",
+      "first_detected_at": "2026-12-12T04:41:52Z",
+      "last_detected_at": "2026-12-12T04:41:52Z",
+      "detection_count": 1,
+      "text": "@CatherineMihho @J_C_deVries Which country would migration be suitable to come from for you?Newly arrived migrants are not eligible for welfare? Once they are a PR they are Australian which can take up to 10 years to achieve. Humanitarian Visas are not a threat to your bubble.",
+      "text_excerpt": "@CatherineMihho @J_C_deVries Which country would migration be suitable to come from for you?Newly arrived migrants are not eligible for welfare? Once they are a PR they are Australian which can take up to 10 years to achieve. Humanitarian Visas are not a threat to your bubble.",
+      "url": "https://x.com/samjackson1341/status/2131610187308187936",
+      "source_url": "https://x.com/samjackson1341/status/2131610187308187936",
+      "primary_signal": "POLICY_SIGNAL",
+      "signal_type": "POLICY_SIGNAL",
+      "signal_mode": "DIRECT",
+      "signal_intent": "POLICY_CHANGE",
+      "priority": "MEDIUM",
+      "confidence": 0.79,
+      "score": 12.0,
+      "matched_signals": [
+        "POLICY_SIGNAL"
+      ],
+      "matched_phrases": [
+        [
+          "policy_signal",
+          "Humanitarian Visas"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "migrants",
+        "migration"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 35.65,
+      "analyst_priority": "LOW",
+      "related_posts_count": 1,
+      "related_post_ids": [
+        "2131610187308187936"
+      ],
+      "related_authors": [
+        "samjackson1341"
+      ],
+      "related_urls": [
+        "https://x.com/samjackson1341/status/2131610187308187936"
+      ],
+      "related_sources": [
+        "X"
+      ],
+      "independent_author_count": 1,
+      "platform_count": 1
+    }
+  ],
+  "information_signals": [
+    {
+      "timeline_id": "information:31155",
+      "timestamp": "2026-12-12T03:47:55Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2131596884439691534",
+      "author": "l_bohlman",
+      "url": "https://x.com/l_bohlman/status/2131596884439691534",
+      "source_url": "https://x.com/l_bohlman/status/2131596884439691534",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "deportation"
+      ],
+      "freshness_cues": [],
+      "text": "@ProjectLincoln @grok What do congressional records show about Democratic votes on H.R. 2 Secure the Border, the Laken Riley Act, the SAVE Act, and bills to deport illegal migrants convicted of sex offenses or fund ICE arrests and locating missing children?\n\nICE was created with bipartisan",
+      "text_excerpt": "@ProjectLincoln @grok What do congressional records show about Democratic votes on H.R. 2 Secure the Border, the Laken Riley Act, the SAVE Act, and bills to deport illegal migrants convicted of sex offenses or fund ICE arrests and locating missing children?\n\nICE was created with bipartisan",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-12T04:42:23Z",
+      "last_collected_at": "2026-12-12T04:42:23Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31160",
+      "timestamp": "2026-12-12T03:30:11Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2131592422039724345",
+      "author": "bradentonherald",
+      "url": "https://x.com/bradentonherald/status/2131592422039724345",
+      "source_url": "https://x.com/bradentonherald/status/2131592422039724345",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 30,
+      "information_score": 3,
+      "matched_information_cues": [
+        "boat",
+        "coast_guard",
+        "smuggling"
+      ],
+      "freshness_cues": [],
+      "text": "Coast Guard stops boat smuggling Chinese and Ecuadorian migrants, feds say https://t.co/gx942YhbLH",
+      "text_excerpt": "Coast Guard stops boat smuggling Chinese and Ecuadorian migrants, feds say https://t.co/gx942YhbLH",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-12T04:42:53Z",
+      "last_collected_at": "2026-12-12T04:42:53Z",
+      "collection_count": 1
+    }
+  ],
+  "last_archived_at": "2026-12-12T04:44:04.687559+00:00"
+}
