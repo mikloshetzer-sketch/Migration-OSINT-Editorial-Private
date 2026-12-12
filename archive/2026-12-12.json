@@ -155,6 +155,50 @@
       "text": "Nearly 1,500 Myanmar migrants arrived back home on Saturday, AFP journalists saw, the second group repatriated by sea from Malaysia, which has long offered sanctuary to Myanmar exiles but which this year is sending thousands of them home. \nhttps://t.co/DN69wgrAAo",
       "url": "https://x.com/AFP/status/2131720759198249019",
       "source_url": "https://x.com/AFP/status/2131720759198249019"
+    },
+    {
+      "id": 1066,
+      "event_id": 1066,
+      "source": "X",
+      "source_post_id": "2131853587118747733",
+      "author": "frantruth",
+      "published_at": "2026-12-12T20:47:57Z",
+      "collected_at": "2026-12-12T21:13:06Z",
+      "event_type": "DETENTION",
+      "signal_type": "DETENTION",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.5,
+      "event_confidence": 0.5,
+      "relevance_score": 10.0,
+      "text": "@jomickane Whatever you do, don't puncture that dinghy because a smuggling gang will complain and you'll be arrested, denied bail, and convicted for interrupting the French and British migrant invasion..",
+      "url": "https://x.com/frantruth/status/2131853587118747733",
+      "source_url": "https://x.com/frantruth/status/2131853587118747733"
+    },
+    {
+      "id": 1065,
+      "event_id": 1065,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_583d3154f7771fe4bcd7",
+      "author": null,
+      "published_at": "2026-12-12T03:30:50Z",
+      "collected_at": "2026-12-12T21:11:01Z",
+      "event_type": "DETENTION",
+      "signal_type": "DETENTION",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.5,
+      "event_confidence": 0.5,
+      "relevance_score": 10.0,
+      "text": "Migrants Detained at ICE’s Krome Center Protest With ‘SOS’ Sign https://www. telesurenglish.net/migrants-de tained-at-ices-krome-center-protest-with-sos-sign/",
+      "url": "https://www.telesurenglish.net/migrants-detained-at-ices-krome-center-protest-with-sos-sign/",
+      "source_url": "https://www.telesurenglish.net/migrants-detained-at-ices-krome-center-protest-with-sos-sign/"
     }
   ],
   "event_groups": [
@@ -244,6 +288,64 @@
       "average_confidence": 0.5,
       "created_at": "2026-12-12T04:43:56Z",
       "updated_at": "2026-12-12T04:43:56Z"
+    },
+    {
+      "id": 829,
+      "group_id": 829,
+      "event_type": "DETENTION",
+      "dominant_event_type": "DETENTION",
+      "title": "DETENTION",
+      "representative_text": "@jomickane Whatever you do, don't puncture that dinghy because a smuggling gang will complain and you'll be arrested, denied bail, and convicted for interrupting the French and British migrant invasion..",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "primary_location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "first_seen": "2026-12-12T20:47:57Z",
+      "last_seen": "2026-12-12T20:47:57Z",
+      "source_count": 1,
+      "sources_count": 1,
+      "source_types": [
+        "X"
+      ],
+      "sources": [
+        "X"
+      ],
+      "status": "ACTIVE",
+      "confidence": 0.5,
+      "average_confidence": 0.5,
+      "created_at": "2026-12-12T21:13:06Z",
+      "updated_at": "2026-12-12T21:13:06Z"
+    },
+    {
+      "id": 828,
+      "group_id": 828,
+      "event_type": "DETENTION",
+      "dominant_event_type": "DETENTION",
+      "title": "DETENTION",
+      "representative_text": "Migrants Detained at ICE’s Krome Center Protest With ‘SOS’ Sign https://www. telesurenglish.net/migrants-de tained-at-ices-krome-center-protest-with-sos-sign/",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "primary_location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "first_seen": "2026-12-12T03:30:50Z",
+      "last_seen": "2026-12-12T03:30:50Z",
+      "source_count": 1,
+      "sources_count": 1,
+      "source_types": [
+        "MASTODON"
+      ],
+      "sources": [
+        "MASTODON"
+      ],
+      "status": "ACTIVE",
+      "confidence": 0.5,
+      "average_confidence": 0.5,
+      "created_at": "2026-12-12T21:11:01Z",
+      "updated_at": "2026-12-12T21:11:01Z"
     }
   ],
   "influence_signals": [
@@ -394,6 +496,179 @@
       ],
       "high_value_matches": [
         "refugees, forcibly deporting them. Those who are not leaving"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1616,
+      "source": "X",
+      "source_post_id": "2131851306457289043",
+      "author": "grok",
+      "language": "en",
+      "published_at": "2026-12-12T20:38:53Z",
+      "first_detected_at": "2026-12-12T21:15:53Z",
+      "last_detected_at": "2026-12-12T21:15:53Z",
+      "detection_count": 1,
+      "text": "@huggi85070 @BasedSamParker @realstewpeters @RecTheRegime @jakeshieldsajj @ShieldsClips Genes transmit biological traits, not 20th-century political ideologies. Anglo-Saxon migrants from North Sea regions (now Germany/Denmark) arrived in Britain around 450 CE and became English long before modern Germany or Nazism existed. US founding stock was primarily English;",
+      "text_excerpt": "@huggi85070 @BasedSamParker @realstewpeters @RecTheRegime @jakeshieldsajj @ShieldsClips Genes transmit biological traits, not 20th-century political ideologies. Anglo-Saxon migrants from North Sea regions (now Germany/Denmark) arrived in Britain around 450 CE and became English long before modern Germany or Nazism existed. US founding stock was primarily English;",
+      "url": "https://x.com/grok/status/2131851306457289043",
+      "source_url": "https://x.com/grok/status/2131851306457289043",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 9.0,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrants from North Sea regions (now Germany/Denmark) arrived"
+        ],
+        [
+          "route",
+          "Sea"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT",
+        "ROUTE"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "migrants from North Sea regions (now Germany/Denmark) arrived"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 28.0,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1614,
+      "source": "X",
+      "source_post_id": "2131859109398163834",
+      "author": "AKAShaZsa",
+      "language": "en",
+      "published_at": "2026-12-12T21:09:54Z",
+      "first_detected_at": "2026-12-12T21:11:01Z",
+      "last_detected_at": "2026-12-12T21:11:01Z",
+      "detection_count": 1,
+      "text": "@Terryljohns67 It will take decades to fix where we are now, but the Chobani deal &amp; inevitable influx of Islamic “refugees” that will come with it will send us back to the Stone Age. Cannot &amp; will not accept that it can’t be stopped.",
+      "text_excerpt": "@Terryljohns67 It will take decades to fix where we are now, but the Chobani deal &amp; inevitable influx of Islamic “refugees” that will come with it will send us back to the Stone Age. Cannot &amp; will not accept that it can’t be stopped.",
+      "url": "https://x.com/AKAShaZsa/status/2131859109398163834",
+      "source_url": "https://x.com/AKAShaZsa/status/2131859109398163834",
+      "primary_signal": "PRESSURE_EARLY_WARNING",
+      "signal_type": "PRESSURE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "PRESSURE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.75,
+      "matched_signals": [
+        "PRESSURE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "pressure",
+          "influx"
+        ]
+      ],
+      "matched_groups": [
+        "PRESSURE"
+      ],
+      "context_matches": [
+        "refugees"
+      ],
+      "high_value_matches": [
+        "influx"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1615,
+      "source": "X",
+      "source_post_id": "2131855538623291659",
+      "author": "grok",
+      "language": "en",
+      "published_at": "2026-12-12T20:55:43Z",
+      "first_detected_at": "2026-12-12T21:15:53Z",
+      "last_detected_at": "2026-12-12T21:15:53Z",
+      "detection_count": 1,
+      "text": "@Solomon_Imhotep @JayyArrDot @bAnthonYsr @rolandsmartin The side-eye is fair. Haitian Revolution was a key driver of the 1803 Louisiana sale—Napoleon lost his Caribbean base and troops. Then ~10k Saint-Domingue refugees (via Cuba) arrived 1809-10, roughly doubling New Orleans and shaping its Creole culture, free people of color",
+      "text_excerpt": "@Solomon_Imhotep @JayyArrDot @bAnthonYsr @rolandsmartin The side-eye is fair. Haitian Revolution was a key driver of the 1803 Louisiana sale—Napoleon lost his Caribbean base and troops. Then ~10k Saint-Domingue refugees (via Cuba) arrived 1809-10, roughly doubling New Orleans and shaping its Creole culture, free people of color",
+      "url": "https://x.com/grok/status/2131855538623291659",
+      "source_url": "https://x.com/grok/status/2131855538623291659",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.75,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "facilitation",
+          "driver of the 1803 Louisiana sale—Napoleon lost his Caribbean base and troops. Then ~10k Saint-Domingue refugees"
+        ]
+      ],
+      "matched_groups": [
+        "FACILITATION"
+      ],
+      "context_matches": [
+        "refugees"
+      ],
+      "high_value_matches": [
+        "driver of the 1803 Louisiana sale—Napoleon lost his Caribbean base and troops. Then ~10k Saint-Domingue refugees"
       ],
       "signal_context_rejections": [],
       "migration_context": true,
@@ -578,6 +853,179 @@
       "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
       "priority_score": 21.7,
       "analyst_priority": "LOW"
+    },
+    {
+      "id": 1616,
+      "source": "X",
+      "source_post_id": "2131851306457289043",
+      "author": "grok",
+      "language": "en",
+      "published_at": "2026-12-12T20:38:53Z",
+      "first_detected_at": "2026-12-12T21:15:53Z",
+      "last_detected_at": "2026-12-12T21:15:53Z",
+      "detection_count": 1,
+      "text": "@huggi85070 @BasedSamParker @realstewpeters @RecTheRegime @jakeshieldsajj @ShieldsClips Genes transmit biological traits, not 20th-century political ideologies. Anglo-Saxon migrants from North Sea regions (now Germany/Denmark) arrived in Britain around 450 CE and became English long before modern Germany or Nazism existed. US founding stock was primarily English;",
+      "text_excerpt": "@huggi85070 @BasedSamParker @realstewpeters @RecTheRegime @jakeshieldsajj @ShieldsClips Genes transmit biological traits, not 20th-century political ideologies. Anglo-Saxon migrants from North Sea regions (now Germany/Denmark) arrived in Britain around 450 CE and became English long before modern Germany or Nazism existed. US founding stock was primarily English;",
+      "url": "https://x.com/grok/status/2131851306457289043",
+      "source_url": "https://x.com/grok/status/2131851306457289043",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 9.0,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrants from North Sea regions (now Germany/Denmark) arrived"
+        ],
+        [
+          "route",
+          "Sea"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT",
+        "ROUTE"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "migrants from North Sea regions (now Germany/Denmark) arrived"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 28.0,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1614,
+      "source": "X",
+      "source_post_id": "2131859109398163834",
+      "author": "AKAShaZsa",
+      "language": "en",
+      "published_at": "2026-12-12T21:09:54Z",
+      "first_detected_at": "2026-12-12T21:11:01Z",
+      "last_detected_at": "2026-12-12T21:11:01Z",
+      "detection_count": 1,
+      "text": "@Terryljohns67 It will take decades to fix where we are now, but the Chobani deal &amp; inevitable influx of Islamic “refugees” that will come with it will send us back to the Stone Age. Cannot &amp; will not accept that it can’t be stopped.",
+      "text_excerpt": "@Terryljohns67 It will take decades to fix where we are now, but the Chobani deal &amp; inevitable influx of Islamic “refugees” that will come with it will send us back to the Stone Age. Cannot &amp; will not accept that it can’t be stopped.",
+      "url": "https://x.com/AKAShaZsa/status/2131859109398163834",
+      "source_url": "https://x.com/AKAShaZsa/status/2131859109398163834",
+      "primary_signal": "PRESSURE_EARLY_WARNING",
+      "signal_type": "PRESSURE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "PRESSURE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.75,
+      "matched_signals": [
+        "PRESSURE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "pressure",
+          "influx"
+        ]
+      ],
+      "matched_groups": [
+        "PRESSURE"
+      ],
+      "context_matches": [
+        "refugees"
+      ],
+      "high_value_matches": [
+        "influx"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1615,
+      "source": "X",
+      "source_post_id": "2131855538623291659",
+      "author": "grok",
+      "language": "en",
+      "published_at": "2026-12-12T20:55:43Z",
+      "first_detected_at": "2026-12-12T21:15:53Z",
+      "last_detected_at": "2026-12-12T21:15:53Z",
+      "detection_count": 1,
+      "text": "@Solomon_Imhotep @JayyArrDot @bAnthonYsr @rolandsmartin The side-eye is fair. Haitian Revolution was a key driver of the 1803 Louisiana sale—Napoleon lost his Caribbean base and troops. Then ~10k Saint-Domingue refugees (via Cuba) arrived 1809-10, roughly doubling New Orleans and shaping its Creole culture, free people of color",
+      "text_excerpt": "@Solomon_Imhotep @JayyArrDot @bAnthonYsr @rolandsmartin The side-eye is fair. Haitian Revolution was a key driver of the 1803 Louisiana sale—Napoleon lost his Caribbean base and troops. Then ~10k Saint-Domingue refugees (via Cuba) arrived 1809-10, roughly doubling New Orleans and shaping its Creole culture, free people of color",
+      "url": "https://x.com/grok/status/2131855538623291659",
+      "source_url": "https://x.com/grok/status/2131855538623291659",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.75,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "facilitation",
+          "driver of the 1803 Louisiana sale—Napoleon lost his Caribbean base and troops. Then ~10k Saint-Domingue refugees"
+        ]
+      ],
+      "matched_groups": [
+        "FACILITATION"
+      ],
+      "context_matches": [
+        "refugees"
+      ],
+      "high_value_matches": [
+        "driver of the 1803 Louisiana sale—Napoleon lost his Caribbean base and troops. Then ~10k Saint-Domingue refugees"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
     }
   ],
   "high_priority_intelligence": [
@@ -713,6 +1161,82 @@
       ],
       "related_urls": [
         "https://x.com/mariajones0j/status/2131723420622790889"
+      ],
+      "related_sources": [
+        "X"
+      ],
+      "independent_author_count": 1,
+      "platform_count": 1
+    },
+    {
+      "id": 1616,
+      "source": "X",
+      "source_post_id": "2131851306457289043",
+      "author": "grok",
+      "language": "en",
+      "published_at": "2026-12-12T20:38:53Z",
+      "first_detected_at": "2026-12-12T21:15:53Z",
+      "last_detected_at": "2026-12-12T21:15:53Z",
+      "detection_count": 1,
+      "text": "@huggi85070 @BasedSamParker @realstewpeters @RecTheRegime @jakeshieldsajj @ShieldsClips Genes transmit biological traits, not 20th-century political ideologies. Anglo-Saxon migrants from North Sea regions (now Germany/Denmark) arrived in Britain around 450 CE and became English long before modern Germany or Nazism existed. US founding stock was primarily English;",
+      "text_excerpt": "@huggi85070 @BasedSamParker @realstewpeters @RecTheRegime @jakeshieldsajj @ShieldsClips Genes transmit biological traits, not 20th-century political ideologies. Anglo-Saxon migrants from North Sea regions (now Germany/Denmark) arrived in Britain around 450 CE and became English long before modern Germany or Nazism existed. US founding stock was primarily English;",
+      "url": "https://x.com/grok/status/2131851306457289043",
+      "source_url": "https://x.com/grok/status/2131851306457289043",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 9.0,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrants from North Sea regions (now Germany/Denmark) arrived"
+        ],
+        [
+          "route",
+          "Sea"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT",
+        "ROUTE"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "migrants from North Sea regions (now Germany/Denmark) arrived"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 28.0,
+      "analyst_priority": "LOW",
+      "related_posts_count": 1,
+      "related_post_ids": [
+        "2131851306457289043"
+      ],
+      "related_authors": [
+        "grok"
+      ],
+      "related_urls": [
+        "https://x.com/grok/status/2131851306457289043"
       ],
       "related_sources": [
         "X"
@@ -1170,9 +1694,274 @@
       "first_collected_at": "2026-12-12T12:15:34Z",
       "last_collected_at": "2026-12-12T12:15:34Z",
       "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31321",
+      "timestamp": "2026-12-12T21:01:43Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2131857051433505157",
+      "author": "JohnWil90389258",
+      "url": "https://x.com/JohnWil90389258/status/2131857051433505157",
+      "source_url": "https://x.com/JohnWil90389258/status/2131857051433505157",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 30,
+      "information_score": 3,
+      "matched_information_cues": [
+        "border",
+        "detention",
+        "deportation"
+      ],
+      "freshness_cues": [],
+      "text": "@Teaseryy Close the border, close the mosques, ban halal, end all benefits to migrants, detain, deport.",
+      "text_excerpt": "@Teaseryy Close the border, close the mosques, ban halal, end all benefits to migrants, detain, deport.",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-12T21:11:28Z",
+      "last_collected_at": "2026-12-12T21:11:28Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31338",
+      "timestamp": "2026-12-12T20:56:57Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2131855852088721692",
+      "author": "AU_HHS",
+      "url": "https://x.com/AU_HHS/status/2131855852088721692",
+      "source_url": "https://x.com/AU_HHS/status/2131855852088721692",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.6,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "smuggling",
+        "trafficking"
+      ],
+      "freshness_cues": [],
+      "text": "The @UNmigration High-Level Breakfast explored key priorities in global migration governance, incl. sustainable financing, combating human trafficking &amp; migrant smuggling, expanding regular migration pathways, early warning systems &amp;  improving access to reliable migration data.",
+      "text_excerpt": "The @UNmigration High-Level Breakfast explored key priorities in global migration governance, incl. sustainable financing, combating human trafficking &amp; migrant smuggling, expanding regular migration pathways, early warning systems &amp;  improving access to reliable migration data.",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-12T21:13:05Z",
+      "last_collected_at": "2026-12-12T21:13:05Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31324",
+      "timestamp": "2026-12-12T20:40:01Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2131851588914352268",
+      "author": "TurkishMinuteTM",
+      "url": "https://x.com/TurkishMinuteTM/status/2131851588914352268",
+      "source_url": "https://x.com/TurkishMinuteTM/status/2131851588914352268",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "boat"
+      ],
+      "freshness_cues": [],
+      "text": "Yazidi boy found dead after migrant boat sank on Turkey-Greece border: father https://t.co/x2WYE0q7Q2",
+      "text_excerpt": "Yazidi boy found dead after migrant boat sank on Turkey-Greece border: father https://t.co/x2WYE0q7Q2",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-12T21:11:28Z",
+      "last_collected_at": "2026-12-12T21:11:28Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31327",
+      "timestamp": "2026-12-12T17:26:01Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2131802768566284449",
+      "author": "voiceofafricnss",
+      "url": "https://x.com/voiceofafricnss/status/2131802768566284449",
+      "source_url": "https://x.com/voiceofafricnss/status/2131802768566284449",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 50,
+      "information_score": 5,
+      "matched_information_cues": [
+        "boat",
+        "vessel",
+        "sea",
+        "interception",
+        "rescue"
+      ],
+      "freshness_cues": [],
+      "text": "The rescue group Sea-Watch has accused Libyan vessels of carrying out a \"brutal\" interception of a migrant boat. The available information does not give the date, location, number of people aboard or any Libyan response, so this account is limited to…\n\nhttps://t.co/Ds8bOYH2RD https://t.co/EzItEHJPtg",
+      "text_excerpt": "The rescue group Sea-Watch has accused Libyan vessels of carrying out a \"brutal\" interception of a migrant boat. The available information does not give the date, location, number of people aboard or any Libyan response, so this account is limited to…\n\nhttps://t.co/Ds8bOYH2RD https://t.co/EzItEHJPtg",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-12T21:11:51Z",
+      "last_collected_at": "2026-12-12T21:11:51Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31331",
+      "timestamp": "2026-12-12T13:30:13Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2131743427637154128",
+      "author": "MiamiHerald",
+      "url": "https://x.com/MiamiHerald/status/2131743427637154128",
+      "source_url": "https://x.com/MiamiHerald/status/2131743427637154128",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 30,
+      "information_score": 3,
+      "matched_information_cues": [
+        "boat",
+        "coast_guard",
+        "smuggling"
+      ],
+      "freshness_cues": [],
+      "text": "Coast Guard stops boat smuggling Chinese and Ecuadorian migrants, feds say https://t.co/HA46FlLmLi",
+      "text_excerpt": "Coast Guard stops boat smuggling Chinese and Ecuadorian migrants, feds say https://t.co/HA46FlLmLi",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-12T21:11:51Z",
+      "last_collected_at": "2026-12-12T21:11:51Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31332",
+      "timestamp": "2026-12-12T12:47:26Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2131732660225728927",
+      "author": "ernunnos",
+      "url": "https://x.com/ernunnos/status/2131732660225728927",
+      "source_url": "https://x.com/ernunnos/status/2131732660225728927",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "boat",
+        "coast_guard"
+      ],
+      "freshness_cues": [],
+      "text": "@35mmAmerican \"Guys like this\" are never patriots. Say you get a job in the Coast Guard. President AOC says you must let the drug boats and the boats full of fighting-age male \"refugees\" pass.\n\nWill you resign?\n\nOf course not. You're moving with purpose, and your purpose is two government",
+      "text_excerpt": "@35mmAmerican \"Guys like this\" are never patriots. Say you get a job in the Coast Guard. President AOC says you must let the drug boats and the boats full of fighting-age male \"refugees\" pass.\n\nWill you resign?\n\nOf course not. You're moving with purpose, and your purpose is two government",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-12T21:11:51Z",
+      "last_collected_at": "2026-12-12T21:11:51Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31333",
+      "timestamp": "2026-12-12T12:30:40Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2131728441380860044",
+      "author": "Audrakat",
+      "url": "https://x.com/Audrakat/status/2131728441380860044",
+      "source_url": "https://x.com/Audrakat/status/2131728441380860044",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 30,
+      "information_score": 3,
+      "matched_information_cues": [
+        "boat",
+        "coast_guard",
+        "smuggling"
+      ],
+      "freshness_cues": [],
+      "text": "Coast Guard stops boat smuggling Chinese and Ecuadorian migrants, feds say https://t.co/3wLVVqRDla",
+      "text_excerpt": "Coast Guard stops boat smuggling Chinese and Ecuadorian migrants, feds say https://t.co/3wLVVqRDla",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-12T21:11:51Z",
+      "last_collected_at": "2026-12-12T21:11:51Z",
+      "collection_count": 1
     }
   ],
-  "last_archived_at": "2026-12-12T12:19:06.395179+00:00",
+  "last_archived_at": "2026-12-12T21:15:59.469528+00:00",
   "telegram_posts": [
     {
       "source": "TELEGRAM",
