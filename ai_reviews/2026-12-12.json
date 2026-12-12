@@ -485,6 +485,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-12T12:20:03.654707+00:00"
+    },
+    "group:829": {
+      "hu_text": "Ne szúrjátok ki a gumicsónakot, mert egy csempészbandák panaszt tesznek, és letartóztatnak, elutasítják a óvadékot, és elítélnek a francia és brit migráns invázió megakadályozásáért.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy vélemény vagy tanács, amely nem tartalmaz konkrét tényállítást, így nem ellenőrizhető tényként.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T21:16:19.927259+00:00"
+    },
+    "information:31321": {
+      "hu_text": "Zárják le a határt, zárják be a mecseteket, tiltsák be a halal-t, szüntessék meg a migránsoknak járó juttatásokat, tartóztassák le és deportálják őket.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy politikai vélemény vagy követelés, nem tényállítás, ezért nem ellenőrizhető.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T21:16:19.927276+00:00"
+    },
+    "information:31324": {
+      "hu_text": "Egy jezidi fiú holtan találtak a Törökország-Görögország határán elsüllyedt migránshajó után: az apa elmondása szerint.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az állítás egy tragikus eseményről szól, de nincs megerősített forrás vagy részletes információ, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T21:16:19.927281+00:00"
+    },
+    "information:31327": {
+      "hu_text": "A Sea-Watch mentőcsoport azt állítja, hogy líbiai hajók brutális módon akadályoztak meg egy migránshajót. Az elérhető információk nem tartalmazzák az esemény dátumát, helyszínét, az utasok számát vagy líbiai választ, így a beszámoló korlátozott.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás részleges információkon alapul, és hiányoznak a fontos részletek, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T21:16:19.927283+00:00"
+    },
+    "information:31331": {
+      "hu_text": "A parti őrség megállított egy hajót, amely kínai és ecuadori migránsokat csempészett, közölték a szövetségi hatóságok.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás egy konkrét határbiztonsági eseményről szól, de nincs megerősített forrás vagy további bizonyíték, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T21:16:19.927286+00:00"
+    },
+    "group:828": {
+      "hu_text": "Migránsok az ICE Krome Központjában fogva tartva tiltakoznak egy 'SOS' feliratú táblával.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés egy konkrét eseményről számol be, de nincs elegendő bizonyíték a hitelesítéshez. A forrás nem ellenőrzött, ezért az állítás ellenőrzése szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-12T21:16:25.422930+00:00"
     }
   },
   "legacy_reviews": {}
