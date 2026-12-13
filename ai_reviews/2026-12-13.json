@@ -67,6 +67,73 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-13T09:27:25.573828+00:00"
+    },
+    "information:31391": {
+      "hu_text": "Az RNLI (Royal National Lifeboat Institution) jótékonysági parti őrségként menti a migránsokat csónakokból. Bár katonai helikopterek könnyen megsemmisíthetnék a csónakokat, a hadsereg nem ölne meg embereket ilyen járművekben.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítások részben vélemények és feltételezések, nincs konkrét bizonyíték a katonai erő alkalmazására vagy annak hiányára.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-13T09:27:44.386473+00:00"
+    },
+    "information:31407": {
+      "hu_text": "A nemzetközi szervezett bűnözés, amely országokon átívelő hálózatokat foglal magában anyagi haszonszerzés céljából, egyre nagyobb fenyegetést jelent Nigéria gazdasági fejlődésére, nemzetbiztonságára, politikai stabilitására és társadalmi jólétére, különösen az emberkereskedelem terén.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az állítás általános, de releváns információkat tartalmaz a migrációval összefüggő bűnözésről, azonban nincs konkrét bizonyíték a megadott forrás alapján.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-13T09:27:44.386492+00:00"
+    },
+    "information:31412": {
+      "hu_text": "Az erőszakos zavargásokat kiváltó pletykák szerint a támadó egy friss muszlim csónakos migráns volt, de ez hamis információ. A támadó Cardiffban született 2006-ban, ruandai szülők gyermekeként, akik korábban menedékjogot kaptak, így brit állampolgár születése révén.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az állítás cáfolja a közösségi médiában terjedő hamis híreket, de további hiteles források szükségesek a teljes igazoláshoz.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-13T09:27:44.386496+00:00"
+    },
+    "information:31415": {
+      "hu_text": "Axel Rudakubana Cardiffban született 2006-ban, brit állampolgár születése révén. A zavargásokat kiváltó hamis állítások szerint ő egy friss muszlim migráns vagy csónakos érkező volt, ami nem igaz. Szülei korábbi menedékjoga nem teszi őt migránssá.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az állítás a közösségi médiában terjedő téves információk cáfolata, de további ellenőrzés szükséges a hitelesség megerősítéséhez.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-13T09:27:44.386499+00:00"
+    },
+    "record:2131940971713851740": {
+      "hu_text": "A kormányt kérdések érik a kis csónakos átkelések kezelésével kapcsolatban, kritikusok szerint a tengeren elfogott migránsokat nem tartóztatják le, így újra megpróbálhatják az utat.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az állítás kormányzati politikával kapcsolatos kritikát fogalmaz meg, de nincs konkrét bizonyíték a bemenetben a tényleges gyakorlatra.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-13T09:27:44.386501+00:00"
+    },
+    "record:2132042524449468507": {
+      "hu_text": "Ez az esemény sok reakciót váltott ki, és helyesen. Örülök, hogy támogatod ezt a tisztet. Amit mondott, úgy tűnik, visszhangozza a kormány által az illegálisan érkező migránsoknak kiadott tájékoztatót, amely a \"viselkedésről\" szól. Mi a különbség?",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás egy társadalmi diskurzust tükröz, amely a kormányzati kommunikáció és a rendőri intézkedések közötti párhuzamot vizsgálja, de nincs konkrét bizonyíték.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-13T09:27:44.386505+00:00"
     }
-  }
+  },
+  "legacy_reviews": {}
 }
