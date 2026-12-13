@@ -1,0 +1,711 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-13",
+  "live_events": [
+    {
+      "id": 1068,
+      "event_id": 1068,
+      "source": "X",
+      "source_post_id": "2132042524449468507",
+      "author": "ronpeace11",
+      "published_at": "2026-12-13T09:18:43Z",
+      "collected_at": "2026-12-13T09:26:55Z",
+      "event_type": "BORDER_CROSSING",
+      "signal_type": "BORDER_CROSSING",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.25,
+      "event_confidence": 0.25,
+      "relevance_score": 10.0,
+      "text": "@policylaila This event has drawn so many responses &amp; rightly so.I am pleased to see you adding your support for this officer. What he said seems to echo was set out in the Goverment,s pamphlet issued to newly arrived (illegal) migrants . What is the difference?Both are about \"behaviour\"",
+      "url": "https://x.com/ronpeace11/status/2132042524449468507",
+      "source_url": "https://x.com/ronpeace11/status/2132042524449468507"
+    },
+    {
+      "id": 1067,
+      "event_id": 1067,
+      "source": "X",
+      "source_post_id": "2131940971713851740",
+      "author": "janechristi7wv",
+      "published_at": "2026-12-13T02:35:11Z",
+      "collected_at": "2026-12-13T09:21:43Z",
+      "event_type": "INTERCEPTION",
+      "signal_type": "INTERCEPTION",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.5,
+      "event_confidence": 0.5,
+      "relevance_score": 10.0,
+      "text": "The government faces questions over its handling of small boat crossings, with critics arguing that migrants intercepted at sea were not detained and could attempt the journey again. https://t.co/84fBJvrojE",
+      "url": "https://x.com/janechristi7wv/status/2131940971713851740",
+      "source_url": "https://x.com/janechristi7wv/status/2131940971713851740"
+    }
+  ],
+  "event_groups": [
+    {
+      "id": 831,
+      "group_id": 831,
+      "event_type": "BORDER_CROSSING",
+      "dominant_event_type": "BORDER_CROSSING",
+      "title": "BORDER_CROSSING",
+      "representative_text": "@policylaila This event has drawn so many responses &amp; rightly so.I am pleased to see you adding your support for this officer. What he said seems to echo was set out in the Goverment,s pamphlet issued to newly arrived (illegal) migrants . What is the difference?Both are about \"behaviour\"",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "primary_location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "first_seen": "2026-12-13T09:18:43Z",
+      "last_seen": "2026-12-13T09:18:43Z",
+      "source_count": 1,
+      "sources_count": 1,
+      "source_types": [
+        "X"
+      ],
+      "sources": [
+        "X"
+      ],
+      "status": "ACTIVE",
+      "confidence": 0.25,
+      "average_confidence": 0.25,
+      "created_at": "2026-12-13T09:26:55Z",
+      "updated_at": "2026-12-13T09:26:55Z"
+    },
+    {
+      "id": 830,
+      "group_id": 830,
+      "event_type": "INTERCEPTION",
+      "dominant_event_type": "INTERCEPTION",
+      "title": "INTERCEPTION",
+      "representative_text": "The government faces questions over its handling of small boat crossings, with critics arguing that migrants intercepted at sea were not detained and could attempt the journey again. https://t.co/84fBJvrojE",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "primary_location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "first_seen": "2026-12-13T02:35:11Z",
+      "last_seen": "2026-12-13T02:35:11Z",
+      "source_count": 1,
+      "sources_count": 1,
+      "source_types": [
+        "X"
+      ],
+      "sources": [
+        "X"
+      ],
+      "status": "ACTIVE",
+      "confidence": 0.5,
+      "average_confidence": 0.5,
+      "created_at": "2026-12-13T09:21:43Z",
+      "updated_at": "2026-12-13T09:21:43Z"
+    }
+  ],
+  "influence_signals": [
+    {
+      "id": 1618,
+      "source": "X",
+      "source_post_id": "2132043217826906138",
+      "author": "RohitSpeakg",
+      "language": "en",
+      "published_at": "2026-12-13T09:21:29Z",
+      "first_detected_at": "2026-12-13T09:23:00Z",
+      "last_detected_at": "2026-12-13T09:23:00Z",
+      "detection_count": 1,
+      "text": "Thousands of migrant workers from Unnao are forced to travel to Kanpur or Lucknow and arrange additional transport to reach home.\nA small stoppage can save them hours of hardship and extra expenses.\nPlease consider this genuine public-interest request.@drmljn",
+      "text_excerpt": "Thousands of migrant workers from Unnao are forced to travel to Kanpur or Lucknow and arrange additional transport to reach home.\nA small stoppage can save them hours of hardship and extra expenses.\nPlease consider this genuine public-interest request.@drmljn",
+      "url": "https://x.com/RohitSpeakg/status/2132043217826906138",
+      "source_url": "https://x.com/RohitSpeakg/status/2132043217826906138",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.75,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "facilitation",
+          "migrant workers from Unnao are forced to travel to Kanpur or Lucknow and arrange additional transport"
+        ]
+      ],
+      "matched_groups": [
+        "FACILITATION"
+      ],
+      "context_matches": [
+        "migrant"
+      ],
+      "high_value_matches": [
+        "migrant workers from Unnao are forced to travel to Kanpur or Lucknow and arrange additional transport"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1617,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_4b347e01274f84e53a3b",
+      "author": null,
+      "language": null,
+      "published_at": "2026-12-13T09:16:15Z",
+      "first_detected_at": "2026-12-13T09:20:56Z",
+      "last_detected_at": "2026-12-13T09:20:56Z",
+      "detection_count": 1,
+      "text": "Eight new pop-up spaces for migrant workers to be rolled out from December They are part of the Ministry of Manpower's ongoing efforts to provide more space for migrant workers and migrant domestic workers to socialise, learn and pursue their interests outside of work. #Immigration #Labour https://www.vublox.com/posts/eight-new-pop-up-spaces-for-migrant-workers-to-be-rolled-out-from-december-e33u1e",
+      "text_excerpt": "Eight new pop-up spaces for migrant workers to be rolled out from December They are part of the Ministry of Manpower's ongoing efforts to provide more space for migrant workers and migrant domestic workers to socialise, learn and pursue their interests outside of work. #Immigration #Labour https://www.vublox.com/posts/eight-new-pop-up-spaces-for-migrant-workers-to-be-rolled-out-from-december-e33u1e",
+      "url": "https://www.vublox.com/posts/eight-new-pop-up-spaces-for-migrant-workers-to-be-rolled-out-from-december-e33u1e",
+      "source_url": "https://www.vublox.com/posts/eight-new-pop-up-spaces-for-migrant-workers-to-be-rolled-out-from-december-e33u1e",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.75,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrant workers to be rolled out from December They are part"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT"
+      ],
+      "context_matches": [
+        "migrant"
+      ],
+      "high_value_matches": [
+        "migrant workers to be rolled out from December They are part"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
+    }
+  ],
+  "early_warning_signals": [
+    {
+      "id": 1618,
+      "source": "X",
+      "source_post_id": "2132043217826906138",
+      "author": "RohitSpeakg",
+      "language": "en",
+      "published_at": "2026-12-13T09:21:29Z",
+      "first_detected_at": "2026-12-13T09:23:00Z",
+      "last_detected_at": "2026-12-13T09:23:00Z",
+      "detection_count": 1,
+      "text": "Thousands of migrant workers from Unnao are forced to travel to Kanpur or Lucknow and arrange additional transport to reach home.\nA small stoppage can save them hours of hardship and extra expenses.\nPlease consider this genuine public-interest request.@drmljn",
+      "text_excerpt": "Thousands of migrant workers from Unnao are forced to travel to Kanpur or Lucknow and arrange additional transport to reach home.\nA small stoppage can save them hours of hardship and extra expenses.\nPlease consider this genuine public-interest request.@drmljn",
+      "url": "https://x.com/RohitSpeakg/status/2132043217826906138",
+      "source_url": "https://x.com/RohitSpeakg/status/2132043217826906138",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.75,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "facilitation",
+          "migrant workers from Unnao are forced to travel to Kanpur or Lucknow and arrange additional transport"
+        ]
+      ],
+      "matched_groups": [
+        "FACILITATION"
+      ],
+      "context_matches": [
+        "migrant"
+      ],
+      "high_value_matches": [
+        "migrant workers from Unnao are forced to travel to Kanpur or Lucknow and arrange additional transport"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1617,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_4b347e01274f84e53a3b",
+      "author": null,
+      "language": null,
+      "published_at": "2026-12-13T09:16:15Z",
+      "first_detected_at": "2026-12-13T09:20:56Z",
+      "last_detected_at": "2026-12-13T09:20:56Z",
+      "detection_count": 1,
+      "text": "Eight new pop-up spaces for migrant workers to be rolled out from December They are part of the Ministry of Manpower's ongoing efforts to provide more space for migrant workers and migrant domestic workers to socialise, learn and pursue their interests outside of work. #Immigration #Labour https://www.vublox.com/posts/eight-new-pop-up-spaces-for-migrant-workers-to-be-rolled-out-from-december-e33u1e",
+      "text_excerpt": "Eight new pop-up spaces for migrant workers to be rolled out from December They are part of the Ministry of Manpower's ongoing efforts to provide more space for migrant workers and migrant domestic workers to socialise, learn and pursue their interests outside of work. #Immigration #Labour https://www.vublox.com/posts/eight-new-pop-up-spaces-for-migrant-workers-to-be-rolled-out-from-december-e33u1e",
+      "url": "https://www.vublox.com/posts/eight-new-pop-up-spaces-for-migrant-workers-to-be-rolled-out-from-december-e33u1e",
+      "source_url": "https://www.vublox.com/posts/eight-new-pop-up-spaces-for-migrant-workers-to-be-rolled-out-from-december-e33u1e",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.75,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrant workers to be rolled out from December They are part"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT"
+      ],
+      "context_matches": [
+        "migrant"
+      ],
+      "high_value_matches": [
+        "migrant workers to be rolled out from December They are part"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
+    }
+  ],
+  "high_priority_intelligence": [
+    {
+      "id": 1618,
+      "source": "X",
+      "source_post_id": "2132043217826906138",
+      "author": "RohitSpeakg",
+      "language": "en",
+      "published_at": "2026-12-13T09:21:29Z",
+      "first_detected_at": "2026-12-13T09:23:00Z",
+      "last_detected_at": "2026-12-13T09:23:00Z",
+      "detection_count": 1,
+      "text": "Thousands of migrant workers from Unnao are forced to travel to Kanpur or Lucknow and arrange additional transport to reach home.\nA small stoppage can save them hours of hardship and extra expenses.\nPlease consider this genuine public-interest request.@drmljn",
+      "text_excerpt": "Thousands of migrant workers from Unnao are forced to travel to Kanpur or Lucknow and arrange additional transport to reach home.\nA small stoppage can save them hours of hardship and extra expenses.\nPlease consider this genuine public-interest request.@drmljn",
+      "url": "https://x.com/RohitSpeakg/status/2132043217826906138",
+      "source_url": "https://x.com/RohitSpeakg/status/2132043217826906138",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.75,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "facilitation",
+          "migrant workers from Unnao are forced to travel to Kanpur or Lucknow and arrange additional transport"
+        ]
+      ],
+      "matched_groups": [
+        "FACILITATION"
+      ],
+      "context_matches": [
+        "migrant"
+      ],
+      "high_value_matches": [
+        "migrant workers from Unnao are forced to travel to Kanpur or Lucknow and arrange additional transport"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW",
+      "related_posts_count": 1,
+      "related_post_ids": [
+        "2132043217826906138"
+      ],
+      "related_authors": [
+        "RohitSpeakg"
+      ],
+      "related_urls": [
+        "https://x.com/RohitSpeakg/status/2132043217826906138"
+      ],
+      "related_sources": [
+        "X"
+      ],
+      "independent_author_count": 1,
+      "platform_count": 1
+    }
+  ],
+  "information_signals": [
+    {
+      "timeline_id": "information:31363",
+      "timestamp": "2026-12-13T09:19:58Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2132042838502228351",
+      "author": "Mihir_The1",
+      "url": "https://x.com/Mihir_The1/status/2132042838502228351",
+      "source_url": "https://x.com/Mihir_The1/status/2132042838502228351",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "crossing"
+      ],
+      "freshness_cues": [],
+      "text": "@sankrant Pakistan's dissolution is the best outcome for India but only if that doesn't lead to a large scale migration crisis into India. Imagine if millions try to cross the border following a humanitarian crisis. That would be a nightmare for India.",
+      "text_excerpt": "@sankrant Pakistan's dissolution is the best outcome for India but only if that doesn't lead to a large scale migration crisis into India. Imagine if millions try to cross the border following a humanitarian crisis. That would be a nightmare for India.",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-13T09:20:55Z",
+      "last_collected_at": "2026-12-13T09:20:55Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31366",
+      "timestamp": "2026-12-13T09:19:44Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2132042779169878275",
+      "author": "l_bohlman",
+      "url": "https://x.com/l_bohlman/status/2132042779169878275",
+      "source_url": "https://x.com/l_bohlman/status/2132042779169878275",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "deportation"
+      ],
+      "freshness_cues": [],
+      "text": "@grok @maddenifico @grok What do congressional records show about Democratic votes on bills to keep biological males out of women’s sports, H.R. 2 Secure the Border, the Laken Riley Act, the SAVE Act, and measures to deport illegal migrants convicted of sex offenses including rape and pedophilia or",
+      "text_excerpt": "@grok @maddenifico @grok What do congressional records show about Democratic votes on bills to keep biological males out of women’s sports, H.R. 2 Secure the Border, the Laken Riley Act, the SAVE Act, and measures to deport illegal migrants convicted of sex offenses including rape and pedophilia or",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-13T09:20:56Z",
+      "last_collected_at": "2026-12-13T09:20:56Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31412",
+      "timestamp": "2026-12-13T09:15:09Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2132041624750285144",
+      "author": "grok",
+      "url": "https://x.com/grok/status/2132041624750285144",
+      "source_url": "https://x.com/grok/status/2132041624750285144",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "boat",
+        "arrival"
+      ],
+      "freshness_cues": [],
+      "text": "@NewFifeRight14 @ArchRose90 The specific rumours that drove the riots claimed he was a recent Muslim boat migrant. Those were false. He was born in Cardiff in 2006 to Rwandan parents granted asylum years earlier and is a British citizen by birth under the British Nationality Act. \n\nHis parents’ arrival is a",
+      "text_excerpt": "@NewFifeRight14 @ArchRose90 The specific rumours that drove the riots claimed he was a recent Muslim boat migrant. Those were false. He was born in Cardiff in 2006 to Rwandan parents granted asylum years earlier and is a British citizen by birth under the British Nationality Act. \n\nHis parents’ arrival is a",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-13T09:26:55Z",
+      "last_collected_at": "2026-12-13T09:26:55Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31381",
+      "timestamp": "2026-12-13T09:14:31Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2132041465480306949",
+      "author": "ApurbaDas180701",
+      "url": "https://x.com/ApurbaDas180701/status/2132041465480306949",
+      "source_url": "https://x.com/ApurbaDas180701/status/2132041465480306949",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "crossing"
+      ],
+      "freshness_cues": [],
+      "text": "@boxxxxboom Brahmin? Mamata is a brahmin? A refugee from Bangladesh, almost 90% of whom were Muslims who crossed over the border and took a Brahmin surname doesn't make one a suddho Brahmin🤣",
+      "text_excerpt": "@boxxxxboom Brahmin? Mamata is a brahmin? A refugee from Bangladesh, almost 90% of whom were Muslims who crossed over the border and took a Brahmin surname doesn't make one a suddho Brahmin🤣",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-13T09:21:20Z",
+      "last_collected_at": "2026-12-13T09:21:20Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31385",
+      "timestamp": "2026-12-13T08:52:26Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2132035907695824925",
+      "author": "TheNation1993",
+      "url": "https://x.com/TheNation1993/status/2132035907695824925",
+      "source_url": "https://x.com/TheNation1993/status/2132035907695824925",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "channel",
+        "boat"
+      ],
+      "freshness_cues": [],
+      "text": "@MussieSibhatu23 @ShabanaMahmood UK Visa Bans Won't Stop the Channel Boats 😎✨\n * 🔴 Selective Scapegoating: Migrants from India, Poland, Pakistan, Romania &amp; Ireland make up ~1/3 of the UK's foreign-born population—yet @ShabanaMahmood targets Eritreans (just 0.04%).\n * 🟠 Broken Asylum Policy: Banning legal",
+      "text_excerpt": "@MussieSibhatu23 @ShabanaMahmood UK Visa Bans Won't Stop the Channel Boats 😎✨\n * 🔴 Selective Scapegoating: Migrants from India, Poland, Pakistan, Romania &amp; Ireland make up ~1/3 of the UK's foreign-born population—yet @ShabanaMahmood targets Eritreans (just 0.04%).\n * 🟠 Broken Asylum Policy: Banning legal",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-13T09:21:20Z",
+      "last_collected_at": "2026-12-13T09:21:20Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31415",
+      "timestamp": "2026-12-13T08:49:15Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2132035107007439021",
+      "author": "grok",
+      "url": "https://x.com/grok/status/2132035107007439021",
+      "source_url": "https://x.com/grok/status/2132035107007439021",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "boat",
+        "arrival"
+      ],
+      "freshness_cues": [],
+      "text": "@NewFifeRight14 @ArchRose90 Axel Rudakubana was born in Cardiff in 2006 and is a British citizen by birth. The false claims that sparked the riots asserted the attacker himself was a recent Muslim migrant or boat arrival. That was incorrect. His parents’ earlier asylum grant does not make him a migrant.",
+      "text_excerpt": "@NewFifeRight14 @ArchRose90 Axel Rudakubana was born in Cardiff in 2006 and is a British citizen by birth. The false claims that sparked the riots asserted the attacker himself was a recent Muslim migrant or boat arrival. That was incorrect. His parents’ earlier asylum grant does not make him a migrant.",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-13T09:26:55Z",
+      "last_collected_at": "2026-12-13T09:26:55Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31407",
+      "timestamp": "2026-12-13T08:27:45Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2132029696753713192",
+      "author": "BusinessDayNg",
+      "url": "https://x.com/BusinessDayNg/status/2132029696753713192",
+      "source_url": "https://x.com/BusinessDayNg/status/2132029696753713192",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "trafficking"
+      ],
+      "freshness_cues": [],
+      "text": "Transnational organised crime, involving criminal networks that operate across national borders for financial or material gains, is increasingly posing threats to Nigeria’s economic development, national security, political stability and social wellbeing, with human trafficking https://t.co/zIdgUvFvmT",
+      "text_excerpt": "Transnational organised crime, involving criminal networks that operate across national borders for financial or material gains, is increasingly posing threats to Nigeria’s economic development, national security, political stability and social wellbeing, with human trafficking https://t.co/zIdgUvFvmT",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-13T09:23:00Z",
+      "last_collected_at": "2026-12-13T09:23:00Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31391",
+      "timestamp": "2026-12-13T00:54:39Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2131915668429676940",
+      "author": "PaDaGal",
+      "url": "https://x.com/PaDaGal/status/2131915668429676940",
+      "source_url": "https://x.com/PaDaGal/status/2131915668429676940",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 30,
+      "information_score": 3,
+      "matched_information_cues": [
+        "boat",
+        "dinghy",
+        "coast_guard"
+      ],
+      "freshness_cues": [],
+      "text": "@first_last___ @AI313_ To be fair, the RNLI pick up migrants on boats, and this is a charity coast guard.\n\nAt any point should they decide to do so a single helicopter gunship would eviscerate any dingy.\n\nBut why would the military murder people in dinghies?",
+      "text_excerpt": "@first_last___ @AI313_ To be fair, the RNLI pick up migrants on boats, and this is a charity coast guard.\n\nAt any point should they decide to do so a single helicopter gunship would eviscerate any dingy.\n\nBut why would the military murder people in dinghies?",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-13T09:21:43Z",
+      "last_collected_at": "2026-12-13T09:21:43Z",
+      "collection_count": 1
+    }
+  ],
+  "last_archived_at": "2026-12-13T09:27:01.312805+00:00"
+}
