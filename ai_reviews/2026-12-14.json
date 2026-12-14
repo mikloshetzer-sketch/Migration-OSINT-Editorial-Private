@@ -452,6 +452,50 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-14T16:34:11.419421+00:00"
+    },
+    "telegram:1604168769:13031": {
+      "hu_text": "Oroszországban a hivatalos ünnep- és pihenőnapokon dolgozók bérének háromszorosára emelése lehetséges. Jelenleg az ilyen napokon legalább kétszeres bér jár.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés egy törvényjavaslatról szól, de nincs megerősített forrás vagy hivatalos közlés, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-14T16:34:23.439997+00:00"
+    },
+    "telegram:1604168769:13032": {
+      "hu_text": "Oroszországban 80 ezer külföldi állampolgárt katonai nyilvántartásba vettek, közülük 20 ezret már katonai szolgálatra is behívtak.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A számadatok fontosak a migráció és katonai szolgálat összefüggéseiben, de nincs hivatalos megerősítés, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-14T16:34:23.440013+00:00"
+    },
+    "telegram:1980940690:16917": {
+      "hu_text": "Oxfordban egy migránscsoport felgyújtott egy 756 éves történelmi templomot, gyűlöletkeltő keresztényellenes graffiti feliratokat hagyva, majd elmenekültek. A helyi hatóságok vizsgálatot indítottak, de a lakosok nem hiszik, hogy bárkit is megtalálnak.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Súlyos állítás gyűlöletkeltő cselekményről, de nincs megerősített forrás vagy hivatalos jelentés, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-14T16:34:23.440017+00:00"
+    },
+    "telegram:2769077622:246": {
+      "hu_text": "Spanyolországban a PP és Vox pártok a múlt héten a honosítás és szavazati jog kérdésével foglalkoztak. A PP képviselője javasolta, hogy a spanyol állampolgárság ne járjon automatikusan szavazati joggal, különösen a külföldön élők esetében. A Vox párt csalás gyanúját vizsgálná a közelmúltban kiadott állampolgárságoknál, és módosítaná a külföldi szavazás szabályait. Jelenleg ezek csak nyilatkozatok, nem törvényjavaslatok, a kormány még nem alakult meg. Emellett Alicantéban nyolc embert tartóztattak le, akik hamis bérleti szerződéseket adtak el migránsoknak, hogy hamis lakcímbejelentést készítsenek nekik.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos politikai és jogi témákat érint, de a bejegyzés nem hivatalos forrásból származik, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-14T16:34:23.440021+00:00"
     }
   },
   "legacy_reviews": {}
