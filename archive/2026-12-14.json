@@ -1,0 +1,876 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "live_events": [
+    {
+      "id": 1069,
+      "event_id": 1069,
+      "source": "TELEGRAM",
+      "source_post_id": "1604168769:13014",
+      "author": "migrantlar24",
+      "published_at": "2026-12-13T13:02:52Z",
+      "collected_at": "2026-12-14T01:27:11Z",
+      "event_type": "DETENTION",
+      "signal_type": "DETENTION",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.25,
+      "event_confidence": 0.25,
+      "relevance_score": 10.0,
+      "text": "Орёлда ноқонуний ишлаган мигрантлар ушланди\n\nОрёл шаҳридаги қурилиш майдончасида ўтказилган рейд давомида 8 нафар чет эл фуқароси тегишли ҳужжатларсиз ишлагани аниқланди ва улар мамлакатдан чиқариб юбориш учун махсус марказга жойлаштирилди. Ноқонуний ишчиларни ёллашда айбланаётган иш берувчига нисбатан тергов бошланган бўлиб, уларга ҳар бир ходим учун 800 минг рублгача жарима ёки фаолиятни 90 кунга тўхтатиш жазоси қўлланилиши мумкин.\n\n👉https://migrantlar24.com/cm9kxv",
+      "url": "https://t.me/migrantlar24/13014",
+      "source_url": "https://t.me/migrantlar24/13014"
+    }
+  ],
+  "event_groups": [
+    {
+      "id": 832,
+      "group_id": 832,
+      "event_type": "DETENTION",
+      "dominant_event_type": "DETENTION",
+      "title": "DETENTION",
+      "representative_text": "Орёлда ноқонуний ишлаган мигрантлар ушланди\n\nОрёл шаҳридаги қурилиш майдончасида ўтказилган рейд давомида 8 нафар чет эл фуқароси тегишли ҳужжатларсиз ишлагани аниқланди ва улар мамлакатдан чиқариб юбориш учун махсус марказга жойлаштирилди. Ноқонуний ишчиларни ёллашда айбланаётган иш берувчига нисбатан тергов бошланган бўлиб, уларга ҳар бир ходим учун 800 минг рублгача жарима ёки фаолиятни 90 кунга тўхтатиш жазоси қўлланилиши мумкин.\n\n👉https://migrantlar24.com/cm9kxv",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "primary_location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "first_seen": "2026-12-13T13:02:52Z",
+      "last_seen": "2026-12-13T13:02:52Z",
+      "source_count": 1,
+      "sources_count": 1,
+      "source_types": [
+        "TELEGRAM"
+      ],
+      "sources": [
+        "TELEGRAM"
+      ],
+      "status": "ACTIVE",
+      "confidence": 0.25,
+      "average_confidence": 0.25,
+      "created_at": "2026-12-14T01:27:11Z",
+      "updated_at": "2026-12-14T01:27:11Z"
+    }
+  ],
+  "influence_signals": [
+    {
+      "id": 1621,
+      "source": "X",
+      "source_post_id": "2132083960951820363",
+      "author": "CivicPulseh6nc",
+      "language": "en",
+      "published_at": "2026-12-13T12:03:23Z",
+      "first_detected_at": "2026-12-14T01:28:09Z",
+      "last_detected_at": "2026-12-14T01:28:09Z",
+      "detection_count": 1,
+      "text": "#Somalia | Over 600 Ethiopian migrants dropped off along the coast of Puntland State of Somalia\n\nMore than 600 Ethiopian migrants reportedly arrived along the coast of Puntland overnight after being transported from Saudi Arabia and Yemen. Puntland security forces intercepted 300 https://t.co/nV8MiehrQF",
+      "text_excerpt": "#Somalia | Over 600 Ethiopian migrants dropped off along the coast of Puntland State of Somalia\n\nMore than 600 Ethiopian migrants reportedly arrived along the coast of Puntland overnight after being transported from Saudi Arabia and Yemen. Puntland security forces intercepted 300 https://t.co/nV8MiehrQF",
+      "url": "https://x.com/CivicPulseh6nc/status/2132083960951820363",
+      "source_url": "https://x.com/CivicPulseh6nc/status/2132083960951820363",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.9,
+      "score": 16.25,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrants reportedly arrived"
+        ],
+        [
+          "route",
+          "coast"
+        ],
+        [
+          "facilitation",
+          "migrants reportedly arrived along the coast of Puntland overnight after being transported"
+        ],
+        [
+          "enforcement",
+          "intercepted"
+        ],
+        [
+          "pressure",
+          "migrants dropped"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT",
+        "ROUTE",
+        "FACILITATION",
+        "ENFORCEMENT",
+        "PRESSURE"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "migrants reportedly arrived",
+        "migrants reportedly arrived along the coast of Puntland overnight after being transported",
+        "migrants dropped"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "HORN_OF_AFRICA",
+      "primary_region": "HORN_OF_AFRICA",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 35.5,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1622,
+      "source": "X",
+      "source_post_id": "2132283178320539930",
+      "author": "DavidJHarrisJr",
+      "language": "en",
+      "published_at": "2026-12-14T01:15:00Z",
+      "first_detected_at": "2026-12-14T01:28:38Z",
+      "last_detected_at": "2026-12-14T01:28:38Z",
+      "detection_count": 1,
+      "text": "Greece has introduced a 10-year prison sentence for NGO workers convicted of facilitating illegal immigration. The law targets people who help migrants enter or stay illegally rather than providing ordinary humanitarian aid. Greece has faced large numbers of arrivals and has https://t.co/C3MxeysslB",
+      "text_excerpt": "Greece has introduced a 10-year prison sentence for NGO workers convicted of facilitating illegal immigration. The law targets people who help migrants enter or stay illegally rather than providing ordinary humanitarian aid. Greece has faced large numbers of arrivals and has https://t.co/C3MxeysslB",
+      "url": "https://x.com/DavidJHarrisJr/status/2132283178320539930",
+      "source_url": "https://x.com/DavidJHarrisJr/status/2132283178320539930",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 9.75,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrants enter"
+        ],
+        [
+          "facilitation",
+          "facilitating illegal immigration. The law targets people who help migrants"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT",
+        "FACILITATION"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "migrants enter",
+        "facilitating illegal immigration. The law targets people who help migrants"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "EASTERN_MEDITERRANEAN",
+      "primary_region": "EASTERN_MEDITERRANEAN",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 32.0,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1623,
+      "source": "X",
+      "source_post_id": "2132280920937803847",
+      "author": "votedegrammont",
+      "language": "en",
+      "published_at": "2026-12-14T01:06:02Z",
+      "first_detected_at": "2026-12-14T01:28:38Z",
+      "last_detected_at": "2026-12-14T01:28:38Z",
+      "detection_count": 1,
+      "text": "A Miami federal judge denied bail Wednesday for Jorge Damien Martinez-Gonzalez, a Cuban man accused of smuggling 21 migrants from the Bahamas toward Biscayne National Park. Prosecutors say his boat carried 11 Chinese nationals and 10 Ecuadorians. https://t.co/XHzCpLpEIB",
+      "text_excerpt": "A Miami federal judge denied bail Wednesday for Jorge Damien Martinez-Gonzalez, a Cuban man accused of smuggling 21 migrants from the Bahamas toward Biscayne National Park. Prosecutors say his boat carried 11 Chinese nationals and 10 Ecuadorians. https://t.co/XHzCpLpEIB",
+      "url": "https://x.com/votedegrammont/status/2132280920937803847",
+      "source_url": "https://x.com/votedegrammont/status/2132280920937803847",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 8.25,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "boat"
+        ],
+        [
+          "facilitation",
+          "smuggling 21 migrants"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "FACILITATION"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "smuggling 21 migrants"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 28.0,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1620,
+      "source": "X",
+      "source_post_id": "2132229071727738981",
+      "author": "dailyeurotimes",
+      "language": "en",
+      "published_at": "2026-12-13T21:40:00Z",
+      "first_detected_at": "2026-12-14T01:28:09Z",
+      "last_detected_at": "2026-12-14T01:28:09Z",
+      "detection_count": 1,
+      "text": "Spanish Authorities Rescue 73 Migrants off Lanzarote Coast\n\n#Spain's maritime rescue service rescued 73 people from an inflatable boat off Lanzarote on Sunday, ending an eight-day pause in arrivals across the Canary Islands as calmer seas raise expectations of further departures. https://t.co/VaSbjfXhkU",
+      "text_excerpt": "Spanish Authorities Rescue 73 Migrants off Lanzarote Coast\n\n#Spain's maritime rescue service rescued 73 people from an inflatable boat off Lanzarote on Sunday, ending an eight-day pause in arrivals across the Canary Islands as calmer seas raise expectations of further departures. https://t.co/VaSbjfXhkU",
+      "url": "https://x.com/dailyeurotimes/status/2132229071727738981",
+      "source_url": "https://x.com/dailyeurotimes/status/2132229071727738981",
+      "primary_signal": "ROUTE_EARLY_WARNING",
+      "signal_type": "ROUTE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ROUTE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 9.25,
+      "matched_signals": [
+        "ROUTE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "Coast"
+        ],
+        [
+          "route",
+          "boat"
+        ],
+        [
+          "enforcement",
+          "rescued"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "Migrants"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "Canary Islands",
+      "primary_location": "Canary Islands",
+      "country": "Spain",
+      "region": "WESTERN_MEDITERRANEAN",
+      "primary_region": "WESTERN_MEDITERRANEAN",
+      "latitude": 28.2916,
+      "longitude": -16.6291,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 39.0,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1619,
+      "source": "X",
+      "source_post_id": "2132246640383934525",
+      "author": "drogon_dracarys",
+      "language": "en",
+      "published_at": "2026-12-13T22:49:48Z",
+      "first_detected_at": "2026-12-14T01:28:08Z",
+      "last_detected_at": "2026-12-14T01:28:08Z",
+      "detection_count": 1,
+      "text": "12/6: Greece’s Coast Guard said it had recovered the bodies of 17 migrants from a half-sunken boat off the island of Crete, as well as two survivors, in what appeared to be Greece’s deadliest smuggling boat wreck in more than two years. https://t.co/hjJrL10XNn",
+      "text_excerpt": "12/6: Greece’s Coast Guard said it had recovered the bodies of 17 migrants from a half-sunken boat off the island of Crete, as well as two survivors, in what appeared to be Greece’s deadliest smuggling boat wreck in more than two years. https://t.co/hjJrL10XNn",
+      "url": "https://x.com/drogon_dracarys/status/2132246640383934525",
+      "source_url": "https://x.com/drogon_dracarys/status/2132246640383934525",
+      "primary_signal": "ROUTE_EARLY_WARNING",
+      "signal_type": "ROUTE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ROUTE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.72,
+      "score": 7.25,
+      "matched_signals": [
+        "ROUTE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "Coast"
+        ],
+        [
+          "route",
+          "boat"
+        ],
+        [
+          "enforcement",
+          "Coast Guard"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "Crete",
+      "primary_location": "Crete",
+      "country": "Greece",
+      "region": "EASTERN_MEDITERRANEAN",
+      "primary_region": "EASTERN_MEDITERRANEAN",
+      "latitude": 35.2401,
+      "longitude": 24.8093,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 36.2,
+      "analyst_priority": "LOW"
+    }
+  ],
+  "early_warning_signals": [
+    {
+      "id": 1621,
+      "source": "X",
+      "source_post_id": "2132083960951820363",
+      "author": "CivicPulseh6nc",
+      "language": "en",
+      "published_at": "2026-12-13T12:03:23Z",
+      "first_detected_at": "2026-12-14T01:28:09Z",
+      "last_detected_at": "2026-12-14T01:28:09Z",
+      "detection_count": 1,
+      "text": "#Somalia | Over 600 Ethiopian migrants dropped off along the coast of Puntland State of Somalia\n\nMore than 600 Ethiopian migrants reportedly arrived along the coast of Puntland overnight after being transported from Saudi Arabia and Yemen. Puntland security forces intercepted 300 https://t.co/nV8MiehrQF",
+      "text_excerpt": "#Somalia | Over 600 Ethiopian migrants dropped off along the coast of Puntland State of Somalia\n\nMore than 600 Ethiopian migrants reportedly arrived along the coast of Puntland overnight after being transported from Saudi Arabia and Yemen. Puntland security forces intercepted 300 https://t.co/nV8MiehrQF",
+      "url": "https://x.com/CivicPulseh6nc/status/2132083960951820363",
+      "source_url": "https://x.com/CivicPulseh6nc/status/2132083960951820363",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.9,
+      "score": 16.25,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrants reportedly arrived"
+        ],
+        [
+          "route",
+          "coast"
+        ],
+        [
+          "facilitation",
+          "migrants reportedly arrived along the coast of Puntland overnight after being transported"
+        ],
+        [
+          "enforcement",
+          "intercepted"
+        ],
+        [
+          "pressure",
+          "migrants dropped"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT",
+        "ROUTE",
+        "FACILITATION",
+        "ENFORCEMENT",
+        "PRESSURE"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "migrants reportedly arrived",
+        "migrants reportedly arrived along the coast of Puntland overnight after being transported",
+        "migrants dropped"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "HORN_OF_AFRICA",
+      "primary_region": "HORN_OF_AFRICA",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 35.5,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1622,
+      "source": "X",
+      "source_post_id": "2132283178320539930",
+      "author": "DavidJHarrisJr",
+      "language": "en",
+      "published_at": "2026-12-14T01:15:00Z",
+      "first_detected_at": "2026-12-14T01:28:38Z",
+      "last_detected_at": "2026-12-14T01:28:38Z",
+      "detection_count": 1,
+      "text": "Greece has introduced a 10-year prison sentence for NGO workers convicted of facilitating illegal immigration. The law targets people who help migrants enter or stay illegally rather than providing ordinary humanitarian aid. Greece has faced large numbers of arrivals and has https://t.co/C3MxeysslB",
+      "text_excerpt": "Greece has introduced a 10-year prison sentence for NGO workers convicted of facilitating illegal immigration. The law targets people who help migrants enter or stay illegally rather than providing ordinary humanitarian aid. Greece has faced large numbers of arrivals and has https://t.co/C3MxeysslB",
+      "url": "https://x.com/DavidJHarrisJr/status/2132283178320539930",
+      "source_url": "https://x.com/DavidJHarrisJr/status/2132283178320539930",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 9.75,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrants enter"
+        ],
+        [
+          "facilitation",
+          "facilitating illegal immigration. The law targets people who help migrants"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT",
+        "FACILITATION"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "migrants enter",
+        "facilitating illegal immigration. The law targets people who help migrants"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "EASTERN_MEDITERRANEAN",
+      "primary_region": "EASTERN_MEDITERRANEAN",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 32.0,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1623,
+      "source": "X",
+      "source_post_id": "2132280920937803847",
+      "author": "votedegrammont",
+      "language": "en",
+      "published_at": "2026-12-14T01:06:02Z",
+      "first_detected_at": "2026-12-14T01:28:38Z",
+      "last_detected_at": "2026-12-14T01:28:38Z",
+      "detection_count": 1,
+      "text": "A Miami federal judge denied bail Wednesday for Jorge Damien Martinez-Gonzalez, a Cuban man accused of smuggling 21 migrants from the Bahamas toward Biscayne National Park. Prosecutors say his boat carried 11 Chinese nationals and 10 Ecuadorians. https://t.co/XHzCpLpEIB",
+      "text_excerpt": "A Miami federal judge denied bail Wednesday for Jorge Damien Martinez-Gonzalez, a Cuban man accused of smuggling 21 migrants from the Bahamas toward Biscayne National Park. Prosecutors say his boat carried 11 Chinese nationals and 10 Ecuadorians. https://t.co/XHzCpLpEIB",
+      "url": "https://x.com/votedegrammont/status/2132280920937803847",
+      "source_url": "https://x.com/votedegrammont/status/2132280920937803847",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 8.25,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "boat"
+        ],
+        [
+          "facilitation",
+          "smuggling 21 migrants"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "FACILITATION"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "smuggling 21 migrants"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 28.0,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1620,
+      "source": "X",
+      "source_post_id": "2132229071727738981",
+      "author": "dailyeurotimes",
+      "language": "en",
+      "published_at": "2026-12-13T21:40:00Z",
+      "first_detected_at": "2026-12-14T01:28:09Z",
+      "last_detected_at": "2026-12-14T01:28:09Z",
+      "detection_count": 1,
+      "text": "Spanish Authorities Rescue 73 Migrants off Lanzarote Coast\n\n#Spain's maritime rescue service rescued 73 people from an inflatable boat off Lanzarote on Sunday, ending an eight-day pause in arrivals across the Canary Islands as calmer seas raise expectations of further departures. https://t.co/VaSbjfXhkU",
+      "text_excerpt": "Spanish Authorities Rescue 73 Migrants off Lanzarote Coast\n\n#Spain's maritime rescue service rescued 73 people from an inflatable boat off Lanzarote on Sunday, ending an eight-day pause in arrivals across the Canary Islands as calmer seas raise expectations of further departures. https://t.co/VaSbjfXhkU",
+      "url": "https://x.com/dailyeurotimes/status/2132229071727738981",
+      "source_url": "https://x.com/dailyeurotimes/status/2132229071727738981",
+      "primary_signal": "ROUTE_EARLY_WARNING",
+      "signal_type": "ROUTE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ROUTE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 9.25,
+      "matched_signals": [
+        "ROUTE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "Coast"
+        ],
+        [
+          "route",
+          "boat"
+        ],
+        [
+          "enforcement",
+          "rescued"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "Migrants"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "Canary Islands",
+      "primary_location": "Canary Islands",
+      "country": "Spain",
+      "region": "WESTERN_MEDITERRANEAN",
+      "primary_region": "WESTERN_MEDITERRANEAN",
+      "latitude": 28.2916,
+      "longitude": -16.6291,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 39.0,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1619,
+      "source": "X",
+      "source_post_id": "2132246640383934525",
+      "author": "drogon_dracarys",
+      "language": "en",
+      "published_at": "2026-12-13T22:49:48Z",
+      "first_detected_at": "2026-12-14T01:28:08Z",
+      "last_detected_at": "2026-12-14T01:28:08Z",
+      "detection_count": 1,
+      "text": "12/6: Greece’s Coast Guard said it had recovered the bodies of 17 migrants from a half-sunken boat off the island of Crete, as well as two survivors, in what appeared to be Greece’s deadliest smuggling boat wreck in more than two years. https://t.co/hjJrL10XNn",
+      "text_excerpt": "12/6: Greece’s Coast Guard said it had recovered the bodies of 17 migrants from a half-sunken boat off the island of Crete, as well as two survivors, in what appeared to be Greece’s deadliest smuggling boat wreck in more than two years. https://t.co/hjJrL10XNn",
+      "url": "https://x.com/drogon_dracarys/status/2132246640383934525",
+      "source_url": "https://x.com/drogon_dracarys/status/2132246640383934525",
+      "primary_signal": "ROUTE_EARLY_WARNING",
+      "signal_type": "ROUTE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ROUTE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.72,
+      "score": 7.25,
+      "matched_signals": [
+        "ROUTE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "Coast"
+        ],
+        [
+          "route",
+          "boat"
+        ],
+        [
+          "enforcement",
+          "Coast Guard"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "Crete",
+      "primary_location": "Crete",
+      "country": "Greece",
+      "region": "EASTERN_MEDITERRANEAN",
+      "primary_region": "EASTERN_MEDITERRANEAN",
+      "latitude": 35.2401,
+      "longitude": 24.8093,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 36.2,
+      "analyst_priority": "LOW"
+    }
+  ],
+  "high_priority_intelligence": [
+    {
+      "id": 1620,
+      "source": "X",
+      "source_post_id": "2132229071727738981",
+      "author": "dailyeurotimes",
+      "language": "en",
+      "published_at": "2026-12-13T21:40:00Z",
+      "first_detected_at": "2026-12-14T01:28:09Z",
+      "last_detected_at": "2026-12-14T01:28:09Z",
+      "detection_count": 1,
+      "text": "Spanish Authorities Rescue 73 Migrants off Lanzarote Coast\n\n#Spain's maritime rescue service rescued 73 people from an inflatable boat off Lanzarote on Sunday, ending an eight-day pause in arrivals across the Canary Islands as calmer seas raise expectations of further departures. https://t.co/VaSbjfXhkU",
+      "text_excerpt": "Spanish Authorities Rescue 73 Migrants off Lanzarote Coast\n\n#Spain's maritime rescue service rescued 73 people from an inflatable boat off Lanzarote on Sunday, ending an eight-day pause in arrivals across the Canary Islands as calmer seas raise expectations of further departures. https://t.co/VaSbjfXhkU",
+      "url": "https://x.com/dailyeurotimes/status/2132229071727738981",
+      "source_url": "https://x.com/dailyeurotimes/status/2132229071727738981",
+      "primary_signal": "ROUTE_EARLY_WARNING",
+      "signal_type": "ROUTE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ROUTE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.8,
+      "score": 9.25,
+      "matched_signals": [
+        "ROUTE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "Coast"
+        ],
+        [
+          "route",
+          "boat"
+        ],
+        [
+          "enforcement",
+          "rescued"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "Migrants"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "Canary Islands",
+      "primary_location": "Canary Islands",
+      "country": "Spain",
+      "region": "WESTERN_MEDITERRANEAN",
+      "primary_region": "WESTERN_MEDITERRANEAN",
+      "latitude": 28.2916,
+      "longitude": -16.6291,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 39.0,
+      "analyst_priority": "LOW",
+      "related_posts_count": 1,
+      "related_post_ids": [
+        "2132229071727738981"
+      ],
+      "related_authors": [
+        "dailyeurotimes"
+      ],
+      "related_urls": [
+        "https://x.com/dailyeurotimes/status/2132229071727738981"
+      ],
+      "related_sources": [
+        "X"
+      ],
+      "independent_author_count": 1,
+      "platform_count": 1
+    },
+    {
+      "id": 1619,
+      "source": "X",
+      "source_post_id": "2132246640383934525",
+      "author": "drogon_dracarys",
+      "language": "en",
+      "published_at": "2026-12-13T22:49:48Z",
+      "first_detected_at": "2026-12-14T01:28:08Z",
+      "last_detected_at": "2026-12-14T01:28:08Z",
+      "detection_count": 1,
+      "text": "12/6: Greece’s Coast Guard said it had recovered the bodies of 17 migrants from a half-sunken boat off the island of Crete, as well as two survivors, in what appeared to be Greece’s deadliest smuggling boat wreck in more than two years. https://t.co/hjJrL10XNn",
+      "text_excerpt": "12/6: Greece’s Coast Guard said it had recovered the bodies of 17 migrants from a half-sunken boat off the island of Crete, as well as two survivors, in what appeared to be Greece’s deadliest smuggling boat wreck in more than two years. https://t.co/hjJrL10XNn",
+      "url": "https://x.com/drogon_dracarys/status/2132246640383934525",
+      "source_url": "https://x.com/drogon_dracarys/status/2132246640383934525",
+      "primary_signal": "ROUTE_EARLY_WARNING",
+      "signal_type": "ROUTE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ROUTE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.72,
+      "score": 7.25,
+      "matched_signals": [
+        "ROUTE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "Coast"
+        ],
+        [
+          "route",
+          "boat"
+        ],
+        [
+          "enforcement",
+          "Coast Guard"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "Crete",
+      "primary_location": "Crete",
+      "country": "Greece",
+      "region": "EASTERN_MEDITERRANEAN",
+      "primary_region": "EASTERN_MEDITERRANEAN",
+      "latitude": 35.2401,
+      "longitude": 24.8093,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 36.2,
+      "analyst_priority": "LOW",
+      "related_posts_count": 1,
+      "related_post_ids": [
+        "2132246640383934525"
+      ],
+      "related_authors": [
+        "drogon_dracarys"
+      ],
+      "related_urls": [
+        "https://x.com/drogon_dracarys/status/2132246640383934525"
+      ],
+      "related_sources": [
+        "X"
+      ],
+      "independent_author_count": 1,
+      "platform_count": 1
+    }
+  ],
+  "last_archived_at": "2026-12-14T01:29:11.723888+00:00"
+}
