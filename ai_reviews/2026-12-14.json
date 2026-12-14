@@ -67,6 +67,73 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-14T01:29:35.564783+00:00"
+    },
+    "record:2132283178320539930": {
+      "hu_text": "Görögország 10 éves börtönbüntetést vezetett be az NGO-munkások számára, akik illegális migráció elősegítésében bűnösnek találtatnak. A törvény azokra irányul, akik segítik a migránsok illegális belépését vagy tartózkodását, nem pedig azokra, akik szokásos humanitárius segítséget nyújtanak. Görögország nagy számú érkezéssel néz szembe.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés fontos jogszabályi változást közöl migrációs kontextusban, de nincs megerősített forrás vagy hivatalos dokumentum a törvény részleteiről, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-14T01:29:52.054335+00:00"
+    },
+    "telegram:1604168769:13013": {
+      "hu_text": "Kazahsztánban, Aktobe régióban két 25 éves üzbég állampolgár meghalt egy Cobalt személyautó és egy teherautó ütközése következtében, egy utast kórházba szállítottak. Az elhunytak hazaszállításának költségeit a Migrációs Alap fedezi.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés egy balesetről és annak migrációs vonatkozásairól számol be, de nincs hivatalos megerősítés vagy részletes forrás, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-14T01:29:52.054352+00:00"
+    },
+    "telegram:1604168769:13014": {
+      "hu_text": "Orjol városában egy építkezési helyszínen tartott razzia során nyolc külföldi állampolgárt találtak illegális munkavégzésen, akik megfelelő papírok nélkül dolgoztak. Az illegális munkavállalókat egy speciális központba helyezték kiutasítás céljából, és a munkáltató ellen nyomozás indult, aki akár 800 ezer rubelig terjedő bírságra vagy 90 napos tevékenység-felfüggesztésre számíthat.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés illegális munkavégzés elleni intézkedésekről számol be, de nincs hivatalos megerősítés, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-14T01:29:52.054356+00:00"
+    },
+    "telegram:1604168769:13017": {
+      "hu_text": "Hanti-Manszijszk autonóm körzetben a külföldi munkavállalók számára korlátozott energetikai ágazatban a bérek 9,8%-kal, a buszjáratoknál 8,3%-kal emelkedtek. 2027-től a migránsok számára tiltott tevékenységek száma 27-ről 30-ra nő.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés munkaügyi szabályozás változásáról szól migránsokkal kapcsolatban, de nincs hivatalos forrás vagy dokumentum, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-14T01:29:52.054359+00:00"
+    },
+    "telegram:1980940690:16912": {
+      "hu_text": "Jekatyerinburgban elfogtak egy 15 éves migráns fiatalt, aki terrortámadásokat tervezett. Egy olyan közösséget hozott létre, amelyben mintegy 1500 ember volt, akiket az oroszok iránti gyűlölet és a pénzszerzés vágya kötött össze. Ukrán koordinátorok irányították, iskolai támadásokra toboroztak diákokat, felszereléssel és fegyverekkel látták el őket, valamint gyújtogatásra és szabotázsra buzdították.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés súlyos bűncselekmény-tervezetről számol be migráns fiatallal kapcsolatban, de nincs hivatalos rendőrségi vagy bírósági megerősítés, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-14T01:29:52.054361+00:00"
+    },
+    "telegram:2240007404:1571": {
+      "hu_text": "Éjszakai műszakos csomagoló munkát kínálnak hideg raktárban az Altufyevo metróállomás közelében, átlagosan 5000 rubel műszakonként. A munkaidő 2/2 vagy 6/1, fizetés darabbér alapján, kétszeri kifizetéssel havonta, ingyenes munkaruhával és étkezéssel.",
+      "content_category": "IRRELEVANT",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy álláshirdetés, amely nem kapcsolódik közvetlenül migrációs eseményhez vagy politikához, ezért irrelevánsnak minősül.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-14T01:29:52.054365+00:00"
     }
-  }
+  },
+  "legacy_reviews": {}
 }
