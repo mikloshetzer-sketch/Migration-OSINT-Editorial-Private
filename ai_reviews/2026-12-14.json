@@ -254,6 +254,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-14T16:33:02.525421+00:00"
+    },
+    "information:31519": {
+      "hu_text": "@ArtDelCuetoAZ Három határnál éltem: Új-Mexikóban, Texasban és Juárezben. Tudtuk, hogy vannak alagutak, tudtuk, hogy Juárezben nők ellen erőszakot követnek el, és most már értjük, miért olyan fontos a határ. A kartell ember- és gyermekcsempészetet folytat. A kórházak túlterheltek a migránsok miatt, és veszteséget szenvedtek el.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az állítások súlyosak, de nem tartalmaznak bizonyított adatokat, ezért ellenőrizetlenek. A határbiztonság és embercsempészet témája miatt magas prioritású.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-14T16:33:26.761974+00:00"
+    },
+    "information:31520": {
+      "hu_text": "Trump elnök második ciklusa alatt az Egyesült Államok és Mexikó közötti határon talált vagy eltűnt migránsok száma 75%-kal csökkent Biden elnökségéhez képest, az amerikai kontinens migrációs útvonalain összességében 77%-kal csökkent a számuk.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Statisztikai adatokat közöl, de forrás és pontos adatok hiányában ellenőrizetlen. A határbiztonság témája miatt közepes prioritású.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-14T16:33:26.761990+00:00"
+    },
+    "information:31550": {
+      "hu_text": "4 784 muhamid arab migráns érkezett Yobe államba, miután a Niger Köztársaság elrendelte távozásukat. Yobe állam megerősítette, hogy a Nigerből érkezett személyek csádi állampolgárok, shuwa arab származásúak, a nigériai hatóságok utasítására.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Migrációs eseményről szóló információ, de nincs megerősített forrás, ezért ellenőrizetlen. Közepes prioritású a migrációs események között.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-14T16:33:26.761993+00:00"
+    },
+    "information:31554": {
+      "hu_text": "Idézet Homérosztól: \"Minden dolog a legjobb, ha mértékkel történik: rossz elűzni a vendéget, aki nem akar távozni, ugyanúgy, mint rossz visszatartani azt, aki hazavágyik. Gondoskodjunk szeretettel az itt maradókról, és meleg búcsút az indulókról.\"",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "VERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Klasszikus irodalmi idézet, amely nem tartalmaz migrációs tényállítást, hanem társadalmi diskurzusra utal. Ellenőrzött és alacsony prioritású.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-14T16:33:26.761996+00:00"
+    },
+    "record:2132494571405758724": {
+      "hu_text": "Az Ocean Viking humanitárius mentőhajó, amelyet az @SOSMedIntl üzemeltet, 93 migránssal érkezett Olaszországba, Ravenna kikötőjébe, miután 5 napot töltöttek a tengeren. A csoportban 40 kísérő nélküli kiskorú és 23 nő és lány volt, a december 3-i 7 mentés során.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Humanitárius eseményről szóló információ, amely fontos a migrációs helyzet megértéséhez, de nincs független megerősítés. Magas prioritású.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-14T16:33:26.761999+00:00"
+    },
+    "record:2132503826531783114": {
+      "hu_text": "Közel 1000 személyt deportáltak az Egyesült Államokból – sokan közülük Hmong és Lao menekültek, akik Amerikában nőttek fel – akik jelenleg Laosz fővárosában, Vientiánban egy szoros közösséget építenek ki, miközben állampolgárság nélküli életüket élik. Ez az amerikai diplomáciai nyomás és vízumok következménye.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Politikai és jogi vonatkozású migrációs információ, de nincs megerősített forrás. Közepes prioritású a migrációs politika területén.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-14T16:33:26.762001+00:00"
     }
   },
   "legacy_reviews": {}
