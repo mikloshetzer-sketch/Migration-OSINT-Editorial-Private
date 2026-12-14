@@ -1,0 +1,72 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-14",
+  "reviews": {
+    "group:832": {
+      "hu_text": "Orjol városában egy építkezési területen tartott razzia során 8 külföldi állampolgárt fogtak el, akik érvényes papírok nélkül dolgoztak. Őket egy speciális központba helyezték kiutasítás céljából. Az illegális munkavállalókat foglalkoztató munkáltató ellen nyomozás indult, aki akár 800 ezer rubelig terjedő bírságra vagy 90 napos tevékenység-felfüggesztésre számíthat személyenként.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A szöveg egy konkrét helyszíni razziáról és annak eredményéről számol be, de nincs független forrás vagy hivatalos megerősítés. A téma migrációs munkavállalók illegális foglalkoztatásával kapcsolatos, ezért közepes prioritású.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-14T01:29:35.564750+00:00"
+    },
+    "record:1604168769:13014": {
+      "hu_text": "Orjol városában egy építkezési területen tartott razzia során 8 külföldi állampolgárt fogtak el, akik érvényes papírok nélkül dolgoztak. Őket egy speciális központba helyezték kiutasítás céljából. Az illegális munkavállalókat foglalkoztató munkáltató ellen nyomozás indult, aki akár 800 ezer rubelig terjedő bírságra vagy 90 napos tevékenység-felfüggesztésre számíthat személyenként.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás megegyezik az előző rekordéval, ugyanaz a tartalom, ezért ugyanaz az értékelés érvényes rá is.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-14T01:29:35.564770+00:00"
+    },
+    "record:2132083960951820363": {
+      "hu_text": "Szomáliában több mint 600 etióp migránst hagytak a Puntland állam partjainál. Állítólag Szaúd-Arábiából és Jemenből szállították őket. A Puntland biztonsági erők 300 migránst elfogtak.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés egy jelentős migrációs eseményről számol be, amely több száz migránst érint, de nincs hivatalos vagy független megerősítés. Emiatt fontos, de ellenőrizetlen információ.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-14T01:29:35.564775+00:00"
+    },
+    "record:2132229071727738981": {
+      "hu_text": "Spanyol hatóságok 73 migránst mentettek ki egy felfújható csónakból Lanzarote partjainál. Ez az esemény véget vetett egy nyolc napos érkezési szünetnek a Kanári-szigeteken, mivel a tenger nyugodtabbá vált, ami további indulások várakozását kelti.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés egy konkrét mentési eseményről számol be, amely migránsok érkezését jelzi, de nincs hivatalos megerősítés vagy részletes bizonyíték. Közepes prioritású a migrációs helyzet szempontjából.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-14T01:29:35.564778+00:00"
+    },
+    "record:2132246640383934525": {
+      "hu_text": "Görögország parti őrsége 17 migráns holttestét emelte ki egy félig elsüllyedt hajóból Kréta szigeténél, továbbá két túlélőt találtak. Ez az eset Görögország leghalálosabb embercsempész hajóbalesete több mint két év alatt.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés súlyos migrációs tragédiáról számol be, amely jelentős emberi veszteséggel jár, de nincs hivatalos vagy független megerősítés. Emiatt magas prioritású, de ellenőrizetlen információ.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-14T01:29:35.564780+00:00"
+    },
+    "record:2132280920937803847": {
+      "hu_text": "Egy miami szövetségi bíró szerdán elutasította Jorge Damien Martinez-Gonzalez óvadékát, akit 21 migráns csempészésével vádolnak a Bahamákról a Biscayne Nemzeti Park felé. Az ügyészek szerint a hajón 11 kínai és 10 ecuadori állampolgár utazott.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás egy konkrét bírósági döntésről és embercsempészési ügyről szól, de nincs hivatalos dokumentum vagy független forrás a megerősítéshez. Közepes prioritású a migrációs bűnözés témájában.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-14T01:29:35.564783+00:00"
+    }
+  }
+}
