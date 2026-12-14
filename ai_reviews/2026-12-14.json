@@ -320,6 +320,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-14T16:33:26.762001+00:00"
+    },
+    "record:2132503830457905308": {
+      "hu_text": "Migránsok érkeztek Nigerből való kitoloncolás után – 3 345-en Yobe tartományban. Mit jelent ez a helyi közösségek számára?",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás migránsok kitoloncolásáról és érkezéséről szól, de nincs megerősített forrás vagy részletes bizonyíték. Fontos a helyi közösségekre gyakorolt hatás vizsgálata miatt.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-14T16:33:44.602621+00:00"
+    },
+    "record:2132510435953803278": {
+      "hu_text": "Frissítés: Puntland partvidékén 147 migránst fogtak el, köztük 146 külföldit és egy szomáli állampolgárt. A Mahiigaan erők megerősítették az elfogást.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás konkrét elfogásról szól, de nincs független megerősítés vagy részletes bizonyíték. Fontos a határbiztonsági helyzet megértéséhez.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-14T16:33:44.602637+00:00"
+    },
+    "record:2132513101773680906": {
+      "hu_text": "Talarico nem idéz zsidó emberekkel kapcsolatos fogvatartási adatokat. Megjegyzése egy retorikai analógia: ha a bibliai Szent Család ma menekültként érkezne, rájuk is ugyanazok a szabályok vonatkoznának, mint más nem állampolgárokra.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy vélemény és retorikai megjegyzés, nem tényállítás. Nem igényel külön ellenőrzést.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-14T16:33:44.602641+00:00"
+    },
+    "record:2769077622:246": {
+      "hu_text": "Hírek 2023.12.14: Spanyolországban a PP és Vox pártok a választójog és állampolgárság kérdésével foglalkoznak. A PP képviselője javasolta, hogy az állampolgárság ne jelentsen automatikusan választójogot, különösen azok számára, akik külföldön élnek. A Vox párt csalás gyanúját vizsgálná az állampolgárságok kiadásánál, és módosítaná a külföldön élők szavazási rendjét. Emellett nyomozó bizottságot indítanának a választói névjegyzékek esetleges szabálytalanságai miatt. Egy másik ügyben Alicantéban nyolc embert tartóztattak le, akik hamis bérleti szerződéseket adtak migránsoknak, hogy őket beírják a helyi lakcímnyilvántartásba.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az állítások politikai javaslatokról és bűnügyi esetről szólnak, de nincs független megerősítés. Fontos a spanyol migrációs és választójogi helyzet megértéséhez.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-14T16:33:44.602644+00:00"
+    },
+    "record:mastodon_117784880596103810": {
+      "hu_text": "Szövetségi bevándorlási tisztviselők legalább 31 lövöldözésben 9 embert öltek meg Trump elnöksége óta 2025-től. A Demokrata Párt tagjai a 2026-os félidős választások után elszámoltathatóságot ígérnek az ICE és CBP ügynökségekkel szemben, valamint jogi utakat keresnek a bevándorlók állampolgárságához, akik az USA-ban élnek és dolgoznak.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az állítások súlyosak és politikai jellegűek, de nincs független bizonyíték vagy hivatalos adat. Fontos a bevándorlási politika és jogi kérdések megértéséhez.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-14T16:33:44.602647+00:00"
+    },
+    "record:2132511880820203544": {
+      "hu_text": "Puntlandi friss hírek: A Puntlandi Tengeri Rendőrség 140 etióp migránst tartóztatott le, akiket Jemenből és Szaúd-Arábiából deportáltak, majd a Bari régió partjainál hagytak.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés konkrét eseményt ír le migránsok letartóztatásáról, de nincs megerősített forrás vagy további bizonyíték az állítás hitelességére. Ezért az ellenőrzöttségi státusz UNVERIFIED. A téma migrációs esemény, ezért közepes prioritású.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-14T16:33:50.651581+00:00"
     }
   },
   "legacy_reviews": {}
