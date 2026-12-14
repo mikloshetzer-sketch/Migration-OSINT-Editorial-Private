@@ -188,6 +188,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-14T01:30:12.814614+00:00"
+    },
+    "group:833": {
+      "hu_text": "Frissítés: Puntland partvidékén a Bari régióban a Mahiigaan erők 147 migránst fogtak el, köztük 146 külföldi állampolgárt és egy szomáli állampolgárt.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejelentés konkrét számokat és helyszínt tartalmaz, de nincs megerősített forrás vagy további bizonyíték.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-14T16:32:56.092790+00:00"
+    },
+    "group:834": {
+      "hu_text": "Az Ocean Viking humanitárius mentőhajó 93 migránssal érkezett az olaszországi Ravenna kikötőjébe, köztük 40 kísérő nélküli kiskorúval és 23 nővel, akik három mentési akció során kerültek fedélzetre.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejelentés részletes, de nincs hivatalos megerősítés vagy dokumentáció a mentésekről.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-14T16:32:56.092810+00:00"
+    },
+    "group:836": {
+      "hu_text": "Talarico nem zsidó emberek letartóztatási adatait idézi, hanem egy retorikai analógiát használ: ha a bibliai Szent Család ma menekültként érkezne, rájuk ugyanazok a szabályok vonatkoznának, mint más nem állampolgárokra.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy vélemény és analógia, nem tényállítás, így nincs szükség ellenőrzésre.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-14T16:32:56.092815+00:00"
+    },
+    "group:837": {
+      "hu_text": "Migránsok érkeztek Nigerből, akiket kiutasítottak – Yobe tartományban 3 345 fő. Ez milyen hatással van a helyi közösségekre?",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A számadat és a helyszín megjelölése fontos, de nincs további bizonyíték vagy hivatalos forrás.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-14T16:32:56.092818+00:00"
+    },
+    "information:31518": {
+      "hu_text": "1. Ő nem volt menekült, mert nem lépte át nemzetközi határt. 2. Egy család, amely egy konkrét halálos fenyegetés elől menekül ugyanazon birodalmon belül, nem ugyanaz, mint milliók, akik főként gazdasági okokból lépik át a nemzeti határt.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy véleménybeli megkülönböztetés, nem tényállítás, így nem igényel ellenőrzést.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-14T16:32:56.092821+00:00"
+    },
+    "group:835": {
+      "hu_text": "Puntlandi friss hírek:\n\nA Puntland Tengeri Rendőrség 140 etióp migránst tartóztatott le, akiket Jemenből és Szaúd-Arábiából deportáltak, majd a Bari régió partjainál hagytak.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás konkrét eseményről szól, de nincs megbízható forrás vagy további bizonyíték a letartóztatásról, ezért ellenőrizetlennek minősül. Fontos a migrációs események nyomon követése miatt, de nem kiemelten sürgős.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-14T16:33:02.525421+00:00"
     }
   },
   "legacy_reviews": {}
