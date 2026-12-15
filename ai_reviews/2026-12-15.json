@@ -1387,6 +1387,61 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-15T12:38:36.968456+00:00"
+    },
+    "record:2132799791394394116": {
+      "hu_text": "@RepJayapal Miért volt ilyen sokáig nyitva a határ? Miért kaptak az illegális migránsok ingyen szállást és ételt? Miért szállították az illegális migránsokat az országban a kormány költségén? Ezek három olyan téma, amit az Egyesült Államok polgárai által megválasztott tisztviselőknek kellene vizsgálniuk.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítások közösségi médiás vélemények, nem tartalmaznak bizonyított tényeket, ezért ellenőrizetlenek. A téma közéleti vitát érint, ezért közepes prioritású.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T12:38:54.165268+00:00"
+    },
+    "record:2132801979403383116": {
+      "hu_text": "@SABCNews_Radio Az etióp és bangladesi állampolgárokat szabadon engedik, míg az afrikai migránsokat őrzik és kitoloncolják. Ki jár ebből jól, szomáliaiak? @HomeAffairsSA @LvovoSA @Leon_Schreib katonakorú férfiak.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítások nem bizonyítottak, közösségi médiás vélemények vagy panaszok, ezért ellenőrizetlenek. A téma migrációs jogalkalmazást és diszkriminációt érint, ezért közepes prioritású.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T12:38:54.165284+00:00"
+    },
+    "record:2132804276351090739": {
+      "hu_text": "DrWolf téved a törvény értelmezésében. Az 1990-es években a jogosulatlan belépés bevándorlási szabálysértés volt, de az Egyesült Királyság szabályai (és a Menekültügyi Egyezmény) továbbra is megkövetelték az oltalmazási kérelem érdemi vizsgálatát. Az útvonal nem zárta ki automatikusan a kérelmet. A családja menedékjogot kapott, később brit állampolgárrá vált, így most már korlátlan joggal rendelkezik az országban maradásra.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés jogi értelmezést tartalmaz, de nem hivatkozik konkrét hivatalos dokumentumokra vagy bizonyítékokra, ezért ellenőrizetlen. A téma jogi szabályozást érint, közepes prioritású.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T12:38:54.165288+00:00"
+    },
+    "record:2132806070129050067": {
+      "hu_text": "Ő július 2026-ban a Munkáspárt Bevándorlási és Menedékjogi Törvényjavaslatának második olvasatán ellenezte azt. Indoka: a törvényjavaslat nem lép ki az Emberi Jogok Európai Egyezményéből (ECHR), amit elengedhetetlennek tart az illegális átlépések megállításához és a kitoloncolások érvényesítéséhez. Posztjában azt írta: „Ez egy nevetség, és nem éri meg a papírt, amire írták. Ha komolyan gondoljuk az illegális migráció megállítását, ki kell lépnünk az ECHR-ből. A Reform UK az egyetlen párt, amelyben megbízhatunk ebben.” A törvényjavaslat 264-90 arányban elfogadásra került.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés politikai véleményt és törvényhozási eseményt ismertet, de nem tartalmaz hivatalos forrásokat vagy bizonyítékokat, ezért ellenőrizetlen. A téma jogalkotást érint, közepes prioritású.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T12:38:54.165290+00:00"
+    },
+    "record:mastodon_117789608536707489": {
+      "hu_text": "Új migráns érkezések Spanyolországba: 197 személy négy hajón. El Hierro kilenc nap után fogadta első csónakját, és a Baleár-szigetek 2026-ban közelíti a 8000 érkezést.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés aktuális migrációs eseményről számol be, amely fontos a migrációs helyzet nyomon követéséhez. Bár nem ellenőrzött, a téma jelentős, ezért magas prioritású.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T12:38:54.165293+00:00"
     }
   },
   "legacy_reviews": {}
