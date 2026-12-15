@@ -705,6 +705,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-15T08:28:29.964641+00:00"
+    },
+    "information:31733": {
+      "hu_text": "Lengyel határőrök 24 migránst és 4 ukrán embercsempész gyanúsítottat tartóztattak fel.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés egy konkrét eseményt ír le, de nincs megerősített forrás vagy további bizonyíték a hitelességhez.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T10:00:07.066695+00:00"
+    },
+    "information:31746": {
+      "hu_text": "Gazdasági nehézségek Szudánból: a szomszédos háború megzavarta az olajbevételeket és a határon átnyúló kereskedelmet, miközben százezreket kényszerített menekülésre az Upper Nile és Unity régiókban. Az elszabadult infláció miatt az alapvető élelmiszerek és gyógyszerek megfizethetetlenné váltak.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos humanitárius helyzetet ír le, de nincs közvetlen bizonyíték vagy hivatalos forrás a megadott állítások alátámasztására.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T10:00:07.066715+00:00"
+    },
+    "information:31747": {
+      "hu_text": "Az IDP-k (belső menekültek) olyan személyek, akiket fegyveres konfliktus, erőszak, emberi jogi jogsértések vagy katasztrófák kényszerítenek otthonuk elhagyására, de nem lépték át nemzetközileg elismert határt.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "VERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Az IDP definíciója nem vitatott, széles körben elfogadott fogalom a migrációs szakirodalomban.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T10:00:07.066719+00:00"
+    },
+    "information:31749": {
+      "hu_text": "Júdea Róma kliens királysága volt, nem az empire része a történet idején. Az emberek akkor is menekültek voltak, ha nem lépték át a nemzeti határt. Az ókori Mediterráneumban nem voltak olyan határok, mint ma.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Történelmi és fogalmi magyarázat, amely nem tartalmaz konkrét migrációs eseményt vagy adatot, így nehezen ellenőrizhető.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T10:00:07.066722+00:00"
+    },
+    "information:31759": {
+      "hu_text": "Az Európai Unió új szankciós keretrendszert fogadott el, amely az emberkereskedelemmel, migránscsempészettel, kábítószer-kereskedelemmel és más szervezett bűnözéssel foglalkozó személyeket és szervezeteket célozza.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos politikai intézkedésről van szó, de a bejegyzés nem tartalmaz hivatalos forrást vagy részleteket a megerősítéshez.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T10:00:07.066724+00:00"
+    },
+    "record:2132771054196068434": {
+      "hu_text": "Abdulkarim Ibrahim Khalil Saqa, a Nablus melletti Balata menekülttáborból, kedden hajnalban izraeli erők által végrehajtott rajtaütés során megsérült. Kritikus állapotban adták át a Vörös Félholdnak az Awarta ellenőrzőponton, testén zúzódásokkal.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az esemény súlyos humanitárius vonatkozású, de nincs megerősített forrás vagy további bizonyíték a hitelességhez.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T10:00:07.066727+00:00"
     }
   },
   "legacy_reviews": {}
