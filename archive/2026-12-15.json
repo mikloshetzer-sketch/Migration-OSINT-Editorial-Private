@@ -585,6 +585,117 @@
       "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
       "priority_score": 21.7,
       "analyst_priority": "LOW"
+    },
+    {
+      "id": 1634,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_c92e12ca8d6f1e94494f",
+      "author": null,
+      "language": null,
+      "published_at": "2026-12-14T20:09:07Z",
+      "first_detected_at": "2026-12-15T09:58:25Z",
+      "last_detected_at": "2026-12-15T09:58:25Z",
+      "detection_count": 1,
+      "text": "✭Gauche Révolut°R✭ 18 décembre : mobilisation en solidarité avec les migrants ! Une journée sans nous: Le 18 décembre est une journée internationale pour l’égalité de droits des migrants et contre toute discrimination et tout racisme.… ✭GR #Solidarité #Migrants #DroitsHumains #Égalité #AntiRacisme 18 décembre : mobilisation en ...",
+      "text_excerpt": "✭Gauche Révolut°R✭ 18 décembre : mobilisation en solidarité avec les migrants ! Une journée sans nous: Le 18 décembre est une journée internationale pour l’égalité de droits des migrants et contre toute discrimination et tout racisme.… ✭GR #Solidarité #Migrants #DroitsHumains #Égalité #AntiRacisme 18 décembre : mobilisation en ...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:adwn7z352fvvdq5j2wjcuzae/post/3n4nqinxu2s2p",
+      "source_url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:adwn7z352fvvdq5j2wjcuzae/post/3n4nqinxu2s2p",
+      "primary_signal": "MOBILIZATION_COORDINATION",
+      "signal_type": "MOBILIZATION_COORDINATION",
+      "signal_mode": "DIRECT",
+      "signal_intent": "MOBILIZATION_COORDINATION",
+      "priority": "HIGH",
+      "confidence": 0.94,
+      "score": 15.0,
+      "matched_signals": [
+        "MOBILIZATION_COORDINATION"
+      ],
+      "matched_phrases": [
+        [
+          "mobilization",
+          "mobilisation"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 62.9,
+      "analyst_priority": "HIGH"
+    },
+    {
+      "id": 1635,
+      "source": "X",
+      "source_post_id": "2132771054196068434",
+      "author": "KhaledYousry22",
+      "language": "en",
+      "published_at": "2026-12-15T09:33:38Z",
+      "first_detected_at": "2026-12-15T09:58:46Z",
+      "last_detected_at": "2026-12-15T09:58:46Z",
+      "detection_count": 1,
+      "text": "Abdulkarim Ibrahim Khalil Saqa, 41, from Balata refugee camp east of Nablus, was assaulted by Israeli forces during a raid on his home at dawn on Tuesday. He was handed over to the Red Crescent at Awarta checkpoint in critical condition, bearing bruises across his body, and later",
+      "text_excerpt": "Abdulkarim Ibrahim Khalil Saqa, 41, from Balata refugee camp east of Nablus, was assaulted by Israeli forces during a raid on his home at dawn on Tuesday. He was handed over to the Red Crescent at Awarta checkpoint in critical condition, bearing bruises across his body, and later",
+      "url": "https://x.com/KhaledYousry22/status/2132771054196068434",
+      "source_url": "https://x.com/KhaledYousry22/status/2132771054196068434",
+      "primary_signal": "ROUTE_EARLY_WARNING",
+      "signal_type": "ROUTE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ROUTE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.72,
+      "score": 7.25,
+      "matched_signals": [
+        "ROUTE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "checkpoint"
+        ],
+        [
+          "enforcement",
+          "raid"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "refugee"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 25.2,
+      "analyst_priority": "LOW"
     }
   ],
   "early_warning_signals": [
@@ -1014,6 +1125,117 @@
       "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
       "priority_score": 21.7,
       "analyst_priority": "LOW"
+    },
+    {
+      "id": 1634,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_c92e12ca8d6f1e94494f",
+      "author": null,
+      "language": null,
+      "published_at": "2026-12-14T20:09:07Z",
+      "first_detected_at": "2026-12-15T09:58:25Z",
+      "last_detected_at": "2026-12-15T09:58:25Z",
+      "detection_count": 1,
+      "text": "✭Gauche Révolut°R✭ 18 décembre : mobilisation en solidarité avec les migrants ! Une journée sans nous: Le 18 décembre est une journée internationale pour l’égalité de droits des migrants et contre toute discrimination et tout racisme.… ✭GR #Solidarité #Migrants #DroitsHumains #Égalité #AntiRacisme 18 décembre : mobilisation en ...",
+      "text_excerpt": "✭Gauche Révolut°R✭ 18 décembre : mobilisation en solidarité avec les migrants ! Une journée sans nous: Le 18 décembre est une journée internationale pour l’égalité de droits des migrants et contre toute discrimination et tout racisme.… ✭GR #Solidarité #Migrants #DroitsHumains #Égalité #AntiRacisme 18 décembre : mobilisation en ...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:adwn7z352fvvdq5j2wjcuzae/post/3n4nqinxu2s2p",
+      "source_url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:adwn7z352fvvdq5j2wjcuzae/post/3n4nqinxu2s2p",
+      "primary_signal": "MOBILIZATION_COORDINATION",
+      "signal_type": "MOBILIZATION_COORDINATION",
+      "signal_mode": "DIRECT",
+      "signal_intent": "MOBILIZATION_COORDINATION",
+      "priority": "HIGH",
+      "confidence": 0.94,
+      "score": 15.0,
+      "matched_signals": [
+        "MOBILIZATION_COORDINATION"
+      ],
+      "matched_phrases": [
+        [
+          "mobilization",
+          "mobilisation"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 62.9,
+      "analyst_priority": "HIGH"
+    },
+    {
+      "id": 1635,
+      "source": "X",
+      "source_post_id": "2132771054196068434",
+      "author": "KhaledYousry22",
+      "language": "en",
+      "published_at": "2026-12-15T09:33:38Z",
+      "first_detected_at": "2026-12-15T09:58:46Z",
+      "last_detected_at": "2026-12-15T09:58:46Z",
+      "detection_count": 1,
+      "text": "Abdulkarim Ibrahim Khalil Saqa, 41, from Balata refugee camp east of Nablus, was assaulted by Israeli forces during a raid on his home at dawn on Tuesday. He was handed over to the Red Crescent at Awarta checkpoint in critical condition, bearing bruises across his body, and later",
+      "text_excerpt": "Abdulkarim Ibrahim Khalil Saqa, 41, from Balata refugee camp east of Nablus, was assaulted by Israeli forces during a raid on his home at dawn on Tuesday. He was handed over to the Red Crescent at Awarta checkpoint in critical condition, bearing bruises across his body, and later",
+      "url": "https://x.com/KhaledYousry22/status/2132771054196068434",
+      "source_url": "https://x.com/KhaledYousry22/status/2132771054196068434",
+      "primary_signal": "ROUTE_EARLY_WARNING",
+      "signal_type": "ROUTE_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ROUTE_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.72,
+      "score": 7.25,
+      "matched_signals": [
+        "ROUTE_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "route",
+          "checkpoint"
+        ],
+        [
+          "enforcement",
+          "raid"
+        ]
+      ],
+      "matched_groups": [
+        "ROUTE",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "refugee"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 25.2,
+      "analyst_priority": "LOW"
     }
   ],
   "crossing_access_signals": [
@@ -1072,6 +1294,58 @@
       "rules_version": "2.6",
       "priority_score": 61.15,
       "analyst_priority": "MEDIUM"
+    },
+    {
+      "id": 1634,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_c92e12ca8d6f1e94494f",
+      "author": null,
+      "language": null,
+      "published_at": "2026-12-14T20:09:07Z",
+      "first_detected_at": "2026-12-15T09:58:25Z",
+      "last_detected_at": "2026-12-15T09:58:25Z",
+      "detection_count": 1,
+      "text": "✭Gauche Révolut°R✭ 18 décembre : mobilisation en solidarité avec les migrants ! Une journée sans nous: Le 18 décembre est une journée internationale pour l’égalité de droits des migrants et contre toute discrimination et tout racisme.… ✭GR #Solidarité #Migrants #DroitsHumains #Égalité #AntiRacisme 18 décembre : mobilisation en ...",
+      "text_excerpt": "✭Gauche Révolut°R✭ 18 décembre : mobilisation en solidarité avec les migrants ! Une journée sans nous: Le 18 décembre est une journée internationale pour l’égalité de droits des migrants et contre toute discrimination et tout racisme.… ✭GR #Solidarité #Migrants #DroitsHumains #Égalité #AntiRacisme 18 décembre : mobilisation en ...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:adwn7z352fvvdq5j2wjcuzae/post/3n4nqinxu2s2p",
+      "source_url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:adwn7z352fvvdq5j2wjcuzae/post/3n4nqinxu2s2p",
+      "primary_signal": "MOBILIZATION_COORDINATION",
+      "signal_type": "MOBILIZATION_COORDINATION",
+      "signal_mode": "DIRECT",
+      "signal_intent": "MOBILIZATION_COORDINATION",
+      "priority": "HIGH",
+      "confidence": 0.94,
+      "score": 15.0,
+      "matched_signals": [
+        "MOBILIZATION_COORDINATION"
+      ],
+      "matched_phrases": [
+        [
+          "mobilization",
+          "mobilisation"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 62.9,
+      "analyst_priority": "HIGH"
     }
   ],
   "access_signals": [
@@ -1130,6 +1404,58 @@
       "rules_version": "2.6",
       "priority_score": 61.15,
       "analyst_priority": "MEDIUM"
+    },
+    {
+      "id": 1634,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_c92e12ca8d6f1e94494f",
+      "author": null,
+      "language": null,
+      "published_at": "2026-12-14T20:09:07Z",
+      "first_detected_at": "2026-12-15T09:58:25Z",
+      "last_detected_at": "2026-12-15T09:58:25Z",
+      "detection_count": 1,
+      "text": "✭Gauche Révolut°R✭ 18 décembre : mobilisation en solidarité avec les migrants ! Une journée sans nous: Le 18 décembre est une journée internationale pour l’égalité de droits des migrants et contre toute discrimination et tout racisme.… ✭GR #Solidarité #Migrants #DroitsHumains #Égalité #AntiRacisme 18 décembre : mobilisation en ...",
+      "text_excerpt": "✭Gauche Révolut°R✭ 18 décembre : mobilisation en solidarité avec les migrants ! Une journée sans nous: Le 18 décembre est une journée internationale pour l’égalité de droits des migrants et contre toute discrimination et tout racisme.… ✭GR #Solidarité #Migrants #DroitsHumains #Égalité #AntiRacisme 18 décembre : mobilisation en ...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:adwn7z352fvvdq5j2wjcuzae/post/3n4nqinxu2s2p",
+      "source_url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:adwn7z352fvvdq5j2wjcuzae/post/3n4nqinxu2s2p",
+      "primary_signal": "MOBILIZATION_COORDINATION",
+      "signal_type": "MOBILIZATION_COORDINATION",
+      "signal_mode": "DIRECT",
+      "signal_intent": "MOBILIZATION_COORDINATION",
+      "priority": "HIGH",
+      "confidence": 0.94,
+      "score": 15.0,
+      "matched_signals": [
+        "MOBILIZATION_COORDINATION"
+      ],
+      "matched_phrases": [
+        [
+          "mobilization",
+          "mobilisation"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 62.9,
+      "analyst_priority": "HIGH"
     }
   ],
   "top_crossing_access_posts": [
@@ -1202,6 +1528,71 @@
         "X"
       ],
       "independent_author_count": 1,
+      "platform_count": 1
+    },
+    {
+      "id": 1634,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_c92e12ca8d6f1e94494f",
+      "author": null,
+      "language": null,
+      "published_at": "2026-12-14T20:09:07Z",
+      "first_detected_at": "2026-12-15T09:58:25Z",
+      "last_detected_at": "2026-12-15T09:58:25Z",
+      "detection_count": 1,
+      "text": "✭Gauche Révolut°R✭ 18 décembre : mobilisation en solidarité avec les migrants ! Une journée sans nous: Le 18 décembre est une journée internationale pour l’égalité de droits des migrants et contre toute discrimination et tout racisme.… ✭GR #Solidarité #Migrants #DroitsHumains #Égalité #AntiRacisme 18 décembre : mobilisation en ...",
+      "text_excerpt": "✭Gauche Révolut°R✭ 18 décembre : mobilisation en solidarité avec les migrants ! Une journée sans nous: Le 18 décembre est une journée internationale pour l’égalité de droits des migrants et contre toute discrimination et tout racisme.… ✭GR #Solidarité #Migrants #DroitsHumains #Égalité #AntiRacisme 18 décembre : mobilisation en ...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:adwn7z352fvvdq5j2wjcuzae/post/3n4nqinxu2s2p",
+      "source_url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:adwn7z352fvvdq5j2wjcuzae/post/3n4nqinxu2s2p",
+      "primary_signal": "MOBILIZATION_COORDINATION",
+      "signal_type": "MOBILIZATION_COORDINATION",
+      "signal_mode": "DIRECT",
+      "signal_intent": "MOBILIZATION_COORDINATION",
+      "priority": "HIGH",
+      "confidence": 0.94,
+      "score": 15.0,
+      "matched_signals": [
+        "MOBILIZATION_COORDINATION"
+      ],
+      "matched_phrases": [
+        [
+          "mobilization",
+          "mobilisation"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 62.9,
+      "analyst_priority": "HIGH",
+      "related_posts_count": 1,
+      "related_post_ids": [
+        "mastodon_c92e12ca8d6f1e94494f"
+      ],
+      "related_authors": [],
+      "related_urls": [
+        "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:adwn7z352fvvdq5j2wjcuzae/post/3n4nqinxu2s2p"
+      ],
+      "related_sources": [
+        "MASTODON"
+      ],
+      "independent_author_count": 0,
       "platform_count": 1
     }
   ],
@@ -1356,6 +1747,71 @@
         "MASTODON"
       ],
       "independent_author_count": 1,
+      "platform_count": 1
+    },
+    {
+      "id": 1634,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_c92e12ca8d6f1e94494f",
+      "author": null,
+      "language": null,
+      "published_at": "2026-12-14T20:09:07Z",
+      "first_detected_at": "2026-12-15T09:58:25Z",
+      "last_detected_at": "2026-12-15T09:58:25Z",
+      "detection_count": 1,
+      "text": "✭Gauche Révolut°R✭ 18 décembre : mobilisation en solidarité avec les migrants ! Une journée sans nous: Le 18 décembre est une journée internationale pour l’égalité de droits des migrants et contre toute discrimination et tout racisme.… ✭GR #Solidarité #Migrants #DroitsHumains #Égalité #AntiRacisme 18 décembre : mobilisation en ...",
+      "text_excerpt": "✭Gauche Révolut°R✭ 18 décembre : mobilisation en solidarité avec les migrants ! Une journée sans nous: Le 18 décembre est une journée internationale pour l’égalité de droits des migrants et contre toute discrimination et tout racisme.… ✭GR #Solidarité #Migrants #DroitsHumains #Égalité #AntiRacisme 18 décembre : mobilisation en ...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:adwn7z352fvvdq5j2wjcuzae/post/3n4nqinxu2s2p",
+      "source_url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:adwn7z352fvvdq5j2wjcuzae/post/3n4nqinxu2s2p",
+      "primary_signal": "MOBILIZATION_COORDINATION",
+      "signal_type": "MOBILIZATION_COORDINATION",
+      "signal_mode": "DIRECT",
+      "signal_intent": "MOBILIZATION_COORDINATION",
+      "priority": "HIGH",
+      "confidence": 0.94,
+      "score": 15.0,
+      "matched_signals": [
+        "MOBILIZATION_COORDINATION"
+      ],
+      "matched_phrases": [
+        [
+          "mobilization",
+          "mobilisation"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 62.9,
+      "analyst_priority": "HIGH",
+      "related_posts_count": 1,
+      "related_post_ids": [
+        "mastodon_c92e12ca8d6f1e94494f"
+      ],
+      "related_authors": [],
+      "related_urls": [
+        "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:adwn7z352fvvdq5j2wjcuzae/post/3n4nqinxu2s2p"
+      ],
+      "related_sources": [
+        "MASTODON"
+      ],
+      "independent_author_count": 0,
       "platform_count": 1
     }
   ],
@@ -1766,9 +2222,195 @@
       "first_collected_at": "2026-12-15T08:25:58Z",
       "last_collected_at": "2026-12-15T08:25:58Z",
       "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31746",
+      "timestamp": "2026-12-15T09:56:04Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2132776699070915034",
+      "author": "Af4HA",
+      "url": "https://x.com/Af4HA/status/2132776699070915034",
+      "source_url": "https://x.com/Af4HA/status/2132776699070915034",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "crossing"
+      ],
+      "freshness_cues": [],
+      "text": "4/7 Economic Squeeze from Sudan: War next door has disrupted oil revenues and cross-border trade while pushing hundreds of thousands of refugees and returnees into Upper Nile and Unity. Runaway inflation has priced basic food and medicine out of reach.",
+      "text_excerpt": "4/7 Economic Squeeze from Sudan: War next door has disrupted oil revenues and cross-border trade while pushing hundreds of thousands of refugees and returnees into Upper Nile and Unity. Runaway inflation has priced basic food and medicine out of reach.",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-15T09:58:46Z",
+      "last_collected_at": "2026-12-15T09:58:46Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31747",
+      "timestamp": "2026-12-15T09:55:13Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2132776482166743403",
+      "author": "Tree_0flife",
+      "url": "https://x.com/Tree_0flife/status/2132776482166743403",
+      "source_url": "https://x.com/Tree_0flife/status/2132776482166743403",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "crossing"
+      ],
+      "freshness_cues": [],
+      "text": "@TextAndTheology Exactly. Theyw ere Internally Displaced Persons - IDP.\n\nWhat is an IDP? IDPs are persons forced to flee their homes due to armed conflict, violence, human rights violations, or disasters who have not crossed an internationally recognized border.\n\nWhat is an IDP? A \"domestic\"",
+      "text_excerpt": "@TextAndTheology Exactly. Theyw ere Internally Displaced Persons - IDP.\n\nWhat is an IDP? IDPs are persons forced to flee their homes due to armed conflict, violence, human rights violations, or disasters who have not crossed an internationally recognized border.\n\nWhat is an IDP? A \"domestic\"",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-15T09:58:46Z",
+      "last_collected_at": "2026-12-15T09:58:46Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31759",
+      "timestamp": "2026-12-15T09:51:24Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2132775524082515992",
+      "author": "milletmedia",
+      "url": "https://x.com/milletmedia/status/2132775524082515992",
+      "source_url": "https://x.com/milletmedia/status/2132775524082515992",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.6,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "smuggling",
+        "trafficking"
+      ],
+      "freshness_cues": [],
+      "text": "EU adopts new sanctions framework targeting human trafficking, drug smuggling networks\n\nThe European Union on Monday established a new sanctions framework targeting individuals and entities involved in human trafficking, migrant smuggling, drug trafficking and other organized",
+      "text_excerpt": "EU adopts new sanctions framework targeting human trafficking, drug smuggling networks\n\nThe European Union on Monday established a new sanctions framework targeting individuals and entities involved in human trafficking, migrant smuggling, drug trafficking and other organized",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-15T09:59:15Z",
+      "last_collected_at": "2026-12-15T09:59:15Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31749",
+      "timestamp": "2026-12-15T09:49:28Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2132775038994829580",
+      "author": "Khansatlas1",
+      "url": "https://x.com/Khansatlas1/status/2132775038994829580",
+      "source_url": "https://x.com/Khansatlas1/status/2132775038994829580",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "crossing"
+      ],
+      "freshness_cues": [],
+      "text": "@chateauroissy @JeremyKonyndyk 1. Judea was a client kingdom of Rome and not part of the empire at the time the story takes place. 2. They were still refugees. Who told you that you have to cross a national border to be a refugee? 3. The ancient Mediterranean didn’t have borders in the same sense we do",
+      "text_excerpt": "@chateauroissy @JeremyKonyndyk 1. Judea was a client kingdom of Rome and not part of the empire at the time the story takes place. 2. They were still refugees. Who told you that you have to cross a national border to be a refugee? 3. The ancient Mediterranean didn’t have borders in the same sense we do",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-15T09:58:46Z",
+      "last_collected_at": "2026-12-15T09:58:46Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31733",
+      "timestamp": "2026-12-15T09:10:48Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_117789546794144576",
+      "author": "rogue_corq@mas.corq.co",
+      "url": "https://mas.corq.co/@rogue_corq/117789546794144576",
+      "source_url": "https://mas.corq.co/@rogue_corq/117789546794144576",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 30,
+      "information_score": 3,
+      "matched_information_cues": [
+        "border",
+        "detention",
+        "smuggling"
+      ],
+      "freshness_cues": [],
+      "text": "Polish # border # guards detain 24 # migrants and 4 Ukrainian # smuggling suspects https://www. youtube.com/shorts/_LbVcJYZqFI ?utm_source=dlvr.it&utm_medium=mastodon",
+      "text_excerpt": "Polish # border # guards detain 24 # migrants and 4 Ukrainian # smuggling suspects https://www. youtube.com/shorts/_LbVcJYZqFI ?utm_source=dlvr.it&utm_medium=mastodon",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-15T09:58:24Z",
+      "last_collected_at": "2026-12-15T09:58:24Z",
+      "collection_count": 1
     }
   ],
-  "last_archived_at": "2026-12-15T08:27:34.208642+00:00",
+  "last_archived_at": "2026-12-15T09:59:37.268423+00:00",
   "telegram_posts": [
     {
       "source": "TELEGRAM",
