@@ -67,6 +67,73 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-15T07:34:21.626333+00:00"
+    },
+    "information:31631": {
+      "hu_text": "Az elmúlt 5 évben csak egy esetben volt elfogadható bizonyíték arra, hogy az öngyilkos merénylő afgán menekült volt. Az összes többi öngyilkos merényletet pakisztáni állampolgárok vagy afgán tálibok követték el, akik átlépték a határkerítést.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás konkrét, de nincs megerősített bizonyíték a megadott adatokra, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T07:34:42.244470+00:00"
+    },
+    "information:31650": {
+      "hu_text": "Az RRS Sir David Attenborough hajó webkamerája elérhető a BAS honlapján, a hajó aktuális helyzete pedig a VesselFinder oldalon követhető.",
+      "content_category": "IRRELEVANT",
+      "verification_status": "VERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy egyszerű információ a hajó helyzetéről, nincs migrációs relevanciája.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T07:34:42.244490+00:00"
+    },
+    "information:31655": {
+      "hu_text": "Nigéria problémákkal küzd: több mint 3000 arab állampolgárt, akiket a Niger Köztársaságból az ISWAP-hoz, banditizmushoz, fegyver- és drogcsempészethez fűződő kapcsolatok miatt kiutasítottak, most Yobe államba érkeztek. Eközben a nigériai kormány hivatkozik az 1951-es Menekültügyi Egyezmény 33. cikkére.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos migrációs eseményről szól, de az állítások részben ellenőrizetlenek, további megerősítés szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T07:34:42.244496+00:00"
+    },
+    "record:1604168769:13036": {
+      "hu_text": "Figyelem Oroszországban! Ünnepek alatt egyetlen hiba is deportáláshoz vezethet. Az újév előtt fokozott ellenőrzések kezdődnek a migránsok körében. Három szabályt kell szigorúan betartani: 1. Fizessék be a patentdíjat december 25-ig, mert az ünnepek alatt a rendszerek nem működhetnek. 2. Ne fogyasszanak alkoholt az utcán, mert még kisebb rendbontás is kiutasításhoz vezethet. 3. Mindig legyen náluk az összes eredeti okmányuk.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos hatósági figyelmeztetés migránsoknak, de a forrás nem ellenőrzött, ezért ellenőrizetlen státusz.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T07:34:42.244500+00:00"
+    },
+    "record:2132728742019543522": {
+      "hu_text": "Abdul Karim Ibrahim Khalil Saqqa, 41 éves, a Nablus keleti részén található Balata menekülttáborból származó férfi ma reggel az izraeli erők otthoni letartóztatása után meghalt. Kritikus állapotban szállították a nablusi Nemzeti Kórházba.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Súlyos humanitárius eseményről szóló jelentés, de nincs megerősített forrás, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T07:34:42.244504+00:00"
+    },
+    "record:2132733028539527468": {
+      "hu_text": "Yobe határán kudarc történt: 4784 menekült lépett be Nigerből, 736 háztartás. A Nigériai Migrációs Szolgálat 3345 személyt profilozott, 1439-et nem. Yobe államban már 176 220 belső menekült él. A határ nyitva van, a profilozás lassú, az erőforrások szűkösek.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos migrációs eseményről szóló adat, de nincs megerősített forrás, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T07:34:42.244509+00:00"
     }
-  }
+  },
+  "legacy_reviews": {}
 }
