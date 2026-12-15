@@ -1123,6 +1123,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-15T10:51:30.591828+00:00"
+    },
+    "information:31834": {
+      "hu_text": "Az állítás szerint az úgynevezett illegális migránsok szinte 100%-ban olyan emberek, akik legálisan érkeztek, de túltartózkodtak. Az NG-k nem lépik át illegálisan a határokat. Az NG és S.A. nem tartozik a legnépszerűbb legális bevándorlási célpontok közé, így nem érkezik elég legális migráns oda. Kérdés, honnan jönnek az M-ek?",
+      "content_category": "MOVEMENT_INTENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás migrációs szándékra és mozgásra vonatkozik, de nincs megerősített bizonyíték a pontos adatokra vagy a megfogalmazott következtetésekre.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T10:51:51.154468+00:00"
+    },
+    "information:31842": {
+      "hu_text": "Legalább 4784 Mahamid személyt deportáltak Nigerből, akik korábban Nigéria Yobe államába érkeztek. A Nigériai Bevándorlási Szolgálat (NIS) megkezdte a migránsok profilozását, eddig 3345 személyt dokumentáltak. Őket öt helyi önkormányzati területen helyezték el: Geidam (1939), Yunusari (1188), Nguru (97), Yusufari (65) és Machina (56).",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Konkrét migrációs eseményről szól, részletes adatokkal, de nincs független megerősítés a forrás alapján.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T10:51:51.154486+00:00"
+    },
+    "information:31843": {
+      "hu_text": "45 évvel ezelőtt, 1981. december 15-én Yasser Arafat Athénban azt állította, hogy a palesztinok Krétáról származnak, és történelmileg oda-vissza vándoroltak. Ez az állítás politikailag motivált volt, mivel akkor Görögország új kormánya hivatalosan elismerte a PLO-t. Az állítás mögött van történelmi alap: az ókori filiszteusok valószínűleg az Égei-tengeri térségből, köztük Krétáról származó népcsoportok voltak, amit régészeti és genetikai kutatások is alátámasztanak.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás történelmi és politikai kontextusban helytálló, részben megerősített régészeti és genetikai kutatásokkal, de politikai keretben elhangzott, így részben igazolt.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T10:51:51.154491+00:00"
+    },
+    "record:2132608063504834984": {
+      "hu_text": "Naprakész Trump 2.0 események listája 2026. december 14-ig, többek között a Fehér Ház tervei, jogi ügyek, kongresszusi vizsgálatok késleltetése, és különböző politikai és jogi fejlemények. A lista nem tartalmaz közvetlen migrációs információkat.",
+      "content_category": "IRRELEVANT",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A bejegyzés politikai eseményeket sorol fel, de nem kapcsolódik közvetlenül a migrációhoz vagy határbiztonsághoz.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T10:51:51.154495+00:00"
+    },
+    "record:2132608189854048501": {
+      "hu_text": "Naprakész Trump 2.0 események listája 2026. december 14-ig, többek között a Fehér Ház tervei, jogi ügyek, kongresszusi vizsgálatok késleltetése, és különböző politikai és jogi fejlemények. A lista nem tartalmaz közvetlen migrációs információkat.",
+      "content_category": "IRRELEVANT",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A bejegyzés politikai eseményeket sorol fel, de nem kapcsolódik közvetlenül a migrációhoz vagy határbiztonsághoz.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T10:51:51.154498+00:00"
+    },
+    "record:2132609333590442353": {
+      "hu_text": "2026. december 14-én, az október 2025-ös tűzszünet 431. napján a cionista rezsim folytatta a genocidális ostromot és téli blokádot a Gázai övezetben, ahol 2023. október 7. óta összesen 74 903 palesztin halt meg, főként nők és gyermekek, és 176 577 sérült. Aznap dróncsapások és légicsapások több palesztin áldozatot követeltek Gázában és a megszállt Ciszjordániában, ahol több mint 9100 palesztin fogoly van cionista börtönökben, és több mint 1600 támadást dokumentáltak 2026 január-augusztus között.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés humanitárius helyzetről és konfliktus okozta áldozatokról szól, részletes adatokkal, de nincs független forrás általi megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T10:51:51.154502+00:00"
     }
   },
   "legacy_reviews": {}
