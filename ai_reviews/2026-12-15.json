@@ -1255,6 +1255,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-15T10:52:12.298722+00:00"
+    },
+    "information:31867": {
+      "hu_text": "9 főcím a migrációról és bevándorlásról, 7 a határról és metanfetaminról, 7 az illegális bevándorlókról és menedékhelyekről, 6 az emberkereskedelemről, 5 a bandákról és menekültekről, 5 a vámokról, 4 a bírósági ügyekről.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Csak témakörök felsorolása, nincs konkrét állítás vagy bizonyítható adat.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T12:38:10.135550+00:00"
+    },
+    "information:31869": {
+      "hu_text": "Kongresszusi szavazatok és hivatalos adatok elemzése a migrációs törvényekről, menedékhely-politikákról, bűnügyi statisztikák faji besorolásáról, terrorizmus vádakkal érintett személyek helyzetéről, valamint Biden és Trump elnöki rendeleteiről a faji egyenlőség és támogatások kapcsán.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Kérdések és elemzési szempontok felsorolása, de nincs konkrét állítás vagy bizonyított adat.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T12:38:10.135567+00:00"
+    },
+    "information:31885": {
+      "hu_text": "A szíriai menekültek hazatérésével kapcsolatos közvélekedés és valóság: sok szíriai nem háborús területről menekült, többségük fiatal férfi, és más nem háborús országokból is érkeztek fiatal férfiak Európába. A német sajtó idealizált képet festett Szíriáról, miközben a mindennapi élet sokak számára nehéz és stresszes volt.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Elemző jellegű, részben tapasztalati megállapításokat tartalmaz, de nincs konkrét bizonyíték vagy forrás megjelölve.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T12:38:10.135571+00:00"
+    },
+    "information:32015": {
+      "hu_text": "Az Egyesült Államok helyettes külügyi államtitkára, DCM Hill, a lett határőrség vezetőjével együtt meglátogatta a Silene határállomást és a határőrség képzőintézményeit, megtekintve Lettország keleti határának védelmét és a határbiztonsági szakemberek képzését. Az USA támogatja Lettországot terepjárókkal és fejlett határfelderítő eszközökkel az illegális migráció és határon átnyúló fenyegetések elleni küzdelemben.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "VERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Hivatalos látogatásról és támogatásról szóló beszámoló, amely megerősíthető forrásból származik.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T12:38:10.135574+00:00"
+    },
+    "information:32025": {
+      "hu_text": "Az orosz légicsapások folytatódnak Ukrajnában, különösen Zaporizzsjánál, ahol lakóépületeket és infrastruktúrát értek támadások, több sérült is van. Közben diplomáciai feszültségek zajlanak a G20 csúcson, Trump pedig a konfliktus enyhítésére tett megjegyzést, hangsúlyozva, hogy a háború megállításához mindkét fél részvétele szükséges.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Aktuális háborús eseményekről szóló beszámoló, de nincs független megerősítés a szövegben.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T12:38:10.135577+00:00"
+    },
+    "group:843": {
+      "hu_text": "@SABCNews_Radio Etiópoknak és bangladesi állampolgároknak szabad átjárást engednek, míg afrikai migránsokat őrizetbe vesznek és kitoloncolnak. Ki jár ezzel jól, szomáliai katonakorú férfiak? @HomeAffairsSA @LvovoSA @Leon_Schreib",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás migránsok eltérő bánásmódjáról szól, de nincs megerősített bizonyíték a szövegben. A téma fontos a határbiztonság és migrációs gyakorlatok szempontjából, ezért közepes prioritású.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T12:38:16.766915+00:00"
     }
   },
   "legacy_reviews": {}
