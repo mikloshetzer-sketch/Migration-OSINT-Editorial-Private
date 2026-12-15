@@ -1479,7 +1479,7 @@
       "platform_count": 1
     }
   ],
-  "last_archived_at": "2026-12-14T16:32:34.956901+00:00",
+  "last_archived_at": "2026-12-15T07:33:43.869514+00:00",
   "telegram_posts": [
     {
       "source": "TELEGRAM",
@@ -1989,6 +1989,48 @@
       "influence_detected": false,
       "first_collected_at": "2026-12-14T16:32:20Z",
       "last_collected_at": "2026-12-14T16:32:20Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31634",
+      "timestamp": "2026-12-14T15:02:39Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_117785268041820121",
+      "author": "louisemichel@kolektiva.social",
+      "url": "https://kolektiva.social/@louisemichel/117785268041820121",
+      "source_url": "https://kolektiva.social/@louisemichel/117785268041820121",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 60,
+      "information_score": 6,
+      "matched_information_cues": [
+        "border",
+        "sea",
+        "coast_guard",
+        "interception",
+        "rescue"
+      ],
+      "freshness_cues": [
+        "now"
+      ],
+      "text": "Do you know what we mean when we say \"Fortress Europe\"? ➡️ # Frontex , the European Border and Coast Guard Agency, is an agency implemented by the European Union to monitor and coordinate operations to prevent irregular migration on the EU’s external # border . ➡️ The agency's budget has been growing since its founding: from 19 million Euro in 2006, to 5.6 billion Euro for the period from 2021 to 2027. Frontex has been repeatedly criticised for its involvement in illegal interceptions, and the lack of an independent body that controls its actions. # Surveillance doesn't assist people in distress. And an illegal pull-back is not a rescue. Help us keep doing our work. Donate now. https://www. gofundme.com/f/help-the-mv-lou ise-michel-continue-life-saving-work-at-sea",
+      "text_excerpt": "Do you know what we mean when we say \"Fortress Europe\"? ➡️ # Frontex , the European Border and Coast Guard Agency, is an agency implemented by the European Union to monitor and coordinate operations to prevent irregular migration on the EU’s external # border . ➡️ The agency's budget has been growing since its founding: from 19 million Euro in 2006, to 5.6 billion Euro for the period from 2021 to 2027. Frontex has be…",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-15T07:31:22Z",
+      "last_collected_at": "2026-12-15T07:31:22Z",
       "collection_count": 1
     }
   ]
