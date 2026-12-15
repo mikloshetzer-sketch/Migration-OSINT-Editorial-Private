@@ -925,6 +925,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-15T10:24:26.582704+00:00"
+    },
+    "telegram:1060134114:19511": {
+      "hu_text": "Kanáriák megszünteti az egészségügyi vészhelyzetet El Hierro szigetén a migránsok érkezése miatt.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás egy híradásra hivatkozik, de nincs további bizonyíték a migránsok érkezésének részleteiről vagy az intézkedés tényleges hatásáról.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T10:24:44.971661+00:00"
+    },
+    "telegram:1060134114:19520": {
+      "hu_text": "Üdvözlet! Itt vannak a hétfői legfontosabb hírek a Canarias Ahora-tól, többek között átláthatósági ügyek, lakhatási prioritások, politikai vádak az illegális bevándorlás kapcsán, valamint kulturális és infrastrukturális események Kanári-szigeteken.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A bejegyzés több témát érint, köztük politikai véleményeket és helyi híreket, de nem tartalmaz konkrét migrációs eseményre vonatkozó ellenőrizhető állítást.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T10:24:44.971680+00:00"
+    },
+    "telegram:1261826972:55793": {
+      "hu_text": "Szerkesztői vélemény a Ceuta-i El Faro szerint: Több tucat migráns kóborolt tegnap délután és este Ceutában, erdőkben, városrészekben vagy utcákon keresve menedéket, hogy elkerüljék kitoloncolásukat vagy mert nincs helyük a Loma Colmenar-i táborban.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az állítás migránsok mozgásáról és helyzetéről szól egy adott helyszínen, de nincs független megerősítés vagy hivatalos adat a mozgásról vagy a tábor kapacitásáról.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T10:24:44.971686+00:00"
+    },
+    "telegram:1334672084:5022": {
+      "hu_text": "A globális baloldal és a multinacionális vállalatok közötti szövetségről szóló véleménycikk, amely szerint a baloldal támogatja a tömeges bevándorlást, hogy fenntartsa az áldozati szerepet, miközben a gazdasági elit hasznot húz ebből a helyzetből.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy politikai vélemény, amely nem tartalmaz konkrét, ellenőrizhető tényállítást a migrációról, így nem igényel külön ellenőrzést.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T10:24:44.971691+00:00"
+    },
+    "telegram:1604168769:13000": {
+      "hu_text": "Oroszországban, Szaranszkban egy 10 éves gyermeket elütött és megölt egy 59 éves üzbég taxisofőr, aki házi őrizetbe került. A sofőr mindkét ország állampolgára, és a bíróság elutasította a letartóztatását, de jelenleg is folyik ellene a büntetőeljárás, amely akár 5 év börtönt is eredményezhet.",
+      "content_category": "IRRELEVANT",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Az eset nem kapcsolódik közvetlenül migrációs eseményhez vagy politikához, hanem egy baleseti ügy, így migrációs OSINT szempontból irreleváns.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T10:24:44.971695+00:00"
+    },
+    "telegram:1604168769:13012": {
+      "hu_text": "Moszkvában az üzbég munkások négy hónapja nem kaptak fizetést egy nagy építkezésen, ahol mintegy 3000 ember dolgozik, fele üzbég állampolgár. A helyzet megoldására felszólítják az üzbég hatóságokat.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás a migráns munkavállalók helyzetéről szól, ami fontos társadalmi kérdés, de nincs független megerősítés vagy hivatalos adat a fizetés elmaradásáról.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T10:24:44.971699+00:00"
     }
   },
   "legacy_reviews": {}
