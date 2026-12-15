@@ -507,6 +507,39 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-15T07:34:01.196896+00:00"
+    },
+    "information:32039": {
+      "hu_text": "@Sargon_of_Akkad Nem csoda, hogy a harmadik világbeli migránsok sorban állnak Calais-ban, hogy átkeljenek a csatornán. Még ők is elég okosak ahhoz, hogy lássák, az Egyesült Királyságot teljesen hülyék irányítják.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy vélemény, amely nem tartalmaz konkrét tényállítást vagy bizonyítható adatot, ezért ellenőrizetlennek minősül.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T12:37:52.553148+00:00"
+    },
+    "information:32040": {
+      "hu_text": "🇬🇧 Manston, Kent. A börtönellenőrök várhatóan jelentést tesznek arról, hogy a migránsok tiltott tárgyakat hoztak a feldolgozó központba, mert a Dover-i partraszállási helyen végzett átvizsgálások nem voltak elég alaposak. Az emberek papírok nélkül érkeznek a partjainkra, és még a táskáikat sem tudjuk rendesen átvizsgálni. Ez nem határ, hanem egy forgóajtó.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az állítás konkrét biztonsági problémára utal, de nincs megerősített bizonyíték a tiltott tárgyak jelenlétéről vagy az átvizsgálások hiányosságairól, ezért ellenőrizetlen marad.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T12:37:52.553166+00:00"
+    },
+    "information:32044": {
+      "hu_text": "Úgy gondolom, hogy ez a vizsgálat ártani fog azzal, hogy megismétli a meglévő kitérő válaszokat. Van egy mondás: \"Ne mondd meg, mi a törvény, mondd meg, ki a bíró.\" Néhány idézet Anne Longfield bárónőtől: „... a képviselet és nézőpont sokszínűségét formálisan be kell építeni a nemzeti tantervbe.” Az Ofsted intézményi érdektelenséget mutatott az inklúzió iránt. A faji befogadás „leesik” az oktatási napirendről, mondja Longfield. Anne Longfield kommentálja a Calais-i menekülttáborból érkező gyerekek érkezését az Egyesült Királyságba: „ideges, sőt kényes bizonyos etnikai kérdések kezelésében.” Nehéz összeegyeztetni korábbi álláspontját bármilyen erősebb állítással, mint hogy kiterjessze a hatóságok túlzott rasszizmustól való félelmének ismert félrevezetését és a tanulságokat.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A szöveg véleményeket és idézeteket tartalmaz oktatási és társadalmi befogadással kapcsolatban, de nem állít konkrét tényeket migrációs eseményekről vagy politikákról, ezért ellenőrizetlen.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T12:37:52.553170+00:00"
     }
   },
   "legacy_reviews": {}
