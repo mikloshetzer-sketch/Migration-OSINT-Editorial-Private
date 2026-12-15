@@ -705,9 +705,46 @@
       "first_collected_at": "2026-12-13T09:21:43Z",
       "last_collected_at": "2026-12-13T09:21:43Z",
       "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31991",
+      "timestamp": "2026-12-13T15:01:41Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_117779601907984839",
+      "author": "clondoner92@mastodonapp.uk",
+      "url": "https://mastodonapp.uk/@CLondoner92/117779601907984839",
+      "source_url": "https://mastodonapp.uk/@CLondoner92/117779601907984839",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "crossing"
+      ],
+      "freshness_cues": [],
+      "text": "🇧🇦 Western # Balkans ministers and senior officials from the European Commission, # Georgia , # Moldova and # Ukraine met in # Sarajevo on 11 December for the 10th # Transport Community Ministerial Council, chaired by # Bosnia and # Herzegovina . The Council endorsed 2026 reports on transport reforms, # EU legislative alignment and infrastructure development, alongside a five-year plan for the region's transport network. Discussions covered cross-border connectivity, road safety, EU-funded projects and difficulties faced by professional drivers entering the Schengen area. Ministers also reviewed progress on extending the Trans-European Transport Network (TEN-T), developing the Western Balkans–Eastern Mediterranean Corridor and attracting young people to the transport sector. Officials called for continued regional cooperation and reforms to improve # transport safety, reliability and connectivity, while supporting closer integration with the # European Union. https://www. transport-community.org/news/t ransport-community-ministerial-council-takes-stock-of-transport-reforms-and-infrastructure-development-in-western-balkans-observing-participants/",
+      "text_excerpt": "🇧🇦 Western # Balkans ministers and senior officials from the European Commission, # Georgia , # Moldova and # Ukraine met in # Sarajevo on 11 December for the 10th # Transport Community Ministerial Council, chaired by # Bosnia and # Herzegovina . The Council endorsed 2026 reports on transport reforms, # EU legislative alignment and infrastructure development, alongside a five-year plan for the region's transport netw…",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-15T11:55:09Z",
+      "last_collected_at": "2026-12-15T11:55:09Z",
+      "collection_count": 1
     }
   ],
-  "last_archived_at": "2026-12-13T09:27:04.587130+00:00",
+  "last_archived_at": "2026-12-15T11:55:50.530401+00:00",
   "telegram_posts": [
     {
       "source": "TELEGRAM",
