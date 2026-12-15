@@ -133,6 +133,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-15T07:34:42.244509+00:00"
+    },
+    "record:2132738401245798754": {
+      "hu_text": "@ArchRose90 @LeeAndersonMP_ \n@GBNEWS @TalkTV \n@PatrickChristys @GoodwinMJ \n@KemiBadenoch @ShabanaMahmood @UKLabour \nMég egy kérdés a tiszteletlen hölgyhöz – hová helyezik el a nemrég érkezett illegálisokat vagy a komplex szükségletekkel rendelkező meglévő migránsokat? Biztosan SOHA nem az utcán ??",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy politikai jellegű kérdés, amely nem tartalmaz konkrét tényállítást vagy bizonyítható adatot, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T07:35:02.102827+00:00"
+    },
+    "record:mastodon_07ab6b33beb910c0b5c4": {
+      "hu_text": "🇨🇷 #CostaRica 2026-ban körülbelül 600, az Egyesült Államok által kitoloncolt migránst fogadott, akik közül 216-an még mindig ott tartózkodnak. Egy kétoldalú megállapodás alapján heti járatokkal érkeznek. A kutatók szerint a vizsgáltak kétharmadánál poszttraumás stressz zavar (PTSD) tünetei jelentkeztek, továbbá súlyos depressziót, szorongást és fizikai bántalmazást is dokumentáltak.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés konkrét adatokat és kutatási eredményeket közöl, de a forrás nem ellenőrzött, ezért előzetesen ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T07:35:02.102846+00:00"
+    },
+    "record:mastodon_117786597350903129": {
+      "hu_text": "A Kast-kormány intézkedéseket javasol az illegális migránsok önkéntes távozásának ösztönzésére Chilében. A részleteket a MalaEspinaCheck cikke ismerteti.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés kormányzati javaslatokat ismertet, de nem tartalmaz konkrét bizonyított tényeket, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T07:35:02.102852+00:00"
+    },
+    "record:mastodon_117788524847495549": {
+      "hu_text": "Afrika: Miért vándorolnak el egyesek, még életüket is kockáztatva, míg mások maradnak? A spanyolországi El Hierro szigetén 2026 novemberében vészhelyzetet hirdettek a migránsok érkezésének növekedése miatt. November első 12 napjában több mint 8200 migráns érkezett a Kanári-szigetekre, miközben körülbelül 100-an haltak meg egy hajóborulásban a partoknál.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés migrációs eseményről számol be konkrét számadatokkal, de a forrás nem ellenőrzött, ezért előzetesen ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T07:35:02.102856+00:00"
+    },
+    "telegram:1261826972:55771": {
+      "hu_text": "🚩 Videóval ▶ A rendőrség kiüríti a bevándorlókat a Vöröskereszt régi kórházából. A táborok bezárása és az elűzések miatt sokan elmenekülnek vagy elrejtőznek, hogy elkerüljék a Marokkóba való visszatérést. Fotógaléria is elérhető.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés egy határbiztonsági eseményt ír le, de nem tartalmaz független megerősítést, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T07:35:02.102861+00:00"
+    },
+    "telegram:1261826972:55778": {
+      "hu_text": "◼️ Egyes bevándorlók fodrászatot nyitottak egy lépcsőházban, amire a rendőrség reagált. Az utóbbi napokban nőtt a bejelentések száma az ellenőrizetlen településekről, amit a rendőrség az ellátóhelyek felszámolásával hoz összefüggésbe. Emellett illegális építkezések is szaporodnak.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A bejegyzés helyi társadalmi jelenségeket ír le, de nem tartalmaz bizonyított tényeket vagy hivatalos adatokat, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T07:35:02.102866+00:00"
     }
   },
   "legacy_reviews": {}
