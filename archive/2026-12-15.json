@@ -1,0 +1,1309 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-15",
+  "live_events": [
+    {
+      "id": 1076,
+      "event_id": 1076,
+      "source": "X",
+      "source_post_id": "2132738401245798754",
+      "author": "poshover",
+      "published_at": "2026-12-15T07:23:53Z",
+      "collected_at": "2026-12-15T07:33:37Z",
+      "event_type": "BORDER_CROSSING",
+      "signal_type": "BORDER_CROSSING",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.25,
+      "event_confidence": 0.25,
+      "relevance_score": 10.0,
+      "text": "@ArchRose90 @LeeAndersonMP_ \n@GBNEWS @TalkTV \n@PatrickChristys @GoodwinMJ \n@KemiBadenoch @ShabanaMahmood @UKLabour \nOne more question for the dishonourable lady - where does she allocate recently arrived illegals or existing migrants with Complex Needs? NEVER ON THE STREETS THATS FOR SURE ??",
+      "url": "https://x.com/poshover/status/2132738401245798754",
+      "source_url": "https://x.com/poshover/status/2132738401245798754"
+    },
+    {
+      "id": 1075,
+      "event_id": 1075,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_07ab6b33beb910c0b5c4",
+      "author": null,
+      "published_at": "2026-12-15T04:34:23Z",
+      "collected_at": "2026-12-15T07:30:49Z",
+      "event_type": "DEPORTATION",
+      "signal_type": "DEPORTATION",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.25,
+      "event_confidence": 0.25,
+      "relevance_score": 10.0,
+      "text": "🇨🇷 #CostaRica Received 600 #US Deportees in 2026 and 216 Remain https://ticotimes.net/2026/12/14/costa-rica-600-us-deportees-2026 Costa Rica has received approximately 600 #migrants deported by the United States on weekly flights this year, under a bilateral agreement signed in March. Approximately two-thirds of those evaluated showed symptoms consistent with post-traumatic stress disorder (PTSD), according to the researchers. They also documented cases of major depression, severe anxiety and physical abuse.",
+      "url": "https://social.dromografos.report/notes/aurruc9zofvo00tn",
+      "source_url": "https://social.dromografos.report/notes/aurruc9zofvo00tn"
+    }
+  ],
+  "event_groups": [
+    {
+      "id": 839,
+      "group_id": 839,
+      "event_type": "BORDER_CROSSING",
+      "dominant_event_type": "BORDER_CROSSING",
+      "title": "BORDER_CROSSING",
+      "representative_text": "@ArchRose90 @LeeAndersonMP_ \n@GBNEWS @TalkTV \n@PatrickChristys @GoodwinMJ \n@KemiBadenoch @ShabanaMahmood @UKLabour \nOne more question for the dishonourable lady - where does she allocate recently arrived illegals or existing migrants with Complex Needs? NEVER ON THE STREETS THATS FOR SURE ??",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "primary_location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "first_seen": "2026-12-15T07:23:53Z",
+      "last_seen": "2026-12-15T07:23:53Z",
+      "source_count": 1,
+      "sources_count": 1,
+      "source_types": [
+        "X"
+      ],
+      "sources": [
+        "X"
+      ],
+      "status": "ACTIVE",
+      "confidence": 0.25,
+      "average_confidence": 0.25,
+      "created_at": "2026-12-15T07:33:37Z",
+      "updated_at": "2026-12-15T07:33:37Z"
+    },
+    {
+      "id": 838,
+      "group_id": 838,
+      "event_type": "DEPORTATION",
+      "dominant_event_type": "DEPORTATION",
+      "title": "DEPORTATION - AMERICAS",
+      "representative_text": "🇨🇷 #CostaRica Received 600 #US Deportees in 2026 and 216 Remain https://ticotimes.net/2026/12/14/costa-rica-600-us-deportees-2026 Costa Rica has received approximately 600 #migrants deported by the United States on weekly flights this year, under a bilateral agreement signed in March. Approximately two-thirds of those evaluated showed symptoms consistent with post-traumatic stress disorder (PTSD), according to the researchers. They also documented cases of major depression, severe anxiety and physical abuse.",
+      "region": "AMERICAS",
+      "primary_region": "AMERICAS",
+      "primary_location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "first_seen": "2026-12-15T04:34:23Z",
+      "last_seen": "2026-12-15T04:34:23Z",
+      "source_count": 1,
+      "sources_count": 1,
+      "source_types": [
+        "MASTODON"
+      ],
+      "sources": [
+        "MASTODON"
+      ],
+      "status": "ACTIVE",
+      "confidence": 0.25,
+      "average_confidence": 0.25,
+      "created_at": "2026-12-15T07:30:49Z",
+      "updated_at": "2026-12-15T07:30:49Z"
+    }
+  ],
+  "influence_signals": [
+    {
+      "id": 1629,
+      "source": "X",
+      "source_post_id": "2132733028539527468",
+      "author": "Mazi_Oscar",
+      "language": "en",
+      "published_at": "2026-12-15T07:02:32Z",
+      "first_detected_at": "2026-12-15T07:31:21Z",
+      "last_detected_at": "2026-12-15T07:31:21Z",
+      "detection_count": 1,
+      "text": "YOBE - BORDER FAILED:\n4,784 refugees from Niger entered Yobe. 736 households.\nNIS profiled 3,345. 1,439 unprofiled.\nYobe already has 176,220 IDPs.\nBorder open, profiling slow, resources thin.",
+      "text_excerpt": "YOBE - BORDER FAILED:\n4,784 refugees from Niger entered Yobe. 736 households.\nNIS profiled 3,345. 1,439 unprofiled.\nYobe already has 176,220 IDPs.\nBorder open, profiling slow, resources thin.",
+      "url": "https://x.com/Mazi_Oscar/status/2132733028539527468",
+      "source_url": "https://x.com/Mazi_Oscar/status/2132733028539527468",
+      "primary_signal": "CROSSING_FACILITATION",
+      "signal_type": "CROSSING_FACILITATION",
+      "signal_mode": "DIRECT",
+      "signal_intent": "EASIER_CROSSING",
+      "priority": "HIGH",
+      "confidence": 0.89,
+      "score": 17.0,
+      "matched_signals": [
+        "CROSSING_FACILITATION"
+      ],
+      "matched_phrases": [
+        [
+          "border_condition",
+          "Border open"
+        ],
+        [
+          "border_access",
+          "Border open"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "refugees"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "SAHEL",
+      "primary_region": "SAHEL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 61.15,
+      "analyst_priority": "MEDIUM"
+    },
+    {
+      "id": 1627,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_117788524847495549",
+      "author": "africa@journa.host",
+      "language": null,
+      "published_at": "2026-12-15T04:50:54Z",
+      "first_detected_at": "2026-12-15T07:30:49Z",
+      "last_detected_at": "2026-12-15T07:30:49Z",
+      "detection_count": 1,
+      "text": "Africa: Why Do Some People Migrate, Even Risking Their Lives to Leave Home, While Others Stay?: [The Conversation Africa] The Spanish island of El Hierro, one of the Canaries, declared an emergency in November 2026 following a surge in migrant arrivals. More than 8,200 migrants reached the Canary Islands in the first 12 days of November, while an estimated 100 died when their boat capsized off the coast of… http:// newsfeed.facilit8.network/TWk2 1h # Migration # Refugees # MigrantCrisis # CanaryIslands # HumanRights",
+      "text_excerpt": "Africa: Why Do Some People Migrate, Even Risking Their Lives to Leave Home, While Others Stay?: [The Conversation Africa] The Spanish island of El Hierro, one of the Canaries, declared an emergency in November 2026 following a surge in migrant arrivals. More than 8,200 migrants reached the Canary Islands in the first 12 days of November, while an estimated 100 died when their boat capsized off the coast of… http:// newsfeed.facilit8.network/TWk2 1h # Migration # Refugees # MigrantCrisis # CanaryIslands # HumanRights",
+      "url": "https://journa.host/@africa/117788524847495549",
+      "source_url": "https://journa.host/@africa/117788524847495549",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.9,
+      "score": 10.25,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrants reached"
+        ],
+        [
+          "route",
+          "boat"
+        ],
+        [
+          "route",
+          "coast"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT",
+        "ROUTE"
+      ],
+      "context_matches": [
+        "migrants",
+        "Refugees"
+      ],
+      "high_value_matches": [
+        "migrants reached"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "Canary Islands",
+      "primary_location": "Canary Islands",
+      "country": "Spain",
+      "region": "WESTERN_MEDITERRANEAN",
+      "primary_region": "WESTERN_MEDITERRANEAN",
+      "latitude": 28.2916,
+      "longitude": -16.6291,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 42.5,
+      "analyst_priority": "MEDIUM"
+    },
+    {
+      "id": 1628,
+      "source": "TELEGRAM",
+      "source_post_id": "1604168769:13036",
+      "author": "migrantlar24",
+      "language": null,
+      "published_at": "2026-12-15T05:26:33Z",
+      "first_detected_at": "2026-12-15T07:30:52Z",
+      "last_detected_at": "2026-12-15T07:30:52Z",
+      "detection_count": 1,
+      "text": "​​Россиядагилар диққатига! Байрамда битта хато депортация билан тугаши мумкин ⚠️\n\nЯнги йил арафасида мамлакатда мигрантлар учун кучайтирилган рейдлар бошланади. Муаммога дуч келмаслик учун 3 қоидага қатъий амал қилинг:\n\n1️⃣ Патент тўловини 25-декабргача тўлаб қўйинг — байрамда тизимлар ишламай қолиши мумкин.\n2️⃣ Асло спиртли ичимлик ичиб кўчага чиқманг — ҳатто майда безорилик ҳам мамлакатдан чиқариб юборилишингизга сабаб бўлади.\n3️⃣ Барча ҳужжатларнинг асл нусхасини доим ёнингизда олиб юринг.",
+      "text_excerpt": "​​Россиядагилар диққатига! Байрамда битта хато депортация билан тугаши мумкин ⚠️\n\nЯнги йил арафасида мамлакатда мигрантлар учун кучайтирилган рейдлар бошланади. Муаммога дуч келмаслик учун 3 қоидага қатъий амал қилинг:\n\n1️⃣ Патент тўловини 25-декабргача тўлаб қўйинг — байрамда тизимлар ишламай қолиши мумкин.\n2️⃣ Асло спиртли ичимлик ичиб кўчага чиқманг — ҳатто майда безорилик ҳам мамлакатдан чиқариб юборилишингизга сабаб бўлади.\n3️⃣ Барча ҳужжатларнинг асл нусхасини доим ёнингизда олиб юринг.",
+      "url": "https://t.me/migrantlar24/13036",
+      "source_url": "https://t.me/migrantlar24/13036",
+      "primary_signal": "ENFORCEMENT_EARLY_WARNING",
+      "signal_type": "ENFORCEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ENFORCEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.72,
+      "score": 6.75,
+      "matched_signals": [
+        "ENFORCEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "enforcement",
+          "депортация"
+        ],
+        [
+          "enforcement",
+          "рейдлар"
+        ]
+      ],
+      "matched_groups": [
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "мигрантлар"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 25.2,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1631,
+      "source": "X",
+      "source_post_id": "2132728742019543522",
+      "author": "ihanuka",
+      "language": "en",
+      "published_at": "2026-12-15T06:45:30Z",
+      "first_detected_at": "2026-12-15T07:33:38Z",
+      "last_detected_at": "2026-12-15T07:33:38Z",
+      "detection_count": 1,
+      "text": "Abdul Karim Ibrahim Khalil Saqqa, 41, from the Balata refugee camp east of Nablus, died after being arrested at his home by Israeli forces this morning. He had arrived at the National Hospital in Nablus in critical condition. https://t.co/hINYrFGwPG",
+      "text_excerpt": "Abdul Karim Ibrahim Khalil Saqqa, 41, from the Balata refugee camp east of Nablus, died after being arrested at his home by Israeli forces this morning. He had arrived at the National Hospital in Nablus in critical condition. https://t.co/hINYrFGwPG",
+      "url": "https://x.com/ihanuka/status/2132728742019543522",
+      "source_url": "https://x.com/ihanuka/status/2132728742019543522",
+      "primary_signal": "ENFORCEMENT_EARLY_WARNING",
+      "signal_type": "ENFORCEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ENFORCEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.5,
+      "matched_signals": [
+        "ENFORCEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "enforcement",
+          "arrested"
+        ]
+      ],
+      "matched_groups": [
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "refugee"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1630,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_117786597350903129",
+      "author": "noticiasindcl@mstdn.social",
+      "language": null,
+      "published_at": "2026-12-14T20:40:43Z",
+      "first_detected_at": "2026-12-15T07:31:23Z",
+      "last_detected_at": "2026-12-15T07:31:23Z",
+      "detection_count": 1,
+      "text": "Las medidas que propone el gobierno de Kast para incentivar la salida voluntaria de migrantes irregulares | # MalaEspinaCheck 🔗 https://www. malaespinacheck.cl/pais/2026/1 2/14/las-medidas-que-propone-el-gobierno-de-kast-para-incentivar-la-salida-voluntaria-de-migrantes-irregulares/ # País # GobiernodeJoséAntonioKast # Migración",
+      "text_excerpt": "Las medidas que propone el gobierno de Kast para incentivar la salida voluntaria de migrantes irregulares | # MalaEspinaCheck 🔗 https://www. malaespinacheck.cl/pais/2026/1 2/14/las-medidas-que-propone-el-gobierno-de-kast-para-incentivar-la-salida-voluntaria-de-migrantes-irregulares/ # País # GobiernodeJoséAntonioKast # Migración",
+      "url": "https://mstdn.social/@NoticiasIndCL/117786597350903129",
+      "source_url": "https://mstdn.social/@NoticiasIndCL/117786597350903129",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.75,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "salida voluntaria de migrantes"
+        ],
+        [
+          "movement",
+          "salida-voluntaria-de-migrantes"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT"
+      ],
+      "context_matches": [
+        "migrantes"
+      ],
+      "high_value_matches": [
+        "salida voluntaria de migrantes",
+        "salida-voluntaria-de-migrantes"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
+    }
+  ],
+  "early_warning_signals": [
+    {
+      "id": 1629,
+      "source": "X",
+      "source_post_id": "2132733028539527468",
+      "author": "Mazi_Oscar",
+      "language": "en",
+      "published_at": "2026-12-15T07:02:32Z",
+      "first_detected_at": "2026-12-15T07:31:21Z",
+      "last_detected_at": "2026-12-15T07:31:21Z",
+      "detection_count": 1,
+      "text": "YOBE - BORDER FAILED:\n4,784 refugees from Niger entered Yobe. 736 households.\nNIS profiled 3,345. 1,439 unprofiled.\nYobe already has 176,220 IDPs.\nBorder open, profiling slow, resources thin.",
+      "text_excerpt": "YOBE - BORDER FAILED:\n4,784 refugees from Niger entered Yobe. 736 households.\nNIS profiled 3,345. 1,439 unprofiled.\nYobe already has 176,220 IDPs.\nBorder open, profiling slow, resources thin.",
+      "url": "https://x.com/Mazi_Oscar/status/2132733028539527468",
+      "source_url": "https://x.com/Mazi_Oscar/status/2132733028539527468",
+      "primary_signal": "CROSSING_FACILITATION",
+      "signal_type": "CROSSING_FACILITATION",
+      "signal_mode": "DIRECT",
+      "signal_intent": "EASIER_CROSSING",
+      "priority": "HIGH",
+      "confidence": 0.89,
+      "score": 17.0,
+      "matched_signals": [
+        "CROSSING_FACILITATION"
+      ],
+      "matched_phrases": [
+        [
+          "border_condition",
+          "Border open"
+        ],
+        [
+          "border_access",
+          "Border open"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "refugees"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "SAHEL",
+      "primary_region": "SAHEL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 61.15,
+      "analyst_priority": "MEDIUM"
+    },
+    {
+      "id": 1627,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_117788524847495549",
+      "author": "africa@journa.host",
+      "language": null,
+      "published_at": "2026-12-15T04:50:54Z",
+      "first_detected_at": "2026-12-15T07:30:49Z",
+      "last_detected_at": "2026-12-15T07:30:49Z",
+      "detection_count": 1,
+      "text": "Africa: Why Do Some People Migrate, Even Risking Their Lives to Leave Home, While Others Stay?: [The Conversation Africa] The Spanish island of El Hierro, one of the Canaries, declared an emergency in November 2026 following a surge in migrant arrivals. More than 8,200 migrants reached the Canary Islands in the first 12 days of November, while an estimated 100 died when their boat capsized off the coast of… http:// newsfeed.facilit8.network/TWk2 1h # Migration # Refugees # MigrantCrisis # CanaryIslands # HumanRights",
+      "text_excerpt": "Africa: Why Do Some People Migrate, Even Risking Their Lives to Leave Home, While Others Stay?: [The Conversation Africa] The Spanish island of El Hierro, one of the Canaries, declared an emergency in November 2026 following a surge in migrant arrivals. More than 8,200 migrants reached the Canary Islands in the first 12 days of November, while an estimated 100 died when their boat capsized off the coast of… http:// newsfeed.facilit8.network/TWk2 1h # Migration # Refugees # MigrantCrisis # CanaryIslands # HumanRights",
+      "url": "https://journa.host/@africa/117788524847495549",
+      "source_url": "https://journa.host/@africa/117788524847495549",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.9,
+      "score": 10.25,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrants reached"
+        ],
+        [
+          "route",
+          "boat"
+        ],
+        [
+          "route",
+          "coast"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT",
+        "ROUTE"
+      ],
+      "context_matches": [
+        "migrants",
+        "Refugees"
+      ],
+      "high_value_matches": [
+        "migrants reached"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "Canary Islands",
+      "primary_location": "Canary Islands",
+      "country": "Spain",
+      "region": "WESTERN_MEDITERRANEAN",
+      "primary_region": "WESTERN_MEDITERRANEAN",
+      "latitude": 28.2916,
+      "longitude": -16.6291,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 42.5,
+      "analyst_priority": "MEDIUM"
+    },
+    {
+      "id": 1628,
+      "source": "TELEGRAM",
+      "source_post_id": "1604168769:13036",
+      "author": "migrantlar24",
+      "language": null,
+      "published_at": "2026-12-15T05:26:33Z",
+      "first_detected_at": "2026-12-15T07:30:52Z",
+      "last_detected_at": "2026-12-15T07:30:52Z",
+      "detection_count": 1,
+      "text": "​​Россиядагилар диққатига! Байрамда битта хато депортация билан тугаши мумкин ⚠️\n\nЯнги йил арафасида мамлакатда мигрантлар учун кучайтирилган рейдлар бошланади. Муаммога дуч келмаслик учун 3 қоидага қатъий амал қилинг:\n\n1️⃣ Патент тўловини 25-декабргача тўлаб қўйинг — байрамда тизимлар ишламай қолиши мумкин.\n2️⃣ Асло спиртли ичимлик ичиб кўчага чиқманг — ҳатто майда безорилик ҳам мамлакатдан чиқариб юборилишингизга сабаб бўлади.\n3️⃣ Барча ҳужжатларнинг асл нусхасини доим ёнингизда олиб юринг.",
+      "text_excerpt": "​​Россиядагилар диққатига! Байрамда битта хато депортация билан тугаши мумкин ⚠️\n\nЯнги йил арафасида мамлакатда мигрантлар учун кучайтирилган рейдлар бошланади. Муаммога дуч келмаслик учун 3 қоидага қатъий амал қилинг:\n\n1️⃣ Патент тўловини 25-декабргача тўлаб қўйинг — байрамда тизимлар ишламай қолиши мумкин.\n2️⃣ Асло спиртли ичимлик ичиб кўчага чиқманг — ҳатто майда безорилик ҳам мамлакатдан чиқариб юборилишингизга сабаб бўлади.\n3️⃣ Барча ҳужжатларнинг асл нусхасини доим ёнингизда олиб юринг.",
+      "url": "https://t.me/migrantlar24/13036",
+      "source_url": "https://t.me/migrantlar24/13036",
+      "primary_signal": "ENFORCEMENT_EARLY_WARNING",
+      "signal_type": "ENFORCEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ENFORCEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.72,
+      "score": 6.75,
+      "matched_signals": [
+        "ENFORCEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "enforcement",
+          "депортация"
+        ],
+        [
+          "enforcement",
+          "рейдлар"
+        ]
+      ],
+      "matched_groups": [
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "мигрантлар"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 25.2,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1631,
+      "source": "X",
+      "source_post_id": "2132728742019543522",
+      "author": "ihanuka",
+      "language": "en",
+      "published_at": "2026-12-15T06:45:30Z",
+      "first_detected_at": "2026-12-15T07:33:38Z",
+      "last_detected_at": "2026-12-15T07:33:38Z",
+      "detection_count": 1,
+      "text": "Abdul Karim Ibrahim Khalil Saqqa, 41, from the Balata refugee camp east of Nablus, died after being arrested at his home by Israeli forces this morning. He had arrived at the National Hospital in Nablus in critical condition. https://t.co/hINYrFGwPG",
+      "text_excerpt": "Abdul Karim Ibrahim Khalil Saqqa, 41, from the Balata refugee camp east of Nablus, died after being arrested at his home by Israeli forces this morning. He had arrived at the National Hospital in Nablus in critical condition. https://t.co/hINYrFGwPG",
+      "url": "https://x.com/ihanuka/status/2132728742019543522",
+      "source_url": "https://x.com/ihanuka/status/2132728742019543522",
+      "primary_signal": "ENFORCEMENT_EARLY_WARNING",
+      "signal_type": "ENFORCEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "ENFORCEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.5,
+      "matched_signals": [
+        "ENFORCEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "enforcement",
+          "arrested"
+        ]
+      ],
+      "matched_groups": [
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "refugee"
+      ],
+      "high_value_matches": [],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1630,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_117786597350903129",
+      "author": "noticiasindcl@mstdn.social",
+      "language": null,
+      "published_at": "2026-12-14T20:40:43Z",
+      "first_detected_at": "2026-12-15T07:31:23Z",
+      "last_detected_at": "2026-12-15T07:31:23Z",
+      "detection_count": 1,
+      "text": "Las medidas que propone el gobierno de Kast para incentivar la salida voluntaria de migrantes irregulares | # MalaEspinaCheck 🔗 https://www. malaespinacheck.cl/pais/2026/1 2/14/las-medidas-que-propone-el-gobierno-de-kast-para-incentivar-la-salida-voluntaria-de-migrantes-irregulares/ # País # GobiernodeJoséAntonioKast # Migración",
+      "text_excerpt": "Las medidas que propone el gobierno de Kast para incentivar la salida voluntaria de migrantes irregulares | # MalaEspinaCheck 🔗 https://www. malaespinacheck.cl/pais/2026/1 2/14/las-medidas-que-propone-el-gobierno-de-kast-para-incentivar-la-salida-voluntaria-de-migrantes-irregulares/ # País # GobiernodeJoséAntonioKast # Migración",
+      "url": "https://mstdn.social/@NoticiasIndCL/117786597350903129",
+      "source_url": "https://mstdn.social/@NoticiasIndCL/117786597350903129",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.75,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "salida voluntaria de migrantes"
+        ],
+        [
+          "movement",
+          "salida-voluntaria-de-migrantes"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT"
+      ],
+      "context_matches": [
+        "migrantes"
+      ],
+      "high_value_matches": [
+        "salida voluntaria de migrantes",
+        "salida-voluntaria-de-migrantes"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
+    }
+  ],
+  "crossing_access_signals": [
+    {
+      "id": 1629,
+      "source": "X",
+      "source_post_id": "2132733028539527468",
+      "author": "Mazi_Oscar",
+      "language": "en",
+      "published_at": "2026-12-15T07:02:32Z",
+      "first_detected_at": "2026-12-15T07:31:21Z",
+      "last_detected_at": "2026-12-15T07:31:21Z",
+      "detection_count": 1,
+      "text": "YOBE - BORDER FAILED:\n4,784 refugees from Niger entered Yobe. 736 households.\nNIS profiled 3,345. 1,439 unprofiled.\nYobe already has 176,220 IDPs.\nBorder open, profiling slow, resources thin.",
+      "text_excerpt": "YOBE - BORDER FAILED:\n4,784 refugees from Niger entered Yobe. 736 households.\nNIS profiled 3,345. 1,439 unprofiled.\nYobe already has 176,220 IDPs.\nBorder open, profiling slow, resources thin.",
+      "url": "https://x.com/Mazi_Oscar/status/2132733028539527468",
+      "source_url": "https://x.com/Mazi_Oscar/status/2132733028539527468",
+      "primary_signal": "CROSSING_FACILITATION",
+      "signal_type": "CROSSING_FACILITATION",
+      "signal_mode": "DIRECT",
+      "signal_intent": "EASIER_CROSSING",
+      "priority": "HIGH",
+      "confidence": 0.89,
+      "score": 17.0,
+      "matched_signals": [
+        "CROSSING_FACILITATION"
+      ],
+      "matched_phrases": [
+        [
+          "border_condition",
+          "Border open"
+        ],
+        [
+          "border_access",
+          "Border open"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "refugees"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "SAHEL",
+      "primary_region": "SAHEL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 61.15,
+      "analyst_priority": "MEDIUM"
+    }
+  ],
+  "access_signals": [
+    {
+      "id": 1629,
+      "source": "X",
+      "source_post_id": "2132733028539527468",
+      "author": "Mazi_Oscar",
+      "language": "en",
+      "published_at": "2026-12-15T07:02:32Z",
+      "first_detected_at": "2026-12-15T07:31:21Z",
+      "last_detected_at": "2026-12-15T07:31:21Z",
+      "detection_count": 1,
+      "text": "YOBE - BORDER FAILED:\n4,784 refugees from Niger entered Yobe. 736 households.\nNIS profiled 3,345. 1,439 unprofiled.\nYobe already has 176,220 IDPs.\nBorder open, profiling slow, resources thin.",
+      "text_excerpt": "YOBE - BORDER FAILED:\n4,784 refugees from Niger entered Yobe. 736 households.\nNIS profiled 3,345. 1,439 unprofiled.\nYobe already has 176,220 IDPs.\nBorder open, profiling slow, resources thin.",
+      "url": "https://x.com/Mazi_Oscar/status/2132733028539527468",
+      "source_url": "https://x.com/Mazi_Oscar/status/2132733028539527468",
+      "primary_signal": "CROSSING_FACILITATION",
+      "signal_type": "CROSSING_FACILITATION",
+      "signal_mode": "DIRECT",
+      "signal_intent": "EASIER_CROSSING",
+      "priority": "HIGH",
+      "confidence": 0.89,
+      "score": 17.0,
+      "matched_signals": [
+        "CROSSING_FACILITATION"
+      ],
+      "matched_phrases": [
+        [
+          "border_condition",
+          "Border open"
+        ],
+        [
+          "border_access",
+          "Border open"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "refugees"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "SAHEL",
+      "primary_region": "SAHEL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 61.15,
+      "analyst_priority": "MEDIUM"
+    }
+  ],
+  "top_crossing_access_posts": [
+    {
+      "id": 1629,
+      "source": "X",
+      "source_post_id": "2132733028539527468",
+      "author": "Mazi_Oscar",
+      "language": "en",
+      "published_at": "2026-12-15T07:02:32Z",
+      "first_detected_at": "2026-12-15T07:31:21Z",
+      "last_detected_at": "2026-12-15T07:31:21Z",
+      "detection_count": 1,
+      "text": "YOBE - BORDER FAILED:\n4,784 refugees from Niger entered Yobe. 736 households.\nNIS profiled 3,345. 1,439 unprofiled.\nYobe already has 176,220 IDPs.\nBorder open, profiling slow, resources thin.",
+      "text_excerpt": "YOBE - BORDER FAILED:\n4,784 refugees from Niger entered Yobe. 736 households.\nNIS profiled 3,345. 1,439 unprofiled.\nYobe already has 176,220 IDPs.\nBorder open, profiling slow, resources thin.",
+      "url": "https://x.com/Mazi_Oscar/status/2132733028539527468",
+      "source_url": "https://x.com/Mazi_Oscar/status/2132733028539527468",
+      "primary_signal": "CROSSING_FACILITATION",
+      "signal_type": "CROSSING_FACILITATION",
+      "signal_mode": "DIRECT",
+      "signal_intent": "EASIER_CROSSING",
+      "priority": "HIGH",
+      "confidence": 0.89,
+      "score": 17.0,
+      "matched_signals": [
+        "CROSSING_FACILITATION"
+      ],
+      "matched_phrases": [
+        [
+          "border_condition",
+          "Border open"
+        ],
+        [
+          "border_access",
+          "Border open"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "refugees"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "SAHEL",
+      "primary_region": "SAHEL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 61.15,
+      "analyst_priority": "MEDIUM",
+      "related_posts_count": 1,
+      "related_post_ids": [
+        "2132733028539527468"
+      ],
+      "related_authors": [
+        "Mazi_Oscar"
+      ],
+      "related_urls": [
+        "https://x.com/Mazi_Oscar/status/2132733028539527468"
+      ],
+      "related_sources": [
+        "X"
+      ],
+      "independent_author_count": 1,
+      "platform_count": 1
+    }
+  ],
+  "high_priority_intelligence": [
+    {
+      "id": 1629,
+      "source": "X",
+      "source_post_id": "2132733028539527468",
+      "author": "Mazi_Oscar",
+      "language": "en",
+      "published_at": "2026-12-15T07:02:32Z",
+      "first_detected_at": "2026-12-15T07:31:21Z",
+      "last_detected_at": "2026-12-15T07:31:21Z",
+      "detection_count": 1,
+      "text": "YOBE - BORDER FAILED:\n4,784 refugees from Niger entered Yobe. 736 households.\nNIS profiled 3,345. 1,439 unprofiled.\nYobe already has 176,220 IDPs.\nBorder open, profiling slow, resources thin.",
+      "text_excerpt": "YOBE - BORDER FAILED:\n4,784 refugees from Niger entered Yobe. 736 households.\nNIS profiled 3,345. 1,439 unprofiled.\nYobe already has 176,220 IDPs.\nBorder open, profiling slow, resources thin.",
+      "url": "https://x.com/Mazi_Oscar/status/2132733028539527468",
+      "source_url": "https://x.com/Mazi_Oscar/status/2132733028539527468",
+      "primary_signal": "CROSSING_FACILITATION",
+      "signal_type": "CROSSING_FACILITATION",
+      "signal_mode": "DIRECT",
+      "signal_intent": "EASIER_CROSSING",
+      "priority": "HIGH",
+      "confidence": 0.89,
+      "score": 17.0,
+      "matched_signals": [
+        "CROSSING_FACILITATION"
+      ],
+      "matched_phrases": [
+        [
+          "border_condition",
+          "Border open"
+        ],
+        [
+          "border_access",
+          "Border open"
+        ]
+      ],
+      "matched_groups": [],
+      "context_matches": [
+        "refugees"
+      ],
+      "high_value_matches": false,
+      "signal_context_rejections": {},
+      "migration_context": true,
+      "human_migration_context": null,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "SAHEL",
+      "primary_region": "SAHEL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "2.6",
+      "priority_score": 61.15,
+      "analyst_priority": "MEDIUM",
+      "related_posts_count": 1,
+      "related_post_ids": [
+        "2132733028539527468"
+      ],
+      "related_authors": [
+        "Mazi_Oscar"
+      ],
+      "related_urls": [
+        "https://x.com/Mazi_Oscar/status/2132733028539527468"
+      ],
+      "related_sources": [
+        "X"
+      ],
+      "independent_author_count": 1,
+      "platform_count": 1
+    },
+    {
+      "id": 1627,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_117788524847495549",
+      "author": "africa@journa.host",
+      "language": null,
+      "published_at": "2026-12-15T04:50:54Z",
+      "first_detected_at": "2026-12-15T07:30:49Z",
+      "last_detected_at": "2026-12-15T07:30:49Z",
+      "detection_count": 1,
+      "text": "Africa: Why Do Some People Migrate, Even Risking Their Lives to Leave Home, While Others Stay?: [The Conversation Africa] The Spanish island of El Hierro, one of the Canaries, declared an emergency in November 2026 following a surge in migrant arrivals. More than 8,200 migrants reached the Canary Islands in the first 12 days of November, while an estimated 100 died when their boat capsized off the coast of… http:// newsfeed.facilit8.network/TWk2 1h # Migration # Refugees # MigrantCrisis # CanaryIslands # HumanRights",
+      "text_excerpt": "Africa: Why Do Some People Migrate, Even Risking Their Lives to Leave Home, While Others Stay?: [The Conversation Africa] The Spanish island of El Hierro, one of the Canaries, declared an emergency in November 2026 following a surge in migrant arrivals. More than 8,200 migrants reached the Canary Islands in the first 12 days of November, while an estimated 100 died when their boat capsized off the coast of… http:// newsfeed.facilit8.network/TWk2 1h # Migration # Refugees # MigrantCrisis # CanaryIslands # HumanRights",
+      "url": "https://journa.host/@africa/117788524847495549",
+      "source_url": "https://journa.host/@africa/117788524847495549",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.9,
+      "score": 10.25,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "migrants reached"
+        ],
+        [
+          "route",
+          "boat"
+        ],
+        [
+          "route",
+          "coast"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT",
+        "ROUTE"
+      ],
+      "context_matches": [
+        "migrants",
+        "Refugees"
+      ],
+      "high_value_matches": [
+        "migrants reached"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "Canary Islands",
+      "primary_location": "Canary Islands",
+      "country": "Spain",
+      "region": "WESTERN_MEDITERRANEAN",
+      "primary_region": "WESTERN_MEDITERRANEAN",
+      "latitude": 28.2916,
+      "longitude": -16.6291,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 42.5,
+      "analyst_priority": "MEDIUM",
+      "related_posts_count": 1,
+      "related_post_ids": [
+        "mastodon_117788524847495549"
+      ],
+      "related_authors": [
+        "africa@journa.host"
+      ],
+      "related_urls": [
+        "https://journa.host/@africa/117788524847495549"
+      ],
+      "related_sources": [
+        "MASTODON"
+      ],
+      "independent_author_count": 1,
+      "platform_count": 1
+    }
+  ],
+  "information_signals": [
+    {
+      "timeline_id": "information:31556",
+      "timestamp": "2026-12-15T07:30:05Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2132739958343446922",
+      "author": "kmfmnews",
+      "url": "https://x.com/kmfmnews/status/2132739958343446922",
+      "source_url": "https://x.com/kmfmnews/status/2132739958343446922",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "channel",
+        "smuggling"
+      ],
+      "freshness_cues": [],
+      "text": "VIDEO: Four men have been convicted of helping to smuggle asylum seekers across the Channel in two separate attempts #kmfmnews\n\nhttps://t.co/kggUZAaEJN",
+      "text_excerpt": "VIDEO: Four men have been convicted of helping to smuggle asylum seekers across the Channel in two separate attempts #kmfmnews\n\nhttps://t.co/kggUZAaEJN",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-15T07:30:48Z",
+      "last_collected_at": "2026-12-15T07:30:48Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31655",
+      "timestamp": "2026-12-15T07:23:34Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2132738319586885966",
+      "author": "KizyUzoma",
+      "url": "https://x.com/KizyUzoma/status/2132738319586885966",
+      "source_url": "https://x.com/KizyUzoma/status/2132738319586885966",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "trafficking",
+        "arrival"
+      ],
+      "freshness_cues": [],
+      "text": "Nigeria is in trouble. Over 3,000 Arab nationals—expelled from the Niger Republic over alleged links to ISWAP, banditry, and arms and drug trafficking—have just arrived in Yobe State. Meanwhile, the Nigerian government states that under Article 33 of the 1951 Refugee Convention https://t.co/ENpybd6bxS",
+      "text_excerpt": "Nigeria is in trouble. Over 3,000 Arab nationals—expelled from the Niger Republic over alleged links to ISWAP, banditry, and arms and drug trafficking—have just arrived in Yobe State. Meanwhile, the Nigerian government states that under Article 33 of the 1951 Refugee Convention https://t.co/ENpybd6bxS",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-15T07:32:05Z",
+      "last_collected_at": "2026-12-15T07:32:05Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31624",
+      "timestamp": "2026-12-15T07:13:47Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2132735858876842209",
+      "author": "BoroGhor",
+      "url": "https://x.com/BoroGhor/status/2132735858876842209",
+      "source_url": "https://x.com/BoroGhor/status/2132735858876842209",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "crossing"
+      ],
+      "freshness_cues": [],
+      "text": "@inarchus @betinhaAC @ThaerAhmadMD \"Pathetic at it\" says the dipshit who got corrected on a border crossing, a refugee count, and the Geneva Conventions in one night and is still typing. Keep going, you dense fucking clown.\n\n\"On October 7th the Gazans made it clear they no longer wanted to live in Gaza.\" That's",
+      "text_excerpt": "@inarchus @betinhaAC @ThaerAhmadMD \"Pathetic at it\" says the dipshit who got corrected on a border crossing, a refugee count, and the Geneva Conventions in one night and is still typing. Keep going, you dense fucking clown.\n\n\"On October 7th the Gazans made it clear they no longer wanted to live in Gaza.\" That's",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-15T07:31:21Z",
+      "last_collected_at": "2026-12-15T07:31:21Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31628",
+      "timestamp": "2026-12-15T07:01:26Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2132732750524268695",
+      "author": "TC_Africa",
+      "url": "https://x.com/TC_Africa/status/2132732750524268695",
+      "source_url": "https://x.com/TC_Africa/status/2132732750524268695",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "route"
+      ],
+      "freshness_cues": [],
+      "text": "Why do some people risk their lives to migrate? Poverty is only part of the story. For some, dangers at home outweigh the risks of a deadly journey. Understanding this helps explain why tougher border controls may push migrants towards dangerous routes.\nhttps://t.co/yOzyix1tb5",
+      "text_excerpt": "Why do some people risk their lives to migrate? Poverty is only part of the story. For some, dangers at home outweigh the risks of a deadly journey. Understanding this helps explain why tougher border controls may push migrants towards dangerous routes.\nhttps://t.co/yOzyix1tb5",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-15T07:31:21Z",
+      "last_collected_at": "2026-12-15T07:31:21Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31629",
+      "timestamp": "2026-12-15T06:56:46Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2132731576458899744",
+      "author": "TSzolkowski",
+      "url": "https://x.com/TSzolkowski/status/2132731576458899744",
+      "source_url": "https://x.com/TSzolkowski/status/2132731576458899744",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "refugee_camp"
+      ],
+      "freshness_cues": [],
+      "text": "@Tamer_Alnoaizy Hey @IsraelMFA  time to show the world you're a moral and misunderstood nascent empire. OPEN up the border and allow Palestinians to live in suitable human accommodation, not refugee camps on their own land !! FFS, this is diabolical and Israel needs to meet their humanity",
+      "text_excerpt": "@Tamer_Alnoaizy Hey @IsraelMFA  time to show the world you're a moral and misunderstood nascent empire. OPEN up the border and allow Palestinians to live in suitable human accommodation, not refugee camps on their own land !! FFS, this is diabolical and Israel needs to meet their humanity",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-15T07:31:22Z",
+      "last_collected_at": "2026-12-15T07:31:22Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31631",
+      "timestamp": "2026-12-15T06:54:57Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2132731116691808404",
+      "author": "matwarkh_shah",
+      "url": "https://x.com/matwarkh_shah/status/2132731116691808404",
+      "source_url": "https://x.com/matwarkh_shah/status/2132731116691808404",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "crossing"
+      ],
+      "freshness_cues": [],
+      "text": "@Daneyanad1 @miazalmay @medmadnesss In the past 5 years there has only been 1 case where there is some decent evidence that the suicide attacker was an afghan refugee. All the dozens upon dozens upon dozens of other suicide bombings that happened were PAKISTANI CITIZENS or Afghan talibs who crossed the border fence",
+      "text_excerpt": "@Daneyanad1 @miazalmay @medmadnesss In the past 5 years there has only been 1 case where there is some decent evidence that the suicide attacker was an afghan refugee. All the dozens upon dozens upon dozens of other suicide bombings that happened were PAKISTANI CITIZENS or Afghan talibs who crossed the border fence",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-15T07:31:22Z",
+      "last_collected_at": "2026-12-15T07:31:22Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31650",
+      "timestamp": "2026-12-15T05:16:32Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_117788625628308273",
+      "author": "rrssirdavidattenborough@stefanbohacek.online",
+      "url": "https://stefanbohacek.online/@RRSSirDavidAttenborough/117788625628308273",
+      "source_url": "https://stefanbohacek.online/@RRSSirDavidAttenborough/117788625628308273",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "boat",
+        "vessel"
+      ],
+      "freshness_cues": [],
+      "text": "RRS Sir David Attenborough Webcam via https://www. bas.ac.uk/data/our-data/images /webcams/rrs-sir-david-attenborough-webcam/ Current location: https://www. vesselfinder.com/vessels/detai ls/9798222 # RRSSirDavidAttenborough # boat # view # webcam # BoatyMcBoatface",
+      "text_excerpt": "RRS Sir David Attenborough Webcam via https://www. bas.ac.uk/data/our-data/images /webcams/rrs-sir-david-attenborough-webcam/ Current location: https://www. vesselfinder.com/vessels/detai ls/9798222 # RRSSirDavidAttenborough # boat # view # webcam # BoatyMcBoatface",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-15T07:31:45Z",
+      "last_collected_at": "2026-12-15T07:31:45Z",
+      "collection_count": 1
+    }
+  ],
+  "last_archived_at": "2026-12-15T07:33:45.165770+00:00"
+}
