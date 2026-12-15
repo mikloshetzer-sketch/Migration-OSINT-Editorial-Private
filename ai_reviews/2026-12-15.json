@@ -793,6 +793,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-15T10:00:20.212878+00:00"
+    },
+    "group:841": {
+      "hu_text": "🔴🔴 73 migránst mentettek ki egy gumicsónakból Lanzarote közelében.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés egy migrációs eseményről számol be, de nincs további bizonyíték a hitelességére, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T10:24:01.343486+00:00"
+    },
+    "information:31803": {
+      "hu_text": "A kongresszusi feljegyzések szerint a demokraták majdnem pártállás szerint ellene szavaztak olyan törvényjavaslatoknak, amelyek megtiltanák biológiai férfiak részvételét női sportokban (például a H.R. 28-at 218-206 arányban fogadták el, amelyből 2 demokrata támogatta), a H.R. 2 Secure the Border (0 demokrata támogató), és a SAVE Act (4 demokrata támogató). Emellett említik a Laken Riley Act-et és a szexuális bűnelkövetők kitoloncolását.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés politikai és jogi témájú információkat tartalmaz kongresszusi szavazásokról, de nincs megerősített forrás vagy további bizonyíték a pontosságára.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T10:24:01.343541+00:00"
+    },
+    "information:31804": {
+      "hu_text": "Milyen szavazati eredményeket mutatnak a kongresszusi feljegyzések a biológiai férfiak női sportokból való kizárásáról szóló törvényjavaslatokról, a H.R. 2 Secure the Border-ról, a Laken Riley Act-ről, a SAVE Act-ről és az illegális migránsok kitoloncolásáról szexuális bűncselekmények, például nemi erőszak és pedofília miatt?",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés kérdés formájában politikai és jogi témákat érint, de nem tartalmaz konkrét bizonyítékot vagy megerősített információt.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T10:24:01.343547+00:00"
+    },
+    "information:31805": {
+      "hu_text": "Úgy tűnik, hogy a francia hatóságok rendszeresen visszafordítják az Olaszországból érkező migránsokat az olasz Ventimiglia határvárosba, de az Egyesült Királyság számára nem elfogadható ugyanezt tenni Franciaországgal szemben. A jelenlegi és az előző kormány teljesen haszontalan.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés határbiztonsági intézkedésekről szóló állítást tartalmaz, de nincs megerősített bizonyíték a valóságtartalmára, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T10:24:01.343559+00:00"
+    },
+    "information:31808": {
+      "hu_text": "Melyik országba vándoroltak be? A telepesek nem migránsok. Nem volt illegális határátlépés.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A bejegyzés társadalmi diskurzust folytat migrációs definíciókról, de nem tartalmaz konkrét tényállítást vagy bizonyítékot.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T10:24:01.343564+00:00"
+    },
+    "information:31814": {
+      "hu_text": "Az evakuálás nem a megszállás kezdete után indult. A németek már korábban elrendelték az evakuálást, és a német parancsnokság utasította a polgármestert, hogy szervezze meg a civilek biztonságos útvonalakon történő távozását. A menekülteket azonban szövetséges tüzérség érte, ezért az evakuálást felfüggesztették.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés történelmi eseményről szóló információkat tartalmaz, de nincs megerősített forrás vagy további bizonyíték a hitelességére.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T10:24:01.343568+00:00"
     }
   },
   "legacy_reviews": {}
