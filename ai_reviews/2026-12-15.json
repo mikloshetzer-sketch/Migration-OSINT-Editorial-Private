@@ -1,0 +1,72 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-15",
+  "reviews": {
+    "group:838": {
+      "hu_text": "Costa Rica 2026-ban körülbelül 600, az Egyesült Államok által kitoloncolt migránst fogadott heti járatokon, egy márciusi kétoldalú megállapodás alapján. A kutatók szerint a vizsgáltak kétharmadánál poszttraumás stressz zavar (PTSD) tünetei jelentkeztek, továbbá súlyos depressziót, szorongást és fizikai bántalmazást is dokumentáltak.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés konkrét adatokat és kutatási eredményeket közöl, de nincs közvetlen bizonyíték a hitelességére, ezért ellenőrizetlennek minősül. Fontos humanitárius témát érint, így magas prioritású.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T07:34:21.626298+00:00"
+    },
+    "group:839": {
+      "hu_text": "Egy Twitter-bejegyzésben egy felhasználó kérdést tesz fel politikusoknak arról, hogy hová helyezik el a nemrég érkezett illegális bevándorlókat vagy komplex szükségletekkel rendelkező migránsokat, és kijelenti, hogy biztosan nem az utcán.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy politikai vélemény és kérdés, nem tartalmaz ellenőrizhető tényállítást, ezért alacsony prioritású és ellenőrizetlen.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T07:34:21.626317+00:00"
+    },
+    "information:31556": {
+      "hu_text": "VIDEÓ: Négy férfit elítéltek menedékkérők csatornán keresztüli csempészésének segítéséért két külön kísérlet során.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés konkrét eseményt közöl, de nincs további bizonyíték a hitelességére, ezért ellenőrizetlen. Közepes prioritású, mert bűncselekményről szól.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T07:34:21.626322+00:00"
+    },
+    "information:31624": {
+      "hu_text": "Egy Twitter-bejegyzésben egy felhasználó sértő hangnemben reagál egy másikra, aki állítólag tévedett határátlépés, menekültstatisztika és a Genfi Egyezmények értelmezése kapcsán, valamint idézi, hogy október 7-én a gázaiak világossá tették, hogy nem akarnak tovább Gázában élni.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy személyes vélemény és vita, nem tényállítás, ezért ellenőrizetlen és alacsony prioritású.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T07:34:21.626326+00:00"
+    },
+    "information:31628": {
+      "hu_text": "Miért kockáztatják egyesek az életüket a migrációért? A szegénység csak egy része a történetnek. Egyesek számára a hazai veszélyek nagyobbak, mint a halálos út kockázatai. Ennek megértése segít megmagyarázni, hogy a szigorúbb határőrizet miért terelheti a migránsokat veszélyes útvonalak felé.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Általános információkat és elemzést tartalmaz a migráció okairól, nincs konkrét állítás, de fontos a migrációs háttér megértéséhez, ezért közepes prioritású és ellenőrizetlen.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T07:34:21.626329+00:00"
+    },
+    "information:31629": {
+      "hu_text": "Egy Twitter-bejegyzésben egy felhasználó felszólítja Izraelt, hogy nyissa meg a határokat, és biztosítson megfelelő emberi körülményeket a palesztinoknak, ne csak menekülttáborokat a saját földjükön, és bírálja Izraelt az emberiesség hiánya miatt.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy politikai vélemény és felszólítás, nem tényállítás, ezért ellenőrizetlen és alacsony prioritású.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T07:34:21.626333+00:00"
+    }
+  }
+}
