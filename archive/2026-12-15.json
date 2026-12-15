@@ -45,6 +45,28 @@
       "text": "🇨🇷 #CostaRica Received 600 #US Deportees in 2026 and 216 Remain https://ticotimes.net/2026/12/14/costa-rica-600-us-deportees-2026 Costa Rica has received approximately 600 #migrants deported by the United States on weekly flights this year, under a bilateral agreement signed in March. Approximately two-thirds of those evaluated showed symptoms consistent with post-traumatic stress disorder (PTSD), according to the researchers. They also documented cases of major depression, severe anxiety and physical abuse.",
       "url": "https://social.dromografos.report/notes/aurruc9zofvo00tn",
       "source_url": "https://social.dromografos.report/notes/aurruc9zofvo00tn"
+    },
+    {
+      "id": 1077,
+      "event_id": 1077,
+      "source": "X",
+      "source_post_id": "2132744922344431823",
+      "author": "I_Am_Adi_I_AMMM",
+      "published_at": "2026-12-15T07:49:48Z",
+      "collected_at": "2026-12-15T08:27:25Z",
+      "event_type": "BORDER_CROSSING",
+      "signal_type": "BORDER_CROSSING",
+      "primary_location": "-",
+      "location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "confidence": 0.25,
+      "event_confidence": 0.25,
+      "relevance_score": 10.0,
+      "text": "@DrewPavlou Such a good question! I am amazed at the amount of money this recently arrived community has.  How is this? Most migrants take 5-10 years to stabilise financially here.  So Uber driving is that profitable ? 🤯",
+      "url": "https://x.com/I_Am_Adi_I_AMMM/status/2132744922344431823",
+      "source_url": "https://x.com/I_Am_Adi_I_AMMM/status/2132744922344431823"
     }
   ],
   "event_groups": [
@@ -105,6 +127,35 @@
       "average_confidence": 0.25,
       "created_at": "2026-12-15T07:30:49Z",
       "updated_at": "2026-12-15T07:30:49Z"
+    },
+    {
+      "id": 840,
+      "group_id": 840,
+      "event_type": "BORDER_CROSSING",
+      "dominant_event_type": "BORDER_CROSSING",
+      "title": "BORDER_CROSSING",
+      "representative_text": "@DrewPavlou Such a good question! I am amazed at the amount of money this recently arrived community has.  How is this? Most migrants take 5-10 years to stabilise financially here.  So Uber driving is that profitable ? 🤯",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "primary_location": "-",
+      "country": "-",
+      "latitude": null,
+      "longitude": null,
+      "first_seen": "2026-12-15T07:49:48Z",
+      "last_seen": "2026-12-15T07:49:48Z",
+      "source_count": 1,
+      "sources_count": 1,
+      "source_types": [
+        "X"
+      ],
+      "sources": [
+        "X"
+      ],
+      "status": "ACTIVE",
+      "confidence": 0.25,
+      "average_confidence": 0.25,
+      "created_at": "2026-12-15T08:27:25Z",
+      "updated_at": "2026-12-15T08:27:25Z"
     }
   ],
   "influence_signals": [
@@ -402,6 +453,138 @@
       "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
       "priority_score": 21.7,
       "analyst_priority": "LOW"
+    },
+    {
+      "id": 1632,
+      "source": "X",
+      "source_post_id": "2132748652619747778",
+      "author": "8spider22",
+      "language": "en",
+      "published_at": "2026-12-15T08:04:37Z",
+      "first_detected_at": "2026-12-15T08:25:58Z",
+      "last_detected_at": "2026-12-15T08:25:58Z",
+      "detection_count": 1,
+      "text": "NO BLASPHEMY FROM TALARICO. 🧐🧐\n\nThe United States was never a part of the old Roman empire.\n\nJesus, Mary, and Joseph would, thereby, have entered the southern border of Texas as undocumented migrants ...\n\nAND THEN BEEN DETAINED BY ICE AND ARRESTED AND DEPORTED TO CECOT IN EL https://t.co/GRL8yjHmMZ",
+      "text_excerpt": "NO BLASPHEMY FROM TALARICO. 🧐🧐\n\nThe United States was never a part of the old Roman empire.\n\nJesus, Mary, and Joseph would, thereby, have entered the southern border of Texas as undocumented migrants ...\n\nAND THEN BEEN DETAINED BY ICE AND ARRESTED AND DEPORTED TO CECOT IN EL https://t.co/GRL8yjHmMZ",
+      "url": "https://x.com/8spider22/status/2132748652619747778",
+      "source_url": "https://x.com/8spider22/status/2132748652619747778",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.9,
+      "score": 10.5,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "entered the southern border of Texas as undocumented migrants"
+        ],
+        [
+          "route",
+          "border"
+        ],
+        [
+          "enforcement",
+          "DETAINED"
+        ],
+        [
+          "enforcement",
+          "ARRESTED"
+        ],
+        [
+          "enforcement",
+          "DEPORTED"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT",
+        "ROUTE",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "entered the southern border of Texas as undocumented migrants"
+      ],
+      "signal_context_rejections": [
+        "would"
+      ],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "AMERICAS",
+      "primary_region": "AMERICAS",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 35.5,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1633,
+      "source": "X",
+      "source_post_id": "2132748303997833312",
+      "author": "BritishChileno",
+      "language": "en",
+      "published_at": "2026-12-15T08:03:14Z",
+      "first_detected_at": "2026-12-15T08:26:57Z",
+      "last_detected_at": "2026-12-15T08:26:57Z",
+      "detection_count": 1,
+      "text": "@hatearacist Labour on 31%, surely that must mean high taxes, extortionate bills, releasing dangerous criminals early, two tier justice, human trafficking &amp; illegal migration are all more popular than we actually thought, insane.",
+      "text_excerpt": "@hatearacist Labour on 31%, surely that must mean high taxes, extortionate bills, releasing dangerous criminals early, two tier justice, human trafficking &amp; illegal migration are all more popular than we actually thought, insane.",
+      "url": "https://x.com/BritishChileno/status/2132748303997833312",
+      "source_url": "https://x.com/BritishChileno/status/2132748303997833312",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.75,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "facilitation",
+          "human trafficking"
+        ]
+      ],
+      "matched_groups": [
+        "FACILITATION"
+      ],
+      "context_matches": [
+        "illegal migration"
+      ],
+      "high_value_matches": [
+        "human trafficking"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
     }
   ],
   "early_warning_signals": [
@@ -682,6 +865,138 @@
       "high_value_matches": [
         "salida voluntaria de migrantes",
         "salida-voluntaria-de-migrantes"
+      ],
+      "signal_context_rejections": [],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 21.7,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1632,
+      "source": "X",
+      "source_post_id": "2132748652619747778",
+      "author": "8spider22",
+      "language": "en",
+      "published_at": "2026-12-15T08:04:37Z",
+      "first_detected_at": "2026-12-15T08:25:58Z",
+      "last_detected_at": "2026-12-15T08:25:58Z",
+      "detection_count": 1,
+      "text": "NO BLASPHEMY FROM TALARICO. 🧐🧐\n\nThe United States was never a part of the old Roman empire.\n\nJesus, Mary, and Joseph would, thereby, have entered the southern border of Texas as undocumented migrants ...\n\nAND THEN BEEN DETAINED BY ICE AND ARRESTED AND DEPORTED TO CECOT IN EL https://t.co/GRL8yjHmMZ",
+      "text_excerpt": "NO BLASPHEMY FROM TALARICO. 🧐🧐\n\nThe United States was never a part of the old Roman empire.\n\nJesus, Mary, and Joseph would, thereby, have entered the southern border of Texas as undocumented migrants ...\n\nAND THEN BEEN DETAINED BY ICE AND ARRESTED AND DEPORTED TO CECOT IN EL https://t.co/GRL8yjHmMZ",
+      "url": "https://x.com/8spider22/status/2132748652619747778",
+      "source_url": "https://x.com/8spider22/status/2132748652619747778",
+      "primary_signal": "MOVEMENT_EARLY_WARNING",
+      "signal_type": "MOVEMENT_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "MOVEMENT_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.9,
+      "score": 10.5,
+      "matched_signals": [
+        "MOVEMENT_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "movement",
+          "entered the southern border of Texas as undocumented migrants"
+        ],
+        [
+          "route",
+          "border"
+        ],
+        [
+          "enforcement",
+          "DETAINED"
+        ],
+        [
+          "enforcement",
+          "ARRESTED"
+        ],
+        [
+          "enforcement",
+          "DEPORTED"
+        ]
+      ],
+      "matched_groups": [
+        "MOVEMENT",
+        "ROUTE",
+        "ENFORCEMENT"
+      ],
+      "context_matches": [
+        "migrants"
+      ],
+      "high_value_matches": [
+        "entered the southern border of Texas as undocumented migrants"
+      ],
+      "signal_context_rejections": [
+        "would"
+      ],
+      "migration_context": true,
+      "human_migration_context": true,
+      "historical_reference": false,
+      "historical_reason": null,
+      "historical_reference_text": null,
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "region": "AMERICAS",
+      "primary_region": "AMERICAS",
+      "latitude": null,
+      "longitude": null,
+      "rules_version": "EARLY_WARNING_REVIEW_V1_3_7_NORWEGIAN",
+      "priority_score": 35.5,
+      "analyst_priority": "LOW"
+    },
+    {
+      "id": 1633,
+      "source": "X",
+      "source_post_id": "2132748303997833312",
+      "author": "BritishChileno",
+      "language": "en",
+      "published_at": "2026-12-15T08:03:14Z",
+      "first_detected_at": "2026-12-15T08:26:57Z",
+      "last_detected_at": "2026-12-15T08:26:57Z",
+      "detection_count": 1,
+      "text": "@hatearacist Labour on 31%, surely that must mean high taxes, extortionate bills, releasing dangerous criminals early, two tier justice, human trafficking &amp; illegal migration are all more popular than we actually thought, insane.",
+      "text_excerpt": "@hatearacist Labour on 31%, surely that must mean high taxes, extortionate bills, releasing dangerous criminals early, two tier justice, human trafficking &amp; illegal migration are all more popular than we actually thought, insane.",
+      "url": "https://x.com/BritishChileno/status/2132748303997833312",
+      "source_url": "https://x.com/BritishChileno/status/2132748303997833312",
+      "primary_signal": "FACILITATION_EARLY_WARNING",
+      "signal_type": "FACILITATION_EARLY_WARNING",
+      "signal_mode": "ANALYST_REVIEW",
+      "signal_intent": "FACILITATION_REVIEW",
+      "priority": "MEDIUM",
+      "confidence": 0.62,
+      "score": 5.75,
+      "matched_signals": [
+        "FACILITATION_EARLY_WARNING"
+      ],
+      "matched_phrases": [
+        [
+          "facilitation",
+          "human trafficking"
+        ]
+      ],
+      "matched_groups": [
+        "FACILITATION"
+      ],
+      "context_matches": [
+        "illegal migration"
+      ],
+      "high_value_matches": [
+        "human trafficking"
       ],
       "signal_context_rejections": [],
       "migration_context": true,
@@ -1303,9 +1618,157 @@
       "first_collected_at": "2026-12-15T07:31:45Z",
       "last_collected_at": "2026-12-15T07:31:45Z",
       "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31714",
+      "timestamp": "2026-12-15T08:26:22Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2132754122680201297",
+      "author": "thefreeledger",
+      "url": "https://x.com/thefreeledger/status/2132754122680201297",
+      "source_url": "https://x.com/thefreeledger/status/2132754122680201297",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "deportation",
+        "arrival"
+      ],
+      "freshness_cues": [],
+      "text": "🚨 USA: ICE is promoting a $3,000 exit bonus and free flights in a Christmas themed campaign urging undocumented migrants to self deport via the CBP Home app. The stipend is paid after arrival abroad.\n\nFollow @thefreeledger",
+      "text_excerpt": "🚨 USA: ICE is promoting a $3,000 exit bonus and free flights in a Christmas themed campaign urging undocumented migrants to self deport via the CBP Home app. The stipend is paid after arrival abroad.\n\nFollow @thefreeledger",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-15T08:27:24Z",
+      "last_collected_at": "2026-12-15T08:27:24Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31693",
+      "timestamp": "2026-12-15T08:15:00Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2132751262265348396",
+      "author": "InfoMigrants",
+      "url": "https://x.com/InfoMigrants/status/2132751262265348396",
+      "source_url": "https://x.com/InfoMigrants/status/2132751262265348396",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "route",
+        "departure"
+      ],
+      "freshness_cues": [],
+      "text": "In recent weeks, people in Senegal have been plunged into mourning following several maritime tragedies involving migrants. This rise in shipwrecks along the Atlantic route coincides with an increase in departures from the West African country.\nhttps://t.co/vqHII4JUh4",
+      "text_excerpt": "In recent weeks, people in Senegal have been plunged into mourning following several maritime tragedies involving migrants. This rise in shipwrecks along the Atlantic route coincides with an increase in departures from the West African country.\nhttps://t.co/vqHII4JUh4",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-15T08:25:57Z",
+      "last_collected_at": "2026-12-15T08:25:57Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31705",
+      "timestamp": "2026-12-15T08:07:14Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2132749309808345252",
+      "author": "milletworld",
+      "url": "https://x.com/milletworld/status/2132749309808345252",
+      "source_url": "https://x.com/milletworld/status/2132749309808345252",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.6,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "smuggling",
+        "trafficking"
+      ],
+      "freshness_cues": [],
+      "text": "#EU adopts #newsanctions #framework targeting #humantrafficking, #drugsmuggling networks \nThe European Union on Monday established a new sanctions framework targeting individuals and entities involved in human trafficking, migrant smuggling, drug trafficking and other organized",
+      "text_excerpt": "#EU adopts #newsanctions #framework targeting #humantrafficking, #drugsmuggling networks \nThe European Union on Monday established a new sanctions framework targeting individuals and entities involved in human trafficking, migrant smuggling, drug trafficking and other organized",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-15T08:26:57Z",
+      "last_collected_at": "2026-12-15T08:26:57Z",
+      "collection_count": 1
+    },
+    {
+      "timeline_id": "information:31697",
+      "timestamp": "2026-12-15T08:06:52Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2132749217395527820",
+      "author": "l_bohlman",
+      "url": "https://x.com/l_bohlman/status/2132749217395527820",
+      "source_url": "https://x.com/l_bohlman/status/2132749217395527820",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "deportation"
+      ],
+      "freshness_cues": [],
+      "text": "@BlondeMAGAinNJ @RpsAgainstTrump @grok What do congressional records show about Democratic votes on bills to keep biological males out of women’s sports, H.R. 2 Secure the Border, the Laken Riley Act, the SAVE Act, and measures to deport illegal migrants convicted of sex offenses including rape and pedophilia or",
+      "text_excerpt": "@BlondeMAGAinNJ @RpsAgainstTrump @grok What do congressional records show about Democratic votes on bills to keep biological males out of women’s sports, H.R. 2 Secure the Border, the Laken Riley Act, the SAVE Act, and measures to deport illegal migrants convicted of sex offenses including rape and pedophilia or",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-12-15T08:25:58Z",
+      "last_collected_at": "2026-12-15T08:25:58Z",
+      "collection_count": 1
     }
   ],
-  "last_archived_at": "2026-12-15T07:33:48.472496+00:00",
+  "last_archived_at": "2026-12-15T08:27:30.993586+00:00",
   "telegram_posts": [
     {
       "source": "TELEGRAM",
