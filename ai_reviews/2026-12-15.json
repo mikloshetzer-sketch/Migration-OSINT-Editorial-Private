@@ -1442,6 +1442,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-15T12:38:54.165293+00:00"
+    },
+    "telegram:1261826972:55799": {
+      "hu_text": "A Vox párt az átmeneti kormányt azzal vádolja, hogy \"félrevezetően lezárta\" a Ceutában zajló migrációs ügyeket a kormányváltás előtt. A párt szerint a befogadóhelyek garanciák nélküli bezárása illegális telepek elszaporodását okozza a hegyekben és a városrészekben.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Politikai állítás, amely egy párt véleményét tükrözi, de nincs megerősített bizonyíték a migrációs helyzet tényleges alakulásáról.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T13:36:54.001945+00:00"
+    },
+    "telegram:1604168769:13039": {
+      "hu_text": "Lehetőség nyílhat a fargóniaiak számára Bulgáriában való munkavállalásra. Fargóna tartomány delegációja tárgyalt a bolgár hatóságokkal a munkaerő-migráció területén való együttműködésről, valamint az üzbég állampolgárok törvényes munkába helyezéséről Bulgáriában. Megállapodtak továbbá a szakképzett szakemberek képzéséről és a szakmai oktatás terén történő tapasztalatcseréről.",
+      "content_category": "MOVEMENT_INTENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Hivatalos tárgyalásokról szóló hír, de nincs független megerősítés a megállapodások tényleges megvalósulásáról.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T13:36:54.001968+00:00"
+    },
+    "telegram:1604168769:13040": {
+      "hu_text": "Egy üzbég migránst Oroszországban egy év kötelező munkára ítéltek. Egy 28 éves üzbég férfit, aki egy szupermarket alkalmazottja volt Blagovescsenszk városában, azért ítéltek el, mert túlterhelt kocsit tolva elütött egy 84 éves vásárlót, aki a baleset következtében meghalt. A bíróság figyelembe vette a férfi beismerő vallomását és három gyerekét, ezért a büntetés alatt csak árurendezési munkát végezhet a boltban.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Bírósági ítéletről szóló hír, de nincs független forrásból megerősítve.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T13:36:54.001974+00:00"
+    },
+    "telegram:1983050450:26210": {
+      "hu_text": "Egy migráns egy lány szoknyája alá nyúlt egy szentpétervári buszon. Az eset a 107-es buszon történt. A lány észrevette az idegen érintést és elkezdte felvenni az eseményeket, mire a férfi elhagyta a buszt. A bíróságon a törökmenisztáni férfi nem ismerte be a bűnösségét, azt állítva, hogy a lány csípőjét fogta meg az egyensúly megtartása miatt. A bíróság figyelembe vette a férfi szívproblémáit és három nap letöltendő fogházra ítélte.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Bűncselekményről és bírósági döntésről szóló hír, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T13:36:54.001978+00:00"
+    },
+    "telegram:1983050450:26230": {
+      "hu_text": "Jekatyerinburgban elfogtak egy 15 éves migránst, aki terrortámadásokat tervezett. A tinédzser egy mintegy 1500 tagot számláló csoportot hozott létre, amely az oroszok iránti gyűlöletet és pénzszerzési vágyat egyesítette. Ukrán kurátorai irányították a tevékenységét: iskolásokat toboroztak támadásokhoz, felszereléssel, fegyverrel és utasításokkal látták el őket, valamint fiatalokat buzdítottak gyújtogatásra és más szabotázsokra.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Súlyos bűncselekmény-tervvel kapcsolatos hír, amely jelentős közbiztonsági kockázatot jelez, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T13:36:54.001982+00:00"
+    },
+    "telegram:1983050450:26247": {
+      "hu_text": "Oxfordban egy migránscsoport felgyújtott egy 756 éves történelmi templomot, és gyűlöletkeltő keresztényellenes graffitit hagyott hátra, majd elmenekültek a helyszínről. A helyi hatóságok nyomozást indítottak az ügyben, de a lakosok nem hiszik, hogy bárkit is el fognak kapni.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Súlyos bűncselekményről szóló állítás, amely jelentős társadalmi feszültséget okozhat, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-15T13:36:54.001986+00:00"
     }
   },
   "legacy_reviews": {}
