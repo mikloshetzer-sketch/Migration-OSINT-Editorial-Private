@@ -133,6 +133,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-16T06:54:58.654894+00:00"
+    },
+    "telegram:1060134114:19544": {
+      "hu_text": "„Tengeri betolakodók”: a választási kampányban felerősödött a migránsok elleni gyűlöletbeszéd és idegengyűlölet.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A szöveg egy cikk címét és témáját ismerteti, amely a migránsok elleni gyűlöletbeszédet tárgyalja, de nem tartalmaz konkrét bizonyítható tényállítást.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-16T18:34:44.733291+00:00"
+    },
+    "telegram:1261826972:55833": {
+      "hu_text": "Videóval: „Inkább meghalnak Ceutában, mint hogy visszatérjenek Marokkóba” – az Elín szervezet panaszai a CETI razziája után. Az Elín Egyesület szerint a Nemzeti Rendőrség erőszakot és félelmet alkalmaz elnyomó eszközként, mivel a migránsok félnek a Marokkóba való visszatéréstől.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés egy civil szervezet állításait közli a rendőri fellépésről és a migránsok félelmeiről, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-16T18:34:44.733312+00:00"
+    },
+    "telegram:1261826972:55838": {
+      "hu_text": "Videóval: A Tarajal móló bővítése fontos lépést tett a betonozással. A fúrások és alapozó elemek elhelyezése után most a betonozásra koncentrálnak.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A bejegyzés egy határinfrastruktúra fejlesztéséről szól, amely közvetett hatással lehet a migrációs helyzetre, de nem tartalmaz vitatható állítást.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-16T18:34:44.733317+00:00"
+    },
+    "telegram:1261826972:55855": {
+      "hu_text": "Határátlépési követelmények Ceuta és Marokkó között: 1000 eurótól az egészségbiztosításig. Panaszok az ésszerűtlennek tartott intézkedések miatt, amelyek hatással lehetnek az eladásokra.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés határátlépési szabályokról és azok gazdasági hatásairól szól, de nem tartalmaz konkrét, ellenőrizhető adatokat.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-16T18:34:44.733321+00:00"
+    },
+    "telegram:1604168769:13055": {
+      "hu_text": "Egy 34 éves üzbég állampolgárnak átadták a migrációs állami program részvételi igazolását Szamarában. Ez a státusz lehetővé teszi számára az orosz állampolgárság egyszerűsített megszerzését és a munkavégzést engedély nélkül.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés egy migrációs programban való részvételről szól, amely jogi státuszt biztosít, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-16T18:34:44.733324+00:00"
+    },
+    "telegram:1604168769:13056": {
+      "hu_text": "Egy taxisofőr Moszkva környékén gyanús utast látva azonnal értesítette a rendőrséget, így megakadályozta, hogy több mint 20 millió rubel csalók kezébe kerüljön. A hatóságok elismerték a sofőr éberségét és aktív polgári hozzáállását.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A bejegyzés egy bűnmegelőzési esetet ismertet, amely nem közvetlenül migrációs esemény, inkább társadalmi vonatkozású.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-16T18:34:44.733327+00:00"
     }
   },
   "legacy_reviews": {}
