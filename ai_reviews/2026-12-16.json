@@ -199,6 +199,50 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-16T18:34:44.733327+00:00"
+    },
+    "telegram:1604168769:13057": {
+      "hu_text": "Csecsenföldön 2027. január 1-jétől megváltoznak a munkavállalási engedély díjai. A jogi személyeknél dolgozó migránsoknak 6745 rubelt, a magánszemélyeknél dolgozóknak pedig 9556 rubelt kell fizetniük.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés konkrét jogszabályi változásról szól, de nincs megerősített forrás vagy hivatalos közlemény, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-16T18:34:58.262409+00:00"
+    },
+    "telegram:1604168769:13061": {
+      "hu_text": "Tatárföldre leginkább Üzbegisztánból és Türkmenisztánból érkeznek migránsok. Az idei év első 11 hónapjában több mint 204 ezer külföldi lépett be Kazany városába, főként ezekből az országokból. A rendőrség rendszeresen tart razziákat és „Illegális migráns” akciókat a tiltott munkavégzés megakadályozására.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés migrációs adatokat és rendőrségi intézkedéseket ismertet, de nincs hivatalos statisztika vagy megerősítés, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-16T18:34:58.262428+00:00"
+    },
+    "telegram:1688600455:1225": {
+      "hu_text": "Rövid holland kifejezések gyűjteménye, amelyek segítenek egyetértést, ellenkezést vagy kételyt kifejezni beszélgetésekben, munkában, tanulásban és mindennapi kommunikációban. A szöveg példákat ad az egyetértés, nem egyetértés, kétely és erősebb kifejezések használatára.",
+      "content_category": "IRRELEVANT",
+      "verification_status": "VERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A bejegyzés nyelvi segédlet, nem kapcsolódik migrációs eseményhez vagy politikához, ezért irreleváns a migrációs OSINT szempontjából.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-16T18:34:58.262433+00:00"
+    },
+    "telegram:1688600455:1226": {
+      "hu_text": "Az IND (Holland Bevándorlási és Állampolgársági Hivatal) hogyan kezeli az ukránok menedékkérelmeit? A cikk elmagyarázza a menekültügyi és ideiglenes védelem közötti különbséget, az IND eljárását, az egyéni körülmények értékelését és a döntések hatását a további hollandiai tartózkodásra.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos tájékoztatás a menedékkérelmek kezeléséről, amely releváns a migrációs jogi és adminisztratív folyamatok megértéséhez, de nincs hivatalos megerősítés a bejegyzésben.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-16T18:34:58.262436+00:00"
     }
   },
   "legacy_reviews": {}
