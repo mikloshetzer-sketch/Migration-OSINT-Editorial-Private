@@ -133,6 +133,28 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-17T13:36:46.605254+00:00"
+    },
+    "telegram:1261826972:55890": {
+      "hu_text": "🚩 Migránsok a régi kórházban, egy zsúfolt lakás és telepek: a (nem) normális állapot\n\n➡ A rendőrségnek az elmúlt 24 órában be kellett avatkoznia támadások és lázadások miatt is a tömegesen érkező migránsok között.\n\nhttps://elfarodeceuta.es/actualidad/frontera-inmigracion/inmigrantes-viejo-hospital-piso-patera-asentamientos-no-normalidad/",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés migrációs eseményről számol be, de nem tartalmaz megerősített adatokat, csak egy híradásra hivatkozik. A rendőrségi beavatkozásról szóló állítás ellenőrzése szükséges a hitelesség megítéléséhez.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-17T15:03:34.073480+00:00"
+    },
+    "telegram:1604168769:13075": {
+      "hu_text": "Moszkvában több száz munkást nem engedtek be a munkásszállóra\n\nMoszkvában, a „Badaevszkij” építkezésen dolgozó több száz migráns azzal szembesült, hogy a munkaadó cég nem fizette ki a szállásdíjat, ezért az utcán maradtak. A munkások elmondása szerint négy hónapja nem kaptak fizetést, és most személyes dolgaikat sem tudják elvinni, így a hidegben kint rekedtek.\n\n👉https://migrantlar24.com/9nrfs2",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés egy humanitárius problémát ír le, migráns munkások helyzetéről, de az állítások nem ellenőrzöttek, csak a munkások szavaira alapoznak. Hitelesítés szükséges a pontos helyzet megállapításához.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-17T15:03:34.073503+00:00"
     }
   },
   "legacy_reviews": {}
