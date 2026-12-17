@@ -111,6 +111,28 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-17T13:36:35.405077+00:00"
+    },
+    "telegram:1604168769:13072": {
+      "hu_text": "Üzbegisztánban megkezdődtek az „Illegális migráns” razziák. A jogvédelmi szervek vizsgálatai során 1070 külföldi állampolgárt ellenőriztek, és 38 személyt vontak felelősségre a migrációs törvények megsértése miatt. A razziák során 10 migránst kiutasítottak az országból, továbbá hamis dokumentumok és regisztrációs szabályok megsértésének eseteit is feltárták.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés konkrét adatokat közöl egy migrációs razziáról, de nincs megerősített forrás vagy hivatalos jelentés, ezért ellenőrizetlennek minősül. Fontos információ a határbiztonsági intézkedésekről, közepes prioritású.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-17T13:36:46.605236+00:00"
+    },
+    "telegram:1688600455:1228": {
+      "hu_text": "Hogyan lehet DigiD kérelmet benyújtani Hollandiában? Ha rendelkezel BSN számmal és ideiglenes védelem alatt állsz, a DigiD segítségével biztonságosan használhatod az állami online szolgáltatásokat, igényelhetsz támogatásokat és intézheted az adóügyeidet. További információk és konzultációs időpont foglalása elérhető a megadott linkeken.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A bejegyzés tájékoztató jellegű, migránsok számára nyújt segítséget az adminisztratív ügyintézésben. Nem tartalmaz vitatható vagy ellenőrizendő állítást, ezért alacsony prioritású és ellenőrizetlen.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-17T13:36:46.605254+00:00"
     }
   },
   "legacy_reviews": {}
