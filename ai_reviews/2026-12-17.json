@@ -155,6 +155,61 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-17T15:03:34.073503+00:00"
+    },
+    "telegram:1261826972:55893": {
+      "hu_text": "Az ügyészség követeli 38 marokkói kém felkutatását, akik Ceutában voltak a válság előtti napokban. Emellett kérte María Tardón bíró asszonytól a Guardia Civil tevékenységének rekonstruálását a Tarajalnál történt tömeges belépés során.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az állítás konkrét biztonsági eseményről szól, amely migrációs válsággal kapcsolatos, de nincs megerősített forrás vagy hivatalos bizonyíték a kémek jelenlétére vagy az ügyészség lépéseire.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-17T19:00:21.905281+00:00"
+    },
+    "telegram:1604168769:13079": {
+      "hu_text": "December 18. a Nemzetközi Migránsok Napja. Az ENSZ Közgyűlése 2000-ben hivatalosan is elismerte ezt a napot a migránsok jogainak védelme és társadalmi szerepük elismerése céljából. Jelenleg világszerte 281 millió migráns él, ami a világ népességének 3,6%-át teszi ki.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "VERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az ENSZ hivatalos adatai és a Nemzetközi Migránsok Napjának léte jól dokumentált, így az állítás megbízható.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-17T19:00:21.905301+00:00"
+    },
+    "telegram:1604168769:13080": {
+      "hu_text": "Küldj készpénzt Oroszországból Üzbegisztánba az Unired Ucash szolgáltatásával, és cashback-et kapsz! Minden 1000 dollár után 22 222 szum visszatérítés jár. Az alkalmazás letölthető az App Store-ból vagy Google Play-ről.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy szolgáltatásreklám, amely migrációs pénzküldést segít elő, de nincs hivatalos megerősítés a cashback ajánlat valódiságáról.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-17T19:00:21.905306+00:00"
+    },
+    "telegram:1604168769:13082": {
+      "hu_text": "Migránsból milliárdos: tíz híres migráns története, akik sikeresek lettek. Például Elon Musk Dél-Afrikából Kanadába, majd az USA-ba költözött, és a Tesla, SpaceX alapítója lett; Sergey Brin a Google társalapítója; Arnold Schwarzenegger színész és politikus; és mások, akik migránsként indultak és jelentős sikereket értek el.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "VERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A felsorolt személyek migrációs háttere és sikertörténetei jól dokumentáltak, így az állítás megbízható.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-17T19:00:21.905309+00:00"
+    },
+    "telegram:1688600455:1229": {
+      "hu_text": "Hogyan ünneplik Hollandiában a karácsonyt és az új évet? A cikk bemutatja a holland karácsonyi és újévi hagyományokat, ünnepnapokat, boltok nyitvatartását, tömegközlekedést és iskolai szüneteket.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A tartalom kulturális és társadalmi szokásokat ismertet, amely nem migrációs esemény vagy jogi kérdés, és nincs szükség külön ellenőrzésre.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-17T19:00:21.905313+00:00"
     }
   },
   "legacy_reviews": {}
