@@ -45,6 +45,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-17T06:27:37.373805+00:00"
+    },
+    "telegram:1261826972:55871": {
+      "hu_text": "A Guardia Civil elismeri Tardón bíró előtt, hogy a Ceutába érkező bevándorlók száma már az inváziót megelőző öt nappal megugrott. Egy jelentés részletezi, hogy mindössze 63 civil őr volt állomásoztatva a határon a nyomás ellenére.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos határbiztonsági információ a migrációs nyomás növekedéséről Ceutában, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-17T13:36:35.405043+00:00"
+    },
+    "telegram:1261826972:55875": {
+      "hu_text": "Ceuta kedden megtudja, hogy folytatódik-e az egységes parancsnokság. Az augusztus óta visszatért közel 20 000 emberről számolt be a delegált, és naponta folynak az intézkedések az elutasított menedékkérők visszatérésére.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Információ a migrációs politika és visszatérítési intézkedések alakulásáról Ceutában, de nincs független forrásból igazolva.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-17T13:36:35.405066+00:00"
+    },
+    "telegram:1261826972:55887": {
+      "hu_text": "Egy 14 bevándorlót szállító hajót elfogtak, akik a félszigetre próbáltak átkelni. Őket Ceuta kikötőjébe vitték és átadták a Nemzeti Rendőrségnek.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Határbiztonsági esemény, amely migránsok elfogásáról szól, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-17T13:36:35.405069+00:00"
+    },
+    "telegram:1604168769:13067": {
+      "hu_text": "Oroszországba érkező migránsoktól azt javasolják, hogy várjanak két hónapot a pénzkérés előtt. Az oroszországi munkakezdéshez szükséges dokumentumok, engedélyek és megélhetési költségek legalább 82 000 rubelt igényelnek, és az első két hónapban a migránsok csak a papírok intézésével és munkakereséssel foglalkoznak, ezért nem ajánlott gyors pénzküldést kérni tőlük.",
+      "content_category": "MOVEMENT_INTENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Hasznos tanács migránsoknak az Oroszországba való munkakezdés kapcsán, de nincs független forrásból igazolva.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-17T13:36:35.405072+00:00"
+    },
+    "telegram:1604168769:13068": {
+      "hu_text": "Az orosz építőiparban nőtt a képzett munkások iránti kereslet. A szakképzetlen migránsok iránti igény csökken, mert a munkáltatók inkább hatékony szakembereket részesítenek előnyben. 2027. január 1-jétől a legtöbb régióban korlátozzák a külföldi építőmunkások arányát 50%-ra.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Információ az orosz munkaerőpiaci szabályozásról és migránsok foglalkoztatásáról, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-17T13:36:35.405075+00:00"
+    },
+    "telegram:1604168769:13071": {
+      "hu_text": "Szentpéterváron közzétették a migránsok számára 2026-ban esedékes utolsó vizsganapokat. Az A.I. Herzen Egyetem szerint a város egyetlen migrációs központjában december 29-én lesz az ideiglenes tartózkodási engedélyhez, december 30-án pedig a munkavállalási engedélyhez szükséges vizsga.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Információ a migrációs adminisztrációs vizsganapokról Szentpéterváron, de nincs független forrásból igazolva.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-17T13:36:35.405077+00:00"
     }
   },
   "legacy_reviews": {}
