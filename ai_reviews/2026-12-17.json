@@ -12,6 +12,40 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-17T01:16:31.994276+00:00"
+    },
+    "telegram:1604168769:13063": {
+      "hu_text": "Jakutföldön egy üzbég állampolgárt kábítószerrel kapcsolatos bűncselekmény miatt fogtak el. Egy 29 éves üzbég férfi mellett 330 gramm szintetikus kábítószert találtak egy közúti ellenőrzés során. A nyomozás szerint futárként dolgozott az interneten, és súlyos bűncselekmény miatt indult ellene eljárás, jelenleg előzetes letartóztatásban van.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés konkrét bűnügyi esetről számol be, de nincs független megerősítés vagy hivatalos forrás. A téma migrációval kapcsolatos, mivel migráns állampolgárról van szó.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-17T06:27:37.373780+00:00"
+    },
+    "telegram:1604168769:13065": {
+      "hu_text": "Moszkvában egy 33 éves taxisofőrt vádolnak meg egy 18 éves nő megerőszakolásával, aki egy éjszakai klubból szállt be az autóba. A sofőr nem ismeri el a vádakat, de a nyomozás folyamatban van.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés egy bűnügyi esetről szól migráns sofőrrel kapcsolatban, de nincs hivatalos vagy független megerősítés. A téma társadalmi diskurzus része lehet.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-17T06:27:37.373800+00:00"
+    },
+    "telegram:1604168769:13066": {
+      "hu_text": "Nyizsnyij Novgorod régióban 235 személyt vontak felelősségre, akik olyan területeken dolgoztak engedély nélkül, ahol a munkavállalás patent (engedély) alapján tilos. 130 külföldit megbírságoltak, négyet kiutasítottak Oroszországból, a munkáltatókat pedig összesen 9,6 millió rubel bírsággal sújtották.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés migránsokkal kapcsolatos jogi intézkedésekről szól, de nincs hivatalos forrás vagy megerősítés. Fontos a migrációs politika szempontjából.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-17T06:27:37.373805+00:00"
     }
-  }
+  },
+  "legacy_reviews": {}
 }
