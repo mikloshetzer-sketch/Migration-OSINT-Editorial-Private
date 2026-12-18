@@ -1442,6 +1442,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-18T11:18:58.638595+00:00"
+    },
+    "information:36878": {
+      "hu_text": "Legalább 14 halott, köztük 6 gyermek, egy migránsokat szállító hajó balesetében Lampedusa közelében. Három ember eltűnt, miután a csónak sziklának ütközött.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos humanitárius eseményről szóló információ, amely még nem ellenőrzött, de jelentős a migrációs kontextusban.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T11:19:12.711951+00:00"
+    },
+    "information:36897": {
+      "hu_text": "Egy 5 éves kislányt elvették az apjától az amerikai határon. Öt héttel később az apját kitoloncolták. Az apa, Nazario, egy 32 éves guatemalai gazda, aki egy helyi banda fenyegetése miatt menekült az Egyesült Államokba a lányával együtt. A határőrök elkülönítették őket, a kislányt kormányzati felügyelet alá helyezték, és New Yorkba vitték, míg az apját San Diegóban fogva tartották. Az apa tíz napig nem tudta, hol van a lánya, aki minden nap sírt és nagyon hiányolta őt.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos emberi jogi és humanitárius vonatkozású történet, amely még nem ellenőrzött, de jelentős a migrációs diskurzusban.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T11:19:12.711967+00:00"
+    },
+    "record:2133881703542227074": {
+      "hu_text": "Lampedusán és más helyeken a migránsok továbbra is rejtőzködve szállnak partra a telemelonok mögött. Ma ismét tragédia történt.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Aktuális migrációs eseményről szóló jelzés, de részletek és megerősítés hiányoznak.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T11:19:12.711971+00:00"
+    },
+    "record:2133881747779576171": {
+      "hu_text": "Nyugat-európai tudósok a reneszánszt az ókor újrafelfedezésének nevezik, ami udvarias megfogalmazása annak, hogy 1453-ban a konstantinápolyi görög menekültek érkeztek, és megtanították őket olvasni.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Történelmi háttérinformáció, amely nem közvetlenül migrációs esemény vagy aktuális helyzet, és nincs bizonyíték a pontosságára.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T11:19:12.711974+00:00"
+    },
+    "record:2133881928126263526": {
+      "hu_text": "Három migráns meghalt és három eltűnt egy hajó felborulása után a törökországi Izmir tartománybeli Gulbahce-öbölben. A parti őrség 26 embert mentett ki élve, és a mentési műveletek folytatódnak. Az utasok személyazonossága és állampolgársága ismeretlen.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos migrációs balesetről szóló információ, amely még nem ellenőrzött, de jelentős humanitárius és biztonsági szempontból.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T11:19:12.711976+00:00"
+    },
+    "record:2133883466815045647": {
+      "hu_text": "Ez a szöveg nem migrációs eseményről vagy politikai helyzetről szól, hanem egy személyes panaszról és technikai kérdésekről, például egy licenc áráról és biztonsági frissítésekről.",
+      "content_category": "IRRELEVANT",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A tartalom nem kapcsolódik migrációhoz vagy határbiztonsághoz, ezért irreleváns a migrációs OSINT szempontjából.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T11:19:12.711979+00:00"
     }
   },
   "legacy_reviews": {}
