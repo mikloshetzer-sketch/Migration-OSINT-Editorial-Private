@@ -210,6 +210,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-17T19:00:21.905313+00:00"
+    },
+    "group:876": {
+      "hu_text": "Nigéria most biztonsági és humanitárius kihívással néz szembe. Tudósok és csoportok, mint az Északi Keresztény Idősek Fóruma, a migránsok eltávolítását és a határvédelmi hibák kivizsgálását követelik.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A szöveg aktuális biztonsági és humanitárius helyzetre utal Nigériában, de nincs megerősített forrás vagy bizonyíték a konkrét állításokra.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:02:56.957999+00:00"
+    },
+    "group:877": {
+      "hu_text": "Az Egyesült Királyságba érkező kis hajós migránsok száma: 2026. december 1-jén és 2-án 0 érkezett. Az utolsó 7 nap hivatalos adatai frissítve. Ne bízzon a vírusosan terjedő számokban, ellenőrizze a hivatalos oldalt.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A hivatalos forrásra hivatkozik, és figyelmeztet a hamis számokra, de a pontos adatokat nem ellenőriztük függetlenül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:02:56.958019+00:00"
+    },
+    "group:879": {
+      "hu_text": "@whateveryaaa Nem voltak menekültek, a pénzünk Irakból jött, dollárt hoztunk nektek kemény valutaként, és fellendítettük a gazdaságot, nem jöttünk koldulni.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Ez egy közösségi médiás vélemény vagy állítás, amely nem tartalmaz ellenőrzött tényeket.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:02:56.958022+00:00"
+    },
+    "information:33874": {
+      "hu_text": "Ez egy összetett politikai és finanszírozási áttekintés különböző szervezetekről és személyekről, amelyek migrációval, klímaváltozással és társadalmi igazságossággal kapcsolatos munkákat támogatnak, valamint a politikai narratívák és koalíciók elemzése. A szöveg részletesen tárgyalja a támogatások forrásait és politikai összefüggéseket.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A szöveg komplex politikai és finanszírozási információkat tartalmaz, de nincs közvetlen bizonyíték az állítások hitelességére.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:02:56.958024+00:00"
+    },
+    "information:33875": {
+      "hu_text": "🌍 A világ legkisebb országairól szóló 100 tény. A 10 legkisebb ország terület szerint: Vatikán, Monaco, Nauru, Tuvalu, San Marino, Liechtenstein, Marshall-szigetek, Saint Kitts és Nevis, Maldív-szigetek, Málta. Ezek az apró államok különleges jellemzőkkel bírnak, például néhány teljesen egy másik ország területén helyezkedik el, és soknak nincs állandó hadserege.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "VERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Általános, jól ismert földrajzi és történelmi tényeket tartalmaz, amelyek könnyen ellenőrizhetők.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:02:56.958028+00:00"
+    },
+    "information:33876": {
+      "hu_text": "2024. december 16-án a Gázai övezetben a palesztin áldozatok száma meghaladta a 45 000-et, főként nők és gyermekek. Az izraeli megszálló hatóságok elutasították az ENSZ három élelmiszer- és vízellátási kérelmét az ostromlott északi Gázába. Egy izraeli légicsapás legalább 20 palesztint ölt meg egy menekültszálláson, köztük gyerekeket és egy anyát. Több helyen is légicsapások és tanktámadások áldozatai vannak, köztük civilek és újságírók.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Súlyos humanitárius helyzetet ír le, de az állítások forrása nem ellenőrzött, ezért további megerősítés szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:02:56.958030+00:00"
     }
   },
   "legacy_reviews": {}
