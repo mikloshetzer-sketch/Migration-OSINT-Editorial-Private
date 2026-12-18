@@ -1530,6 +1530,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-18T05:32:42.219948+00:00"
+    },
+    "record:2133634147143061731": {
+      "hu_text": "@whateveryaaa Nem voltunk menekültek, a pénzünk Irakból jött, dollárt hoztunk nektek kemény valutaként, és fellendítettük a gazdaságotokat, nem jöttünk koldulni.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy személyes vélemény vagy állítás, amely nem tartalmaz ellenőrizhető tényeket vagy hivatalos adatokat.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:32:58.035308+00:00"
+    },
+    "record:2133634200351957208": {
+      "hu_text": "Az Egyesült Királyságba érkező kis hajós migránsok száma: 2026. december 1-jén 0, december 2-án szintén 0 migráns érkezett. Hivatalos adatokat a megadott linken találni. Ne bízzanak a vírusos számokban, ellenőrizzék a hivatalos oldalt.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A hivatalos oldalra mutató link és az adatok pontosak lehetnek, de a közösségi médiás állítások gyakran torzítottak, ezért részben ellenőrzöttnek tekinthető.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:32:58.035345+00:00"
+    },
+    "record:2133634211466891653": {
+      "hu_text": "A Middle Belt Fórum bírálta a nigériai szövetségi kormányt és Borno, valamint Yobe államokat a Nigerből kiutasított Mahamid arabok tömeges érkezése miatt. A fórum aggodalmát fejezte ki, hogy mintegy 13 000 ember lépett be Yobe államba, és több ezer további a Borno határ menti közösségek felé tart. A nigériai kormányzat szerint a közösség tagjai fegyvereket és támogatást nyújtanak Boko Haramnak és más csoportoknak. A fórum átlátható biztonsági vizsgálat nélküli letelepedést kifogásolt, azonnali belépési tilalmat és kiutasítást követel. Ha humanitárius okokból befogadják őket, biometrikus regisztrációt és biztonsági szűrést javasolnak.",
+      "content_category": "MOVEMENT_INTENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés részletes állításokat tartalmaz, de nincs hivatalos megerősítés vagy független forrás, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:32:58.035349+00:00"
+    },
+    "record:2133636605449527777": {
+      "hu_text": "Az elmúlt 15 napban 67 migránst fogtak el Kalifornia déli partjainál, közülük 19-en hajón utaztak – jelentette Ronald Johnson, Mexikó amerikai nagykövete. Elismerte a Partiőrség munkáját az akcióban.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A nagykövet hivatalos személy, de a bejegyzés nem tartalmaz hivatalos jelentést vagy dokumentumot, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:32:58.035353+00:00"
+    },
+    "record:2133636692548747556": {
+      "hu_text": "Nigéria most biztonsági és humanitárius kihívással néz szembe. Tudósok és csoportok, mint az Északi Keresztény Vezetők Fóruma, a migránsok eltávolítását és a határvédelmi hibák kivizsgálását követelik.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés politikai véleményt és követeléseket tartalmaz, de nincs hivatalos döntés vagy bizonyíték, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:32:58.035356+00:00"
+    },
+    "record:2133634583401029709": {
+      "hu_text": "Több mint 600 letartóztatás történt Ciszjordániában, ebből legalább 80 ma, az izraeli megszállás által indított széleskörű akció keretében, amely során otthonokat, városokat és menekülttáborokat érintő helyszíni kihallgatásokat tartanak.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás konkrét számokat és eseményeket tartalmaz, de nincs megerősített forrás vagy bizonyíték a letartóztatások számára és körülményeire vonatkozóan, ezért ellenőrizetlennek minősül. A téma a határbiztonsági és konfliktushelyzetekhez kapcsolódik, így közepes prioritású.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:33:04.337477+00:00"
     }
   },
   "legacy_reviews": {}
