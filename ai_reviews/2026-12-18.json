@@ -914,6 +914,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-18T08:01:01.288334+00:00"
+    },
+    "record:2133827106203107808": {
+      "hu_text": "Napokkal azután, hogy Nigériába érkeztek, a Yobe állam kormánya közölte, hogy folyamatban van a 12 998 Mahamid arab migráns biztonsági profilozása és dokumentálása, akik a Niger Köztársaságból érkeztek az államba.",
+      "content_category": "MOVEMENT_INTENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos információ a migránsok mozgásáról és a helyi hatóságok intézkedéseiről, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T08:01:18.163225+00:00"
+    },
+    "record:2133829494007799982": {
+      "hu_text": "Ma a Nemzetközi Migránsok Napja van. Minden határokon átnyúló számla, technológiai partnerség és export szállítmány mögött egy globális hálózat áll, amely afrikai vállalkozásokat köt össze a nemzetközi piacokkal. A Világbank adatai szerint a diaszpóra áramlása a Szaharától délre fekvő Afrikába jelentős.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Általános társadalmi megjegyzés migrációs témában, nincs konkrét tényállítás, amely ellenőrizhető lenne.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T08:01:18.163244+00:00"
+    },
+    "record:2133830888903340504": {
+      "hu_text": "Bombay-be menekültként érkezett angol tudás nélkül, majd a világ egyik legbefolyásosabb kereskedő hercegévé vált. David Sassoon nemcsak globális birodalmat épített, hanem modern Mumbaival is hozzájárult, kórházakat, könyvtárakat és mindenki számára nyitott intézményeket finanszírozva. Ez bizonyítja, hogy az igazi gazdagság a közjóban mérhető.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Történelmi háttérinformáció, nem aktuális migrációs esemény, nincs ellenőrizhető állítás.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T08:01:18.163248+00:00"
+    },
+    "record:2133833153525539114": {
+      "hu_text": "A kelták érkeztek / a Bell Beaker csoportok maguk is kontinentális migránsok voltak. Mindketten földművesek. Az ügy lezárva.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Történelmi megjegyzés migrációs témában, nem aktuális esemény, nincs bizonyíték a pontos állításra.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T08:01:18.163251+00:00"
+    },
+    "record:2133829524966068361": {
+      "hu_text": "🔴 Egy gumicsónak migránsokkal nekiment a Cala Maluk szikláinak Lampedusánál: 4 holttestet találtak és 32 embert mentettek ki, a tengeri kutatás tovább folyik.\n\nA teljes hírt a weboldalon olvashatja: https://t.co/VzHR5aSO8W https://t.co/pP7ID48UQv",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés egy konkrét migrációs eseményt ír le, amely súlyos következményekkel járt (halálesetek, mentések). Az állítások nem ellenőrzöttek, de a részletek összhangban vannak a másik rekordban szereplő információkkal, ezért fontos a figyelemfelhívás.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T08:01:28.193810+00:00"
+    },
+    "record:mastodon_117806224722836486": {
+      "hu_text": "Sicilianews24.it: Lampedusa, gumicsónak nekiment a sziklának: 32 migránst mentettek ki, 4 halott. A csoport egy gumicsónakkal érkezett, amely a part közelében nekiment a sziklának, ami az ütközést és a négy halálesetet okozhatta. A mentési műveletek még tartanak, a parti őrség kutatja a területet további esetleges érintettek után. A gumicsónakot nem találták meg, valószínűleg elsüllyedt. A 32 megmentett közül hármat kórházba vittek. A pontos baleseti körülményeket még vizsgálják.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A részletes beszámoló egy tragikus migrációs eseményt ír le, amely több halálesettel és mentéssel járt. Az információk részletesek, de egyetlen forrásból származnak, ezért ellenőrzés szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T08:01:28.193830+00:00"
     }
   },
   "legacy_reviews": {}
