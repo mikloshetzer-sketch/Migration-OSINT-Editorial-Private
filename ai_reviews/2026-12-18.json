@@ -1728,6 +1728,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-18T13:35:12.179538+00:00"
+    },
+    "information:36965": {
+      "hu_text": "Lampedusa, egy kis olasz sziget, amely közelebb van Észak-Afrikához, mint az olasz szárazföldhöz, fontos érkezési pont a migránsok számára, akik megpróbálják a veszélyes Földközi-tengeri átkelést Európába.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A szöveg migrációs eseményről szól, de nincs közvetlen bizonyíték a pontos állításra, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T13:35:27.657258+00:00"
+    },
+    "information:37102": {
+      "hu_text": "Nyolc nő és hat gyermek halt meg, miután egy gumicsónak zátonyra futott Cala Maluk közelében.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Halálesetekről szóló állítás, amely migrációs tragédiára utal, de nincs független megerősítés a forrásból.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T13:35:27.657276+00:00"
+    },
+    "information:37139": {
+      "hu_text": "Figyelmeztetés: állítólagos 89 egyedi SMTP/IMAP/webmail hozzáférési adat került nyilvánosságra kormányzati, katonai, akadémiai és magán szervezetekből, összesen 110 bejegyzéssel, 59 domainről, a BLACKNET-00 zsarolóvírus csoporttól.",
+      "content_category": "IRRELEVANT",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Az állítás nem kapcsolódik közvetlenül migrációhoz, hanem kibertámadással kapcsolatos, ezért irrelevánsnak minősül migrációs OSINT szempontból.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T13:35:27.657279+00:00"
+    },
+    "record:1604168769:13091": {
+      "hu_text": "Asztrahánban egy vállalkozó 600 ezer rubel bírságot kapott, mert három üzbég munkavállaló foglalkoztatásáról nem adott időben tájékoztatást. A régióban december 7-13 között migrációs razziákat tartottak, amelyek során 14 esetben állapítottak meg tartózkodási szabályszegést, és 10 esetben illegális munkavállalást.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés migrációs jogi és szabályozási intézkedésekről szól, de nincs független megerősítés, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T13:35:27.657282+00:00"
+    },
+    "record:2133899936131408318": {
+      "hu_text": "Legalább 14 migráns, köztük majdnem fele gyermek, fulladt meg pénteken, miután gumicsónakjuk sötétben zátonynak ütközött az olaszországi Lampedusa szigeténél, közölte a Vöröskereszt és a parti őrség.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Halálesetekről szóló migrációs esemény, fontos információ, de nincs független megerősítés a forrásból.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T13:35:27.657284+00:00"
+    },
+    "record:2133904101016494340": {
+      "hu_text": "Az 21. században a fasizmus visszatéréséről szóló cikk, amely a neoliberális rendszerek és a migrációs politika kudarcait elemzi, különösen Európában. A szerző szerint a fasizmus veszélye az imperialista neoliberális rendszerekből fakad, és a globális tőke migrációs stratégiájának sikertelensége is hozzájárul ehhez.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Politikai véleménycikk, amely migrációs és társadalmi kérdéseket érint, de nem tényállítás, ezért ellenőrizetlennek minősül.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T13:35:27.657286+00:00"
     }
   },
   "legacy_reviews": {}
