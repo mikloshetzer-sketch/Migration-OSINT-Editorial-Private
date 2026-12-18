@@ -2025,6 +2025,50 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-18T13:38:15.830885+00:00"
+    },
+    "telegram:1261826972:55925": {
+      "hu_text": "A belügy második embere Marlaskát okolja a ceutai válság miatt. A biztonsági államtitkár, Aina Calvo, a Tardón bíró előtt azt mondta, hogy a döntések „közösek” voltak.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés egy politikai felelősségre vonással kapcsolatos állítást tartalmaz, de nincs további bizonyíték vagy hivatalos megerősítés, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T13:38:28.915065+00:00"
+    },
+    "telegram:1604168769:13089": {
+      "hu_text": "Küldj készpénzt Oroszországból Üzbegisztánba, és szerezz 22 222 szum cashback-et! Az Unired alkalmazáson keresztül az UCASH szolgáltatással lehet pénzt utalni, minden 1000 dolláros utalás után cashback jár.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy pénzküldési szolgáltatás reklámja, amely migrációs pénzügyi tranzakciókat segít, de nincs bizonyíték a szolgáltatás valódiságára vagy hatására.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T13:38:28.915083+00:00"
+    },
+    "telegram:1604168769:13090": {
+      "hu_text": "Moszkvában elhelyezték az utcán maradt munkásokat. Az Ant Yapı építkezésen dolgozó, de nem szállásolt üzbég munkások problémáját a migrációs ügynökség képviselői megoldották a cég vezetőségével tárgyalva, és minden honfitársukat gyorsan elhelyezték a szálláson.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés humanitárius segítségnyújtásról szól migráns munkások számára, de nincs független megerősítés az eseményről.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T13:38:28.915088+00:00"
+    },
+    "telegram:1604168769:13091": {
+      "hu_text": "Asztrahánban egy vállalkozó 600 ezer rubel bírságot kapott, mert három üzbég munkást foglalkoztatott, de nem jelentette be időben a munkaszerződéseket. A december 7–13. közötti migrációs razziák során 14 esetben állampolgársági szabályszegést, 10 esetben pedig illegális munkavégzést tártak fel Közép-Ázsia és Dél-Kaukázus állampolgárai között.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés migrációs szabályszegésekről és bírságokról számol be, de nincs hivatalos forrás vagy további bizonyíték a pontos eseményekről.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T13:38:28.915092+00:00"
     }
   },
   "legacy_reviews": {}
