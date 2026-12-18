@@ -1959,6 +1959,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-18T13:36:43.053663+00:00"
+    },
+    "record:2133917705484763194": {
+      "hu_text": "Ma van a Nemzetközi Migránsnap. Együtt, lépésről lépésre folytathatjuk egy olyan világ építését, ahol a migráció biztonságos, rendezett és mindenki számára előnyös. A kép a Lampedusa kikötőjében hagyott tárgyakat mutatja egy migránsokkal teli hajóról (2010).",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Az állítás általános társadalmi üzenet, nem tartalmaz konkrét tényeket, így ellenőrzésre nincs szükség.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T13:38:15.830842+00:00"
+    },
+    "record:mastodon_117807313859849344": {
+      "hu_text": "Az olasz parti őrség eltűnt migránsokat keres Lampedusa közelében. Legalább 14 migráns meghalt, miután egy gumicsónak sziklának ütközött az olasz Lampedusa sziget mellett.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Halálesettel járó migrációs eseményről szól, amely fontos és sürgős információ lehet, de egyetlen forrás alapján még nincs megerősítve.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T13:38:15.830865+00:00"
+    },
+    "record:mastodon_781c75b10f0a0895f879": {
+      "hu_text": "Az olasz parti őrség pénteken közölte, hogy legalább 14 migráns meghalt, miután egy felfújható csónak sziklának ütközött az olasz Lampedusa sziget mellett.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Halálesettel járó migrációs eseményről szól, amely fontos és sürgős információ lehet, de egyetlen forrás alapján még nincs megerősítve.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T13:38:15.830872+00:00"
+    },
+    "telegram:1060134114:19560": {
+      "hu_text": "Egy 86 fős, köztük öt kiskorút és egy csecsemőt szállító csónak érkezett El Hierro szigetére.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Migrációs eseményről szól, de egyetlen forrásból származik, ezért ellenőrzés szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T13:38:15.830877+00:00"
+    },
+    "telegram:1060134114:19562": {
+      "hu_text": "Kiemelt riport: A három mentőrepülőgép, amelyek a csónakok felkutatására szolgálnak, október óta nem működnek, miközben rekord számú érkezés zajlik.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Határbiztonsági és mentési kapacitásokkal kapcsolatos állítás, amely fontos, de egyetlen forrásból származik, ezért ellenőrzés szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T13:38:15.830881+00:00"
+    },
+    "telegram:1261826972:55924": {
+      "hu_text": "Az Elín nevű szervezet azt állítja, hogy Ceutában továbbra is sérülnek a migránsok jogai. Egy videót is megosztottak a Nemzetközi Migránsnap alkalmából, amely bemutatja a városban maradó emberek helyzetét.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Jogvédelmi állításokat tartalmaz, amelyek fontosak a társadalmi diskurzus szempontjából, de egyetlen forrásból származnak, ezért ellenőrzés szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T13:38:15.830885+00:00"
     }
   },
   "legacy_reviews": {}
