@@ -782,6 +782,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-18T08:00:07.857595+00:00"
+    },
+    "information:36410": {
+      "hu_text": "La Stampa: Lampedusa partján migránsokat szállító gumicsónak nekiütközött a sziklának, négy halott. Jelenleg 32 túlélőt tartanak számon, a tengeri kutatásokat folytatják.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Több forrás is beszámol a tragikus eseményről, de a bemenet nem tartalmaz hivatalos megerősítést vagy részletes bizonyítékot.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T08:00:26.780097+00:00"
+    },
+    "information:36412": {
+      "hu_text": "ANSA: Lampedusa partján migránsokat szállító gumicsónak nekiütközött a sziklának, négy halott. Harminckét túlélő van, a tengeri kutatásokat folytatják.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az eseményről több hírforrás is beszámol, de nincs hivatalos megerősítés vagy részletes bizonyíték a bemenetben.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T08:00:26.780117+00:00"
+    },
+    "information:36414": {
+      "hu_text": "RaiNews: Lampedusa partján migránsokat szállító gumicsónak nekiütközött a sziklának, négy halott. Harminckét túlélő van, a tengeri kutatásokat folytatják.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Több forrás is beszámol az eseményről, de a bemenet nem tartalmaz hivatalos megerősítést vagy részletes bizonyítékot.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T08:00:26.780120+00:00"
+    },
+    "information:36464": {
+      "hu_text": "A legális migráció hosszú távon előnyösebb. Egy bangladesi vállalkozást alapíthat, megfelelő vízumot vagy munkavállalói engedélyt szerezhet, hivatalosan működhet, hozzáférhet banki szolgáltatásokhoz, szerződésekhez és jogi védelemhez, adót fizetve stabil alapot építhet. Rohingyaként való álcázás illegális csónakos belépéshez formális státusz nélkül jár, az ENSZ Menekültügyi Főbiztosságának kártyái csak korlátozott ideig nyújtanak védelmet, a munka informális marad, a vállalkozások nem regisztrálhatók rendesen, a razziák és kitoloncolás kockázata magas, és nincs megbízható védelem vagy fejlődési út. A csónakos utazás komoly fizikai veszélyt jelent. A rövid távú költségmegtakarítás az adók és engedélyek megkerülésével ritkán ellensúlyozza az állandó bizonytalanságot.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Elemző jellegű állítás, amely a legális és illegális migráció előnyeit és hátrányait veti össze, de nincs konkrét bizonyíték vagy hivatalos forrás a bemenetben.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T08:00:26.780123+00:00"
+    },
+    "record:2133819059841946054": {
+      "hu_text": "A spanyol belbiztonsági államtitkár, Aina Calvo, pénteken kihallgatásra van idézve, mint gyanúsított, egy bíró előtt, aki a Ceutába érkező több tízezer migráns tömeges belépését vizsgálja. A cél annak kiderítése, milyen döntéseket hozott ez a kormányzati vezető, aki jelenleg ügyvezető pozícióban van.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos politikai és jogi eseményről van szó, de a bemenet nem tartalmaz hivatalos megerősítést vagy részletes bizonyítékot.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T08:00:26.780125+00:00"
+    },
+    "record:2133820096325820492": {
+      "hu_text": "🚨FRISS: Egy nagy csoport fekete ruhás, arcukat eltakaró férfi jelenleg elfoglalta a doveri utakat, hogy tiltakozzon az illegális migránsok inváziója ellen. Nem hajlandóak elmozdulni, és további tüntetők érkeznek. Az egész ország támogatja őket.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Közösségi médiás állítás, amely tüntetésről számol be, de nincs hivatalos megerősítés vagy bizonyíték a bemenetben.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T08:00:26.780130+00:00"
     }
   },
   "legacy_reviews": {}
