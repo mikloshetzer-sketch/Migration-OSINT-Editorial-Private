@@ -474,6 +474,28 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-18T05:00:24.774005+00:00"
+    },
+    "information:33935": {
+      "hu_text": "Egy apát és lányát, akiket az ICE november 21-én letartóztatott a Seattle-Tacoma Nemzetközi Repülőtéren egy kaotikus jelenet során, szerdán eltérő döntés született a tacomai fogvatartási központból való szabadon bocsátásuk külön-külön benyújtott kérelmeiről.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás egy konkrét eseményről szól, de nincs megerősített forrás vagy hivatalos dokumentum, csak egy link egy híroldalra. Ezért az ellenőrzés státusza UNVERIFIED. Fontos a migrációs események nyomon követése miatt, de nem kiemelten sürgős.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:02:43.955381+00:00"
+    },
+    "information:34085": {
+      "hu_text": "Az Egyesült Államok kiutasított egy „Názáreti Jézus Krisztus” nevű, skizofréniás férfit, akit a Határőrség tartóztatott le 2025 húsvétvasárnapja utáni napon, októberig fogva tartották, majd azonosítás nélkül Guatemala, Honduras vagy Mexikó területére küldték.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az állítás rendkívül szokatlan és részleteiben is nehezen hihető (pl. azonosítás nélküli kiutasítás, különleges névhasználat), ezért fontos lenne ellenőrizni. Jelenleg nincs megerősített forrás, így UNVERIFIED státuszú. A közlés súlyossága miatt magas prioritású.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:02:43.955404+00:00"
     }
   },
   "legacy_reviews": {}
