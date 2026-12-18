@@ -1134,6 +1134,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-18T05:29:07.531942+00:00"
+    },
+    "information:35392": {
+      "hu_text": "Álhír, de lényegtelen, mert Izrael határt tart a barbárokkal szemben. Ugyanazokkal a barbárokkal, akiket Lettország ki akar toloncolni. Közös megértés, hogy ők vademberek, ezért minden európai jobboldali (Vox, AfD stb.) barátságos Izrael irányába. Ha valaki migrációellenes, akkor Izrael-párti, ez nem alku tárgya. Ahogy fent látod, a baloldaliak ugyanazon a földrajzi megosztottságon dzsihadistákat támogatnak.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Politikai véleményeket és általánosításokat tartalmaz, amelyek nem bizonyított tények, ezért ellenőrizetlennek minősül. A tartalom migrációs társadalmi diskurzusra vonatkozik.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:30:29.348138+00:00"
+    },
+    "information:35410": {
+      "hu_text": "A Zöld Párt helyettes vezetője, Mothin Ali ellátmányt visz a calais-i migránstáborokba. Humanitárius segítség vagy a Csatorna-átkelő útvonal fenntartásának támogatása? Kérdések, amelyekre választ kell kapni.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás humanitárius tevékenységet említ, de nem tartalmaz bizonyított tényeket, ezért ellenőrizetlen. Fontos kérdéseket vet fel a migrációs segélyezés kapcsán.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:30:29.348157+00:00"
+    },
+    "information:35412": {
+      "hu_text": "@StopThe1nvasion @EssexPR Nem illegális kis hajóval átkelni az angol csatornán és itt az Egyesült Királyságban menedéket kérni.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Jogszabályi kérdést érint, de az állítás ellenőrzése szükséges a pontos jogi helyzet megállapításához.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:30:29.348161+00:00"
+    },
+    "information:35449": {
+      "hu_text": "Holnap: Campobasso, Salem szabadul a börtönből. De a bírák szerint a telefonján lévő Gázáról készült videók továbbra is terrortámadásnak számítanak. A 25 éves palesztin menekült, aki a libanoni al-Baddawi menekülttáborban nőtt fel és 2025 májusában letartóztatták menedékkérelem miatt, első fokon 4 évre ítélték terrorista célú önképzés miatt. Az ítéletet csökkentették, feltételes szabadlábra helyezik, de most fogvatartási központ és kitoloncolás veszélye fenyegeti.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Konkrét jogi esetről szól, részben ellenőrzött forrásból, de további megerősítés szükséges a teljes körű hitelességhez. Fontos migrációs és jogi kérdéseket vet fel.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:30:29.348165+00:00"
+    },
+    "information:35493": {
+      "hu_text": "@CarlBads69 Az alsóbb osztálybeli barna bőrűek egy nagy anti-fehér szolidaritási tömbbé állnak össze, a hatástalan biztonsági erők, a tengerészkapitány bűnbakká tétele, aki megtagadta a migránsok megmentését az óceánon, mindez. Ha valami, ez túl enyhe, mivel a legtöbb kormány nem közvetlenül bűnrészes.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Politikai vélemény és általánosítás, nincs bizonyított tény, ezért ellenőrizetlen. A tartalom migrációs társadalmi diskurzusra vonatkozik.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:30:29.348167+00:00"
+    },
+    "information:35496": {
+      "hu_text": "Három hosszú oldal Trump illegális cselekedeteiről, forrásokkal. Trump 2.0: illegális cselekmények, potenciális bűncselekmények és hatalommal való visszaélések. Részletezi a korrupciót, kegyelmekkel való visszaélést, igazságszolgáltatás akadályozását és migrációs, menekültügyi kérdéseket. Az állítások politikai véleményeket és vádat tartalmaznak, de nem bizonyított tényeket.",
+      "content_category": "IRRELEVANT",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A szöveg elsősorban politikai véleményeket és vádat tartalmaz Trump ellen, nem kapcsolódik közvetlenül a migrációs témákhoz, ezért irrelevánsnak minősül.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:30:29.348171+00:00"
     }
   },
   "legacy_reviews": {}
