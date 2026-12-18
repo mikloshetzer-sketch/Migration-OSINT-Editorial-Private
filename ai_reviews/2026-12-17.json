@@ -738,6 +738,50 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-18T05:05:22.916483+00:00"
+    },
+    "information:34625": {
+      "hu_text": "A Save the Children szerint 2017 óta közel 100 000 kísérő nélküli kiskorú érkezett Olaszországba tengeren keresztül. Csak 2026-ban több mint 6000 gyermek érkezett, miközben a jótékonysági szervezet elindította a Gyermekek Előtt kampányt a Nemzetközi Migránsnap előtt.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos statisztikai adat a migrációs eseményekről, de a forrás nem ellenőrzött, ezért előzetesen nem hitelesített.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:05:33.220235+00:00"
+    },
+    "information:34633": {
+      "hu_text": "1. Ellenkező hatású volt: az arab országokból érkező mintegy 600 000 zsidó menekült megerősítette Izrael zsidó lakosságát és demográfiai alapját.\n2. A mufti és az Arab Felső Bizottság regionális antiszemitizmust terjesztett, ami fokozta az üldöztetés légkörét. Az Arab Liga tervezett intézkedései a zsidókat túszként kezelték a palesztin konfliktushoz kötve. Egyes későbbi palesztin hangok ellenezték a távozásokat, hogy megtartsák befolyásukat.\n3. Nem, a mai gyerekek nem felelősek az 1940-es–1970-es évek eseményeiért, a kollektív bűnösség nem alkalmazható.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Történelmi-politikai véleményeket tartalmaz, amelyek nem ellenőrzött tényállítások, ezért előzetesen nem hitelesített.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:05:33.220256+00:00"
+    },
+    "information:34909": {
+      "hu_text": "Kongresszusi szavazatokkal, menekültügyi törvényekkel, szövetségi és állami migrációs politikákkal, valamint bűnügyi statisztikák faji besorolásával kapcsolatos kérdések sorozata, amelyek a migrációs és társadalmi igazságossági témákat érintenek az Egyesült Államokban.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Kérdések és állítások összessége, amelyek politikai és jogi témákat érintenek, de nem tartalmaznak konkrét bizonyított adatokat, ezért előzetesen nem hitelesített.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:05:33.220259+00:00"
+    },
+    "information:34945": {
+      "hu_text": "@TheUnseenRealmx @RandyRRQuaid Tehát Heródes nem léphetett be Színájába és nem léphetett át a határon? És ott maradtak? Hmmmm, úgy hangzik, mint a menekültek.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Történelmi utalásokat tartalmazó vélemény, amely nem tényállítás, így nem ellenőrzött és alacsony prioritású.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:05:33.220262+00:00"
     }
   },
   "legacy_reviews": {}
