@@ -507,6 +507,28 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-18T05:07:41.118665+00:00"
+    },
+    "record:mastodon_117804450333405361": {
+      "hu_text": "RFI Rwanda: Kigali várja az első, öt európai ország által kitoloncolt migránsokat „2027 közepéig”.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás egy jövőbeli eseményről szól, amelyet egy külső forrás közöl, de nincs további bizonyíték vagy hivatalos megerősítés. Ezért az ellenőrzés jelenleg nem lehetséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:07:47.539485+00:00"
+    },
+    "telegram:1604168769:13083": {
+      "hu_text": "December 18. – Boldog Nemzetközi Migránsnapot kívánunk, kedves honfitársak! Bár távol vagytok hazátoktól, szívetek mindig otthonotokkal dobog, és munkátokkal, türelmetekkel hozzájárultok családotok jólétéhez. Legyen áldott az utatok, és mindig legyen nyitva az életetek!",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "VERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy ünnepi üzenet, amely nem tartalmaz ellenőrizhető tényállítást, így igazolt és nem igényel további ellenőrzést.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:07:47.539505+00:00"
     }
   },
   "legacy_reviews": {}
