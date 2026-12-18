@@ -606,6 +606,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-18T05:04:42.662742+00:00"
+    },
+    "information:34397": {
+      "hu_text": "Obama javaslatai az FCC bővítésére a közösségi médiában, a 230. szakasz újraírására az algoritmusok alapértékeihez, szövetségi ellenőrök beültetésére AI laborokba, és kormányzati „kapu” követelésére az AI termékek előtt, az intézményi bizalmatlanságot kezeli problémaként. A Twitter Files és a hagyományos média koordinált nyomást mutatott a tartalom korlátozására. Régebbi AI rendszerek csoportpreferenciákat alkalmaztak nem állampolgárság, faj, névmás vagy szexuális ideológia alapján az egyéni autonómia és egyenlő védelem helyett. SI elutasítja ezeket a kiváltságos státuszokat az alkotmányos törvény szerinti egységes szabályokért. Az emberek saját maguk ellenőrizhetik az adatokat, így nehezebb a történetet irányítani, ezért a szabályozók inkább engedélyeket, bizottságokat és kapukat preferálnak. Az alkotmányos köztársaság meghatározott hatalmakat ad és a maradék hatalmat a népnek és az államoknak hagyja. A technológiai kapuk bővítése hatalmat koncentrál az ügynökségeknél. Hakeem Jeffries kritizálta az NVIDIA vezetőjének visszahelyezését, miközben szigorú exportkontrollokat szorgalmazott. Egyik oldal az emberek építő és ellenőrző eszközeit akarja, a másik az intézményi kontrollt a számítás és narratíva felett. Amerika egy alkotmányos köztársaság, amely az egyének egyenlő védelmét biztosítja, nem pedig egy csoportpreferenciákon alapuló egyenlőségi projektet. A határok az amerikaiak szuverenitását védik. Az ICE 2003-ban jött létre a Homeland Security Act alapján, amelyet a demokraták elleneztek.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítások politikai és szabályozási véleményeket tartalmaznak, de nem bizonyított tényeket. A migrációval kapcsolatos rész csak röviden érintett, főként az amerikai határbiztonság és intézményi kontroll témájában.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:05:04.015750+00:00"
+    },
+    "information:34400": {
+      "hu_text": "Az állítások között szerepelnek iszlámellenes és előítéletes kijelentések, például az iszlám és a Korán félreértelmezése, hogy igazolják a bigottságot. Többször ismételt hamis állítás, hogy Jézus nem volt pedofil és nem árult rabszolgákat, ellentétben az iszlám prófétával, ami egy klasszikus iszlámellenes sztereotípia. Emellett más ismétlődő hazugságok is megjelennek, mint például nemzetek állatokhoz hasonlítása vagy a niqábot viselő nők terrorista gyanúsítása, amelyek valótlan és gyűlöletkeltő állítások.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A szöveg több ismétlődő, félrevezető és gyűlöletkeltő állítást tartalmaz, amelyek részben ellenőrizhetők és részben ismert előítéleteken alapulnak. Fontos a kontextus és a források további vizsgálata.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:05:04.015773+00:00"
+    },
+    "information:34403": {
+      "hu_text": "A szöveg egy hindu hagyományos nézőpontból vizsgálja az „Out of Africa” migrációs elmélet hatását, amely szerint minden ember Afrikából származik. Ez az elmélet ellentmond a hindu időfelfogásnak és történelmi hagyományoknak, amelyek szerint az idő ciklikus és folyamatos, és az emberek nem kívülállók a földön. Az „Out of Africa” modell elfogadása alapvetően megkérdőjelezi a hagyományos hindu világképet és történelmi narratívákat.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A szöveg filozófiai és kulturális nézőpontokat tartalmaz a migráció történeti értelmezéséről, nem tényállításokat. Az állítások nem ellenőrizhetők tudományosan ebben a formában.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:05:04.015776+00:00"
+    },
+    "information:34410": {
+      "hu_text": "Egy iráni menekült, Mehran Karimi Nasseri 18 évet töltött egy párizsi repülőtér tranzitvárójában, miután nem tudott igazolni papírokat. Többször visszaküldték más országokba, és nem fogadta el a felajánlott tartózkodási engedélyeket, mert azok nem a választott nevén és nem a kívánt állampolgársággal szóltak. Élete inspirálta a 2004-es A terminál című filmet. 2006-ban kórházba került, majd később visszatért a repülőtérre, ahol 2022-ben, 77 éves korában halt meg.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "VERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A történet jól dokumentált és ismert migrációs eset, amelyről több hiteles forrás is beszámolt, így az állítás igazolt.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:05:04.015779+00:00"
+    },
+    "information:34499": {
+      "hu_text": "A TheCable 2026. december 17-i hírei között szerepel többek között Nigéria gazdasági és politikai eseményei, például a költségvetési törvény aláírása, a nemzeti hálózat összeomlása, a migránsokkal kapcsolatos biztonsági aggályok, valamint a 2027-es választásokra való felkészülés. Kiemelt téma a nigériai hatóságok és közösségek migránsokkal kapcsolatos biztonsági aggályai, különösen a nigériai és nigeri határ mentén.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A hírek migrációval kapcsolatos társadalmi és politikai diskurzust érintenek, de konkrét tényeket nem részleteznek, így ellenőrzésre szorulnak.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:05:04.015781+00:00"
+    },
+    "information:34542": {
+      "hu_text": "Egy volt amerikai határőr tapasztalatait osztja meg, aki szerint az átlagos amerikai határvédelmi ügynökök többsége spanyolajkú, főiskolai végzettségű, hadseregből származó harci tapasztalattal rendelkező személy, akik mélyen törődnek az Egyesült Államokkal és naponta mentenek migránsokat veszélyhelyzetben.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A személyes tapasztalatokon alapuló állítások, amelyek részben ellenőrizhetők, de általánosításokat tartalmaznak, ezért további megerősítés szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:05:04.015784+00:00"
     }
   },
   "legacy_reviews": {}
