@@ -1860,6 +1860,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-18T13:35:55.697525+00:00"
+    },
+    "record:2133911473998991442": {
+      "hu_text": "Nigéria az országból kiutasított nigeri arabokat egy helyre telepítette át az azonosítás, profilalkotás és megfigyelés céljából – jelentette be a belügyminiszter. Olubunmi Tunji-Ojo elmondta, hogy a Mahamid arab közösség tagjait, akiket Nigerből kiutasítottak és most Nigériában vannak, egy kijelölt helyre gyűjtötték össze, hogy szabályozzák jelenlétüket és tevékenységüket figyelemmel kísérjék. A miniszter hangsúlyozta, hogy nem engedik szabadon mozogni őket az országban, ezzel is jelezve a határőrizet szigorúságát. A Yobe állam kormányzata szerint közel 13 ezer ember érkezett a közösségből, akik menedékjogot keresnek Nigériában.",
+      "content_category": "MOVEMENT_INTENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés fontos információkat tartalmaz a migránsok mozgásáról és a nigériai kormány intézkedéseiről, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T13:36:19.653425+00:00"
+    },
+    "record:2133911678228033567": {
+      "hu_text": "Valaki életben maradásának joga teljes mértékben attól függ, hogy melyik anyaméhből született? Reméljük, hogy Nagy-Britannia nem kerül háborúba, ahol a gyerekeinek külföldi menedékre lenne szüksége. Eközben az Egyesült Királyság több mint 250 000 ukrán menekültet fogadott be, és 20 éven át Afganisztánban dolgozott afganisztáni szövetségeseivel.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Politikai vélemény és társadalmi vita, nem tényállítás, nincs szükség azonnali ellenőrzésre.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T13:36:19.653445+00:00"
+    },
+    "record:2133914564777459991": {
+      "hu_text": "Stockholmból: Miért hagyják el Nigériát az emberek, és mi ösztönözhetné őket a hazatérésre? Egy 2024-es felmérés szerint a nigériaiak több mint fele fontolgatja az emigrációt, különösen a fiatalok és a képzettek körében. A fő okok a munkalehetőségek hiánya, gazdasági nehézségek és szegénység. Ez nemzeti vészhelyzet, mivel Nigéria elveszíti értékes szakembereit, miközben a kormány nem kínál vonzó hazatérési lehetőségeket.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Elemző cikk migrációs háttérről és társadalmi tendenciákról, nincs közvetlen bizonyíték, de fontos a migrációs folyamatok megértéséhez.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T13:36:19.653449+00:00"
+    },
+    "record:2133914980181225816": {
+      "hu_text": "Valaki azt írja, hogy a problémák már a menekültek érkezése előtt is léteztek, és nem szabad a sebezhető embereket hibáztatni a társadalmi kudarcokért. A segítőnek nevezett személyek panaszkodnak azokon, akiken segíteni próbálnak, ami nem együttérzés, hanem képmutatás.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Társadalmi vita és vélemény, nem tényállítás, nincs szükség ellenőrzésre.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T13:36:19.653451+00:00"
+    },
+    "record:2133911860441387057": {
+      "hu_text": "Róma: Egy gumicsónak állítólag szikláknak ütközött az olaszországi Lampedusa szigeténél, legalább 14 migráns, köztük hat gyermek halt meg, közölte az olasz parti őrség pénteken, miközben a mentők még három eltűnt személyt keresnek. Nyolc holttestet találtak.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejelentés súlyos migrációs eseményről szól, amely emberéleteket követelt, ezért magas prioritású. Az állítás forrása egy közösségi média poszt, nincs független megerősítés, ezért ellenőrzésre szorul.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T13:36:29.949032+00:00"
+    },
+    "record:2133914440248549823": {
+      "hu_text": "Testvér, vannak kampányok az illegális bevándorlók, különösen a migránsok kitoloncolására, de nehéz, mert instabil a helyzet, és a külföldiek elharapóztak Líbiában, ahol nincs visszatartó törvény. Isten segítsen.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés politikai véleményt és helyzetértékelést tartalmaz a migrációs helyzetről Líbiában, de nem tartalmaz konkrét tényállítást vagy bizonyítható adatot, ezért ellenőrzésre szorul.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T13:36:29.949052+00:00"
     }
   },
   "legacy_reviews": {}
