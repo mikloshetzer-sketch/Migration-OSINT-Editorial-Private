@@ -1376,6 +1376,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-18T11:04:37.599439+00:00"
+    },
+    "group:891": {
+      "hu_text": "Oroszország. Mikhail Akinchenko újságíró megérkezett Moszkvába. Washingtonban december 2-án fogták el magyarázat nélkül, egy migráns fogdában tartották, majd Putyin közbelépése után engedték szabadon, aki Trumpot utasította a szabadon bocsátására.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az állítás politikai és emberi jogi vonatkozású, de nincs megerősített forrás vagy bizonyíték a letartóztatás és szabadon bocsátás körülményeiről.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T11:18:58.638562+00:00"
+    },
+    "group:893": {
+      "hu_text": "Három migráns meghalt, és három eltűnt egy hajó felborulása után a törökországi Izmir tartománybeli Gulbahce-öbölben. A parti őrség 26 embert mentett ki, a keresési műveletek folytatódnak, az áldozatok személyazonossága és nemzetisége ismeretlen.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos humanitárius esemény, de nincs független megerősítés az áldozatok számáról és körülményeiről.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T11:18:58.638582+00:00"
+    },
+    "group:894": {
+      "hu_text": "Nyugat-európai tudósok a reneszánszt az ókor újrafelfedezésének nevezik, ami udvarias megfogalmazása annak, hogy 1453-ban görög menekültek érkeztek Konstantinápolyból, és megtanították őket olvasni.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Történelmi állítás, amely általános nézetet fogalmaz meg, de nem migrációs esemény vagy aktuális helyzet.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T11:18:58.638586+00:00"
+    },
+    "group:895": {
+      "hu_text": "@abbas_dp Fiam, menj és tegyél 195 panaszt, hogy a panaszod papírja elszakadjon, és senki se törődjön veled. Még ha a próféta fia is vagy, nincs okom, hogy az infrastruktúrámat neked felfedjem. Egy egyszerű MikroTik licenc 400 dollár lett, és a 6-os generációról 7-esre való migráció nem lehetséges 2000 dollár alatt, hogy az infrastruktúra frissüljön és megkapja a biztonsági javításokat. Értsd meg vagy ne.",
+      "content_category": "IRRELEVANT",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A szöveg nem migrációs témájú, hanem technikai és személyes jellegű üzenet.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T11:18:58.638590+00:00"
+    },
+    "information:36783": {
+      "hu_text": "Burnham egy hatalmas balek. Téveszmében él. Nincs esély arra, hogy a Hope tervét végrehajtsák. Egy valóban radikális ötlet lenne gyors intézkedéseket bevezetni az ország nemzeti hálózatának megmentésére, az őrült energia- és élelmiszerárak csökkentésére, a katonai erőnk finanszírozására, és megtiltani a rendőrségnek, hogy sértő beszéd miatt letartóztassanak embereket. Kis nukleáris reaktorok, hatalmas fúrások az Északi-tengeren, gáz tárolókapacitás bővítése. Minden illegális migránst kitoloncolni, és az ő kényelmes szállásukat hajléktalan veteránoknak adni. Szigorítani a jóléti feltételeket. Megjutalmazni a munkát. Leállítani a történelmi üldözéseket a fiaink ellen. Tudnék még folytatni. Ki szabadít meg minket ettől a szar miniszterelnöktől?",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Politikai vélemény és kritika, nem tényállítás vagy migrációs esemény.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T11:18:58.638592+00:00"
+    },
+    "information:36821": {
+      "hu_text": "Utah vezetői menedéket ígértek a bevándorlóknak, de közben segítették Trump tömeges kitoloncolási erőfeszítéseit.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Fontos politikai és jogi állítás, de nincs megerősített forrás vagy részletes bizonyíték a szerepvállalásról.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T11:18:58.638595+00:00"
     }
   },
   "legacy_reviews": {}
