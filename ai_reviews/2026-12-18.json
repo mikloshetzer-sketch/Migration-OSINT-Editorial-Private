@@ -980,6 +980,61 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-18T08:01:28.193830+00:00"
+    },
+    "information:36501": {
+      "hu_text": "Nigéria megszámolja a migránsokat átkelés után: egy volt DSS tisztviselő határellenőrzési reformot követel.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Hírjelzés egy határbiztonsági igényről, de nincs további bizonyíték vagy részletek a reformról.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T11:01:37.454976+00:00"
+    },
+    "information:36506": {
+      "hu_text": "Legalább 14 migráns fulladt meg, miután hajójuk zátonynak ütközött az olaszországi Lampedusa szigeténél. 32 embert kimentettek, hárman orvosi ellátásra szorultak, a parti őrség két eltűnt személyt keres. A hajó Líbiából indult, az utasok Etiópiából, Ghánából, Nigériából, Szudánból és Szomáliából származtak. Az IOM szerint idén 1186 ember halt meg vagy tűnt el a közép-mediterrán migrációs útvonalon.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Súlyos migrációs tragédia, több forrásból származó információk, de nincs végleges hivatalos megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T11:01:37.454997+00:00"
+    },
+    "information:36507": {
+      "hu_text": "Friss hír: Legalább 14 migráns halt meg, miután hajójuk elsüllyedt Lampedusa partjainál, Olaszországban. A mentőcsapatok megtalálták a hajó felborulása után a holttesteket, a keresés tovább folyik a túlélők után.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az előző rekordhoz hasonló információ, de AFP forrásból, még nincs végleges megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T11:01:37.455000+00:00"
+    },
+    "information:36514": {
+      "hu_text": "Csak a látszat kedvéért! Nyilvánvaló, hogy a kormány gyakran ösztönzi a csatorna-átkelő embercsempészetet azzal, hogy támogatást ad migráns segélyszervezeteknek, fizet a franciáknak mentőmellények és kíséret biztosításáért, valamint ingyenes lakhatást nyújt a migránsoknak.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Politikai vélemény és kritika, nincs bizonyíték a valóságtartalomra, de releváns a migrációs társadalmi diskurzus szempontjából.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T11:01:37.455002+00:00"
+    },
+    "group:892": {
+      "hu_text": "Egy vírusvideóban ICE ügynökök a híres mexikói \"La Chona\" dalt éneklik és táncolják egy bilincselt migránssal egy járőrkocsi hátuljában Floridában. A férfit Josué Adán Mendozának azonosították, aki december 3-án egy építkezésre menet fogták el. Az ügynökök, akik közül ketten mexikóiak és egy kubai, zenét tettek be, és az egyikük saját telefonjával vette fel a jelenetet. Mendoza énekelt, nevetett és viccelődött az ügynökökkel, majd később kiutasították Nicaraguába, ahol több mint négy év után találkozott családjával. A videó megosztotta a közvéleményt: egyesek emberi bánásmódként értékelik, mások hitelességét kérdőjelezik meg.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A videó tartalma nem bizonyított, és a közösségi médiában megosztott állítások alapján nem lehet megerősíteni a történet hitelességét. A tartalom társadalmi diskurzust tükröz a migránsokkal való bánásmódról.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T11:02:23.796753+00:00"
     }
   },
   "legacy_reviews": {}
