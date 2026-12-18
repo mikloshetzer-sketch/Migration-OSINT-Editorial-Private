@@ -342,6 +342,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-18T05:03:26.073208+00:00"
+    },
+    "information:34145": {
+      "hu_text": "Khyber Pakhtunkhwa tartományban a kormányzó hatalmának bevezetése, az afgán menekültek visszatérése és a határátkelők lezárása miatt példátlan nehézségekkel küzdenek az emberek. A vállalkozások összeomlanak, a gazdasági helyzet romlik, és sokan annyira kilátástalannak érzik a helyzetet, hogy öngyilkosságot kíséreltek meg.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos humanitárius helyzetről szól, de nincs megerősített forrás vagy bizonyíték a súlyosságra.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:03:38.973944+00:00"
+    },
+    "information:34146": {
+      "hu_text": "Ezek nem \"migránsok\", hanem bevándorlók, külföldi állampolgárok, akik nemzeti határokat lépnek át, és végül ausztrál állampolgárságot kaphatnak.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy vélemény vagy értelmezés a migránsok és bevándorlók fogalmáról, nincs tényállítás, ami ellenőrizhető lenne.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:03:38.973962+00:00"
+    },
+    "information:34148": {
+      "hu_text": "A menekült definíció szerint nemzetközi határt kell átlépjen, és az ókori Római Birodalom területén belüli mozgás nem minősül menekültnek. Ez egy vélemény a menekült fogalmáról és egy adott narratíváról.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy történelmi és fogalmi vita, nem tényállítás, így nem ellenőrizhető.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:03:38.973964+00:00"
+    },
+    "information:34149": {
+      "hu_text": "Határőrség elfog egy jachtot, amely albán migránsokat csempész Angliába – a Sky News szerint visszaküldik őket.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Egy konkrét eseményről szól, de nincs megerősített forrás vagy további bizonyíték a csempészésről vagy az elfogásról.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:03:38.973967+00:00"
+    },
+    "information:34150": {
+      "hu_text": "Egy indiai származású férfit az Egyesült Államokban vádolnak meg öt migráns Kanadán át történő csempészésével.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Konkrét bűncselekményről szóló információ, de nincs megerősített hivatalos forrás vagy részletes bizonyíték.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:03:38.973969+00:00"
+    },
+    "information:34151": {
+      "hu_text": "Az európai országok magas helyezése két fő okból adódik: a déli országok (Olaszország, Portugália, Spanyolország) nagy 20. századi kivándorlási hullámokat éltek meg, és a diaszpórák által küldött pénzek halmozódtak fel; az északi országok (Franciaország, Németország, Belgium) pedig jelentős bevételeket kapnak a határon átnyúló vagy szezonális munkavállalók béréből. A Világbank mérése mindkettőt figyelembe veszi.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Elemző jellegű háttérinformáció, nincs konkrét állítás, ami ellenőrizhető lenne.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:03:38.973971+00:00"
     }
   },
   "legacy_reviews": {}
