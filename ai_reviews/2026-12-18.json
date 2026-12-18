@@ -1299,6 +1299,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-18T11:04:12.070805+00:00"
+    },
+    "record:mastodon_117806891088119855": {
+      "hu_text": "Repubblica.it: Migránsok, 2026-ban a partraszállások száma megfeleződik, de több mint ezer áldozat lesz: „Az elmúlt 5 év legmagasabb halálozási aránya”. Az NGO-k jelentése: „Harminckét esetben erőszakot követtek el a líbiai parti őrhajók.” Új hajóroncs Lampedusa közelében, az emberbaráti hajókat az akadályozás miatt vádolják.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A cikk migrációs eseményekről szól, konkrét adatokat és állításokat tartalmaz, de nincs független megerősítés. Fontos a halálozási adat és az erőszakos esetek jelentése miatt.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T11:04:31.766604+00:00"
+    },
+    "telegram:1261826972:55910": {
+      "hu_text": "Három hír az elfarodeceuta.es oldalról: 1. Végleges lezárás egy jelentős Guardia Civil művelet ügyében, amelyben több mint száz embert vizsgáltak kábítószer- és migrációs bűncselekmények miatt, de senkit sem találtak bűnösnek. 2. Igazságszolgáltatás egy 8 éves Mohamed nevű gyermek gyilkosával szemben, aki 2022. december 18-án halt meg, és 2026. december 18-án ítélet született. 3. Két LMBTQI menedékkérőt elítéltek mobiltelefon lopás miatt, mindketten beismerték a tettüket és egy év egy napi börtönbüntetést kaptak, a hatóságok várják a menedékjogi döntést az esetleges kitoloncolás előtt.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés társadalmi és jogi ügyekről szól migránsokkal kapcsolatban, de nem tartalmaz ellenőrzött tényeket, inkább hírek összefoglalója.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T11:04:31.766624+00:00"
+    },
+    "telegram:1261826972:55916": {
+      "hu_text": "Ceutából Algecirasba rejtőzködve egy teherautóban: a tömeges belépés útvonala. A kikötőben jelentősen nőtt a migránsok beszállási kísérleteinek száma, ami aggodalmat kelt a fuvarozók körében és rámutat a Guardia Civil erőforrás- és személyzethiányára.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos határbiztonsági információkat tartalmaz a migránsok illegális belépési kísérleteiről és a hatóságok kapacitásproblémáiról, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T11:04:31.766627+00:00"
+    },
+    "telegram:1261826972:55918": {
+      "hu_text": "Aina Calvo szembesül a Tardón bíróval: Marlaska helyettese vallomást tesz a ceutai tömeges belépés ügyében. Megkezdődött a biztonsági államtitkár vallomása arról, milyen szerepet játszott és hogyan reagált a tömeges migránsáradatra.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés jogi és politikai eseményről szól, fontos a migrációs válság kezelésének megértéséhez, de nincs független bizonyíték.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T11:04:31.766630+00:00"
+    },
+    "telegram:1604168769:13087": {
+      "hu_text": "Ma december 18-a, a Nemzetközi Migránsnap! Boldog ünnepet kívánunk minden hazánkfiának, akik távoli országokban becsületesen dolgoznak! Az elnökünk a külföldön dolgozó honfitársainkat „igazi bátor embereknek” nevezte. Ezek a szavak minden migráns munkavállalónak szólnak Oroszországban, Kazahsztánban, Törökországban, Koreában és a világ más részein.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ünnepi üzenet migránsoknak, nem tartalmaz ellenőrizhető tényeket vagy eseményeket.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T11:04:31.766632+00:00"
+    },
+    "telegram:1604168769:13088": {
+      "hu_text": "Japánban ingyenes képzési program indult munkavállalás céljából. Az Onodera User Run cég együttműködik az Üzbegisztáni Migrációs Ügynökséggel, hogy fiatalokat ingyenesen tanítson japán nyelvre és szakmai készségekre. A projekt célja, hogy lehetőséget adjon a nemzetközi munkaerőpiacra lépésre és hogy a fejlett tapasztalatokat bevonja az ország iparába.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Migrációs képzési és munkaerőpiaci programról szóló információ, amely fontos lehet a migrációs folyamatok megértéséhez, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T11:04:31.766634+00:00"
     }
   },
   "legacy_reviews": {}
