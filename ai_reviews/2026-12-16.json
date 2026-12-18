@@ -452,6 +452,28 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-18T05:00:14.580680+00:00"
+    },
+    "information:33740": {
+      "hu_text": "20 éve azt mondják Nagy-Britanniának, hogy tömeges migrációra van szüksége az idősek ellátásának és nyugdíjainak finanszírozásához. A kormány tanácsadói most kiszámolták, hogy az erre alapozott bevándorlók összességében többet költenek, mint amennyit befizetnek, különösen az öregkoruk miatt. A Migrációs Tanácsadó Bizottság 2022/23-ban érkezett brit állampolgár vagy letelepedett partnerként érkezett emberek esetében egy életen át 109 000 font többletköltséget állapított meg. Az egészségügyi dolgozók felnőtt eltartottjai 67 000 font többletköltséget jelentenek. Az érkezők egy ideig fizetnek, de az öregedéssel járó költségek nem kompenzálódnak. A menekültek és illegális bevándorlók munkavállalási aránya alacsonyabb (56%), míg a brit születésűeké 75%. 2021 és 2025 között a nettó migráció 2,7 millió fővel növelte a lakosságot, míg a születések és halálozások különbsége kevesebb mint 100 000 fő volt. A Policy Studies Központ az OBR adatai alapján a jelenleg letelepedésre jogosult hullám élettartam-költségét 234 milliárd fontra becsüli, ami háztartásonként 8 200 font. A 2026-os jelentés szerint a nyugdíjasok és dolgozók arányának fenntartásához évente 535 000 nettó migránsra lenne szükség 2049-ig, feltételezve, hogy minden érkező még akkor is itt lesz és dolgozóképes lesz.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A szöveg migrációs költségekkel és demográfiai hatásokkal kapcsolatos állításokat tartalmaz, amelyek fontosak a migrációs politika szempontjából, de nem tartalmaz közvetlen bizonyítékot, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:00:24.773987+00:00"
+    },
+    "information:33742": {
+      "hu_text": "Ez az összefoglaló különböző szervezetek és személyek migrációval, politikai aktivizmussal és finanszírozással kapcsolatos kapcsolatait tárgyalja. Az Indivisible nevű szervezetet több alapítvány és támogatás segíti, köztük az Open Society Foundations, a Tides, valamint ismert személyek, mint Reid Hoffman és Soros Fund Management. A szöveg politikai és kulturális összefüggéseket is említ, például Mamdani és Mira Nair filmjeinek támogatását, valamint a politikai koalíciókat, amelyek Izraelt problémaként kezelik. A bejegyzés politikai véleményeket és feltételezéseket tartalmaz, de nem állít konkrét tényeket migrációs eseményekről vagy politikai döntésekről.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés politikai és társadalmi diskurzust tartalmaz, többnyire véleményeket és feltételezéseket, amelyek nem bizonyított tények, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:00:24.774005+00:00"
     }
   },
   "legacy_reviews": {}
