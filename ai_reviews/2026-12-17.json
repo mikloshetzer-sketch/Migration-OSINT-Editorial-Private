@@ -1464,6 +1464,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-18T05:32:19.769820+00:00"
+    },
+    "record:2133611731595284949": {
+      "hu_text": "A nők elfogadták a szüfrazsett és feminista propagandát, szavaztak és beléptek a munkaerőpiacra. A nők és a migránsok munkaerő-kínálatának növekedése miatt a munkaerő ára csökkent, és a legtöbb család nem tud kényelmesen élni 1-1,5 fizetésből.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés véleményeket és általánosításokat tartalmaz munkaerőpiaci és társadalmi folyamatokról, de nincs konkrét bizonyíték vagy adat a hitelesség alátámasztására.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:32:35.800407+00:00"
+    },
+    "record:2133623037404549371": {
+      "hu_text": "Egy olyan pártról van szó, amely milliónyi illegális idegen pedofilt és gyilkost engedett az amerikai utcákra, és hagyta, hogy a Biden-kormányzat több mint 350 000 migráns gyermeket veszítsen el emberkereskedelem miatt.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Súlyos állításokat tartalmaz emberkereskedelemmel és bűnözéssel kapcsolatban, amelyek ellenőrzése fontos a félretájékoztatás elkerülése érdekében.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:32:35.800425+00:00"
+    },
+    "record:2133626195547676690": {
+      "hu_text": "Oroszokat ki kell deportálni Oroszországból, mert ők migránsok.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy politikai vélemény, amely nem tartalmaz konkrét tényállítást vagy bizonyítható adatot.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:32:35.800428+00:00"
+    },
+    "record:2133629458972082668": {
+      "hu_text": "Egy szegény muszlim menekültként érkezett, de idővel igazi, pokoli énjük megmutatkozott: sebesítettek, támadtak, megerőszakoltak és öltek mindenkit, aki az útjukba került. EZ EGY VERS.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés erősen általánosító és negatív sztereotípiákat tartalmaz migránsokról, de egyben megjelöli, hogy vers, így nem tényállítás.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:32:35.800431+00:00"
+    },
+    "record:2133631370148577327": {
+      "hu_text": "Népszámlálás: Trump 2025-2026-ban csökkentette a migránsok számát. Több migráns hagyta el az országot, mint ahány érkezett az azt megelőző 12 hónapban, így először évtizedek óta a nettó nemzetközi migráció negatívvá vált, 28 344 fős nettó veszteséggel.",
+      "content_category": "MOVEMENT_INTENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Konkrét adatokat közöl migrációs trendekről, de az állítások ellenőrzése szükséges a hitelesség miatt.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:32:35.800434+00:00"
+    },
+    "record:2133633348522090580": {
+      "hu_text": "Amikor egy ország több ezer embert kiutasít állítólagos terrorista kapcsolatok miatt, a következő ország, amelybe belépnek, nem csupán egy határválságot örököl. Több ezer Mahamid arab, eredetileg Csádból, Nigériába érkezett, miután Niger kiutasította őket. Miközben Csád azt mondja, csak azokat fogadja vissza, akiknek állampolgársága igazolható, Nigéria marad az, amelynek menedékkérelmüket a menekültügyi törvényei szerint kell feldolgoznia.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítások konkrét eseményről szólnak, de nincs megerősített forrás vagy hivatalos adat a kiutasításról és a menekültek pontos számáról, ezért az információ ellenőrzése szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:32:42.219948+00:00"
     }
   },
   "legacy_reviews": {}
