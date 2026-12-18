@@ -1629,6 +1629,17 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-18T05:33:14.536891+00:00"
+    },
+    "group:865": {
+      "hu_text": "Spanyolországban az elmúlt hetekben az állami intézmények és a média határ- és migrációs kérdésekhez való hozzáállása között ellentmondás tapasztalható. Egy független spanyol kutatóintézet jelentése szerint a Marokkóval való biztonsági és hírszerzési együttműködés kulcsfontosságú Spanyolország és Európa déli határainak védelmében, és számos terrorhálózat felszámolásában játszik szerepet. Ugyanakkor egy másik tanulmány a spanyol médiában megjelent cikkeket elemezve azt mutatja, hogy a sajtó jelentős része inkább félelmeket gerjeszt és túlzóan dramatizálja a helyzetet, ahelyett hogy objektíven tájékoztatna a Ceutában zajló migrációs válságról.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A szöveg független kutatóintézetek jelentéseire hivatkozik, de az állítások nem ellenőrzöttek, és a bemenet nem tartalmaz konkrét bizonyítékokat vagy forrásokat. A téma fontos a migrációs diskurzus szempontjából, ezért közepes prioritású.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T13:33:32.852572+00:00"
     }
   },
   "legacy_reviews": {}
