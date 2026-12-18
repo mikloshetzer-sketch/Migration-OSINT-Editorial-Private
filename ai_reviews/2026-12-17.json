@@ -980,6 +980,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-18T05:28:25.273528+00:00"
+    },
+    "information:35182": {
+      "hu_text": "New York City tele van migránsokkal. A legtöbben az elmúlt 4-5 évben a déli határon átkelt migránsok.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Állítás migránsok számáról és eredetéről, de nincs megerősített adat vagy forrás a pontos számról vagy összetételről.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:28:38.752688+00:00"
+    },
+    "information:35183": {
+      "hu_text": "Az állítás szerint a baloldal határnyitása növeli az emberkereskedelmet, és említi az iszlámot, illegálisokat és ellenőrizetlen migránsokat fenyegetésként.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Politikai vélemény és állítások migrációval kapcsolatban, de nincs bizonyíték az emberkereskedelem növekedésére vagy az állítások igazolására.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:28:38.752708+00:00"
+    },
+    "information:35188": {
+      "hu_text": "Egy valóságshowban egy izraeli és egy palesztin versenyző beszélget a békéről, ahol a palesztin versenyző nyilvánosan kijelenti, hogy nem ért egyet a békével, hanem teljes felszabadítást és visszatérést követel. A közösségi média egy része ezt bátorító erkölcsi cselekedetként ünnepli, míg az izraeli békepárti hozzáállás vitatottá válik. A szöveg történelmi áttekintést is ad a béketárgyalások elutasításáról az arab vezetők részéről.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Politikai és társadalmi diskurzus a közel-keleti békéről, amely részben véleményeket és részben történelmi adatokat tartalmaz, de a valóságshow részletei és a közösségi reakciók ellenőrzése szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:28:38.752711+00:00"
+    },
+    "information:35189": {
+      "hu_text": "1992-1993 között grúz háborús bűncselekmények történtek Abházia területén. Egy tanú beszámolója szerint grúz őrök többször betörtek egy lakásba, követelve iratokat és fenyegetőzve, miközben a szomszédok megpróbálták megvédeni a lakókat.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Háborús bűnökről szóló történelmi beszámoló, amely fontos a konfliktus megértéséhez, de egyetlen tanúvallomás alapján nem megerősített.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:28:38.752713+00:00"
+    },
+    "information:35190": {
+      "hu_text": "1952-ben Észak-Marokkó, Nyugat-Aldzsír és Dél-Andalúzia felkelései egyesültek az Egyesült Muszlim Almaghribi Köztársaság létrehozására, amely 1956-ra függetlenné vált. Az ország két társfővárossal rendelkezik, Tangier-Sbta Afrikában és Gibraltar Európában, és 2026-ra az EU tagja lett, gazdasága a logisztikára és megújuló energiára épül.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Alternatív történelmi forgatókönyv, amely nem felel meg a valós tényeknek, így inkább fikció vagy spekuláció, ezért nem megerősített.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:28:38.752716+00:00"
+    },
+    "information:35192": {
+      "hu_text": "Az emberkereskedelem felszámolásához szigorú büntetések, áldozatközpontú védelem, megelőzés, határellenőrzés, elsősegélynyújtók képzése és koordinált állami és magánszféra együttműködés szükséges. Teljes megszüntetés valószínűtlen, de jelentős csökkentés elérhető.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "VERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az emberkereskedelem elleni küzdelem szakmai és jogi ajánlásait tartalmazza, amelyek széles körben elfogadottak és bizonyítottan hatékonyak.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:28:38.752718+00:00"
     }
   },
   "legacy_reviews": {}
