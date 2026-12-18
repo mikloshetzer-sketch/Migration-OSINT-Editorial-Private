@@ -254,6 +254,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-16T20:55:26.059283+00:00"
+    },
+    "information:33100": {
+      "hu_text": "Ez gazdag. Frank egyáltalán ért angolul, vagy le kell fordítani az anyanyelvére, oroszra? A megválasztott szenátor természetesen teljesen igaza van, és ügyesen használt egy példabeszédet, hogy rámutasson egy mai amerikai tragédiára. Ez abból is látszik, hogy milyen abszurd, túlzó hisztériát váltott ki szavai a MAGA-közösségben, akik nyilván nem szeretik, ha értékeiket kritika éri. Emellett kereszténységet hirdet, nem pedig MAGA-s evangéliumi nézeteket; Franklin Graham az utóbbi, és ő is csaló. Ahogy Jézus példabeszédeket mondott, például a jó szamaritánusról, hogy megkérdezze: 'Ki a felebarátom?', Talarico egy mai „mi lenne, ha” kérdést tesz fel: ha egy szegény, elűzött közel-keleti család, amely állami erőszak elől menekül, ma érkezne az USA határához papírok nélkül és szállás nélkül, hogyan bánna velük a jelenlegi rendszerünk? Ebben a keretben József, Mária és Jézus szimbolikusan a sebezhető migránsokat és menekülteket jelképezik.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés politikai véleményt és vallási példabeszéd-értelmezést tartalmaz, de nem állít konkrét tényeket migrációs eseményekről vagy politikáról, ezért ellenőrizhetetlen.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T04:59:44.044567+00:00"
+    },
+    "information:33102": {
+      "hu_text": "Az ukrán migráció Oroszországba: 2014 előtt a munkaerő-migránsok száma már 2-3 millió körül volt. A 2014-es donbászi harcok után az ENSZ és más jelentések további több százezer, akár egymillió feletti érkezést jeleznek. 2022 után az ENSZ körülbelül 1,97 millió határátlépést regisztrált, ebből 1,2 millió maradt az országban; az orosz adatok magasabb számokat állítanak. Összesen több mint 2 millió beáramlásról beszélnek egyes becslések, bár sokan csak átmenetiek voltak, etnikailag orosznak vallották magukat, vagy vitatott, hogy kényszerűek voltak-e. CIA bázisok: Egy 2024-es New York Times vizsgálat szerint a CIA 2014-16 körül mintegy 12 titkos hírszerzési/lehallgató állomást hozott létre és tartott fenn Ukrajnában az orosz határ közelében, amelyek jelzőhírszerzésre és ukrán partnerek képzésére fókuszáltak, nem hagyományos katonai bázisok voltak. NATO 2022 február előtt: Több tagállam (USA, UK, Kanada, Lengyelország, balti államok, Csehország) felszerelést adott, köztük amerikai Javelinokat 2018-tól és brit NLAW-okat 2022 elején, valamint lőszert. Kiképző missziók (US JMTG-U, Kanada Unifier, UK Orbital) több száz oktatóval több tízezer ukrán személyzetet képeztek; harci csapatokat nem vezényeltek ki.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés részletes migrációs és katonai háttérinformációkat tartalmaz, amelyek fontosak a migrációs események megértéséhez, de források nélkül nem ellenőrizhetők teljesen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T04:59:44.044587+00:00"
+    },
+    "information:33103": {
+      "hu_text": "Talarico saját szavai szerint Józsefet az ICE munkába menet letartóztatná, és a kis Jézust egy dilleyi fogdában zárnák be, így ezt jellemezték. Ha arra gondol, hogy soha nem nevezte a családot illegálisnak, az igaz, és ezt senki nem állította. Puerto Ricóval az analógia nem állja meg a helyét: a puerto ricóiak amerikai állampolgárok egy szuverén alatt, nincs határ Floridával. Heródes egy kliens királyságot uralt, amelynek alattvalói nem voltak római polgárok, és Egyiptom külön igazgatású tartomány volt, így Máté egy joghatósági átlépést ír le, nem államok közötti mozgást. Az utolsó pont, a szomáliai bevándorlás és csalás külön politikai vita, és az egymilliós számot nem tudom ellenőrizni. Egyetlen család, amely egy gyermeket megölni akaró király elől menekül, nem dönt el mindent. Talarico érvelésének gyenge pontja a családról a mai ICE végrehajtásra való ugrás, de ez nem változtat azon, hogy a család menekült volt.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés egy vallási példabeszéd és modern migrációs politika összevetését elemzi, de nem tartalmaz konkrét, ellenőrizhető adatokat.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T04:59:44.044591+00:00"
+    },
+    "information:33478": {
+      "hu_text": "Németországban Alice Weidel erős üzenetet küldött: „Az első 100 napomban lezárom a határokat, megszüntetem a migránsok szociális juttatásait, és végrehajtom Németország legnagyobb kitoloncolásait.” Weidel az AfD vezetője, és a nyitott határok politikájának eredményeire épít, amelyek több német városban magasabb bűnözést és jóléti költségeket eredményeztek. Ez a kijelentés a politikai programja. Németország már megtapasztalta a tömeges migráció következményeit beilleszkedési követelmények nélkül. A határok lezárása és a nem állampolgároknak járó juttatások megszüntetése ugyanaz a politika, amelyet Trump is követett. A kijelentés támogatása az európai hasonló megközelítés támogatását jelenti, amelyet az amerikaiak is megszavaztak. Támogatná-e ugyanezt az USA-ban?",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés politikai nyilatkozatot és politikai véleményt tartalmaz migrációs politikáról, de nem állít tényeket, ezért ellenőrizhetetlen.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T04:59:44.044594+00:00"
+    },
+    "information:33482": {
+      "hu_text": "Emberi jogi szervezet szerint etióp migránsokat bántalmaznak minden határon a Szaúd-Arábiába vezető veszélyes útvonalon.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés egy emberi jogi szervezet állítását közli migránsokkal szembeni visszaélésekről, de nincs további bizonyíték vagy részletek, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T04:59:44.044597+00:00"
+    },
+    "information:33483": {
+      "hu_text": "A migránsokkal szembeni visszaélések dokumentálása fontos, de a migrációs útvonalakon való védelem csak a probléma egy részét kezeli. Ugyanolyan fontos megérteni, miért hagyják el otthonaikat. Egy fenntartható megoldásnak a migráció gyökérokait kell kezelnie, beleértve a konfliktusokat, bizonytalanságot és a gazdasági lehetőségek hiányát, nem csak a határellenőrzést és a migráció következményeit. Az IOM 2025-ös adatai szerint a Jemenbe belépő migránsok 97%-a etióp állampolgár. Mivel Etiópiában milliók menekülnek háborúk és gazdasági nehézségek miatt, a kivándorlás folytatódik, főként a szomszédos országokba (Dzsibuti, Szomália) és távolabbra (Jemen, Szaúd-Arábia).",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés migrációs okokat és humanitárius helyzetet elemzi, hivatalos szervezetek adataira hivatkozva, de források nélkül nem ellenőrizhető teljesen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T04:59:44.044599+00:00"
     }
   },
   "legacy_reviews": {}
