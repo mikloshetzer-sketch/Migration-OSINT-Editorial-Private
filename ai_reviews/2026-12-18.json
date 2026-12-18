@@ -1167,6 +1167,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-18T11:03:14.591131+00:00"
+    },
+    "information:36767": {
+      "hu_text": "A sáfrány csempészete bűncselekménynek számít, és az illetékes hatóságokat utasították, hogy akadályozzák meg a sáfrány exportját és csempészetét.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás a sáfrány csempészetének bűncselekményként való kezeléséről szól, ami releváns a migrációs és határbiztonsági kontextusban, de nincs megerősített bizonyíték a forrás hitelességére.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T11:03:32.300055+00:00"
+    },
+    "record:2133861465794732046": {
+      "hu_text": "Egy videóban ICE ügynökök a \"La Chona\" című mexikói dalt éneklik és táncolnak egy bilincsbe vert migránssal a rendőrautó hátsó részében, mielőtt deportálnák. A férfit Josué Adán Mendozának azonosították, aki december 3-án Floridában építőmunkásként dolgozott. Az eset megosztotta a közvéleményt, egyesek humánus bánásmódként értékelik, mások hitelességét kérdőjelezik meg.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A videó és az esemény leírása közösségi médiás állítás, amely nem rendelkezik független megerősítéssel, ugyanakkor releváns a migrációs társadalmi diskurzus szempontjából.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T11:03:32.300075+00:00"
+    },
+    "record:2133864705760399444": {
+      "hu_text": "Legújabb publikációm: Előzetes kiválasztás és politikai jelzések: Afrikai képzett migránsok előindulási döntéshozatala. A tanulmány azt vizsgálja, hogyan befolyásolják a bevándorlási politikák a képzett migránsok döntéseit az indulás előtt.",
+      "content_category": "MOVEMENT_INTENT",
+      "verification_status": "VERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Tudományos publikáció ismertetése, amely migrációs döntéshozatalt elemzi, hiteles forrásból származik.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T11:03:32.300078+00:00"
+    },
+    "record:2133869944316039478": {
+      "hu_text": "Ma van a Nemzetközi Migránsnap. Az idei téma, \"Az utazáson túl\", arra ösztönöz, hogy ne csak a határátlépést nézzük, hanem azt is, ki pakolta be a táskát, mit hagyott hátra, és mit épít most. A számok migránsokat számlálnak, de csak a meghallgatás árulja el, kik ők valójában.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "VERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Nemzetközi esemény és társadalmi üzenet, amely hiteles és releváns a migrációs diskurzusban.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T11:03:32.300081+00:00"
+    },
+    "record:2133873085417959517": {
+      "hu_text": "Doverben fekete maszkos férfiak nagy csoportja elfoglalta az utakat, hogy tiltakozzon az illegális migránsok inváziója ellen. Nem hajlandók elmozdulni, és egyre több tüntető érkezik. Az egész ország támogatja őket.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A tiltakozásról szóló állítás migrációs társadalmi feszültséget tükröz, de nincs megerősített forrás vagy bizonyíték a valóságtartalmára.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T11:03:32.300084+00:00"
+    },
+    "record:2133869064543994132": {
+      "hu_text": "Oroszország. Mikhail Akinchenko újságíró megérkezett Moszkvába. December 2-án Washingtonban fogták el magyarázat nélkül, egy migráns fogdában tartották, majd Putyin közbelépése után engedték szabadon, aki Trumpot utasította a szabadon bocsátására.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás egyedi, konkrét eseményről szól, de nincs megerősített forrás vagy bizonyíték a letartóztatás és a szabadon bocsátás körülményeiről. Ezért az állítás ellenőrizetlen marad.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T11:03:39.345186+00:00"
     }
   },
   "legacy_reviews": {}
