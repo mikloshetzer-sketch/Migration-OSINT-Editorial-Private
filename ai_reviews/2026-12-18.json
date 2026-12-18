@@ -1794,6 +1794,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-18T13:35:27.657286+00:00"
+    },
+    "record:2133904349751591274": {
+      "hu_text": "Legalább 14 migráns, köztük nyolc nő és hat gyermek halt meg, miután egy líbiai Zuwarából indult gumicsónak zátonyra futott Olaszország Lampedusa szigete közelében. Harminckét túlélőt kimentettek, az olasz parti őrség pedig két eltűnt személyt keres.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A tragédia részleteit több forrás is megerősíti, de a pontos körülmények és az áldozatok száma még nem véglegesen igazolt.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T13:35:47.767983+00:00"
+    },
+    "record:2133904713305227538": {
+      "hu_text": "Az olasz Vöröskereszt megerősítette, hogy legalább 14 migráns, köztük nyolc nő és hat gyermek vesztette életét, miután egy gumicsónak zátonyra futott Lampedusa szigete közelében. A túlélőket a Cala Maluk közelében mentették ki, a parti őrség pedig két eltűnt személyt keres. Az utasok Zuwarából, Líbiából indultak, és több afrikai országból származtak.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az olasz Vöröskereszt hivatalos megerősítése növeli a hitelességet, de további bizonyítékok szükségesek a teljes igazoláshoz.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T13:35:47.768002+00:00"
+    },
+    "record:2133907625687367903": {
+      "hu_text": "Az Egyesült Államokban a Kongresszus felülírta Trump elnök vétóját az Epstein Files Transparency Act Part II törvényen, amely lehetővé teszi az Epstein túlélők és más érintettek számára, hogy pert indítsanak az Igazságügyi Minisztérium ellen. Emellett a Képviselőház elfogadta a kínai autók amerikai piacról való kitiltását 2042-ig, és Luigi Mangione ügyében hamarosan ítélethirdetés várható. A Wall Street jelentős emelkedést mutatott.",
+      "content_category": "IRRELEVANT",
+      "verification_status": "VERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A bejegyzés nem kapcsolódik a migrációhoz, hanem amerikai belpolitikai és gazdasági híreket tartalmaz.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T13:35:47.768006+00:00"
+    },
+    "record:2133909158449574006": {
+      "hu_text": "Spanyolországban az utóbbi hetekben ellentmondásos a média és a stratégiai intézmények álláspontja a Marokkóval való határ- és migrációs együttműködésről. Egy kutatás szerint a biztonsági együttműködés Marokkóval kulcsfontosságú a déli határok védelmében, míg egy másik tanulmány rámutat, hogy a spanyol médiában sokszor túlzó és félelemkeltő a migrációs témák kezelése, eltávolodva a tények közlésétől.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A kutatások és elemzések hiteles forrásokra támaszkodnak, de a médiaelemzés szubjektív értékelést is tartalmazhat.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T13:35:47.768009+00:00"
+    },
+    "record:2133909786404258274": {
+      "hu_text": "Legalább 14 afrikai migráns, köztük hat gyermek vesztette életét, amikor egy 49 főt szállító felfújható csónak zátonyra futott és felborult Lampedusa szigete közelében. A hajó Líbiából indult, és a Cala Maluk közelében ütközött zátonyoknak éjfél után. Harminckét embert kimentettek, két eltűntet keresnek. Az eset a Nemzetközi Migránsnapon történt, rámutatva a Földközi-tengeri útvonal veszélyeire.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A tragédia részletei több forrásból származnak, de a pontos körülmények és az áldozatok száma további megerősítést igényel.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T13:35:47.768011+00:00"
+    },
+    "record:2133904719965815114": {
+      "hu_text": "Tizennégy migráns, köztük hat gyermek és nyolc nő, fulladt a dél-olaszországi Lampedusa szigeténél péntek hajnalban, miután gumicsónakjuk zátonyra futott Cala Maluk közelében, közölte az Olasz Vöröskereszt.\n\nAz olasz parti őrség hajói és repülőgépei két eltűnt utast keresnek, miután 32 túlélőt kimentettek. A csoport szerdán indult el a líbiai Zuwarából, és migránsokból állt Szomáliából, Etiópiából, Szudánból, Ghánából és Nigériából.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejelentés egy konkrét mentési műveletről szól, amely humanitárius eseménynek minősül. Az állítások nem ellenőrzöttek, mivel egyetlen forrásból származnak, ezért UNVERIFIED státusz indokolt. A téma jelentősége miatt magas prioritású.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T13:35:55.697525+00:00"
     }
   },
   "legacy_reviews": {}
