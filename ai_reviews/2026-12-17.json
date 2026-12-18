@@ -914,6 +914,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-18T05:28:06.502128+00:00"
+    },
+    "information:35138": {
+      "hu_text": "Az iszlám qalai határátkelőnél megakadályoztak egy 600 000 dollár értékű csempészési kísérletet Iránba. A határőrség egy személyt tartóztatott le, aki az összeget akarta csempészni, az elfogás egy időben végrehajtott hírszerzési művelet eredménye volt.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejelentés hivatalos forrásra hivatkozik, de nincs további bizonyíték vagy részletes információ, ezért ellenőrzésre szorul.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:28:25.273498+00:00"
+    },
+    "information:35144": {
+      "hu_text": "Az EU kapcsolatai Indiával nem függnek össze Törökországgal való kapcsolataival. Törökország komoly problémákat okoz az EU-tagállamoknak, különösen Görögországnak és Ciprusnak, valamint az aktivizmusa a Földközi-tengeren Olaszországot is aggasztja. Erdogan iszlamista irányultsága és a török diaszpóra politikai mozgósítása az EU-ban további aggodalmakat kelt. Az EU egyhangúlag elítélte Törökország katonai műveleteit Északkelet-Szíriában, és szigorú fegyverexport-ellenőrzéseket vezetett be. Az EU bírálta a szíriai menekültek törökországi kezelését és Ankara időszakos fenyegetéseit a határok megnyitásával kapcsolatban. A térségben Törökország inkább Pakisztánt támogatja, és elidegenítette Indiát. Törökországnak át kell gondolnia destabilizáló külpolitikai törekvéseit.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Politikai véleményeket és általános külpolitikai értékelést tartalmaz, amelyek nem igényelnek azonnali ellenőrzést, de nem bizonyított tényállítások.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:28:25.273518+00:00"
+    },
+    "information:35149": {
+      "hu_text": "Khyber Pakhtunkhwa lakossága súlyos nehézségekkel küzd a kormányzó uralma alatt, különösen az afgán menekültek visszatérése, a határátkelők lezárása és a kormányzói rendelet miatt. A gazdasági helyzet romlott, vállalkozások szenvednek, és az emberek akár öngyilkosság szélére kerültek.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A helyi társadalmi és gazdasági problémákat ismertet, de nincs független megerősítés vagy részletes adat a helyzetről.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:28:25.273521+00:00"
+    },
+    "information:35161": {
+      "hu_text": "Az állítás a muszlimok és afrikaiak erőszakos kitoloncolását követeli az USA-ból, szélsőséges és erőszakos javaslatokat fogalmaz meg, beleértve a napalm használatát és az azonnali deportálást mindenféle jogi eljárás nélkül.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Gyűlöletkeltő, erőszakos tartalom, amely potenciálisan veszélyes társadalmi hatásokkal bír, ezért magas prioritású figyelmet igényel.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:28:25.273524+00:00"
+    },
+    "information:35169": {
+      "hu_text": "Az Egyesült Államok népessége a leglassabb ütemben növekszik a történelemben, mivel több ember hagyja el az országot, mint ahányan érkeznek. 2025 és 2026 között a nettó migráció negatív volt, és a termékenységi ráta rekord alacsony szintre csökkent. Ez a trend hosszú távon népességcsökkenéshez vezethet, ami gazdasági és társadalombiztosítási kihívásokat okoz.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Statisztikai adatokat és elemzéseket tartalmaz, amelyek fontosak a migrációs és demográfiai folyamatok megértéséhez, de további megerősítés szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:28:25.273526+00:00"
+    },
+    "information:35179": {
+      "hu_text": "Egy Tijuana-i határ menti menedékhelyet, amelyet a migránsok tömeges befogadására hoztak létre, csendben bezártak. Az ICE által végzett erőszakos elfogások mögött a migránsok fogva tartása áll, amely a magánbörtönök számára pénzügyi hasznot jelent. A menedékhelyen korábban napi több száz kitoloncoltat fogadtak, de most jóval kevesebbet.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A migránsokkal kapcsolatos fogva tartási és kitoloncolási helyzetet ismerteti, de nincs független megerősítés vagy részletes adat a jelenlegi állapotról.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:28:25.273528+00:00"
     }
   },
   "legacy_reviews": {}
