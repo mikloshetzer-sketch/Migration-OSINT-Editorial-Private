@@ -1508,6 +1508,28 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-18T11:19:12.711979+00:00"
+    },
+    "record:2133883786114846905": {
+      "hu_text": "Az Amerikai Igazságügyi Központ felszólítja a Nemzetközi Migrációs Szervezetet, hogy korlátozás nélkül férjen hozzá a migránsok fogva tartási helyeihez a Houthi milícia által ellenőrzött területeken. #NemzetköziMigránsNap\n\n@UNmigration @UNHumanRights",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az állítás humanitárius hozzáférésre vonatkozik egy konfliktus sújtotta területen, ami fontos információ, de nincs közvetlen bizonyíték a hozzáférés tényleges megvalósulásáról.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T11:19:25.908920+00:00"
+    },
+    "record:2133884044568060001": {
+      "hu_text": "Az arab népek és \"ami leginkább leleplezi őket\" utazás közben a szerző véleménye szerint:\n\n- A jemeni nép, akinek a táskájában félig fűszerek és kávé van, mintha migráns lenne, nem utazó.\n- A szaúdi nép, aki azonnal keres egy kebab vagy shawarma boltot.\n- Az ománi nép, aki már az indulás előtt ajándékokat visz a családnak.\n- Az iraki nép, aki ha nem talál eredeti teát, visszafordul.\n- A mauritániai nép, aki nyugodtan sétál a reptéren, mintha a repülő várna rá.\n- Az egyiptomi nép, aki az első tíz percben megismerkedik az összes utassal és személyzettel.\n- A marokkói nép, aki minden boltban az árfolyamot ellenőrzi.\n- A szudáni nép, aki minden reptéri alkalmazottól megkérdezi, hogy van és mi újság a családdal.\n- A libanoni nép, aki a táska színét összehangolja az öltözékével a tökéletes fotókért.\n- Az emirátusi nép, aki luxuséttermet próbál ki és vásárol a legújabb bevásárlóközpontban.\n- A katari nép, aki minden ételt megrendel az étlapról, hogy kipróbálja.\n- A kuvaiti nép, aki az első fél órában összehasonlítja az utcákat és kávézókat az otthoniakkal.\n- A líbiai nép, aki új dialektust tanul és megtanítja a sofőrnek hazája dalait.\n- A tunéziai nép, aki tervezi, hogy pihen a szállodában, de éjfélig sétál.\n- Az algériai nép, aki magabiztosan jár idegen városban, mintha ő tervezte volna a térképet.\n- A jordán nép, aki az árjegyzéket és taxidíjat kérdezi, és állítja, hogy olcsóbban meg tudja oldani.\n- A palesztin nép, aki ha eltéved, történelmi és földrajzi előadást tart ahelyett, hogy térképet nézne.\n- A szíriai nép, aki utazás után táskája tele van annyi étellel, hogy egy egész épületet elláthatna.\n\n(A szöveg itt megszakad.)",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A bejegyzés személyes véleményeket és sztereotípiákat tartalmaz az arab népekről utazás közben, nem tényállításokat, ezért nem igényel magasabb ellenőrzést.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T11:19:25.908938+00:00"
     }
   },
   "legacy_reviews": {}
