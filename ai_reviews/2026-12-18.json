@@ -23,6 +23,73 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-17T23:35:31.665089+00:00"
+    },
+    "group:880": {
+      "hu_text": "Albán embercsempészt három év négy hónap börtönbüntetésre ítéltek, miután megpróbált 17 migránst jachton az Egyesült Királyságba juttatni. Eno Gajda 58 éves, egy 40 láb hosszú jacht kapitányaként Franciaországból indult a brit partok felé, de a parti őrség 2026. augusztus 27-én elfogta. A hajón 16 albán férfi és egy kiskorú tartózkodott. Gajdát az illegális bevándorlás elősegítésével vádolták, és bűnösnek vallotta magát a bíróságon.",
+      "content_category": "FACILITATION",
+      "verification_status": "VERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A Nemzeti Bűnügyi Ügynökség (NCA) hivatalos közleményén alapuló, konkrét bírósági ítéletet tartalmazó információ.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:00:37.853031+00:00"
+    },
+    "group:882": {
+      "hu_text": "2026. december 17-i esti összefoglaló: Az USA-ban a Képviselőház elfogadott egy törvényt, amely betiltja a kínai járműveket, és továbbította azt az elnöknek. A népszámlálási hivatal jelentette az ország első nettó migrációs veszteségét több mint 70 év után. Izraelben kormányellenes tüntetések zajlottak, több embert letartóztattak. Iránban diplomáciai helyzet és tengeri blokád kérdései vannak. A Közel-Keleten Irakban és Libanonban politikai fejlemények történtek.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Átfogó, több témát érintő híradás, migrációs vonatkozásai közvetettek, de nem konkrét esemény vagy állítás.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:00:37.853050+00:00"
+    },
+    "group:884": {
+      "hu_text": "Ez valószínűleg megtévesztő propaganda; mindenesetre nem távolítanak el elég új migránst a beérkezett számukhoz képest.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Politikai vélemény, amely nem tartalmaz konkrét tényállítást, így nem ellenőrizhető.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:00:37.853055+00:00"
+    },
+    "group:885": {
+      "hu_text": "Közel 1200 szenegáli migráns tért vissza Marokkóból, míg 3384-et telepítettek vissza Mauritániából az év eleje óta. Szenegál diaszpóra képviselői bírálják az Európában növekvő bevándorlásellenes retorikát és nacionalista mozgalmakat. A szenegáli elnök megerősítette a kormány elkötelezettségét a nehéz helyzetben lévő migránsok támogatására, miközben a fiatalokat hazájukban való jövőépítésre ösztönzi. Az esemény után nemrég egy migránshajó süllyedt el Mauritánia partjainál, legalább 50 szenegáli állampolgár halálával.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Konkrét számadatokat és eseményeket tartalmaz, de nincs közvetlen hivatalos forrás vagy megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:00:37.853058+00:00"
+    },
+    "group:881": {
+      "hu_text": "A világ mozdulatlan. Íme, mi történt ma röviden: Epstein vétójának felülírása, harmincezer migráns gyermek kitoloncolása, mesterséges intelligencia chip csempészésének meghallgatása, India...\n\nTeljes adás: https://t.co/zc30FjQsQU (elérhető Apple Podcasts-en is)\n\n#newsfatigue #doomscrolling #slowmedia",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítások közül a harmincezer migráns gyermek kitoloncolásáról szóló információ migrációs eseményhez kapcsolódik, de nincs megerősített forrás vagy bizonyíték a pontos számról vagy az esemény részleteiről, ezért ellenőrizetlen státuszú. A többi említett esemény nem migrációs témájú vagy nem részletezett.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:00:59.081944+00:00"
+    },
+    "group:883": {
+      "hu_text": "RFI Rwanda: Kigali a 2027 közepéig várja az első, öt európai ország által kitoloncolt migránsokat.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás egy külső forrásra hivatkozik, de nincs további bizonyíték vagy hivatalos megerősítés, ezért előzetesen ellenőrizetlennek minősül. A téma migrációs esemény, így közepes prioritású.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:01:01.372407+00:00"
     }
-  }
+  },
+  "legacy_reviews": {}
 }
