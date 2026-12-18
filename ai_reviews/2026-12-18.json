@@ -1035,6 +1035,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-18T11:02:23.796753+00:00"
+    },
+    "information:36518": {
+      "hu_text": "Ez sok kérdést vet fel, például ha igaz: 1. Miért segítettek sok migránsnak elhagyni a fogvatartási központokat? 2. Rabszolgává tették őket, vagy emberkereskedelem áldozatai lettek? Függetlenül attól, hogy a szolgálatot elfogadták-e vagy sem. A nemzetbiztonsági ellenőrzés elengedhetetlen, valamint az amerikai állampolgárság megszerzésének lehetősége. A rabszolgaság illegális az országban. Ha valaki a rabszolgaságot választja, menjen olyan országba, ahol azt elfogadják, ne itt valósítsa meg illegálisan. 3. Ha a gyerekeket/boysokat megerőszakolták, ez volt-e az ár a fogvatartásból való szabadulásért? Ha igen, a migránsok is bűnösök. Senki sem használhat gyerekeket kereskedelem vagy rabszolga-kereskedelem eszközeként. 4. Ha igaz, imádkozom, hogy Isten irgalmazzon, mert én nem tenném. Az élet döntésekből áll, és nem szabad másokon bosszút állni. Javaslom az önkontrollt, még ha mások nem is gyakorolják azt. A tudatlanság mindig elfoglalt, mint a Sátán. Legyünk éberek, imádkozzunk és próbáljuk megszüntetni a szenvedést, ahol lehet.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítások erősen spekulatívak, személyes véleményeket és feltételezéseket tartalmaznak, nincs bizonyíték a valóságtartalmukra.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T11:02:51.925290+00:00"
+    },
+    "information:36521": {
+      "hu_text": "@MrsLocke5 @RidwanAAdedapo Ne keverjük össze a legális migránsokat az illegális csónakos érkezőkkel. Pont.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Egyszerű vélemény, nincs konkrét tényállítás vagy bizonyítható adat.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T11:02:51.925311+00:00"
+    },
+    "information:36650": {
+      "hu_text": "Egyre többen kényszerülnek elhagyni otthonaikat és vállalják az Atlanti-óceáni veszélyes migrációs útvonalat. Mauritániában és Szenegálban a Határok Nélküli Orvosok (MSF) orvosi és pszichoszociális támogatást nyújtanak migránsoknak, menekülteknek és menedékkérőknek.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos humanitárius információ, bár nincs közvetlen bizonyíték, a forrás hitelesnek tűnik, de további ellenőrzés szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T11:02:51.925314+00:00"
+    },
+    "information:36651": {
+      "hu_text": "Indonézia lakosságának kb. 87%-a muszlim (2025-ös adatok). A modern Közel-Keleten (Szaúd-Arábia, UAE, Katar, Kuvait) a kafala rendszer köti a migránsokat a munkáltatóhoz, ami kényszermunkához és útlevél elkobzáshoz vezethet (Szaúd-Arábiában 21/1000 arányban). Mauritániában még mindig öröklődő rabszolgaság létezik (~32/1000). Líbiában 2011 után jelentettek migráns rabszolgapiacokat. Az afrikai rabszolga-kereskedelem történelmileg az iszlám útvonalakon (7-20. század) 10-18 millió, az atlanti (európai, 16-19. század) kb. 12,5 millió embert érintett. A rabszolgaság szinte univerzális volt, pontos százalék nem meghatározható. Az Ibériai-félsziget fontos szerepet játszott az atlanti kereskedelemben, a zsidók szerepe kisebb volt.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Történelmi és statisztikai adatokat tartalmaz, amelyek általánosan elfogadottak, de a pontos számok és arányok nehezen ellenőrizhetők.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T11:02:51.925316+00:00"
+    },
+    "information:36660": {
+      "hu_text": "Kis csónak migránsokkal nekicsapódott a sziklának Lampedusánál, legalább 14 halott. Az áldozatok többsége nő és 5-10 éves gyermek. A tengerben folytatódnak a keresési műveletek.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Súlyos migrációs tragédia, fontos esemény, de a forrás ellenőrzése szükséges a pontos adatokért.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T11:02:51.925318+00:00"
+    },
+    "information:36663": {
+      "hu_text": "Ma: Kis csónak nekicsapódott a sziklának Lampedusánál, 8 migráns meghalt, köztük egy gyermek. Egy újabb migrációs tragédia történt: kb. 40 migránst szállító csónak futott zátonyra Cala Maluknál az éjszaka folyamán. A Vöröskereszt szerint eddig 8 halálos áldozatot erősítettek meg, de a számok még változhatnak.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos migrációs esemény, halálesetekkel, de a pontos számok és részletek további ellenőrzést igényelnek.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T11:02:51.925320+00:00"
     }
   },
   "legacy_reviews": {}
