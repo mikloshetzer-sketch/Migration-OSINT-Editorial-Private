@@ -1596,6 +1596,39 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-18T05:33:04.337477+00:00"
+    },
+    "record:2133636812581355663": {
+      "hu_text": "A Yobe állam kormánya jelentette, hogy 12 998 Mahamid arab migráns, akiket Nigerből kiutasítottak, hat helyi önkormányzati területen keresztül lépett be az államba. Aggodalmat fejeztek ki az ország áteresztő határai miatt, figyelmeztetve, hogy az emberek megfelelő ellenőrzés nélkül léphetnek be.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejelentés migrációs eseményről szól, jelentős számú migráns érkezéséről, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:33:14.536869+00:00"
+    },
+    "record:2133636815206650366": {
+      "hu_text": "A Yobe állam kormánya szerint folyamatban van a 12 998 Mahamid arab migráns biztonsági profilozása és dokumentálása, akik Niger határ menti közösségeiből érkeztek az államba. A kormány megerősítette, hogy a migránsokat, akik hat helyi önkormányzati területen léptek be, kijelölt helyeken tartják szoros megfigyelés alatt.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejelentés a migránsok biztonsági ellenőrzéséről és elkülönítéséről szól, ami fontos határbiztonsági intézkedés, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:33:14.536886+00:00"
+    },
+    "record:mastodon_117802699756991661": {
+      "hu_text": "Az Egyesült Államokból kiutasított külföldiek egy évvel tovább élhetnek és dolgozhatnak Costa Ricában. A Migrációs és Külföldiek Ügyi Főigazgatóság meghosszabbította a humanitárius okokból adott ideiglenes migrációs engedélyt, amely egy teljes naptári évre szól. Az érintetteknek meg kell újítaniuk migrációs dokumentumaikat.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejelentés migrációs szabályozási változásról szól, de nincs hivatalos forrás vagy további bizonyíték a megerősítéshez.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T05:33:14.536891+00:00"
     }
   },
   "legacy_reviews": {}
