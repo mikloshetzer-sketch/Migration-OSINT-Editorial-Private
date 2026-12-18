@@ -1530,6 +1530,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-18T11:19:25.908938+00:00"
+    },
+    "group:896": {
+      "hu_text": "Asztrahánban egy vállalkozó, aki három üzbég állampolgárt foglalkoztatott, 600 ezer rubel bírságot kapott. Az Asztrahán régióban december 7. és 13. között végzett migrációs razziák során 14 esetben állapítottak meg szabályszegést a közép-ázsiai és dél-kaukázusi állampolgárok tartózkodási rendjének megsértése miatt, valamint 10 esetben illegális munkavégzés miatt. Egy 55 éves vállalkozó nem jelentette időben a három üzbég munkaszerződését, ezért bírságot szabtak ki rá.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A szöveg migrációs razziákról és bírságokról szól, ami releváns a migrációs jogi és szabályozási témában. Az állítások nem ellenőrzöttek, mert nincs megerősített forrás vagy hivatalos dokumentum.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T13:33:52.244682+00:00"
+    },
+    "group:897": {
+      "hu_text": "Az egyik botrány a térségünkben élő hajléktalan katonai veteránok nagy száma, akik nem kapnak ellátást. Ebben az évszakban naponta kopognak az ajtónkon segítségért. A helyi tanács nem tesz semmit ezekért az emberekért, miközben mindent megtesz az újonnan érkező gazdasági migránsokért.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés társadalmi vitát tükröz migránsok és helyi hajléktalan veteránok támogatásáról, de nem tartalmaz konkrét tényeket vagy bizonyítékokat, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T13:33:52.244702+00:00"
+    },
+    "group:898": {
+      "hu_text": "@mattsco23624957 @CopeIsClutch @JackLombardi_ii A problémáitok már a menekültek érkezése előtt is léteztek. Ne hibáztassatok sebezhető embereket a saját társadalmatok kudarcaiért. Megváltóknak nevezitek magatokat, mégis panaszkodtok azokra, akiken segíteni akartok. Ez nem együttérzés, hanem képmutatás.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy vélemény, társadalmi vita része, nem tényállítás, így ellenőrizetlen és alacsony prioritású.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T13:33:52.244705+00:00"
+    },
+    "group:899": {
+      "hu_text": "Az olasz parti őrség eltűnt migránsokat keres Lampedusa közelében. Legalább 14 migráns halt meg, miután egy gumicsónak sziklának ütközött az olasz Lampedusa sziget mellett.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés egy tragikus migrációs eseményről számol be, ami fontos és sürgős információ, de nincs megerősített forrás vagy hivatalos jelentés, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T13:33:52.244707+00:00"
+    },
+    "information:36936": {
+      "hu_text": "A MAGA címke használata több millió törvényes amerikai kritikus gondolkodóval szemben történelmi és alkotmányos tudatlanság. Nincs bírósági bizonyíték, amely Trumpot, Muskot vagy Izraelt összekötné Epstein emberkereskedelmi bűncselekményeivel vagy eltussolásával. Az áldozatok sem nevezik meg őket. Epstein adományozási története nyilvános, és nem igényel összeesküvést. A nem vádemelési megállapodást egy Bush-korszakbeli ügyész kezelte, az Obama- és Clinton-korszakbeli kinevezettek pedig később felügyelték az iratok korlátozott kiadását.",
+      "content_category": "IRRELEVANT",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A szöveg nem kapcsolódik migrációs témához, hanem politikai és jogi vitákat tartalmaz, ezért irreleváns a migrációs OSINT szempontból.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T13:33:52.244710+00:00"
+    },
+    "information:36939": {
+      "hu_text": "Ez a figyelemelterelés évtizedek óta használatos, eltereli a figyelmet az Obama és Biden-Harris adminisztrációk egyenlőség helyett egyenlőséget előtérbe helyező politikáiról, migrációs egyezményekről, kényszerű integrációról, valamint az USA kínai feldolgozási és iráni olajfüggőségéről. Irán támogatja a Hezbollahot és Hamast, amelyek fenyegetik a Hormuzi-szorost, és 30 000 dolláros vérdíjat tűztek ki amerikai katonákra. Az ENSZ dokumentálta Irán emberi jogi visszaéléseit, köztük nőkkel és gyermekekkel szembeni diszkriminációt. A demokrata képviselők többsége ellenezte a határbiztonsági és illegális migránsokkal kapcsolatos szigorúbb törvényeket.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A szöveg politikai véleményeket és migrációs politikával kapcsolatos kritikákat tartalmaz, de nem bizonyított tényeket, ezért ellenőrizetlen és közepes prioritású.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-18T13:33:52.244711+00:00"
     }
   },
   "legacy_reviews": {}
