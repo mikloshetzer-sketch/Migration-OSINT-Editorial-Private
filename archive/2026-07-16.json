@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "date": "2026-07-16",
+  "information_signals": [
+    {
+      "timeline_id": "information:1807",
+      "timestamp": "2026-07-15T23:57:18Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2077543058992992668",
+      "author": "FloppingAces",
+      "url": "https://x.com/FloppingAces/status/2077543058992992668",
+      "source_url": "https://x.com/FloppingAces/status/2077543058992992668",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "trafficking"
+      ],
+      "freshness_cues": [],
+      "text": "Trump secures the border, crushes catch-and-release, drives down migration, targets cartels, cuts fentanyl trafficking, lowers inflation, expands energy production, boosts blue-collar wages, reshoring trillions in investment, strips DEI out of government, rebuilds the military,",
+      "text_excerpt": "Trump secures the border, crushes catch-and-release, drives down migration, targets cartels, cuts fentanyl trafficking, lowers inflation, expands energy production, boosts blue-collar wages, reshoring trillions in investment, strips DEI out of government, rebuilds the military,",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-08-11T11:58:26Z",
+      "last_collected_at": "2026-08-11T11:58:26Z",
+      "collection_count": 1,
+      "historical_backfill": true
+    }
+  ],
+  "last_archived_at": "2026-12-19T20:28:21.034173+00:00"
+}
