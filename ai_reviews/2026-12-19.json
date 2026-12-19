@@ -78,6 +78,50 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-19T15:26:20.209886+00:00"
+    },
+    "telegram:1060134114:19574": {
+      "hu_text": "👉👉 Tenerife szombaton a gyűlölet zaját egy szomszédok és a Kanári-szigeteki út túlélői közötti találkozóval szakítja meg. https://www.eldiario.es/canariasahora/migraciones/tenerife-pausa-bullicio-odio-sabado-encuentro-vecinos-supervivientes-ruta-canaria_130_13748814.html Natalia G. Vargas tollából",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A bejegyzés egy helyi közösségi eseményről számol be, amely a migrációval kapcsolatos társadalmi diskurzus része lehet, de nincs benne konkrét tényállítás migrációs eseményről vagy politikáról, így nincs szükség azonnali ellenőrzésre.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-19T19:35:54.717620+00:00"
+    },
+    "telegram:1261826972:55963": {
+      "hu_text": "🚩Videóval ▶️ CNP művelet a patera házakban: 4 letartóztatott, akik kényszerítették a bevándorlókat drogárusításra\n\n➡️ Az UCRIF által Ceutában, a Príncipe Alfonso negyedben indított művelet első részletei\n\nhttps://elfarodeceuta.es/actualidad/frontera-inmigracion/operacion-cnp-casas-patera-detenidos-obligaban-inmigrantes-vender-droga/",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés egy rendőrségi műveletről számol be, amelyben bevándorlókat kényszerítettek drogárusításra, és több személyt letartóztattak. Ez fontos információ a határbiztonság és a migrációs bűnözés szempontjából, ezért magas prioritású az ellenőrzés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-19T19:35:54.717642+00:00"
+    },
+    "telegram:1604168769:13105": {
+      "hu_text": "Az orosz Állami Duma elutasította az új migrációs korlátozást\n\nAz orosz Állami Duma nem fogadta el azt a törvényjavaslatot, amely megtiltotta volna a külföldiek beutazását az országba, ha súlyos bűncselekmény miatt elítélték őket, de az ítéletet eltörölték. A jelenlegi jogszabályok szerint az ilyen személyekre nem vonatkozik beutazási tilalom.\n\n👉https://migrantlar24.com/v3r64n",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés egy oroszországi migrációs jogszabályi változásról számol be, amely fontos a migrációs politika szempontjából. Az állítás ellenőrzése szükséges, de nem sürgős.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-19T19:35:54.717648+00:00"
+    },
+    "telegram:1604168769:13106": {
+      "hu_text": "Az állam segítséget nyújt a külföldön nehéz helyzetbe került migránsoknak\n\nAz Oroszországban nehéz helyzetbe került üzbég munkavállaló migránsoknak a Migrációs Alap egyszeri anyagi támogatást, orvosi ellátást, ügyvédi szolgáltatást, hazautazási jegyet és a holttest hazaszállítását biztosít. A támogatás igénybevételéhez a kérelmezőnek igazolnia kell tevékenységét, de ez a követelmény nem vonatkozik a nőkre és kiskorú gyermekeikre.\n\n👉https://migrantlar24.com/susy7d",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés humanitárius segítségnyújtásról szól migránsok számára, ami fontos információ, de a részletek ellenőrzése szükséges a pontos tájékoztatás érdekében.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-19T19:35:54.717652+00:00"
     }
   },
   "legacy_reviews": {}
