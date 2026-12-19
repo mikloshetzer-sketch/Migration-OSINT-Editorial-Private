@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "date": "2026-06-11",
+  "information_signals": [
+    {
+      "timeline_id": "information:1242",
+      "timestamp": "2026-06-10T23:34:40Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2064853786523242903",
+      "author": "BowesChay",
+      "url": "https://x.com/BowesChay/status/2064853786523242903",
+      "source_url": "https://x.com/BowesChay/status/2064853786523242903",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 30,
+      "information_score": 3,
+      "matched_information_cues": [
+        "channel",
+        "arrival"
+      ],
+      "freshness_cues": [],
+      "text": "60% of Ukrainians who arrived in Germany over the past 16 months are men of military age\n\nAccording to an article by the German TV channel N-TV. From March 8, 2025 to May 30, 2026, the total number of Ukrainian refugees in the country increased by almost 100,000 to 1.348 million https://t.co/GTnDU5V7Hl",
+      "text_excerpt": "60% of Ukrainians who arrived in Germany over the past 16 months are men of military age\n\nAccording to an article by the German TV channel N-TV. From March 8, 2025 to May 30, 2026, the total number of Ukrainian refugees in the country increased by almost 100,000 to 1.348 million https://t.co/GTnDU5V7Hl",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-08-11T11:52:58Z",
+      "last_collected_at": "2026-08-14T19:30:30Z",
+      "collection_count": 2,
+      "historical_backfill": true
+    }
+  ],
+  "last_archived_at": "2026-12-19T20:28:08.995236+00:00"
+}
