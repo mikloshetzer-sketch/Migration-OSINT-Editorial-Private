@@ -45,6 +45,39 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-19T13:54:45.862353+00:00"
+    },
+    "telegram:1261826972:55961": {
+      "hu_text": "Videóval ▶️ \"Gyermekközpontot akarunk!\": bevándorlók tüntetnek a rendőrség előtt\n\nEgy utcán élő tinédzser csoport tiltakozik táblákkal a Főkapitányság épülete előtt.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés egy tüntetésről számol be, amelynek témája a gyermekek számára fenntartott központ igénye. Az állítás nem ellenőrzött, de releváns a társadalmi diskurzus szempontjából.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-19T15:26:20.209856+00:00"
+    },
+    "telegram:1604168769:13101": {
+      "hu_text": "Pszkov régióban 11 személy kapott orosz állampolgárságot\n\nPszkov régióban 11 személy, akik Üzbegisztánból, Kazahsztánból és a balti államokból érkeztek, ünnepélyesen megkapta az Orosz Föderáció állampolgárságát. Egy személy esetében az állampolgárságot az orosz elnök 2025. november 5-i, 821-es számú rendelete alapján egyszerűsített eljárásban adták ki.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás hivatalos állampolgársági eljárásokról szól, de nincs független megerősítés. Fontos a migrációs politika szempontjából.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-19T15:26:20.209881+00:00"
+    },
+    "telegram:1604168769:13102": {
+      "hu_text": "Moszkvában büntetőeljárás indult egy munkavállaló migráns ellen\n\nMoszkvában egy 27 éves külföldi férfi, aki egy 42 éves nő otthonában vendégeskedett, megpróbált erőszakoskodni a nő lányával. A lány önvédelem céljából elmenekült, bezárta az ajtót, és értesítette a rendőrséget.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az eset súlyos bűncselekményről szól, amely migránsokhoz kapcsolódik, de az állítás nem ellenőrzött. Fontos a társadalmi diskurzus és a közbiztonság szempontjából.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-19T15:26:20.209886+00:00"
     }
   },
   "legacy_reviews": {}
