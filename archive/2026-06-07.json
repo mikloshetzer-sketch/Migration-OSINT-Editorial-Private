@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "date": "2026-06-07",
+  "information_signals": [
+    {
+      "timeline_id": "information:1160",
+      "timestamp": "2026-06-06T23:47:41Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2063407512771313717",
+      "author": "paulsperfect",
+      "url": "https://x.com/paulsperfect/status/2063407512771313717",
+      "source_url": "https://x.com/paulsperfect/status/2063407512771313717",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 40,
+      "information_score": 4,
+      "matched_information_cues": [
+        "boat",
+        "arrival"
+      ],
+      "freshness_cues": [
+        "today"
+      ],
+      "text": "@OccupyDemocrats @Maire_Elise_ Pete Hegseth…“Today, different European beaches are stormed by different dangerous ideologies. In Spain, Italy, Greece and Bulgaria, boats and men arrive.\n\nMaybe stop invading counties and displacing people, refugees need to go somewhere.",
+      "text_excerpt": "@OccupyDemocrats @Maire_Elise_ Pete Hegseth…“Today, different European beaches are stormed by different dangerous ideologies. In Spain, Italy, Greece and Bulgaria, boats and men arrive.\n\nMaybe stop invading counties and displacing people, refugees need to go somewhere.",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-08-11T11:52:54Z",
+      "last_collected_at": "2026-08-14T19:30:22Z",
+      "collection_count": 2,
+      "historical_backfill": true
+    }
+  ],
+  "last_archived_at": "2026-12-19T20:28:06.869969+00:00"
+}
