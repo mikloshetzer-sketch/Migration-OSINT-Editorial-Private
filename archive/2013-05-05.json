@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "date": "2013-05-05",
+  "information_signals": [
+    {
+      "timeline_id": "information:117",
+      "timestamp": "2013-05-04T22:48:27Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "REDDIT",
+      "source_post_id": "reddit_2x5d3",
+      "author": "dbabbitt",
+      "url": "https://www.reddit.com/r/counterthreat/",
+      "source_url": "https://www.reddit.com/r/counterthreat/",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.6,
+      "priority": "INFO",
+      "priority_score": 30,
+      "information_score": 3,
+      "matched_information_cues": [
+        "smuggling",
+        "trafficking"
+      ],
+      "freshness_cues": [],
+      "text": "Transnational Threat Assessments\nWe discuss failed states and where all states are \"finding problems they can't solve\": identity theft, maritime piracy, migrant smuggling, and the trafficking of sex, cocaine, heroin, firearms, rhino horns, tiger bones, timber, counterfeit products, and child pornography. Counter-terrorism and asymmetric warfare are also discussed. We discuss countermeasures primarily from an economic standpoint with attention to moral and political aspects.",
+      "text_excerpt": "Transnational Threat Assessments\nWe discuss failed states and where all states are \"finding problems they can't solve\": identity theft, maritime piracy, migrant smuggling, and the trafficking of sex, cocaine, heroin, firearms, rhino horns, tiger bones, timber, counterfeit products, and child pornography. Counter-terrorism and asymmetric warfare are also discussed. We discuss countermeasures primarily from an economic…",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-08-08T09:21:31Z",
+      "last_collected_at": "2026-11-07T21:13:11Z",
+      "collection_count": 15,
+      "historical_backfill": true
+    }
+  ],
+  "last_archived_at": "2026-12-19T20:28:03.544183+00:00"
+}
