@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "date": "2022-03-29",
+  "information_signals": [
+    {
+      "timeline_id": "information:2675",
+      "timestamp": "2022-03-29T14:13:46Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "REDDIT",
+      "source_post_id": "reddit_62swoo",
+      "author": "ffhrose",
+      "url": "https://www.reddit.com/r/volunteersforrefugees/",
+      "source_url": "https://www.reddit.com/r/volunteersforrefugees/",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 30,
+      "information_score": 3,
+      "matched_information_cues": [
+        "border",
+        "crossing",
+        "reception_centre"
+      ],
+      "freshness_cues": [],
+      "text": "Volunteers For Ukrainian Refugees\nThis subreddit is specifically for those wanting to volunteer or support Ukrainian refugees at border crossings, reception centers, train stations and more. If you have information from experience or direct info publish it in a post. If you have questions please DM u/ffhrose the moderator directly. I'll be happy to talk with you about what I know so far.",
+      "text_excerpt": "Volunteers For Ukrainian Refugees\nThis subreddit is specifically for those wanting to volunteer or support Ukrainian refugees at border crossings, reception centers, train stations and more. If you have information from experience or direct info publish it in a post. If you have questions please DM u/ffhrose the moderator directly. I'll be happy to talk with you about what I know so far.",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-08-12T14:20:32Z",
+      "last_collected_at": "2026-08-12T14:20:32Z",
+      "collection_count": 1,
+      "historical_backfill": true
+    }
+  ],
+  "last_archived_at": "2026-12-19T20:28:04.650853+00:00"
+}
