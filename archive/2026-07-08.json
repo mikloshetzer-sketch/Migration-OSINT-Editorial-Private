@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "date": "2026-07-08",
+  "information_signals": [
+    {
+      "timeline_id": "information:1654",
+      "timestamp": "2026-07-07T23:19:37Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2074634471861539306",
+      "author": "DHSgov",
+      "url": "https://x.com/DHSgov/status/2074634471861539306",
+      "source_url": "https://x.com/DHSgov/status/2074634471861539306",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 20,
+      "information_score": 2,
+      "matched_information_cues": [
+        "border",
+        "deportation"
+      ],
+      "freshness_cues": [],
+      "text": "Joe Biden’s open borders and mass migration crushed American families.\n\nThrough @POTUS Trump and @SecMullinDHS’ mass deportation policies, we’re bringing down costs of homes and rent for Americans. https://t.co/3fUlFBUcug",
+      "text_excerpt": "Joe Biden’s open borders and mass migration crushed American families.\n\nThrough @POTUS Trump and @SecMullinDHS’ mass deportation policies, we’re bringing down costs of homes and rent for Americans. https://t.co/3fUlFBUcug",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-08-11T11:58:15Z",
+      "last_collected_at": "2026-08-11T11:58:15Z",
+      "collection_count": 1,
+      "historical_backfill": true
+    }
+  ],
+  "last_archived_at": "2026-12-19T20:28:17.824285+00:00"
+}
