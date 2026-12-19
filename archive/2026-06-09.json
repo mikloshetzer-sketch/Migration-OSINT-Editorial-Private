@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "date": "2026-06-09",
+  "information_signals": [
+    {
+      "timeline_id": "information:1206",
+      "timestamp": "2026-06-08T23:47:01Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "X",
+      "source_post_id": "2064132120705208399",
+      "author": "sarah_cham42895",
+      "url": "https://x.com/sarah_cham42895/status/2064132120705208399",
+      "source_url": "https://x.com/sarah_cham42895/status/2064132120705208399",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 50,
+      "information_score": 5,
+      "matched_information_cues": [
+        "border",
+        "boat",
+        "deportation"
+      ],
+      "freshness_cues": [
+        "now"
+      ],
+      "text": "@PatrickChristys This is awful - as a mother I am just sickened - i dont even feel like there is a solution now and that its too late.  All the migrants need rounding up and deporting and there needs to be a strong navy prescence sinking boats and guarding the borders but that wont ever happen.",
+      "text_excerpt": "@PatrickChristys This is awful - as a mother I am just sickened - i dont even feel like there is a solution now and that its too late.  All the migrants need rounding up and deporting and there needs to be a strong navy prescence sinking boats and guarding the borders but that wont ever happen.",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-08-11T11:52:56Z",
+      "last_collected_at": "2026-08-14T19:30:27Z",
+      "collection_count": 2,
+      "historical_backfill": true
+    }
+  ],
+  "last_archived_at": "2026-12-19T20:28:07.923952+00:00"
+}
