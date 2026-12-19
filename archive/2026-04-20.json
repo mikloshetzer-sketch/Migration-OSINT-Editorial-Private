@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "date": "2026-04-20",
+  "information_signals": [
+    {
+      "timeline_id": "information:527",
+      "timestamp": "2026-04-20T07:00:11Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_116435741010288467",
+      "author": "au@newsbeep.org",
+      "url": "https://newsbeep.org/@au/116435741010288467",
+      "source_url": "https://newsbeep.org/@au/116435741010288467",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 30,
+      "information_score": 3,
+      "matched_information_cues": [
+        "border",
+        "boat",
+        "smuggling"
+      ],
+      "freshness_cues": [],
+      "text": "Man charged over alleged plot to import 200kg of cocaine into Australia A New South Wales man has faced court after allegedly attempting to import 200 kilograms of cocaine into… # NewsBeep # News # Australia # arrest # AU # boat # border # cocaine # court # nsw # police # Queensland # smuggle # smuggler https://www. newsbeep.com/au/618638/",
+      "text_excerpt": "Man charged over alleged plot to import 200kg of cocaine into Australia A New South Wales man has faced court after allegedly attempting to import 200 kilograms of cocaine into… # NewsBeep # News # Australia # arrest # AU # boat # border # cocaine # court # nsw # police # Queensland # smuggle # smuggler https://www. newsbeep.com/au/618638/",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-08-10T13:49:58Z",
+      "last_collected_at": "2026-08-10T13:49:58Z",
+      "collection_count": 1,
+      "historical_backfill": true
+    }
+  ],
+  "last_archived_at": "2026-12-19T20:28:05.790977+00:00"
+}
