@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "date": "2026-09-21",
+  "information_signals": [
+    {
+      "timeline_id": "information:11535",
+      "timestamp": "2026-09-21T08:41:08Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_117308133743646112",
+      "author": "policestateuk@mastodon.me.uk",
+      "url": "https://mastodon.me.uk/@PoliceStateUK/117308133743646112",
+      "source_url": "https://mastodon.me.uk/@PoliceStateUK/117308133743646112",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 50,
+      "information_score": 5,
+      "matched_information_cues": [
+        "channel",
+        "boat",
+        "sea",
+        "interception"
+      ],
+      "freshness_cues": [
+        "latest"
+      ],
+      "text": "\"Daniel Thomas, better known as Danny Tommo, has built a following and a revenue stream out of # FarRight theatrics. His latest venture, a motor boat purchased to intercept migrants in the Channel, sank mysteriously. The plea for cash inevitably followed.\" # UKPol # Refugees # AsylumSeekers https:// searchlightmagazine.com/2026/0 6/would-be-sea-captain-danny-tommos-anti-migrant-boat-venture-springs-a-leak/",
+      "text_excerpt": "\"Daniel Thomas, better known as Danny Tommo, has built a following and a revenue stream out of # FarRight theatrics. His latest venture, a motor boat purchased to intercept migrants in the Channel, sank mysteriously. The plea for cash inevitably followed.\" # UKPol # Refugees # AsylumSeekers https:// searchlightmagazine.com/2026/0 6/would-be-sea-captain-danny-tommos-anti-migrant-boat-venture-springs-a-leak/",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-09-21T11:27:41Z",
+      "last_collected_at": "2026-09-21T11:27:41Z",
+      "collection_count": 1,
+      "historical_backfill": true
+    },
+    {
+      "timeline_id": "information:11569",
+      "timestamp": "2026-09-21T07:32:48Z",
+      "layer": "INFORMATION",
+      "type": "INFORMATION_SIGNAL",
+      "signal_type": "INFORMATION_SIGNAL",
+      "event_type": null,
+      "source": "MASTODON",
+      "source_post_id": "mastodon_117307865071340975",
+      "author": "christinecats@mastodon.social",
+      "url": "https://mastodon.social/@Christinecats/117307865071340975",
+      "source_url": "https://mastodon.social/@Christinecats/117307865071340975",
+      "region": "GLOBAL",
+      "primary_region": "GLOBAL",
+      "location": "-",
+      "primary_location": "-",
+      "country": "-",
+      "confidence": 0.1,
+      "priority": "INFO",
+      "priority_score": 30,
+      "information_score": 3,
+      "matched_information_cues": [
+        "crossing",
+        "rescue"
+      ],
+      "freshness_cues": [
+        "now"
+      ],
+      "text": "Fanya is really unwell. She's experiencing shortness of breath. Tests showed she has bilateral hydrothorax (fluid in her chest cavity). The situation is very serious and complex. Fanya has epilepsy. We do not yet understand the cause or what will happen next. We have already spent a lot on her procedures, tests, and hospital stay. Fanya was born with a serious illness, and now she is facing an even more difficult situation. Let us keep our fingers crossed for Fanya. 🐾🙏❤️ # cats # rescue",
+      "text_excerpt": "Fanya is really unwell. She's experiencing shortness of breath. Tests showed she has bilateral hydrothorax (fluid in her chest cavity). The situation is very serious and complex. Fanya has epilepsy. We do not yet understand the cause or what will happen next. We have already spent a lot on her procedures, tests, and hospital stay. Fanya was born with a serious illness, and now she is facing an even more difficult sit…",
+      "event_group_id": null,
+      "correlation_score": null,
+      "related_source_count": null,
+      "is_operational": false,
+      "influence_detected": false,
+      "first_collected_at": "2026-09-21T11:28:42Z",
+      "last_collected_at": "2026-09-21T11:28:42Z",
+      "collection_count": 1,
+      "historical_backfill": true
+    }
+  ],
+  "last_archived_at": "2026-12-20T09:59:37.963604+00:00"
+}
