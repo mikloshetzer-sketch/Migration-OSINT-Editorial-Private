@@ -67,6 +67,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-20T10:00:01.010635+00:00"
+    },
+    "telegram:1060134114:19577": {
+      "hu_text": "Mi áll az afrikai emberek migrációs vágyának hátterében? Munkanélküliség, erőforrások kifosztása és a kolonizáció mély nyoma.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés egy cikkre hivatkozik, amely a migráció okait elemzi történelmi és gazdasági tényezők alapján, de nincs közvetlen bizonyíték a konkrét állítások igazolására.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-20T15:38:23.936377+00:00"
+    },
+    "telegram:1261826972:55987": {
+      "hu_text": "Videóval ▶ A kiskorúak nem hagyják abba tiltakozásukat, és egy újabb éjszakát töltenek a rendőrség előtt. Egy marokkói tinédzsercsoport szállást követel egy befogadóközpontban, és azt állítják, hogy hónapokkal érkezésük után még mindig fedél nélkül vannak.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés egy aktuális eseményről számol be, amely kiskorú migránsok helyzetét érinti, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-20T15:38:23.936400+00:00"
+    },
+    "telegram:1261826972:55988": {
+      "hu_text": "Marokkó vizsgálja 200, Ceutába érkezett kiskorú hazatelepítését az invázió során. Sira Rego miniszter egy interjúban elmondta, hogy a szomszédos ország jelezte, hogy \"képes megvizsgálni ezeket az ügyeket\".",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés egy hivatalos nyilatkozatra hivatkozik a kiskorúak hazatelepítésének lehetőségéről, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-20T15:38:23.936403+00:00"
+    },
+    "telegram:1261826972:55989": {
+      "hu_text": "Videóval ▶ Két migránstábor bezárva és egy szél által elmozdított ajtó: az invázió nyoma. A Muelle de Poniente és Los Rosales táborokat kiürítették és bezárták. Az egyik táborban eltűntek a sátrak, a másikban üresen állnak. Kérdés, mikor zárják be a Loma Colmenar, Margarita, Sidi Embarek vagy Caballería táborokat, amelyek még mindig több száz embert befogadnak.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés egy konkrét eseményt ír le a migránstáborok bezárásáról, de nincs független forrásból származó megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-20T15:38:23.936406+00:00"
+    },
+    "telegram:1261826972:55991": {
+      "hu_text": "Elítéltek egy embert kábítószer-kereskedelem és migránsok rejtegetése miatt egy illegális házban. A szombati művelet a Príncipe negyedben az UCRIF részéről az első bírósági ítélettel zárult.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés egy bűnügyi eseményről számol be, de nincs független megerősítés vagy hivatalos dokumentum.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-20T15:38:23.936409+00:00"
+    },
+    "telegram:1604168769:13112": {
+      "hu_text": "Irak több üzbég állampolgárt kíván bevonni az építőiparba. Bagdadi építőipari cégek nagyra értékelik az üzbég szakemberek munkáját, és a közeljövőben további 20-30 állampolgárunkat tervezik alkalmazni. Jelenleg Irakban folyik a vízumok kiállítása és a munkajogok védelme.",
+      "content_category": "MOVEMENT_INTENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A bejegyzés egy munkaerő-migrációs szándékot ismertet, de nincs hivatalos vagy független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-20T15:38:23.936411+00:00"
     }
   },
   "legacy_reviews": {}
