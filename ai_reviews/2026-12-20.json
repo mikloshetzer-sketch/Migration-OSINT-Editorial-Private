@@ -144,6 +144,50 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-20T15:38:30.302024+00:00"
+    },
+    "telegram:1060134114:19588": {
+      "hu_text": "Helló! Itt van néhány kiemelt hír a Canarias Ahora vasárnapi kiadásából: Kezeletlen hulladék, egy illegális kút és egy nem engedélyezett 'cellás' rész miatt az El Hierro hulladéklerakó összeomlás szélén áll. Egy cayuco érkezett El Hierro szigetére 43 emberrel, köztük egy 15 hónapos kislánnyal, nyolc napos út után Szenegálból. Az afrikai emberek migrációs vágyának hátterében munkanélküliség, erőforrások kifosztása és a kolonializmus mély nyoma áll.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés több hírt tartalmaz, köztük migrációs eseményt (cayuco érkezése El Hierro szigetére). Az állítások nem ellenőrzöttek, de relevánsak a migráció témájában.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-20T19:51:29.777899+00:00"
+    },
+    "telegram:1261826972:55993": {
+      "hu_text": "A rendőrség több mint 200 marokkói tisztet és ügynököt kapcsol össze a ceutai invázióval. Az Audiencia Nacional vizsgálati jelentései szerint a szomszédos ország biztonsági erői teljes engedékenységet tanúsítottak a júliusi válság idején.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés súlyos állítást tesz a marokkói biztonsági erők szerepéről a Ceutában történt migrációs válságban, ami fontos határbiztonsági kérdés. Az állítás nincs megerősítve.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-20T19:51:29.777943+00:00"
+    },
+    "telegram:1604168769:13115": {
+      "hu_text": "Moszkvában egy 33 éves munkavállaló migránsra jégdarab esett egy épületről a Nyugati közigazgatási körzetben  december 18-án. A férfi súlyos fejsérülést szenvedett és kórházba került. A szakértők az időjárás miatt óvatosságra intenek az épületek környékén.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Az eset egy baleset, amely migránst érint, de nem migrációs esemény vagy politika. Az állítás nem ellenőrzött, de nem jelentős migrációs szempontból.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-20T19:51:29.777947+00:00"
+    },
+    "telegram:1604168769:13117": {
+      "hu_text": "Oroszországban dolgozó üzbég migránsok számára jogi segítségnyújtó telefonszámokat biztosítanak. Az Üzbég Köztársaság moszkvai képviseletei éjjel-nappal elérhetők jogi problémák esetén, több telefonszám is rendelkezésre áll a szükséges segítséghez.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés migránsok támogatásával kapcsolatos információkat tartalmaz, ami a migrációs folyamatok megkönnyítéséhez kapcsolódik. Az állítás nem ellenőrzött, de releváns.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-20T19:51:29.777950+00:00"
     }
   },
   "legacy_reviews": {}
