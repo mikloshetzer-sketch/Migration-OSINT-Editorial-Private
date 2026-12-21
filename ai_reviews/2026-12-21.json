@@ -89,6 +89,61 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-21T13:47:19.521699+00:00"
+    },
+    "telegram:1060134114:19596": {
+      "hu_text": "A Vueling vizsgálatot indított egy pilóta ellen, aki megtagadta kilenc, Tenerifén engedéllyel rendelkező migráns beszállását.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A hír egy konkrét eseményről szól, de nincs további bizonyíték vagy hivatalos megerősítés a pilóta vizsgálatáról, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-21T20:52:19.039463+00:00"
+    },
+    "telegram:1060134114:19600": {
+      "hu_text": "A hétfői Canarias Ahora hírei között szerepel, hogy a Vueling vizsgálatot indított egy pilóta ellen, aki megtagadta kilenc, Tenerifén engedéllyel rendelkező migráns beszállását. Emellett több helyi politikai és időjárási hír is olvasható.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez egy hírszintű összefoglaló, amely több témát érint, de a migrációs vonatkozású állítás ugyanaz, mint az előző rekordban, így nincs új bizonyíték.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-21T20:52:19.039484+00:00"
+    },
+    "telegram:1261826972:56025": {
+      "hu_text": "Torres szerint nem lehet tudni, hányan léptek be Ceutába, és bírálja az „invázió” kifejezés használatát. A központi parancsnokság elutasítja azokat, akik tagadják a hivatalos adatokat, és sajnálja azokat, akik az invázióról beszélnek, miközben példaként egy síró, anyjához visszavágyó 9 éves gyereket hoznak fel.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés politikai és társadalmi véleményt tartalmaz a Ceutába érkezett migránsok számáról és az invázió kifejezés használatáról, de nincs konkrét adat vagy bizonyíték.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-21T20:52:19.039489+00:00"
+    },
+    "telegram:1261826972:56033": {
+      "hu_text": "A hírarchívum cáfolja Torres állítását: amikor a kormány azt mondta, hogy minden kiskorút visszatelepít Marokkóba. Juan Vivas, Ceuta elnöke felsorolja, hányszor ígérte meg a spanyol kormány a kiskorúak visszatelepítését, de most „a város a hibás”, amit cinikusnak tart.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés politikai állításokat tartalmaz a migrációs politika végrehajtásáról, de nincs független bizonyíték vagy hivatalos dokumentum a visszatelepítések megtörténtéről vagy elmaradásáról.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-21T20:52:19.039493+00:00"
+    },
+    "telegram:1261826972:56034": {
+      "hu_text": "Miért volt Ceutában invázió és miért lépett be 150 000 ember? Juan Vivas, a város elnöke számokkal magyarázza a tömeges belépést az egyetlen parancsnok, Ángel Víctor Torres mai beszéde alapján. Fotógaléria is elérhető.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés politikai és társadalmi vitát tükröz a Ceutába érkezett migránsok számáról és az esemény megítéléséről, de nincs független adat vagy bizonyíték a pontos számokról.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-21T20:52:19.039497+00:00"
     }
   },
   "legacy_reviews": {}
