@@ -111,6 +111,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-22T13:09:38.974267+00:00"
+    },
+    "telegram:1261826972:56060": {
+      "hu_text": "Az átmeneti kormány a seutai menekült státuszú, sérülékeny felnőtt bevándorlókat a szárazföldre szállítja. Egy csecsemő és más lakók a seutai CETI-ben érintettek az átszállítások felfüggesztése miatt. 80 szudáni is várja, hogy csatlakozhasson a szárazföldi befogadóhelyekhez.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés egy migrációs eseményről számol be, de nincs független megerősítés vagy további bizonyíték a tartalom hitelességére.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-22T18:49:25.994648+00:00"
+    },
+    "telegram:1604168769:13142": {
+      "hu_text": "Moszkva északi részén egy építkezésen tartott razzia során kilenc, engedély nélkül dolgozó külföldi állampolgárt találtak. Mindegyikükre 7000 rubeles bírságot szabtak ki, és kényszerűen kiutasítják őket Oroszországból.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés hatósági intézkedésről számol be, de nincs független forrásból származó megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-22T18:49:25.994677+00:00"
+    },
+    "telegram:1604168769:13143": {
+      "hu_text": "Az oroszországi Vladivosztok állami egyetem új közös képzési programokat indít üzbég diákok számára Zarafson és Bekobod technikumokkal együttműködve, 2+2 és 3+1 formátumban. A végzettek nemzetközi szabványoknak megfelelő diplomát kapnak, és kedvezményes tanulmányi helyeket biztosítanak az üzbég diákoknak.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Oktatási együttműködésről szóló információ, amely migrációs politikához kapcsolódik, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-22T18:49:25.994682+00:00"
+    },
+    "telegram:1604168769:13144": {
+      "hu_text": "Küldj készpénz dollárt Oroszországból Üzbegisztánba az OmniTransfer segítségével! Gyors és kényelmes pénzátutalás, 1000 dollár = 83 370 rubel árfolyamon.",
+      "content_category": "IRRELEVANT",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Pénzátutalási szolgáltatás reklámja, nem migrációs esemény vagy politika.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-22T18:49:25.994686+00:00"
+    },
+    "telegram:1604168769:13147": {
+      "hu_text": "Jakutszkban „Illegális migráns” műveletet hajtottak végre, amely során 130 külföldi állampolgárt azonosítottak migrációs szabályszegés miatt. 26 személyt kitoloncolnak Oroszországból, és összesen 348 ezer rubel bírságot szabtak ki.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Hatósági intézkedésről szóló információ, de nincs független forrásból származó megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-22T18:49:25.994690+00:00"
+    },
+    "telegram:1604168769:13152": {
+      "hu_text": "Kaluga régióban kibővítették azon szektorok listáját, ahol a migránsok nem dolgozhatnak 2027-től, további 19 területet, köztük fodrászatot, őrző-védő szolgálatot és villamosenergia-ellátást vettek fel. A vállalatoknak három hónapjuk van alkalmazkodni az új szabályokhoz.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Migrációs munkavállalási szabályozás változásáról szól, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-22T18:49:25.994693+00:00"
     }
   },
   "legacy_reviews": {}
