@@ -1,0 +1,72 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-22",
+  "reviews": {
+    "telegram:1261826972:56044": {
+      "hu_text": "Egy CETI-ben tartózkodó bevándorló megpróbált öngyilkosságot elkövetni. Más honfitársak és a biztonsági személyzet gyors beavatkozása megakadályozott egy tragédiát.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás egy konkrét eseményről szól, de nincs megerősített forrás vagy hivatalos jelentés, csak egy link egy híroldalra, így az ellenőrzés szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-22T11:05:36.351468+00:00"
+    },
+    "telegram:1604168769:13130": {
+      "hu_text": "Egy külföldi háborúban részt vett állampolgárt két év börtönre ítéltek. Egy 31 éves üzbég férfit, aki szerződést kötött az orosz hadsereggel és harci tevékenységekben vett részt Ukrajnában, a Büntető Törvénykönyv 154. cikke alapján bűnösnek találtak, és két évre szigorított fegyházba ítélték.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás jogi ítéletről szól, de nincs hivatalos bírósági dokumentum vagy megerősített forrás, ezért ellenőrzés szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-22T11:05:36.351494+00:00"
+    },
+    "telegram:1604168769:13131": {
+      "hu_text": "Új követelmények a migránsok számára a munkavállalási engedély és jövedelem tekintetében: 2027. január 1-től Oroszországban a munkavállaló migránsok hivatalos havi bére nem lehet kevesebb a megélhetési minimum összegénél, különben a munkavállalási engedély érvénytelen lesz. Emellett minden kiskorú gyermek után a munkavállalási engedély díja 50%-kal emelkedik, és az adóhatóságok automatikusan ellenőrzik a migránsok jövedelmét a belügyi szervekkel együttműködve.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos jogszabályi változásokat tartalmaz migrációs szabályozásban, ezért kiemelt ellenőrzést igényel.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-22T11:05:36.351498+00:00"
+    },
+    "telegram:1604168769:13132": {
+      "hu_text": "Egy migránst hamis vezetői engedéllyel fogtak el Szamara régióban, miközben teherautót vezetett. Az ügyben büntetőeljárás indult az orosz Büntető Törvénykönyv 327. cikke alapján. A sofőr elismerte, hogy az engedélyt interneten vásárolta, és jelenleg nyomozás folyik ellene.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Bűncselekményről szóló állítás, de nincs hivatalos rendőrségi vagy bírósági megerősítés, ezért ellenőrzés szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-22T11:05:36.351501+00:00"
+    },
+    "telegram:1604168769:13135": {
+      "hu_text": "Oroszországban a migrációs politika és a közvélemény változik: 2026-os elemzések szerint az orosz lakosság 70%-a támogatja a migrációs áramlás korlátozását, de a munkaerő-migránsokkal szembeni közvetlen ellenségesség csökkent. A társadalom fő követelése az illegális migránsok kiutasítása és a hatósági ellenőrzés szigorítása.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Közvélemény-kutatási és társadalmi attitűdökről szól, de nincs hivatalos vagy megbízható forrás, ezért ellenőrzés szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-22T11:05:36.351504+00:00"
+    },
+    "telegram:1604168769:13136": {
+      "hu_text": "Oroszországban a munkát végző üzbég állampolgárok száma 31%-kal csökkent: 2026. november 1-jei állapot szerint 321 ezer fővel kevesebb, összesen 715 ezer fő dolgozik. A szakértők ezt a migrációs jogszabályok szigorításával, további korlátozásokkal és a hivatalos papírok beszerzésének költségeinek növekedésével magyarázzák.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos statisztikai adatokat tartalmaz a migránsok számának változásáról, ami jelentős migrációs esemény, ezért ellenőrzés szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-22T11:05:36.351506+00:00"
+    }
+  }
+}
