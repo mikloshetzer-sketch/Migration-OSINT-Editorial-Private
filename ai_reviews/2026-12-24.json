@@ -78,6 +78,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-24T15:29:19.813837+00:00"
+    },
+    "telegram:1060134114:19636": {
+      "hu_text": "A király követeli az alapvető bevándorlói jogok védelmét a jobboldal támadása közepette.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés politikai véleményt tartalmaz egy cikkre hivatkozva, de nincs közvetlen bizonyíték a valóságtartalmára.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-24T21:07:56.239417+00:00"
+    },
+    "telegram:1604168769:13177": {
+      "hu_text": "Mit kell tenni, ha elveszítjük a szabadalmi díj befizetéséről szóló nyugtát? Ha elvesztetted vagy megsérült a befizetésről szóló nyugta, a befizetést végző bankfiókhoz fordulhatsz annak helyreállítása érdekében. A befizetési bizonylatokat meg kell őrizni, mert szükségesek a szabadalom meghosszabbításához, a migrációs nyilvántartás frissítéséhez vagy a dokumentumok helyreállításához.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A bejegyzés általános tájékoztatást nyújt hivatalos eljárásról, nincs benne állítás, ami ellenőrizendő lenne.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-24T21:07:56.239437+00:00"
+    },
+    "telegram:1604168769:13178": {
+      "hu_text": "Egy migráns helyét sem tudják betölteni két orosz munkavállaló sem. Szentpéterváron a szabadalmi engedéllyel rendelkező külföldieknek tilos taxis és futár munkát végezni. A futárcégek szövetségének elnöke szerint a migránsok egy műszakban 8-10 órát dolgoznak, míg az oroszok csak 4-6 órát. Az újév közeledtével Moszkvában és Szentpéterváron 30%-os futárhiány várható. Ennek ellenére a kormányzó 2027-ig meghosszabbította a tilalmat.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés konkrét munkaerőpiaci és szabályozási állításokat tartalmaz, amelyek fontosak a migrációs helyzet szempontjából, de nincs megerősített forrás.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-24T21:07:56.239441+00:00"
+    },
+    "telegram:1604168769:13180": {
+      "hu_text": "Pulkovo repülőtéren tiltott könyveket találtak egy migráns poggyászában. Egy 27 éves utas, aki Szentpétervárról Dusanbébe repült, két kötetet vitt magával az „Riyad as-Salihin” című, szélsőségesnek minősített könyvből. Az eset miatt két közigazgatási eljárás indult a vámbevallás elmulasztása és tiltott irodalom szállítása miatt.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás konkrét eseményről szól, de nincs független megerősítés vagy hivatalos forrás.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-24T21:07:56.239444+00:00"
+    },
+    "telegram:1980940690:16985": {
+      "hu_text": "Moszkva központjában egy külföldi szakember kirabolta volt szerelmét: hátulról megütötte a lányt, elvette a telefonját, majd többször megütötte, mielőtt elmenekült.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Bűncselekményről szóló állítás, amelyet a belügyminisztériumhoz kötnek, de nincs független megerősítés vagy részletes bizonyíték.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-24T21:07:56.239447+00:00"
+    },
+    "telegram:1983050450:26455": {
+      "hu_text": "2027. január 1-jétől a migránsoknak, akik ideiglenes vagy állandó tartózkodási engedéllyel rendelkeznek, évente igazolniuk kell jövedelmük összegét és forrását a tartózkodás megerősítésekor. A jövedelemnek el kell érnie a helyi megélhetési minimumot az adott régióban, mind az idegen állampolgárra, mind a családtagjaira vonatkozóan. Ennek igazolására különböző adóbevallási vagy befizetési dokumentumokat kell bemutatni. Ha nincs jövedelem vagy az alacsonyabb a megélhetési minimumnál, az engedélyeket visszavonhatják. Sok hamisítási kísérlet várható, de az adó- és belügyi digitalizáció segíthet a visszaszorításban.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos szabályozási változásról szóló állítás, amely jelentős hatással lehet a migránsokra, de nincs hivatalos megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-24T21:07:56.239449+00:00"
     }
   },
   "legacy_reviews": {}
