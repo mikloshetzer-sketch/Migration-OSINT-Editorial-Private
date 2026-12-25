@@ -67,6 +67,73 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-25T11:25:59.757296+00:00"
+    },
+    "telegram:1604168769:13188": {
+      "hu_text": "Moszkva környékén, Odincovo járásban, Daryino faluban egy razzia során 34 külföldi állampolgárt találtak, akik megsértették a migrációs szabályokat. Mindegyiküket 7000 rubel bírsággal sújtották, és kilencüket kényszerűen kiutasítják Oroszország területéről.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés konkrét migrációs szabálysértésekről és intézkedésekről számol be, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-25T11:26:13.712111+00:00"
+    },
+    "telegram:1604168769:13189": {
+      "hu_text": "Törökországban elhunyt négy üzbég állampolgár holttestét hazaszállították az üzbég főkonzulátus segítségével. Egy esetben a halál természetellenesnek minősült, és a helyi hatóságok vizsgálatot folytatnak.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az információ humanitárius jellegű, de nincs független forrásból megerősítve.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-25T11:26:13.712129+00:00"
+    },
+    "telegram:1604168769:13190": {
+      "hu_text": "Frissített árfolyamok az orosz rubel dollárban történő utalására Üzbegisztánba 2026. december 25-én, különböző pénzátutalási rendszerek szerint.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Pénzátutalási árfolyamokról szóló információ, amely segíti a migránsokat, de nem igényel különösebb ellenőrzést.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-25T11:26:13.712133+00:00"
+    },
+    "telegram:1604168769:13191": {
+      "hu_text": "Frissített árfolyamok az üzbég szomban történő utalására Üzbegisztánba 2026. december 25-én, különböző pénzátutalási rendszerek szerint.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Pénzátutalási árfolyamokról szóló információ, amely segíti a migránsokat, de nem igényel különösebb ellenőrzést.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-25T11:26:13.712136+00:00"
+    },
+    "telegram:1604168769:13192": {
+      "hu_text": "Az orosz Állami Duma tervez egy törvényjavaslatot, amely szerint a külföldi diákoknak a 10-11. osztályban fizetniük kell az oktatásért, mivel az állami költségvetés évente átlagosan 285 ezer rubelt költ egy tanulóra.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos jogszabályi változásra utal, amely jelentős hatással lehet a migránsok gyermekeinek oktatására, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-25T11:26:13.712139+00:00"
+    },
+    "telegram:1604168769:13193": {
+      "hu_text": "Szentpéterváron egy helyi nőt őrizetbe vettek, aki 2018 és 2020 között külföldi férfiaknak hamis házasságokat kötött, hogy megkönnyítse számukra az ideiglenes tartózkodási engedély megszerzését, minden esetben 25 ezer rubelt kért. Ellene bűnvádi eljárás indult illegális migráció szervezése miatt.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Bűncselekményről szóló állítás, amely migrációs szabályok megsértését érinti, de nincs független forrásból megerősítve.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-25T11:26:13.712142+00:00"
     }
-  }
+  },
+  "legacy_reviews": {}
 }
