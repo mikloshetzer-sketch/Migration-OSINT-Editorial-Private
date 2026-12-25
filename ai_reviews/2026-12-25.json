@@ -1,0 +1,72 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-25",
+  "reviews": {
+    "telegram:1261826972:56134": {
+      "hu_text": "Három hír az elfarodeceuta.es oldalról péntek reggelre: 1. Tűzoltók és rendőrség intézkedett egy Benítezben felborult autó ügyében, ami csütörtök este történt. 2. Frissítés videóval: feszült a helyzet a Ceuta-Marrákes határon, felhasználók blokkolják a Loma Colmenar térséghez vezető utat, mert akár tíz órát is vártak átkelésre. 3. Feijóo támogatja a király karácsonyi beszédét, kiemelve a béke és Ceuta üzenetét, valamint a határnál történt tömeges támadás áldozataira való emlékezést.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítások helyi hírekre és beszámolókra épülnek, de nincs független megerősítésük. A határhelyzet és a rendőrségi intézkedések relevánsak a határbiztonság szempontjából.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-25T11:25:59.757263+00:00"
+    },
+    "telegram:1261826972:56135": {
+      "hu_text": "A rendőrség beavatkozott több bevándorlók közötti verekedés után, amelyek közül néhányban kések is előkerültek. Az esetek egyike az Afrika tér környékén történt, amikor több ceutai a karácsonyi éjféli misére tartott.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A rendőrségi beavatkozásról szóló információk helyi hírekből származnak, de nincs független megerősítés. A társadalmi feszültségek és konfliktusok relevánsak a migrációs társadalmi diskurzus szempontjából.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-25T11:25:59.757283+00:00"
+    },
+    "telegram:1261826972:56136": {
+      "hu_text": "Egy másik bevándorló a CETI-ben megpróbált öngyilkosságot elkövetni, ez már a második eset néhány nap alatt. A bevándorlók ideiglenes tartózkodási központjában feszült a helyzet a kitoloncolásoktól és rendőrségi műveletektől való félelem miatt.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az öngyilkossági kísérletek és a központban uralkodó feszültség humanitárius jelentőségűek, de az információk nem függetlenül ellenőrzöttek.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-25T11:25:59.757287+00:00"
+    },
+    "telegram:1604168769:13184": {
+      "hu_text": "Szahalin régióban 2027-ig meghosszabbították a külföldiek munkavállalási tilalmát 24 ágazatban, beleértve a kereskedelmet, taxizást, vendéglátást és oktatást. Ez a korlátozás nem vonatkozik az ideiglenes tartózkodási engedéllyel rendelkezőkre és az EEU állampolgáraira.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A munkavállalási tilalomról szóló információk hivatalos szabályozásra utalnak, de nincs független megerősítés. Fontos a migrációs politika szempontjából.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-25T11:25:59.757290+00:00"
+    },
+    "telegram:1604168769:13185": {
+      "hu_text": "Thaiföldön letartóztattak két orosz migránst, akik illegálisan vezettek túravezetőként Phuket szigetén. A helyi törvények szerint a vezetői tevékenység csak helyiek számára engedélyezett, a szabály megszegőit pénzbírsággal vagy kitoloncolással sújtják.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az illegális munkavégzésről szóló hírek relevánsak a migrációs szabályozás és jogi kérdések szempontjából, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-25T11:25:59.757293+00:00"
+    },
+    "telegram:1604168769:13186": {
+      "hu_text": "Moszkva Vnukovo repülőterén egy migránstól lefoglaltak 70 millió rubel készpénzt, amelyet nem jelentett be. A bíróság döntése alapján az összeget az állam javára elkobozták, mert illegális kivitelre próbálták használni.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A pénz lefoglalásáról szóló információk a migrációval kapcsolatos jogi és biztonsági kérdésekhez kapcsolódnak, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-25T11:25:59.757296+00:00"
+    }
+  }
+}
