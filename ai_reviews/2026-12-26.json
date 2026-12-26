@@ -1,0 +1,50 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-26",
+  "reviews": {
+    "telegram:1050253757:2756": {
+      "hu_text": "Az Egyesült Arab Emírségek még nem állít ki vízumot irániak számára. Az elmúlt két napban gyorsan terjedt a hír a közösségi médiában, hogy megnyílt az emírségek vízumkérelmi rendszere irániak számára, de néhány ügynökség jelentése szerint minden kérelmet elutasítottak. Az emírségek kormánya hivatalos közleményt sem adott ki a vízumkiadás újraindításáról. Ezért jelenleg az emírségek továbbra sem ad vízumot irániaknak. Azt javasolják, hogy minden lépés vagy költségfizetés előtt várják meg az emírségek hivatalos állásfoglalását.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés egy aktuális vízumkiadási helyzetről szól, amely fontos a migrációs folyamatok szempontjából, de nincs hivatalos megerősítés vagy dokumentum, csak ügynökségi jelentések és közösségi média hírek alapján.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-26T12:06:52.643475+00:00"
+    },
+    "telegram:1261826972:56154": {
+      "hu_text": "Három hír a ceutai határhelyzetről: 1. A Guardia Civil beszámol arról, hogyan reagáltak július 30-án a migrációs nyomásra, amikor több mint 400 migráns gyűlt össze a halpiaci területen, és elvesztették az ellenőrzést a határ felett. 2. A Nemzeti Rendőrség elfogott egy marokkói tolvajt, aki a San Antonio iskolában lopott. 3. A CEP szakszervezet követeli a határvédelmi rendőrök jobb jogi védelmét és elismerését, hangsúlyozva, hogy az életüket kockáztató rendőrök tiszteletet érdemelnek.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés fontos információkat tartalmaz a határbiztonságról és a migrációs nyomásról, valamint a rendőri intézkedésekről, de elsődlegesen egy helyi híroldal beszámolóira hivatkozik, ezért további megerősítés szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-26T12:06:52.643494+00:00"
+    },
+    "telegram:1604168769:13202": {
+      "hu_text": "Az uzbeksztáni dollárátutalási árfolyamok 2026. december 26-án, 14:00-kor (Taskent idő szerint) és 12:00-kor (Moszkva idő szerint) az OmniTransfer, Unired, TillaPay és más szolgáltatóknál 82,38 és 85,5 rubel között mozognak. Promóciós kódok is elérhetők bizonyos szolgáltatásokhoz.",
+      "content_category": "IRRELEVANT",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Az információ pénzügyi árfolyamokról szól, amelyek nem kapcsolódnak közvetlenül a migrációhoz vagy határbiztonsághoz, így migrációs OSINT szempontból irreleváns.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-26T12:06:52.643499+00:00"
+    },
+    "telegram:1604168769:13203": {
+      "hu_text": "Az uzbeksztáni szom átváltási árfolyamok 2026. december 26-án, 14:00-kor (Taskent idő szerint) és 12:00-kor (Moszkva idő szerint) az OmniTransfer, Unired, Arbuz és más szolgáltatóknál 143,5 és 146,96 szom között mozognak. Promóciós kódok is elérhetők bizonyos szolgáltatásokhoz.",
+      "content_category": "IRRELEVANT",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Az információ pénzügyi árfolyamokról szól, amelyek nem kapcsolódnak közvetlenül a migrációhoz vagy határbiztonsághoz, így migrációs OSINT szempontból irreleváns.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-26T12:06:52.643502+00:00"
+    }
+  }
+}
