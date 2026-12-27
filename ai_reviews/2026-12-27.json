@@ -1,0 +1,72 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-27",
+  "reviews": {
+    "telegram:1050253757:2757": {
+      "hu_text": "Ausztrália állandó lakosainak visszatérési vízumának (Resident Return Visa, Subclass 155) kiadása és az újabb visszatérés lehetősége. Egy olyan kérelmező számára, aki körülbelül 10 évig tartózkodott Ausztrálián kívül, sikerült biztosítani az állandó lakosként való visszatérés lehetőségét. Az ausztrál migrációval kapcsolatos szakmai tanácsadás érhető el különböző vízumtípusokhoz, például szakmai, munkáltatói szponzorációs, családi vízumokhoz, valamint vízummeghosszabbításokhoz és fellebbezésekhez.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A bejegyzés egy migrációs szolgáltatásról szóló tájékoztatás, amely nem tartalmaz ellenőrzött tényeket, hanem szolgáltatási ajánlatot. Ezért az ellenőrzés státusza UNVERIFIED, alacsony prioritású.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-27T12:21:22.397425+00:00"
+    },
+    "telegram:1060134114:19653": {
+      "hu_text": "Egy férfi, aki az El Hierro szigeten a migrációs „invázió” álhírét terjeszti, 2023-ban jogerősen elítélték egy engedély nélküli autóbontó működtetése miatt. Fernando Gutiérrez, a sziget halászati egyesületének volt elnöke, aki most a Vox párt bevándorlással kapcsolatos nézeteit támogatja, korábban évekig illegális bontóüzemet működtetett.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A cikk egy konkrét személy bűnügyi múltját és politikai álláspontját tárgyalja, részben ellenőrzött információkra alapozva, de a migrációs állítások hitelessége nem teljesen bizonyított.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-27T12:21:22.397465+00:00"
+    },
+    "telegram:1261826972:56175": {
+      "hu_text": "„Történetek egy illegális lakóházból: Megvertek minket és elvették a pénzt” – több bevándorló számol be tapasztalatairól Ceutában, ahol az illegális lakóházak száma megnőtt a tömeges bevándorlás után, annak ellenére, hogy a rendőrség folyamatosan próbálja visszaszorítani ezeket.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés bevándorlók személyes beszámolóit tartalmazza egy humanitárius problémáról, amely fontos a migrációs helyzet megértéséhez, de az állítások nem ellenőrzöttek.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-27T12:21:22.397473+00:00"
+    },
+    "telegram:1261826972:56180": {
+      "hu_text": "Strasbourg szembeszáll Marokkó bevándorlással kapcsolatos beavatkozásaival, hogy megvédje Ceutát és Melillát. Az Emberi Jogok Európai Bírósága új irányelvet hozott, amely lehetővé teszi a visszaküldéseket, ha bebizonyosodik, hogy a bevándorlást politikai eszközként használják, mint a tömeges belépés esetében.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés egy fontos jogi és politikai fejleményt ismertet a migrációs politika területén, de a részletek ellenőrzése szükséges.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-27T12:21:22.397478+00:00"
+    },
+    "telegram:1604168769:13206": {
+      "hu_text": "Az uzbeksztáni dollárátutalási árfolyamok 2026. december 27-én, különböző pénzátutalási rendszerekben, például OmniTransfer, Unired, PayNext stb. Az árfolyamok és promóciós kódok listája a külföldön élő üzbég közösség számára.",
+      "content_category": "IRRELEVANT",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A bejegyzés pénzügyi árfolyamokról szól, amelyek nem kapcsolódnak közvetlenül a migrációs eseményekhez vagy politikához.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-27T12:21:22.397483+00:00"
+    },
+    "telegram:1604168769:13207": {
+      "hu_text": "Az uzbeksztáni szom (UZS) pénzátutalási árfolyamai 2026. december 27-én különböző átutalási rendszerekben, promóciós kódokkal, a külföldön élő üzbég közösség számára.",
+      "content_category": "IRRELEVANT",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Ez a bejegyzés pénzügyi árfolyamokról szól, amelyek nem relevánsak a migrációs témában.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-27T12:21:22.397501+00:00"
+    }
+  }
+}
