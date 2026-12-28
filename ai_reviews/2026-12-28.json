@@ -122,6 +122,28 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-28T15:06:48.195172+00:00"
+    },
+    "telegram:1604168769:13219": {
+      "hu_text": "Komszomolszk-na-Amurban migrációs razziát tartottak. Az ellenőrzések során 22 külföldi állampolgár ellen szabálysértési jegyzőkönyvet állítottak ki migrációs szabályok megsértése miatt. Többek között a tartózkodási idő túllépése és a bírságok meg nem fizetése miatt három külföldi állampolgár belépési tilalmat kapott Oroszországba.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés migrációs ellenőrzésről és szabálysértésekről szól, ami a határbiztonság kategóriába tartozik. Az állítások nem ellenőrzöttek, mivel nincs további bizonyíték vagy hivatalos forrás megjelölve.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-28T15:06:59.614583+00:00"
+    },
+    "telegram:1688600455:1237": {
+      "hu_text": "Lakhatási támogatás igényelhető a lakbér kifizetésére Hollandiában. Ha alacsony jövedelmű vagy, például csak segélyből vagy diáktámogatásból élsz, jogosult lehetsz erre az állami támogatásra. További információ a refugeehelp.nl oldalon található.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A bejegyzés lakhatási támogatásról szól, ami a migrációs politika és jogi támogatások kategóriájába tartozik. Az információ általános tájékoztató jellegű, nincs konkrét állítás, így ellenőrzésre kevésbé sürgős.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-28T15:06:59.614602+00:00"
     }
   },
   "legacy_reviews": {}
