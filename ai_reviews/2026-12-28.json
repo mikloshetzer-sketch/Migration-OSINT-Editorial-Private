@@ -56,6 +56,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-28T09:29:57.859193+00:00"
+    },
+    "telegram:1261826972:56209": {
+      "hu_text": "Az Ingesa az elmúlt hónapban közel 5000 bevándorlót látott el. Pontosabban, a saját adataik szerint november 27. és december 27. között az alapellátás és a 061-es sürgősségi szolgálat 2893 ellátást, míg a HUCE sürgősségi osztálya 2049 ellátást regisztrált.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás konkrét adatokat tartalmaz egy egészségügyi szolgáltató tevékenységéről bevándorlók körében, de nincs független megerősítés vagy további bizonyíték.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-28T15:06:48.195139+00:00"
+    },
+    "telegram:1604168769:13212": {
+      "hu_text": "Kalugában migrációs razziát tartottak. Az Obninszk városában végzett megelőző razzia során 35 külföldi állampolgárt vittek be a rendőrségre migrációs jogsértés gyanújával. A vizsgálatok alapján 9 személy esetében kötelező kiutasítási döntést hoztak Oroszországból.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés migrációs jogsértésekről és kiutasításokról számol be, de nincs független forrás vagy hivatalos megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-28T15:06:48.195159+00:00"
+    },
+    "telegram:1604168769:13213": {
+      "hu_text": "Egy namangani férfit, aki orosz állampolgárságot szerzett és szerződés alapján harcolt, két év börtönre ítéltek. A férfi 2024-ben ment Oroszországba dolgozni, állampolgárságot kapott, majd 2025 januárjában Kazanyban a Védelmi Minisztériummal szerződést kötött, és 3,1 millió rubelért vett részt harci műveletekben külföldön.",
+      "content_category": "MOVEMENT_INTENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés egy konkrét esetről számol be, de nincs független vagy hivatalos megerősítés az állításokról.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-28T15:06:48.195163+00:00"
+    },
+    "telegram:1604168769:13215": {
+      "hu_text": "Nizsnyij Novgorod felsőoktatási intézményeiben 1380 üzbég diák tanul. Az orosz régió egyetemjein több mint 7000 külföldi hallgató között az üzbégek száma a második legmagasabb Türkmenisztán után. A helyi kormányzat azon dolgozik, hogy a tanulmányok befejezése után a fiatalokat a helyi gazdaságba vonzza és segítse elhelyezkedésüket.",
+      "content_category": "BACKGROUND_HISTORICAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Az adatokat tartalmazó bejegyzés, amely a migráns diákok számáról és integrációjáról szól, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-28T15:06:48.195166+00:00"
+    },
+    "telegram:1604168769:13216": {
+      "hu_text": "Oroszországból menekülő üzbégek letartóztatásra kerültek a határon. Két üzbég férfit, akik Oroszországban dolgoztak, majd kábítószer-kereskedelem miatt 9 év börtönbüntetést kaptak, később bevontak az ukrajnai háborúba, és többször megsebesültek, a kórházból megszökve Kazahsztánon keresztül hazafelé tartottak, amikor a 'Gishtkoprik' határnál elfogták őket. A bíróság őket szerződéses katonai szolgálat és illegális határátlépés miatt 4 év 6 hónap szabadságvesztésre ítélte.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az állítás súlyos bűncselekményekről és határbiztonsági intézkedésekről szól, ami fontos migrációs esemény, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-28T15:06:48.195169+00:00"
+    },
+    "telegram:1604168769:13217": {
+      "hu_text": "❗️ 2027-es évre vonatkozóan a patentdíjak árai minden régióban: 1 hónapos díjak rubelben, január 1-től. Az első szám a szervezetnél vagy egyéni vállalkozónál dolgozókra, a második szám a magánszemélyeknél dolgozókra vonatkozik. Például Moszkvában 11 000 / 15 600 rubel, Szentpéterváron 11 000 / 15 583 rubel, stb. A lista folytatódik a különböző orosz régiók díjaival.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés hivatalosnak tűnő adatokat közöl a munkavállalói patentdíjakról, de nincs közvetlen hivatalos forrás vagy megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-28T15:06:48.195172+00:00"
     }
   },
   "legacy_reviews": {}
