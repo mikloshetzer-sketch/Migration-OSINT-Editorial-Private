@@ -144,6 +144,61 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-28T15:06:59.614602+00:00"
+    },
+    "telegram:1261826972:56215": {
+      "hu_text": "Egy csoport bevándorló védelmet és „jobb életet” kér. A Loma Colmenar táborból érkező bevándorlók kis létszámú tüntetőként tiltakoztak.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés egy kisebb tüntetésről számol be, de nincs megerősített információ a résztvevők számáról vagy a követelések teljesítéséről.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-28T20:45:09.099950+00:00"
+    },
+    "telegram:1604168769:13220": {
+      "hu_text": "Moszkvában fokozott ellenőrzéseket tartanak a tömegközlekedésben januárban, különösen a díjfizetés betartására. A díjfizetés elmulasztása esetén 5000 rubeles bírságot szabnak ki, és az igazolatlan utasokat azonosítás céljából őrizetbe vehetik.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés hivatalos intézkedésekről szól, de nincs független megerősítés vagy hivatalos forrás megjelölve.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-28T20:45:09.100008+00:00"
+    },
+    "telegram:1604168769:13221": {
+      "hu_text": "Az üzenet az üzbégországi dollárátutalási árfolyamokat közli különböző szolgáltatóknál 2026. december 28-án.",
+      "content_category": "IRRELEVANT",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Az információ pénzügyi árfolyamokról szól, nem kapcsolódik közvetlenül migrációs eseményhez vagy politikához.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-28T20:45:09.100017+00:00"
+    },
+    "telegram:1604168769:13222": {
+      "hu_text": "Az üzenet az üzbég szom (UZS) átutalási árfolyamokat közli különböző szolgáltatóknál 2026. december 28-án.",
+      "content_category": "IRRELEVANT",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Az információ pénzügyi árfolyamokról szól, nem kapcsolódik közvetlenül migrációs eseményhez vagy politikához.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-28T20:45:09.100024+00:00"
+    },
+    "telegram:1604168769:13223": {
+      "hu_text": "Oroszországban dolgozó migránsok értékes ajándékokat és BYD autót nyerhetnek a TezPay alkalmazás \"Musofir qahramon\" versenyén, amelyben 5000 rubeles átutalással lehet részt venni. A nyertesek BYD Yuan up autót és három iPhone 18 Pro telefont kapnak.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A bejegyzés egy promóciós versenyről szól, amely migránsokat céloz, de nincs hivatalos vagy független megerősítés a kampányról.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-28T20:45:09.100028+00:00"
     }
   },
   "legacy_reviews": {}
