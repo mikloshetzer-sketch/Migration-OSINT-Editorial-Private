@@ -78,6 +78,61 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-29T09:29:53.908897+00:00"
+    },
+    "telegram:1604168769:13229": {
+      "hu_text": "Üzbegisztán és Fehéroroszország megállapodást kötött a munkaerő-migrációról. Shavkat Mirziyoyev elnök jóváhagyta a kormányközi megállapodást, amely szerint kezdetben 13 vállalatnál 1100 üzbég munkavállalót helyeznek el, összesen pedig 5000 fő bevonását tervezik.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés hivatalos megállapodásról számol be, ami fontos migrációs esemény lehet, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-29T09:30:09.050634+00:00"
+    },
+    "telegram:1604168769:13231": {
+      "hu_text": "Az üzbégisztáni dollárátutalási árfolyamok 2026. december 29-én, moszkvai idő szerint 12:00-kor és taskenti idő szerint 14:00-kor frissültek, különböző átutalási rendszerek árfolyamaival és promóciós kódokkal.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Az árfolyamadatok segítik a pénzátutalást, de nem migrációs esemény vagy jogi változás.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-29T09:30:09.050652+00:00"
+    },
+    "telegram:1604168769:13232": {
+      "hu_text": "Az üzbégisztáni szom átutalási árfolyamok 2026. december 29-én, moszkvai idő szerint 12:00-kor és taskenti idő szerint 14:00-kor frissültek, különböző átutalási rendszerek árfolyamaival és promóciós kódokkal.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Az árfolyamadatok segítik a pénzátutalást, de nem migrációs esemény vagy jogi változás.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-29T09:30:09.050656+00:00"
+    },
+    "telegram:1604168769:13233": {
+      "hu_text": "Az Ant Yapı moszkvai építkezésén dolgozó 81 üzbég munkás szeptember-december között összesen 23,7 millió rubel bérét nem kapta meg. A migrációs ügynökség az ügyet a főügyészséghez továbbította, de még mindig több ezer munkás várja a fizetését.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A munkavállalók bérhátralékáról szóló jelentés fontos humanitárius és munkajogi kérdés, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-29T09:30:09.050658+00:00"
+    },
+    "telegram:1983050450:26542": {
+      "hu_text": "Migránsok a moszkvai régióban alkoholt vízzel hígítottak, majd ismert márkák címkéjével ellátott vodkát árultak. A rendőrség lefoglalt több mint 50 ezer üveg vodkát és körülbelül 60 tonna alkoholtartalmú folyadékot. A tulajdonosokat még nem azonosították.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés migránsokkal kapcsolatos bűncselekményről szól, ami társadalmi diskurzus része lehet, de nincs megerősítve.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-29T09:30:09.050661+00:00"
     }
   },
   "legacy_reviews": {}
