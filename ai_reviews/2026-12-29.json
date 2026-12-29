@@ -254,6 +254,61 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-29T14:12:50.147362+00:00"
+    },
+    "telegram:1604168769:13237": {
+      "hu_text": "Moszkvában a szabadalmi díj 13 év alatt 9-szeresére nőtt! 2014-től 2027-ig a díjak fokozatosan emelkednek, 2014-ben 1216 rubel volt, 2027-re pedig 11 000 rubelre nő. Moszkva kormánya más régióktól eltérően nem ugrásszerűen, hanem fokozatosan emeli az árakat.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés konkrét adatokat közöl a díjak alakulásáról, de nincs hivatalos forrás vagy bizonyíték a hitelességre, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-29T16:18:52.000622+00:00"
+    },
+    "telegram:1604168769:13238": {
+      "hu_text": "Dél-Koreában mintegy 400 ezer külföldi személyes adatait lopták el egy kibertámadás során. A támadók hozzáfértek a vízumportálok és tartózkodási engedélyek adatbázisához, és az igazságügyi minisztérium értesítette az érintetteket.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A kibertámadás súlyos adatvédelmi incidens, de a forrás nem hivatalos, ezért az állítás ellenőrzést igényel.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-29T16:18:52.000642+00:00"
+    },
+    "telegram:1604168769:13239": {
+      "hu_text": "Az uzbeksztáni dollárátutalási árfolyamok 2026. december 29-i állapot szerint: az árfolyamok 82,69 és 86,5 rubel között mozognak különböző szolgáltatóknál, promóciós kódok is elérhetők.",
+      "content_category": "IRRELEVANT",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Az árfolyamadatok nem migrációs eseményekhez vagy politikákhoz kapcsolódnak, így nem relevánsak a migrációs OSINT szempontjából.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-29T16:18:52.000646+00:00"
+    },
+    "telegram:1604168769:13240": {
+      "hu_text": "Az uzbeksztáni szom átutalási árfolyamok 2026. december 29-i állapot szerint: az árfolyamok 142 és 146,63 szom között mozognak különböző szolgáltatóknál, promóciós kódok is elérhetők.",
+      "content_category": "IRRELEVANT",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Az árfolyamadatok nem migrációs eseményekhez vagy politikákhoz kapcsolódnak, így nem relevánsak a migrációs OSINT szempontjából.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-29T16:18:52.000649+00:00"
+    },
+    "telegram:1604168769:13241": {
+      "hu_text": "Oroszországban növekszik a munkaerő iránti igény. Az ország vezetése és a régiók elismerik a munkaerőhiányt, és hangsúlyozzák, hogy a migráns munkavállalók nélkül nehéz lenne bizonyos ágazatokat, például az építőipart és a szolgáltatásokat működtetni.",
+      "content_category": "MOVEMENT_INTENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés fontos információkat tartalmaz a munkaerőpiaci helyzetről és a migránsok szerepéről, de nincs hivatalos megerősítés, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-29T16:18:52.000652+00:00"
     }
   },
   "legacy_reviews": {}
