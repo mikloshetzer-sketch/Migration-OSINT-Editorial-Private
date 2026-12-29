@@ -133,6 +133,72 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-29T09:30:09.050661+00:00"
+    },
+    "telegram:1060134114:19663": {
+      "hu_text": "🔴🔴A Kanári útvonal továbbra is a legveszélyesebb, és 2026-ban 3 893 áldozatot követel. https://www.eldiario.es/canariasahora/migraciones/ruta-canaria-sigue-mortifera-cobra-3-900-victimas-2026_1_13763602.html #Migraciones",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az állítás egy migrációs eseményről szól, konkrét áldozatszámot említ 2026-ra vonatkozóan, de nincs megerősített forrás vagy hivatalos adat, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-29T14:12:24.917926+00:00"
+    },
+    "telegram:1261826972:56228": {
+      "hu_text": "◼️ Videóval ▶ Bolaños képei Marokkóból: a miniszter sétál Tetouanban\n\n➡️ A spanyol ügyvivő miniszter a tetuáni medinában jár családtagjaival egy magánlátogatás során, amely január 3-ig tart, és más marokkói városokat is érint.\n\nhttps://elfarodeceuta.es/actualidad/frontera-inmigracion/imagenes-de-bolanos-en-marruecos-tetuan/",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "A bejegyzés egy politikai személy magánlátogatásáról számol be, amely nem közvetlenül migrációs esemény vagy politika, ezért társadalmi diskurzus kategóriába sorolható, és nincs megerősítés szükségessége.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-29T14:12:24.917949+00:00"
+    },
+    "telegram:1261826972:56229": {
+      "hu_text": "◼️ Videóval ▶ A menekülttáborok februárig működhetnek a központi irányítás megszűnése ellenére\n\n➡️ Az aktív menekülttáborok február 28-ig működhetnek, miközben a Kormányhivatal átveszi az állami területek koordinációját.\n\nhttps://elfarodeceuta.es/actualidad/frontera-inmigracion/asentamientos-podran-seguir-operativos-febrero-pese-fin-mando-unico/",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés migrációs politika és jogi intézkedésről szól a menekülttáborok működésének meghosszabbításáról, de nincs hivatalos megerősítés, ezért ellenőrizetlen státuszú.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-29T14:12:24.917953+00:00"
+    },
+    "telegram:1261826972:56230": {
+      "hu_text": "◼️ Videóval ▶ A hullámtörők munkálatai haladnak: Benzú bővítése karácsony után kezdődik\n\n➡️ David de la Encina bejelentette, hogy a munkálatok az ünnepek után folytatódnak Benzúban, miközben egy másik cég folytatja a kőblokkok elhelyezését Tarajalban.\n\nhttps://elfarodeceuta.es/actualidad/frontera-inmigracion/obras-espigones-avanzan-benzu-comenzara-ampliacion-despues-navidades/",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés a határbiztonsági infrastruktúra fejlesztéséről szól, ami fontos a migrációs folyamatok szempontjából, de nincs hivatalos megerősítés, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-29T14:12:24.917955+00:00"
+    },
+    "telegram:1261826972:56231": {
+      "hu_text": "🚩 Videóval ▶ A Guardia Civil megakadályozott egy migránsok átszállítását egy Zodiac csónakon\n\n➡️ A művelet során három migránst és négy személyt, köztük egy kiskorút fogtak el, akik állítólag segítettek a csónak biztosításában a Calamocarro-Benzú térségében.\n\nhttps://elfarodeceuta.es/actualidad/sucesos/guardia-civil-aborta-pase-inmigrantes-zodiac/",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés egy határbiztonsági eseményt ír le, amelyben migránsok átszállítását akadályozták meg, de nincs hivatalos megerősítés, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-29T14:12:24.917957+00:00"
+    },
+    "telegram:1261826972:56234": {
+      "hu_text": "◼️ A „pozitív következmények” az invázió után, vagy hogyan lehet garantálni Ceuta védelmét\n\n➡️ Juan Vivas, a város elnöke úgy véli, hogy a június 30-i események után levonhatók olyan következtetések, amelyek biztosítják, hogy hasonló támadások ne ismétlődjenek meg.\n\nhttps://elfarodeceuta.es/actualidad/frontera-inmigracion/consecuencias-positivas-invasion-como-garantizar-proteccion-ceuta/",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés politikai véleményt és társadalmi diskurzust tartalmaz a Ceutában történt események következményeiről, nincs konkrét tényállítás vagy bizonyíték, ezért ellenőrizetlennek minősül.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-29T14:12:24.917959+00:00"
     }
   },
   "legacy_reviews": {}
