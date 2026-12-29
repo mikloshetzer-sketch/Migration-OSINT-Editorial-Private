@@ -12,6 +12,73 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-29T04:12:58.193055+00:00"
+    },
+    "telegram:1050253757:2759": {
+      "hu_text": "Második állampolgárság és útlevél iránt érdeklődők számára: Iránban élő irániak korlátozás nélkül jelentkezhetnek São Tomé és Príncipe állampolgársági programjára, amely lehetővé teszi a kettős állampolgárságot, utazási, banki és kereskedelmi előnyöket kínál több mint 60 országba vízummentes vagy érkezéskor vízumos utazással. A program költségei és elérhetőségei is meg vannak adva.",
+      "content_category": "FACILITATION",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állítás egy migrációs szolgáltatásról szól, amely állampolgársági programot kínál, de nincs független bizonyíték a hitelességére, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-29T09:29:53.908863+00:00"
+    },
+    "telegram:1261826972:56220": {
+      "hu_text": "Három hír Ceutából: 1. Ceuta közel áll ahhoz, hogy állati hamvasztóval rendelkezzen, amely akár 250 kg-os állatok hamvasztására alkalmas lesz. 2. Az illegális bevándorlók számának növekedése a városrészek utcáin és erdőkben nem jelenik meg a hivatalos politikai kommunikációban. 3. Rogelio Núñez madridi származású férfi úszással tervezi átszelni a Gibraltári-szorost, hogy Ceutát ne felejtsék el.",
+      "content_category": "MIGRATION_EVENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés migrációs eseményekről számol be, de nincs független megerősítés, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-29T09:29:53.908884+00:00"
+    },
+    "telegram:1261826972:56222": {
+      "hu_text": "Egy civil szervezet figyelmeztet arra, hogy a Ceutába érkező bevándorlók „inváziósoknak” nevezése kriminalizálást jelent. A Caminando Fronteras szervezet kifogásolja a garantálatlan kitoloncolásokat, a sérülékeny csoportok védelmének hiányát, és 145 halálesetet jelez a tömeges bevándorlási hullámok során.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés fontos társadalmi vitát érint a bevándorlók kriminalizálásáról és emberi jogi aggályokról, de nincs független megerősítés, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-29T09:29:53.908888+00:00"
+    },
+    "telegram:1604168769:13226": {
+      "hu_text": "Moszkvában nagyszabású razziát tartottak hostelokban, ahol 1800 embert ellenőriztek, 67-et rendőrségre vittek, 11-et katonai bizottsághoz küldtek, és 19 migránst kitoloncolásra ítéltek a jogsértések miatt.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés hatósági intézkedésekről szól migránsokkal kapcsolatban, ami fontos a határbiztonság szempontjából, de nincs független megerősítés, ezért ellenőrizetlen.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-29T09:29:53.908892+00:00"
+    },
+    "telegram:1604168769:13227": {
+      "hu_text": "Moszkva régióban eltűnt egy 14 éves fiú, Zahidshoh Nishonov, aki december 25-én délután távozott otthonról és nem tért vissza. Aki látta vagy tud róla, hívja a megadott telefonszámot.",
+      "content_category": "IRRELEVANT",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Az eltűnt személy esete nem kapcsolódik közvetlenül migrációs eseményhez vagy politikához, ezért irrelevánsnak minősül.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-29T09:29:53.908895+00:00"
+    },
+    "telegram:1604168769:13228": {
+      "hu_text": "Penzában büntetőeljárás indult egy külföldi nő ellen, aki hamis orosz nyelvi bizonyítványt használt munkavállalási engedélyhez. A nő elismerte, hogy az interneten vásárolta a hamis dokumentumot, és akár egy év börtönt is kaphat.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés jogi ügyet ismertet migránsokkal kapcsolatban, de nincs független megerősítés, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-29T09:29:53.908897+00:00"
     }
-  }
+  },
+  "legacy_reviews": {}
 }
