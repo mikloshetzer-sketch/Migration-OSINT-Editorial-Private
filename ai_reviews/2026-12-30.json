@@ -1,0 +1,50 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-30",
+  "reviews": {
+    "telegram:1604168769:13242": {
+      "hu_text": "Üzbegisztán tervezi, hogy a külföldről hazaküldött pénzösszeget 20 milliárd dollárról 50 milliárd dollárra növeli 2030-ig. Ennek érdekében a munkaerő-migrációs országok számát 15-ről 30-ra bővítenék, és képzett szakembereket irányítanának Európa, Japán és Kanada piacaira.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés egy állami tervről szól, de nincs megerősített forrás vagy hivatalos dokumentum a bemenetben, ezért ellenőrizetlennek minősül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-30T09:03:20.478279+00:00"
+    },
+    "telegram:1604168769:13243": {
+      "hu_text": "Az állam fedezi a külföldön munkát vállalni kívánó állampolgárok tanulmányi költségeit. A társadalmi nyilvántartásba vett vagy munkanélküli személyek szakmai és idegennyelv-tanulási költségeit a Migrációs Alap fizeti, legfeljebb 8,8 millió szum összegben, a nyelvtanulási költségeket csak B1 szintű nyelvvizsga után, a szakmai vizsgák költségeit pedig legfeljebb 4,4 millió szumig térítik.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Az állami támogatási programról szóló állítás nincs megerősítve hivatalos forrással, ezért ellenőrizetlennek tekinthető.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-30T09:03:20.478299+00:00"
+    },
+    "telegram:1604168769:13244": {
+      "hu_text": "Egy szverdlovszki bíróság elítélt egy Tádzsikisztánból származó migránst, aki nyilvános helyen imádkozott Jekatyerinburgban, „illegális misszionáriusi tevékenység” miatt 30 ezer rubel bírságot szabtak ki rá, és fenntartották a kitoloncolási döntést. A bíróság nem vette figyelembe, hogy a migráns családja Oroszországban él, és az imádkozást vallási tanítás terjesztésének minősítette.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A migránsokkal kapcsolatos jogi intézkedésről szól, ami fontos a határbiztonság szempontjából, de nincs megerősített forrás vagy hivatalos dokumentum a bemenetben.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-30T09:03:20.478303+00:00"
+    },
+    "telegram:1983050450:26570": {
+      "hu_text": "Itt a migránsok megkapják a megérdemelt büntetésüket, és végre igazságosság érvényesül. A 'Ruszi Tolmács' nevű szerzői Telegram-csatorna migránsok büntetésével foglalkozik, és az orosz emberek értékeit védi. Felhívás a csatorna követésére, hogy együtt álljanak ellen a problémának.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Ez egy politikai vélemény és közösségi média tartalom, amely nem tartalmaz ellenőrizhető tényeket, ezért ellenőrizetlennek minősül.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-30T09:03:20.478306+00:00"
+    }
+  }
+}
