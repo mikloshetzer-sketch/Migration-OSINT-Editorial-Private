@@ -34,6 +34,73 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2026-12-30T23:11:28.106880+00:00"
+    },
+    "telegram:1261826972:56284": {
+      "hu_text": "Három hír az elfarodeceuta.es oldalról csütörtök reggelre:\n1. A Ceutában tervezett Guardia Civil központ helyszínén középkori régészeti lelőhely vizsgálata várható, amely több mint egy évtizede ismert.\n2. Három embert őrizetbe vettek, mert egy bevándorlót bántalmaztak egy üres területen; jelenleg előzetes letartóztatásban vannak.\n3. Három ceutai személyt szabadon engedtek, akiket a Guardia Civil bevándorlók illegális átkelésével gyanúsított; tagadják a vádakat, az ügy bírósági eljárás alatt áll.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A hírek helyi eseményekről szólnak, amelyek migrációs biztonsági és jogi kérdéseket érintenek, de nincs független megerősítésük.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-31T09:04:24.676538+00:00"
+    },
+    "telegram:1604168769:13254": {
+      "hu_text": "Leonid Sluckij új korlátozásokat javasolt a munkaerő-migránsok számára Oroszországban, beleértve a családtagok bevándorlásának tiltását és bizonyos szakmákban a migránsok foglalkoztatásának korlátozását.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Politikai javaslatról van szó, amely migrációs szabályozást érint, de nincs hivatalos megerősítés vagy jogszabályi változás.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-31T09:04:24.676558+00:00"
+    },
+    "telegram:1604168769:13255": {
+      "hu_text": "Üzbegisztánban megnyílik egy nemzetközi sofőképző központ, amely évente 2000 sofőrt képez Németország számára, és 2027-től német nyelvtanfolyamokat is indítanak.",
+      "content_category": "MOVEMENT_INTENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Oktatási és migrációs képzési programról van szó, amely a munkaerő-migrációt támogatja, de nincs hivatalos megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-31T09:04:24.676564+00:00"
+    },
+    "telegram:1604168769:13257": {
+      "hu_text": "Oroszországban 700 üzbég munkavállalót keresnek, különösen Tyumen régióban, ahol magas fizetést és teljes költségtérítést ígérnek a munkáltatók.",
+      "content_category": "MOVEMENT_INTENT",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "Munkaerő-migrációs ajánlatról van szó, amely fontos információ lehet a migránsok számára, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-31T09:04:24.676568+00:00"
+    },
+    "telegram:1604168769:13258": {
+      "hu_text": "Oroszországban megfigyeltek olyan eseteket, amikor üzbég migránsokat háborús területekre visznek, ígérve nekik gyors állampolgárságot vagy jelentős jövedelmet; az ilyen részvétel az üzbég törvények szerint bűncselekménynek számít.",
+      "content_category": "HUMANITARIAN",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Fontos humanitárius és jogi kérdést vet fel a migránsok háborús konfliktusokba való bevonásáról, de nincs független megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-31T09:04:24.676571+00:00"
+    },
+    "telegram:3605985204:3076": {
+      "hu_text": "1. Új USCIS politika lépett életbe, amely szerint a migránsok kérelmeit RFE vagy NOID értesítés nélkül is elutasíthatják, ha nem felelnek meg a követelményeknek.\n2. 2027. január 19-től a bevándorlóknak be kell jelenteniük aktuális közösségi média fiókjaikat.\n3. A Judicial Watch négy bírósági döntést elemzett, amelyek hatással lehetnek a bevándorlási és jogi politikákra.\n4. Az INA szigorú szankciókat ír elő azokkal szemben, akik illegális belépést segítenek az USA-ba, akár állandó lakosok is elveszíthetik státuszukat.\n5. Manitoba tartományban szigorítják a nyílt munkavállalási engedélyekhez való hozzáférést.\n\nFriss hírek 2026. december 31-én.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az amerikai bevándorlási politikák változásairól szóló összefoglaló, amely fontos jogi és adminisztratív információkat tartalmaz, de nincs hivatalos megerősítés a forrásokon kívül.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2026-12-31T09:04:24.676574+00:00"
     }
-  }
+  },
+  "legacy_reviews": {}
 }
