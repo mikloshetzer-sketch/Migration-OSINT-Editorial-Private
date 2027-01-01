@@ -23,6 +23,40 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2027-01-01T09:23:21.562379+00:00"
+    },
+    "telegram:1261826972:56313": {
+      "hu_text": "Rendbontások, közlekedési balesetek és lopások: a rendőrség kénytelen megerősíteni a szolgálatot az újévi események számának növekedése miatt. Számos esemény történt, ami a helyi rendőrség szolgálatának átszervezéséhez vezetett, pihenő vagy szolgálaton kívüli dolgozókat is mozgósítottak. A Nemzeti Rendőrség szűrőt állított fel a Gran Vía-n az éjféli harangszó idején, mivel befogadóhelyekről érkeztek bevándorlók.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés egy helyi rendőrségi intézkedésről számol be, amely bevándorlók jelenlétéhez is kötődik, de nincs független megerősítés vagy részletes bizonyíték a leírt eseményekről.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2027-01-01T14:11:36.205846+00:00"
+    },
+    "telegram:1604168769:13270": {
+      "hu_text": "Szentpéterváron egy bárban migránsokat fogtak el. Egy razzia során illegális alkoholt találtak, és az intézmény dolgozóit ellenőrizték. Két külföldi állampolgárt, akiknek hiányosságok voltak a papírjaikban, a rendőrségre vitték, és migrációs jogsértés miatt jegyzőkönyvet vettek fel velük szemben.",
+      "content_category": "BORDER_SECURITY",
+      "verification_status": "UNVERIFIED",
+      "priority": "MEDIUM",
+      "reason_hu": "A bejegyzés konkrét rendőrségi intézkedést ír le migránsokkal kapcsolatban, de nincs független forrás vagy hivatalos megerősítés.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2027-01-01T14:11:36.205866+00:00"
+    },
+    "telegram:1980940690:17014": {
+      "hu_text": "Az újév Németországban migránsok és békés lakosok közötti háborúvá vált.",
+      "content_category": "SOCIAL_DISCOURSE",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "A bejegyzés erősen véleményes, általánosító és nincs alátámasztva konkrét eseményekkel vagy bizonyítékokkal, de a társadalmi diskurzusban fontos lehet a migrációval kapcsolatos feszültségek miatt.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2027-01-01T14:11:36.205870+00:00"
     }
-  }
+  },
+  "legacy_reviews": {}
 }
