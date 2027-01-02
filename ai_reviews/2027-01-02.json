@@ -45,6 +45,39 @@
       "schema_version": 2,
       "model": "gpt-4.1-mini",
       "analyzed_at": "2027-01-02T12:51:30.232599+00:00"
+    },
+    "telegram:1604168769:13276": {
+      "hu_text": "Az üzenet az üzbégisztáni dollárátváltási árfolyamokról tájékoztat 2027. január 2-án, különböző pénzátutalási rendszerekre vonatkozóan, például Unired, OmniTransfer, Arbuz stb. Emellett promóciós kódot is megad.",
+      "content_category": "IRRELEVANT",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Az üzenet pénzügyi árfolyamokról szól, nem kapcsolódik közvetlenül a migrációhoz vagy annak biztonsági, jogi vagy társadalmi aspektusaihoz.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2027-01-02T16:54:13.286353+00:00"
+    },
+    "telegram:1604168769:13277": {
+      "hu_text": "Az üzenet az üzbégisztáni szom (UZS) pénznem átváltási árfolyamairól tájékoztat 2027. január 2-án, különböző pénzátutalási rendszerekre vonatkozóan, például Arbuz, Tezda, Unired stb. Promóciós kód is szerepel benne.",
+      "content_category": "IRRELEVANT",
+      "verification_status": "UNVERIFIED",
+      "priority": "LOW",
+      "reason_hu": "Az üzenet pénzügyi árfolyamokról szól, nem tartalmaz migrációs eseményekkel vagy szándékokkal kapcsolatos információt.",
+      "verification_needed": false,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2027-01-02T16:54:13.286375+00:00"
+    },
+    "telegram:3605985204:3080": {
+      "hu_text": "1. Glasgow-ban menekültek érkeznek, mert hallották, hogy ott lakhatást biztosítanak, ami új vitákat váltott ki a térségben.\n2. Az Egyesült Államok bejelentette, hogy 2027 februárjától két ország állampolgárai elveszítik munkavállalási engedélyüket, ami bizonytalanságot okoz több ezer külföldi dolgozó számára.\n3. Egy ügyvéd meggyilkolásának fő gyanúsítottját a rendőrök lelőtték Kenyában, az ügyben az IPOA független rendőri felügyeleti szerv vizsgálódik.\n4. Az USA-ban a kanadai snowbirdök, akik 180 napnál tovább tartózkodnak, három évre, akik még tovább, tíz évre kitiltást kaphatnak az országból.\n5. Az USA 2027. január 8-tól kötelezővé teszi a külföldiek számára, hogy 10 napon belül bejelentsék címváltozásukat, kivéve a meghatározott mentességi körbe tartozókat.\n\nEz a hírsorozat több migrációval kapcsolatos intézkedést és társadalmi vitát ismertet, amelyek fontosak a migrációs helyzet megértéséhez.",
+      "content_category": "POLICY_LEGAL",
+      "verification_status": "UNVERIFIED",
+      "priority": "HIGH",
+      "reason_hu": "Az üzenet több migrációs szabályozási és társadalmi kérdést érint, amelyek fontosak a migrációs helyzet elemzéséhez, de nincs megerősített forrás vagy bizonyíték a hitelességükre.",
+      "verification_needed": true,
+      "schema_version": 2,
+      "model": "gpt-4.1-mini",
+      "analyzed_at": "2027-01-02T16:54:13.286379+00:00"
     }
   },
   "legacy_reviews": {}
